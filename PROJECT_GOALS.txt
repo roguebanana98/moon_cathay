@@ -1,3 +1,333 @@
+[Ý TƯỞNG ĐÃ LƯU — CHƯA TRIỂN KHAI, LÀM SAU] The Maritime Silk Road: đoàn buôn giải vây cảng và Fleet Admiral tiếp viện — 30/11/2026
+- Người dùng yêu cầu chỉ lưu ý tưởng, CHƯA LÀM. Không tự tích hợp vào lần build kế tiếp; chỉ triển khai khi người dùng yêu cầu làm tiếp. V69 và các pack hiện có không thay đổi.
+- Đề xuất bổ sung vào sự kiện cảng đích bị chặn: Wait for the Port to Reopen (chờ), Abandon the Contract (thanh lý/hủy như hiện tại), Break the Blockade (đoàn buôn đánh giải vây), Break the Blockade with Admiral Support (đánh có Fleet Admiral tiếp viện nếu đủ điều kiện).
+- Dùng đúng quân thật của đoàn buôn để đánh đúng đội quân thực sự đang vây cảng. Không tạo bản sao quân Admiral, không thay quân vây bằng quân giả. Giữ thương vong thật sau trận; không dùng cơ chế dọn quân hải tặc tạm để xóa quân vây thật.
+- Nếu chưa chiến tranh với phe vây, lựa chọn phải ghi rõ Declare War and Break the Blockade và thông báo hậu quả ngoại giao trước khi người chơi chọn; không tự khai chiến qua một lựa chọn mang tên giao dịch thông thường.
+- Admiral thuộc phe người chơi, có quân và đủ điều kiện tham chiến, phải nằm trong phạm vi tiếp viện thực tế của engine. Bán kính tuần tra35 hiện tại không đồng nghĩa bán kính tiếp viện. Không tự dịch chuyển Admiral từ biển/vị trí khác vào trận.
+- SAU TRẬN: kiểm tra lại cảng. Thắng một đội quân vây không tự cho phép giao hàng nếu còn đội khác vây hoặc chủ cảng vẫn đang chiến tranh với người chơi. Chỉ tiếp tục giao dịch khi điều kiện cảng thực sự đã mở; xử lý đoàn buôn quay về tuyến, thất bại, mất lord, thương vong, cargo và lưu/tải cần thiết kế/kiểm thử riêng.
+- Lựa chọn đánh chỉ áp dụng khi có đội quân đang vây hợp lệ. Cảng bị chặn chỉ vì chủ cảng thù địch hoặc bị bỏ hoang thì không có quân vây để dùng lựa chọn này; giữ chờ/hủy.
+- KHẢ THI CHƯA XÁC NHẬN: API có thể truy vấn besieging_character và gọi attack of opportunity với tùy chọn cho phép tiếp viện. Chưa thử được tương tác caravan/giải vây thật, cơ chế battle-return và Admiral ngoài biển tiếp viện trận trên bờ. Không coi tài liệu API hoặc Lua mock là chứng minh engine hoạt động.
+- Nếu engine không cho tiếp viện biển-bờ, phương án dự phòng là yêu cầu Admiral đã lên bờ gần cảng rồi mới mở hỗ trợ; vẫn phải test trước khi chốt triển khai. Mức quân lực/di chuyển/chi phí, bán kính cụ thể và cách chọn nhiều Admiral chưa chốt.
+- Lần lưu này chỉ sửa tài liệu Goal/handoff; không sửa DB/Lua/model/pack, không build/cài/data/launcher, không mở game hoặc push Git/LFS. Không thay trạng thái phần quân riêng trên tàu đang tạm hoãn.
+
+[ĐÃ BUILD V69 TRONG PROJECT — CHƯA CÀI/CHƯA TEST UI GAME] Hải Thương: The Maritime Silk Road — 30/11/2026
+- Người dùng chốt tên tiếng Anh chính thức của Hải Thương là The Maritime Silk Road. Dùng tên này trong các tài liệu/hiển thị tiếp theo; “Hải Thương” vẫn là cách gọi tiếng Việt.
+- Đã đổi tiêu đề incident giới thiệu và hiệu ứng mc_sea_active_limit từ Maritime Trade sang The Maritime Silk Road; đồng bộ trường localised_title DB của hiệu ứng. Đúng3giá trị tên trong2payload hiện có, không thêm loc key trùng. Không đổi tên Caravans chung hay nội dung Cathay.
+- Giữ key network mc_sea_trade_iee, điểm gốc Long Vi, ba tuyến, giới hạn, giá hàng, thưởng, Admiral, mọi Lua và key save. Không thay gameplay; không cần reset campaign vì riêng việc đổi tên. Giới hạn save cũ của bản V68 bỏ tuyến Ngà voi vẫn còn, không coi đổi tên là migration.
+- Mod tổng mc_agents_of_the_moon_v69_maritime_silk_road.pack ở build/moon-v69-maritime-silk-road và dist/moon-v69-maritime-silk-road; giữ toàn bộ6monster V67 và thay đổi V68. V69 là base mới để phát triển tiếp; V66 vẫn là bản đã cài. KHÔNG chép pack vào data/không đổi launcher/Git/LFS/không mở game.
+- Roundtrip DB/loc và so sánh từng giá trị xác nhận chỉ3tên thay đổi. Diagnostics401schema/cache+2FileOverwrite,0khác. Xác thực toàn bộ baseV68, checksum luồng ghi/mục lục/đọc lại2payload; mọi payload khác byte-identical. Chưa test bố cục tiêu đề trong UI game. docs/MARITIME-SILK-ROAD-NAME-V69.md.
+
+[ĐÃ BUILD V68 TRONG PROJECT — CHƯA CÀI/CHƯA TEST GAME] Bỏ Con đường Ngà voi của Aulorians — 30/11/2026
+- Theo yêu cầu người dùng, xóa ba đăng ký kế thừa cấp Ivory Road cho culture mc_aulorians trên Realm of Chaos, Immortal Empires và IEE. Xóa đúng9dòng trong3payload DB: member + culture criteria + campaign criteria. Không sửa network/nodes/contracts/đăng ký Cathay hoặc Bhashiva.
+- Aulorians trên IEE chỉ còn Hải Thương mc_sea_trade_iee từ Long Vi. Giữ cửa sổ Caravans, Caravan Master và toàn bộ Lua Hải Thương; không tắt UI/cơ chế chung khiến Hải Thương ngừng hoạt động. Phạm vi áp dụng mọi faction cùng culture, không chỉ Moon.
+- Một pack tổng mc_agents_of_the_moon_v68_no_ivory_road.pack, build/moon-v68-no-ivory-road và dist/moon-v68-no-ivory-road. Kế thừa trọn V67 gồm cả6monster; mọi payload khác byte-identical. V68 là base mới để phát triển tiếp; V66 vẫn là bản đã cài theo metadata hiện hành. KHÔNG chép vào data/không đổi launcher/không mở game/Git/LFS.
+- DB roundtrip và6tình huống đăng ký culture/campaign đã qua; Cathay giữ nguyên, Aulorians IEE chỉ Sea. Diagnostics401schema/cache+2FileOverwrite,0khác. Xác thực toàn bộ baseV67/checksum luồng ghi/index/đọc lại3payload; chưa reread toàn bộ graphics cũ trên HDD.
+- Campaign mới cần thiết để engine khởi tạo lại network theo DB. Save cũ có network Ngà voi đã lưu có thể vẫn giữ nó; chưa có migration được xác minh, không sửa save/xóa thương đoàn/cắt tiền hàng cưỡng bức. Chưa test UI/mạng tuyến trong game. docs/AULORIAN-NO-IVORY-ROAD-V68.md.
+
+[ĐÃ BUILD V67 TRONG PROJECT — CHƯA CÀI/CHƯA TEST GAME] Sáu monster thay thế — 30/11/2026
+- Người dùng đã yêu cầu triển khai sáu thiết kế vào mod tổng; supersede các hạn chế “làm sau/chưa cho phép build” trong mục thiết kế lịch sử bên dưới. Yêu cầu mới KHÔNG chép pack vào data, không đổi launcher.
+- Một mod tổng duy nhất: mc_agents_of_the_moon_v67_monsters.pack, lưu build/moon-v67-monsters và dist/moon-v67-monsters (hardlink). V67 là base hoàn chỉnh mới để phát triển tiếp; V66 vẫn là bản đã cài/active. Không dùng active-project-pack.json để suy rằng V67 đã được cài.
+- Jade Ward-Beasts / Jet Ward-Beasts thay đúng hai key Aulorian cũ; 12 cá thể High (16 Ultra/8 Medium/4 Small theo scaling chuẩn), model native scale0.5. Chỉ số/giá/kỹ năng V1 đã áp dụng; bỏ Wounds single-entity, phun lửa, Missile Mirror, Jade Conduit/Guardian Shield cũ. Giữ Construct và Harmony tương ứng. Jade Resonance35m/+0.10 Spell Mastery cộng; Jet Aegis35m/+15 spell resistance; Warding Roar70m/12s/90s/30s đầu trận/3lần/0Winds.
+- Aulorian Sky Warden: giữ Celestial Lion native, thân xanh dương/cánh đỏ; chỉ số và kit gốc giữ nguyên. Verdant Warden và The Thousand-Year Warden dùng Treeman thường/hu21_treeman, scale theo chiều cao đỉnh mesh Sentinel khoảng1.16965; collision và tầm đánh theo Treeman đã chỉnh. Hai bản giữ stats/giá/bộ passive Sentinel tương ứng, Redirecting Aura chỉ RoR. Vỏ nâu/lá xanh ngọc và vỏ sẫm/lá vàng đã bake; tắt faction-mask nhuộm đỏ.
+- Sacred Phoenix dùng Flamespyre Phoenix native/bi1_eagle, giữ geometry/rig/4LOD; texture đỏ-vàng và họa tiết sen dây tạo mới theo hướng mỹ thuật Lý, ánh sáng flow vàng nhạt/trắng lạnh. Không sculpt lại hình học mào/mỏ/đuôi; donor Phoenix là tạo hình nền. Giữ chỉ số/giá/Moon Flare/Harmony Yin/Wounds của Moon Bird; không nhận hồi sinh hoặc kỹ năng donor.
+- Không thêm main-unit/CB card hoặc đổi tuyển quân/đơn vị native Cathay; các key giữ nguyên. Treeman/Phoenix đăng ký profile riêng cho mc_aulorians. UI dùng lại card/infopic native donor, không giữ ảnh Sentinel trên Treeman. Không sửa save/Git/LFS, không mở game.
+- Kiểm tra DB/loc roundtrip và 700 kiểm tra semantic/reference đã qua; tất cả4LOD donor và66mẫu pose/6unit trong Blender, 0 cảnh báo importer; ảnh xuất đã xem. Diagnostics401NoReferenceTableNorColumnFoundNoPak+2FileOverwrite,0khác. Xác thực toàn bộ base V66, checksum luồng ghi/mục lục và đọc lại toàn bộ payload sửa/thêm; chưa reread toàn bộ asset cũ trên HDD.
+- Cần người dùng test game: hiển thị12con High/HP, aura không cộng dồn/filter/Disintegrating, Silence/bound abilities, combat reach/DPS, VFX phát sáng và save cũ. Không coi pose finite là chứng minh cân bằng/clipping/runtime. Các metadata native vốn thiếu được ghi trong animation-review-plan.json; không sửa graph native. Tài liệu docs/AULORIAN-MONSTERS-V67.md, src/campaign/moon-v67-monsters.json.
+
+[ĐÃ CHỐT BỔ SUNG — LÀM SAU, CHƯA TRIỂN KHAI] Kế thừa thông số monster bị thay — 30/11/2026
+- Áp dụng cho sáu kế hoạch: Jade Ward-Beasts <- Jade Lion; Jet Ward-Beasts <- Jet Lion; Aulorian Sky Warden <- Celestial Lion; Verdant Warden <- Terracotta Sentinel thường; The Thousand-Year Warden <- The Green Guardian RoR; Sacred Phoenix <- Great Moon Bird.
+- Các chỉ số chiến đấu, tier, giá tuyển/upkeep/Custom Battle, thời gian tuyển, công trình/điều kiện tuyển, giới hạn và thông số gameplay chưa có quyết định riêng: giữ theo unit bị thay tương ứng trong roster Aulorians ở mod tổng hiện hành. Đây là phương án đã chốt, không tiếp tục ghi các phần này là chờ người dùng chọn; số liệu cụ thể cần đọc baseline khi triển khai. Không lấy gameplay từ model donor Treeman/Phoenix của Elf.
+- Mọi thiết kế riêng đã duyệt được ưu tiên: giữ nguyên toàn bộ bảng chỉ số/kỹ năng V1 và 12 cá thể High của hai đàn Ward-Beasts; không ghi đè bằng chỉ số/quân số lion gốc. Giữ bộ passive thường/RoR đã phân biệt; không tự thêm kỹ năng gốc bị loại như phun lửa/Missile Mirror hoặc cộng trùng aura.
+- Thông số kỹ thuật phụ thuộc model/animation mới (scale, collision, reach, splash, nhịp đánh, đồng bộ rig) phải kiểm tra để thực hiện mục tiêu gameplay; không sao chép máy móc cấu hình Sentinel sang Treeman. Quy đổi quân số hai đàn ở Unit Size khác vẫn cần xác minh theo 12 cá thể High, không trở lại single-entity.
+- Các lựa chọn tạo hình còn mở (biến thể Phoenix, scale cuối) vẫn chưa chốt. Màu Verdant Warden đã quyết định theo ủy quyền người dùng ở mục6C; màu Sky Warden đã chốt từ trước, không mở lại. Lần này chỉ cập nhật kế hoạch; chưa sửa DB/model/pack, chưa build/cài mod.
+
+[ĐÃ CHỐT KẾ HOẠCH — LÀM SAU, CHƯA TRIỂN KHAI] Sacred Phoenix thay Great Moon Bird — 29/11/2026
+- Phạm vi: unit riêng của race Aulorians (Agents of the Moon), hiện mang tên Moonfire Spirit Bird; key mc_aul_wh3_dlc24_cth_mon_great_moon_bird. Tên tiếng Anh mới đã chốt: Sacred Phoenix. Thay thế unit hiện có, không thêm một unit tuyển riêng song song; không đổi Great Moon Bird của Cathay khác.
+- Model nền: Phoenix của Elf theo yêu cầu người dùng. Chưa chọn biến thể Phoenix/pack nguồn cụ thể; khi triển khai cần rà tài nguyên trước, không mặc định biến thể hoặc bộ kỹ năng của model nguồn.
+- Tạo hình theo phượng trong mỹ thuật thời Lý tại Hoàng thành Thăng Long: mỏ dài khỏe cong, mào dáng lá, cánh rộng nhiều lớp, đuôi dài uốn cuộn. Dùng các đặc điểm này làm định hướng chỉnh model nền, cần kiểm tra rig/animation/LOD khi thực hiện.
+- Phối màu/trang trí đã chốt theo đề xuất: thân đỏ sẫm, mào và viền lông vàng đồng, bụng sáng hơn; sen dây và đường cuộn tập trung ở cánh/đuôi; hiệu ứng ánh vàng nhạt pha trắng lạnh liên hệ Moon. Đây là thiết kế sáng tạo cho mod, không phải khẳng định màu sắc nguyên gốc của hiện vật.
+- Căn cứ tham khảo: https://hoangthanhthanglong.vn/la-de-chim-phuong-bao-vat-quoc-gia-o-hoang-thanh-thang-long-2/ ; https://baotanglichsu.vn/VI/Articles/3101/69653/vat-lieu-kien-truc-bang-djat-nung-tai-di-tich-hoang-thanh-thang-long.html . Phượng là hình tượng chung trong khu vực; dùng mẫu mỹ thuật Đại Việt cụ thể. Không suy diễn hoa văn lửa thành năng lực phun lửa/hồi sinh trong truyền thống Việt.
+- Giữ hướng gameplay hiện tại: quái thú bay tier IV, đánh sườn/hỗ trợ; giữ chỉ số, tuyển quân và bộ kỹ năng hiện có trước. Không tự nhập chỉ số/kỹ năng Phoenix của Elf, không tự thêm hồi sinh hay skill mới; rà tương tác và tránh trùng khi triển khai.
+- TRẠNG THÁI: chỉ lưu kế hoạch để làm sau. Chưa sửa tên hiển thị, model, texture, DB, kỹ năng, pack hoặc launcher; chưa build/cài vào mod tổng. Bảng tên lịch sử ghi Moonfire Spirit Bird bên dưới vẫn phản ánh bản đang chạy; kế hoạch này chỉ thay thế định hướng tên/tạo hình tương lai. Không tự gộp vào lần build khác trước khi người dùng yêu cầu làm tiếp.
+
+[ĐÃ TRIỂN KHAI V66 — CHƯA TEST TRONG GAME] Hải Thương chung cho Aulorians — 29/11/2026
+- Áp dụng cho mọi faction có culture mc_aulorians. Tất cả cùng xuất phát từ cảng Long Vi, tương tự Cathay cùng dùng Shang-Yang; KHÔNG cần sở hữu Long Vi, không chọn cảng/thủ đô riêng cho từng phe.
+- Mỗi faction có tiền hàng, ngân khố, uy tín, lịch trình, lựa chọn sự kiện và phân công tuần tra riêng; giới hạn một thương đoàn đang hoạt động CHO MỖI FACTION. Admiral chỉ phục vụ thương đoàn phe mình; callback trễ không trả thưởng/tiền nhầm phe.
+- Giữ nguyên chuyến Moon đang chạy và key lưu v65, không reset cargo/uy tín/token. Faction mới được bật có thể cần campaign mới để game khởi tạo network. Không sửa save.
+- Ba tuyến, giá hàng, quân hộ tống, chỉ số/kỹ năng/model/công trình/tuyển quân giữ nguyên. Quân riêng trên tàu vẫn tạm hoãn; hộ tống toàn chuyến/tiếp viện Admiral có script vẫn chưa triển khai.
+- Mod tổng mc_agents_of_the_moon_v66_shared_maritime.pack; v65 giữ lại disabled. 38 kiểm tra Lua và DB/loc/preflight đã qua; xác thực input/hash luồng ghi, đọc lại mục lục và bốn payload sửa. Chưa đọc lại toàn bộ asset cũ trên HDD, chưa test game. docs/AULORIAN-SHARED-MARITIME-V66.md.
+
+[LỊCH SỬ TRƯỚC KHI CÀI — V66 ĐÃ HOÀN TẤT Ở MỤC TRÊN] Hải Thương chung Aulorians, xuất phát Long Vi — 29/11/2026
+- Yêu cầu chốt: mọi faction Aulorians cùng xuất phát từ Long Vi, không cần sở hữu cảng; tiền hàng, uy tín và tiến trình tách riêng từng faction.
+- Đã sửa và build xong pack v66 trong project; 38 kiểm tra Lua/DB đã qua. Chưa kích hoạt: bản sao vào thư mục game bị dừng do H hết chỗ; v65 vẫn active. Cần thêm khoảng 1 GB trên H rồi chạy tools/Resume-Maritime-Trade-V66-Game-Copy.py và Install-Maritime-Trade-V66.py. Không build lại pack project.
+- Pack: build/moon-v66-shared-maritime/mc_agents_of_the_moon_v66_shared_maritime.pack; SHA256 db90e6b093478254ac51a691129ea9626b0329490ce4eff76c34a2d09319cffd. Chưa test game.
+
+[ĐÃ TRIỂN KHAI V65 — CHƯA TEST TRONG GAME] Hải Thương và Fleet Admiral — 29/11/2026
+- Mod tổng: mc_agents_of_the_moon_v65_maritime_trade.pack; v64 giữ lại disabled, chỉ một pack dự án active.
+- Ba hợp đồng biển riêng Aulorians từ Long Vi: Haichai / Lashiek / Lothern; tối đa một thương đoàn, 600 hàng. Dùng cơ chế caravan gốc để đầu tư, di chuyển, giao hàng và trở về; giữ giao diện Caravans có sẵn.
+- Sáu nhóm sự kiện: bão, cướp biển, cảng đóng, thiếu hàng, cứu nạn, hàng lậu. Trận cướp biển là giao chiến trên bờ với đội hộ tống; không phải hải chiến. Uy tín 0–20, chống lặp thưởng/tiền/sự kiện.
+- Fleet Admiral tuần tra gần điểm biển kế tiếp (35 đơn vị bản đồ), ít nhất 8 unit / 60% quân lực / 50% di chuyển; nhận nhiệm vụ tiêu hao toàn bộ di chuyển còn lại. Tư thế xây tàu PATROL giữ nguyên; không bảo vệ từ xa/cộng dồn. Giải tỏa cảng bằng hành động quân sự thật; thưởng 100 XP khi hoàn tất chuyến đã phục vụ, không phát XP/vàng theo lượt.
+- CHƯA LÀM: hộ tống toàn chuyến, Fleet Admiral thực sự vào trận tiếp viện. Kế hoạch chọn quân riêng trên tàu vẫn TẠM HOÃN; các unit phong cách Nhật tiếp tục loại khỏi kế hoạch.
+- Bắt đầu campaign Aulorians mới để có network caravan mới. Save cũ không được chỉnh sửa/migrate cưỡng bức. Kiểm tra DB/loc, 26 tình huống Lua (gồm listener caravan gốc), hash luồng ghi/mục lục hai pack và đọc lại toàn bộ delta đã qua; chưa đọc lại toàn bộ 5,1 GB asset cũ trên HDD. Đi biển/độ thông hành tile/UI/trận/save-load/cân bằng chưa được xác minh trong game. Tài liệu: docs/AULORIAN-MARITIME-TRADE-V65.md.
+
+[THIẾT KẾ GỐC — PHẠM VI ĐẦU ĐÃ TRIỂN KHAI TRONG V65] Hải Thương và vai trò Fleet Admiral — 29/11/2026
+Ghi chú lịch sử: các câu “chưa triển khai/chưa cho phép build” bên dưới mô tả thời điểm lưu đề xuất; lệnh triển khai mới đã thay thế. Xem trạng thái V65 ở đầu tài liệu; các giai đoạn sau vẫn chưa làm.
+
+TRẠNG THÁI VÀ PHẠM VI
+- Người dùng yêu cầu lưu ý tưởng để xem và phát triển tiếp. Đây mới là đề xuất thiết kế cho race Aulorians, chưa phải thiết kế cuối đã chốt hoặc lệnh triển khai/build.
+- Chưa sửa DB, Lua, giao diện, model, pack hay launcher cho Hải Thương; chưa có thương đoàn đường biển, tuyến giao thương hoặc cơ chế hộ thương trong mod.
+- Fleet Admiral cận chiến/tàu xây nhà/tuyển 32 quân Aulorians đã tích hợp trong v64 vẫn là tính năng hiện có, tách biệt với đề xuất Hải Thương. Chưa được mô tả các vai trò hộ thương bên dưới như tính năng đang chạy.
+- Kế hoạch chọn quân riêng trên tàu vẫn TẠM HOÃN; giữ nguyên danh sách loại các unit phong cách Nhật Bản. Hải Thương không tự mở lại hoặc triển khai danh sách quân này.
+
+1. VÒNG CHƠI HẢI THƯƠNG — MARITIME TRADE ROUTES
+- Tham khảo vòng chơi Con đường Ngà voi: đầu tư hàng hóa -> chọn tuyến biển -> xử lý biến cố/trận đánh -> giao hàng nhận tiền và uy tín -> trở về/sửa chữa rồi mới xuất phát tiếp.
+- Dự kiến chọn một cảng Aulorians sở hữu làm điểm xuất phát; hiển thị trước vốn, thời gian, lợi nhuận dự kiến và nguy hiểm.
+- Thương đoàn tự hành theo tuyến đã chọn, có thuyền trưởng và quân hộ tống riêng. Người chơi quyết định các lựa chọn quan trọng của chuyến đi.
+- Dự kiến ba nhóm tuyến: Duyên hải (ngắn, rủi ro thấp), Nam hải (trung bình, đặc sản/hải tặc/bão), Viễn dương (dài, hợp đồng lớn và phần thưởng đặc biệt).
+- Chưa chốt cảng đích, địa điểm tuyến, số lượt, vốn, lợi nhuận hoặc xác suất. Cần đối chiếu bản đồ IEE đang dùng và cân bằng kinh tế trước khi chốt.
+
+2. BIẾN CỐ VÀ THƯƠNG CẢNG
+- Bão: đi vòng mất thời gian hoặc đi tiếp với nguy cơ hư tàu/mất hàng.
+- Hải tặc: trả phí, bỏ một phần hàng hoặc đánh trận.
+- Cảng bị phong tỏa: chờ, đổi cảng với giá bán thấp hơn hoặc quay về.
+- Thị trường khan hiếm: bán ngay hoặc giữ hàng cho hợp đồng xa hơn.
+- Thuyền gặp nạn: cứu người để nhận thủy thủ, thông tin hoặc quan hệ.
+- Hàng lậu: hợp đồng lời cao đi kèm nguy cơ tịch thu hàng và giảm quan hệ.
+- Giao hàng nhiều lần có thể tăng uy tín với từng thương cảng, mở giảm phí, thông tin nguy hiểm, hợp đồng đặc sản và điểm tiếp tế.
+- Nếu có phần thưởng quân sự thì phải hiếm, gắn mốc cụ thể và được chốt riêng; chưa đồng ý thêm quân mới vào mod.
+- Trận đánh dự kiến dùng chiến trường trên bộ phù hợp như bờ biển, đảo hoặc cảng. Không bao gồm hải chiến tàu đấu tàu.
+
+3. PHÂN VAI THƯƠNG ĐOÀN VÀ FLEET ADMIRAL
+- Thương đoàn chở hàng, có lực lượng hộ tống riêng và có thể tự đối phó tập kích nhỏ.
+- Fleet Admiral hiện tại vẫn là đội quân chiến đấu do người chơi điều khiển, xây dựng/tuyển quân trên tàu. Người chơi lựa chọn dành đội quân cho chinh chiến hoặc bảo vệ thương mại.
+- Thương mại vẫn hoạt động khi Admiral đi nơi khác, nhưng không được hưởng sự bảo vệ của Admiral ở xa.
+- Nguyên tắc: chỉ bảo vệ nơi Admiral thực sự hiện diện, có sức chiến đấu và thực hiện nhiệm vụ tương ứng; không chỉ tick hộ tống rồi đi chinh chiến ở nơi khác.
+
+4. TUYẾN THEO CHẶNG VÀ PHẠM VI BẢO VỆ
+- Ví dụ cấu trúc: cảng xuất phát -> duyên hải -> eo biển nguy hiểm -> biển xa -> cảng đích.
+- Giao diện dự kiến hiển thị chặng hiện tại/chặng kế tiếp, mức nguy hiểm, trạng thái được Admiral bảo vệ và việc mất bảo vệ khi Admiral rời vùng.
+- Admiral chỉ ảnh hưởng các chặng trong vùng biển đang hoạt động; không bảo vệ toàn bộ tuyến hoặc toàn bản đồ.
+- Cách xác định vùng/phạm vi và thời điểm tính hiệu lực chưa chốt, cần thử kỹ thuật riêng.
+
+5. HAI NHIỆM VỤ DỰ KIẾN CHO ADMIRAL
+- Tuần tra thương lộ: ở lại một vùng biển và dành hành động trong lượt để giảm nguy cơ tập kích các thương đoàn đi qua. Có thể giữ một eo biển cho nhiều chuyến khác nhau qua các lượt.
+- Hộ tống một chuyến hàng: nhận một thương đoàn cụ thể, đi theo các chặng của chuyến đó; bảo vệ tốt hơn nhưng phải cam kết thời gian/vị trí của đội quân.
+- Admiral theo không kịp, rời vùng hoặc quay về thì thương đoàn mất bảo vệ từ chặng tiếp theo.
+- Giải tỏa thương cảng: tiến hành chiến dịch chống lực lượng phong tỏa để mở lại tuyến.
+- Tiếp tế/sửa chữa/hồi phục ở điểm hỗ trợ là hướng mở rộng cần xác định điều kiện và cân bằng riêng, chưa triển khai.
+
+6. CHI PHÍ CƠ HỘI VÀ LOẠI RỦI RO
+- Tuần tra dự kiến tiêu tốn một phần di chuyển/hành động trong lượt và yêu cầu hiện diện đủ thời gian; chưa chốt mức tiêu hao.
+- Hiệu lực bảo vệ phụ thuộc sức chiến đấu thực tế; đội quân tổn thất nặng bảo vệ kém hơn, chỉ có lord không đủ tạo bảo vệ cao.
+- Có thể hiển thị mức Yếu / Đủ / Mạnh; cách tính chưa chốt.
+- Giữ chức năng xây nhà/tuyển quân của tàu hiện tại; lệnh hộ thương phải làm rõ lựa chọn giữa tuần tra, di chuyển và phát triển tàu, không vô tình thay công dụng các trạng thái đã có.
+- Admiral mạnh giúp giảm tập kích nhỏ và xử lý phong tỏa; hải tặc lớn vẫn là mối đe dọa.
+- Quân lực không loại bỏ bão, giá hàng giảm hoặc việc cảng từ chối giao dịch. Các rủi ro thương mại vẫn có cách xử lý riêng.
+
+7. THAM CHIẾN — CHƯA XÁC NHẬN KHẢ THI
+- Không có Admiral hỗ trợ: quân hộ tống thương đoàn tự đánh trận sự kiện.
+- Admiral hộ tống đúng chặng: mong muốn có lựa chọn tham chiến hỗ trợ bằng đúng đội quân hiện tại, nhưng phải thử khả năng đưa quân vào trận caravan trước khi cam kết.
+- Admiral ở xa phải di chuyển đến xử lý mối đe dọa trên bản đồ; không xuất hiện tức thời hoặc dịch chuyển miễn phí vào trận.
+- Tham chiến hỗ trợ không phải điều kiện bắt buộc để bản đầu vận hành. Chưa khẳng định chỉ đổi tuyến caravan từ đất liền sang biển là chạy được.
+
+8. PHẦN THƯỞNG VÀ CHỐNG LẠM DỤNG
+- Dự kiến thưởng hộ tống vừa phải, kinh nghiệm cho Admiral có đóng góp thực sự và uy tín thương cảng khi chuyến hàng giao thành công; mở hợp đồng lớn sau nhiều chuyến thành công.
+- Không thưởng tiền/kinh nghiệm lặp mỗi lượt chỉ vì đứng tuần tra.
+- Một Admiral nhận hộ tống tối đa một thương đoàn tại một thời điểm.
+- Mỗi chặng chỉ nhận mức bảo vệ hiệu quả cao nhất, không cộng dồn nhiều Admiral; rời vùng/bị đánh bại làm mất bảo vệ cho các chặng sau.
+- Hộ tống không tự tăng tốc di chuyển, không biến thương đoàn thành phương tiện vận chuyển miễn phí đội quân Admiral.
+- Chưa thêm nhánh kỹ năng hoặc buff chiến đấu vô điều kiện. Ưu tiên sổ theo dõi uy tín hải thương theo phe/chuyến; phải rà kỹ kỹ năng, công trình và các mức thưởng hiện có để tránh cộng trùng.
+
+9. LỘ TRÌNH ĐỀ XUẤT KHI NGƯỜI DÙNG YÊU CẦU TRIỂN KHAI
+- Thử kỹ thuật tạo/di chuyển tuyến biển, giao diện, biến cố và lưu/tải trạng thái; chưa có kết quả prototype.
+- Bản đầu gọn: ba tuyến, một thương đoàn hoạt động cùng lúc, một loại hàng tổng quát và khoảng sáu biến cố. Đây là quy mô đề xuất, chưa chốt cân bằng.
+- Ưu tiên vai trò Admiral ở bản đầu: tuần tra theo vùng biển và giải tỏa thương cảng.
+- Sau khi vòng chuyến đi/lưu tải chạy ổn, mới xem xét hộ tống trọn chuyến, tham chiến hỗ trợ, đặc sản và hệ thống quan hệ/tiếp tế sâu hơn.
+- Chỉ triển khai khi người dùng yêu cầu; không tự đưa đề xuất này vào lần build khác. Khi được duyệt triển khai, nối vào mod tổng duy nhất và giới hạn cho Aulorians.
+
+[TẠM HOÃN] Kế hoạch chọn quân riêng trên tàu cho Aulorians — 29/11/2026
+
+- Theo yêu cầu người dùng: lưu kế hoạch để làm tiếp sau; chưa triển khai các quân mới. Chỉ tiếp tục khi người dùng yêu cầu trở lại, không tự đưa vào các lần build khác.
+- Phần đã hoàn thành giữ nguyên: Fleet Admiral cận chiến và tàu trong mod tổng v64. Tàu hiện tuyển 32 loại quân Aulorians vốn cũng có công trình tuyển trên đất liền; chưa có quân độc quyền tuyển trên tàu.
+- Phạm vi dự kiến khi tiếp tục: chọn các quân phù hợp từ Jade Sea Fleet cho Aulorians; xem xét tuyển riêng trên tàu. Chín quân dưới đây chỉ là danh sách còn xem xét, chưa chốt đưa hết vào mod.
+
+CÒN XEM XÉT (9):
+  - Jade Sea Warriors
+  - Jade Sea Sailors (Dual Blades)
+  - Boarding Axe Guard
+  - Fleet Gunners
+  - Tide Guard
+  - Abyssal Grand Cannon
+  - Empyrean Guard (Sea Longma Riders)
+  - Golden-Eyed Beast Riders
+  - Kirin
+
+BỎ QUA TRONG KẾ HOẠCH NÀY — nhóm phong cách Nhật Bản (12):
+  - Yari Ashigaru
+  - Bow Ashigaru
+  - Matchlock Ashigaru
+  - Yari Samurai
+  - Teppo Samurai
+  - Yari Cavalry
+  - Akatsuki-shu (Katana)
+  - Akatsuki-shu (Bow)
+  - Thunderblade Hatamoto
+  - Kunikuzushi Oni
+  - Inari Fox Emissary
+  - Misaki Crow
+
+KHI TIẾP TỤC:
+  - Đọc lại quyết định loại nhóm Nhật Bản; không tự đưa Samurai, Ashigaru và các unit đã loại trở lại danh sách.
+  - Kiểm tra lại phiên bản Workshop hiện tại; đối chiếu công trình/cấp mở, chỉ số, kỹ năng, model, animation và ảnh thẻ gốc của từng quân được chọn.
+  - Chốt danh sách, tên và cân bằng trước khi triển khai. Khi được yêu cầu tích hợp, dùng mod tổng duy nhất, phạm vi Aulorians.
+  - Tham khảo bảng công trình trong cuộc trao đổi và ảnh thẻ tại build/jade-sea-fleet-unit-cards/01-fleet.png, 02-nippon.png, 03-creatures.png; metadata ảnh: build/jade-sea-fleet-unit-cards/manifest.json.
+- Lần cập nhật này chỉ lưu tài liệu; không sửa DB/script/model/pack, không build/cài lại, không đổi launcher và không đẩy Git.
+
+- ACTIVE COMPLETE V64 AULORIAN MELEE FLEET ADMIRAL (2026-11-29): user authorizes Jade Sea Fleet First Aboard melee Admiral with buildable ship, Aulorian recruitment and land/sea movement inside ONE complete mod. Installed/enabled mc_agents_of_the_moon_v64_fleet_admiral.pack,2553572920bytes,SHA256 8bc557deaf2a26e89a8100506eb0e333d6a3306452cc6069f4db13b68075eea8,order63;V63retaineddisabled,oneownedpack,deps/unrelatedentriesunchanged. ALL existing V63payloads byte-identical. Private subtype mc_aulorian_fleet_admiral,force mc_aulorian_fleet_horde;oneCBroot+3mounts,67totalraceforms(29character/38troop). Source melee stats/56node tree/horse/Jinjing/SeaLongma retained;no caster or additional sourcecharacters. 10ship slots/10chains/32regularAuloriantroops;noOnyx/RoR/summon recruitment,no sharedCathay roster edits. Private core buffs cover Aulorian troops. Native-sourcehero recruitment effects omitted. Pool scoped exactMoonfaction+mc_aulorians,oneFirstAboard candidate when owning province-capitalport,source on-creationImmortality;2developmentpoints oncepernewforce,existing ships never rebuilt/reset. Source sea/land uniforms,non-sea-locked character-bound force,construction/recruitment stances retained;self recruitment only,noMistLanding/Dedication/nearbyarmy recruitment. CB missing four native skill options restored as gated direct options;private gated FleetEndurance preserves campaign unlock;no duplicate native/private aura;SeaLongmaWake onlyitsmount. 232newasset payloads incl7unchangedRMV2/twoexactsourceprofiles;184WSmaterialassignments checked,originalUIaliases/no newrenders. Private XML removes legacy optionalstumps and fixes missing source masks/hullmap/normal with native neutraltextures. 128source profile optionalmetadata/soundtemplate/enginegraph refs absentfromdonor/native retained,required clips resolved;not runtimeproof. 1936DBrefs+DB/locroundtrip+Lua boundary/idempotence+fullcanonical/bothoutputhash checks passed. Diagnostics{'NoReferenceTableNorColumnFoundNoPak': 387, 'FileOverwrite': 3},zero unexpected. Runtime battle/mountfit/shiplandfall/buildingretention/recruitment/wounding/load unverified;no game launch/save-fileedit/Git/LFS/upload. docs/AULORIAN-FLEET-ADMIRAL-V64.md;src/campaign/fleet-admiral.json;tools/*Fleet*V64*;build/moon-v64-fleet-admiral. Extend this SINGLEcompletebase.
+
+- ACTIVE COMPLETE V63 AULORIAN UNIT NAMES (2026-11-28): user explicitly chooses approved Dai Viet names for RACE Aulorians, NOT global Cathay. 38approved roster entries with latest IroncladVanguard and later private/character names preserved;37private native troop/summon clones, existing MoonLoyalist/Cannon IDs reused. Native Cathay main/land/names/appearance/permissions unchanged. Only current Moon faction belongs to race; private permissions/recruitment scoped to cr_cth_agents_of_the_moon. 63visibleCBforms remain(25character/38troop); oldnativeMooncards hidden; Onyx regular/RoR stillhidden. Clone combat fields exact source;609unitset membership/exclusion links plus relevant ability/attrition/experience/UI junctions preserved. 222recruitment rows preserve sourcelevels/XP/conditions with Moonnative denials;6AulorianRoRpoollinks useprivategroups/samecaps/replenishment/levelgates.5existingprivateMoonspell spawnfields retarget AncestralDefenders only;no new spell/skill IDs orcheckboxes. 111originalUIaliases byte-exact,zero cardrenders;models/weights/LODs/materials/textures/nativeclips unchanged. Protected DLCownership table notshipped;source main.special_edition_mask andexistingroster visibility retained. Campaign adapter uses native upgrade_unit only correctMoonfaction+culture, firsttick/deferredcreation/training/turn/region; no armyrecreation/queuecancel/restock. Reacquires invalidatedunitlists;idempotent; noforcedHPwritewhenstrengthpreserved;restoreslostchevrons. Actual engine HP/partialXP/banner/customname/garrisonregeneration UNVERIFIED. Nativebuilding-tree garrisonpreviews may retain oldlabels. Existing-saveRoRpools notforciblymigrated;newAuloriancampaign recommended. Externalhardcoded scripts/sharedforeign summons notgloballyrewritten. Native oldGrand conversions use alreadyapprovedMoon20s cannon. Cloneparity/CBscope/recruitment/buffs/RoR/summon/locUIhash/roundtrip/Luamocks passed;no projectquestscript references renamednativekeys. Fullcanonicalinput andbothfulloutputchecksums verified. Installed/enabled mc_agents_of_the_moon_v63_aulorian_names.pack,2341112209bytes,SHA256 d9840c655687f99ba3ec24dc842984536853a6a5fa51aca714fa2aacb47f277c,order63;V62retaineddisabled,oneownedpack,deps/unrelatedunchanged. Diagnostics{'NoReferenceTableNorColumnFoundNoPak': 347, 'FileOverwrite': 3},zero unexpected. V62elephant repairs/fullEastSea preserved;Git elephant model stillunintegrated. No gamelaunch/save-fileedit/Git/LFS/upload. docs/AULORIAN-UNIT-NAMES-V63.md;src/campaign/aulorian-unit-names.json;tools/*V63*;build/moon-v63-unit-names. Future extend this SINGLEcompletebase.
+
+- ACTIVE COMPLETE V62 ANIMATION INHERITANCE REPAIR (2026-11-28): user reports both elephant types crash while loading battle. Confirmed V61 race split omitted Cathay animation-pack inheritance: mc_sc_aulorians mapped only mc_aulorians although elephant/mahout/bowman and13other project profiles register under wh3_main_cth_cathay. Added culture_packs association wh3_main_cth_cathay -> mc_sc_aulorians, retaining private mc_aulorians association and all race/faction identity. Also explicitly registers original Elephants man profile hu1_tomb_skeleton_dual_swords under mc_aulorians; its former Tomb Kings-only mapping was absent for Moon. TWO existing private animation-registration DB payloads change;24 omitted source animation/metadata payloads added, including backslash-only clips and persistent elephant/mahout metadata. Intake resolver repaired to parse both separators, explicit metadata and brace-token sound paths. All previously shipped clip/profile/model/stat/crew/startpos payloads byte-identical to V61. 312 shipped elephant source assets hash-match;3compiled profile blocks and DB roundtrip checked;747 profile-resource references audited,zero unresolved required resources,2legacy optional sound paths absent from both source/native retained and documented. Full canonical input and BOTH complete output checksums verified. Installed/enabled mc_agents_of_the_moon_v62_animation_fix.pack,2335784396bytes,SHA256 b6d77f7dc099b15965e58c62c1527a303903ffad9e4fadeadd59e1a83884da7e,order63;V61 retained disabled,one owned pack,dependencies/unrelatedentries unchanged. Diagnostics{'NoReferenceTableNorColumnFoundNoPak': 339, 'FileOverwrite': 3},zero unexpected. Missing resources/associations fixed, but exact crash exception/ingame resolution NOT proven without user retest; no fresh crash dump available. New Git elephant model remains unintegrated/source unchanged. No game launch/Git/LFS/upload. docs/AULORIANS-ANIMATION-REPAIR-V62.md;src/campaign/moon-v62-animation-inheritance.json;build/moon-v62-animation-inheritance. Extend this single base.
+
+2026-11-28 ELEPHANT GIT MODEL REVIEW ONLY: fetched origin/codex/elephant-model-animation-checkpoint commit f5d8e2564d2ee096fc30bed9eaab09985b02e767; exported six asset files into assets/working/cathay-war-elephant, verified Git blobs and portability SHA256. Main/dirty local work preserved, remote AGENTS not overwritten; regular Git objects, no LFS. Both scenes independently opened in background Blender4.5.15 with autoexec disabled; no live user scene changes.12packed images,zero external used images/libraries. Trial elephant66-bone native OvN war tech bind matches names/order/parents/rest matrices EXACT;9551 bare-body vertices preserve native source skin weights exactly. Six crew96-bone rigs match Cathay humanoid01e rest exactly; incompatible with the currently used legacy72-bone Araby bowman animation profile. Their roots coincide with native ap_crewposition0..5 at stand; full firing/sync remains unproven.18sampleposes across6montageclips finite; stomp diagnostic visually confirms breast-apron/front-leg intersections. Working assembly535028triangles,476meshobjects+20curves,69objectswithoutUV; not a finished game export/LOD set. Whole assembly best matches single mc_moon_war_elephant six-crew architecture; ordinary herd mc_moon_elephants can reuse body/armour but adding six gunners changes its current role and needs a separate decision. Requires cloth/rig fit, mesh reduction/LODs, UV/material/RMV2/DDS/VMD preparation, proper gun crew profiles/private weapons/projectiles and game tests. Native game clips retained; never export the stationary328frame montage. ADDITIONAL CONFIRMED V61 DATA FOLLOWUP: new Aulorian subculture currently maps only animation pack mc_aulorians, while existing custom elephant profiles remain registered only for wh3_main_cth_cathay. Explicit inherited association wh3_main_cth_cathay -> mc_sc_aulorians is absent; add/verify it before integration (runtime animation failure not yet observed). This finding is not a model defect and must be considered for the broader race. Current user asks retrieval+assessment only, NOT game integration/build; active complete V61 unchanged. Reports build/elephant-git-model-review and docs/ELEPHANT-GIT-MODEL-REVIEW.md; src/campaign/elephant-model-review.json.
+
+2026-11-28 COMPLETE V61 — AULORIANS INDEPENDENT RACE, NEW-CAMPAIGN USER TEST PENDING
+- ACTIVE COMPLETE V61 AULORIANS RACE (2026-11-28): user explicitly separates Agents of the Moon into a NEW RACE named Aulorians. Actual culture mc_aulorians and subculture mc_sc_aulorians, not a global Cathay rename. Only faction cr_cth_agents_of_the_moon reparented; original key/index/startpos faction205/leader/locations/armies/names/quests retained. Native Cathay and East Sea Empire faction rows unchanged. New Custom Battle race uses Moon itself as selectable faction (same flags and faction-scoped reskins):63 visible unit/forms incl25 character forms; native non-character Cathay roster plus approved Moon private replacements, all private Moon heroes/lords. Existing Cathay-MP Moon character grants explicitly hidden with campaign_exclusive=true; Aulorian permissionsfalse, no global unit flags. Zhao one existing family/three forms, mount/uniform/Item profiles preserved. Onyx regular/RoR and native Jade Lancers/Grand Cannon excluded; private Loyalist/Cannon used. Native Cathay LL/heroes and East Sea Heinrich/Sariwa NOT moved. Private full74node/78link technology graph, native tech keys/costs/positions preserved; startpos ONLY Moon FACTION_TECHNOLOGY_MANAGER node-set array cth_mil->mc_aulorians_technology plus new string, all other Moon faction state semantically identical, all other records byte-preserved by scoped ESF rewriter. New campaign REQUIRED for this startpos change; no old-save migration.213 conditional campaign-group members cloned with ALL AND conditions/context/priority; core building availability/154visual variants/agent details/relations/edicts/resources/unit sets inherit Cathay templates, other factions not overwritten. Three existing Moon-only art culture filters updated, art IDs/models unchanged. Native-compatible caravan/trait/Order-victory registry adapters deep-copy only new culture keys; harmony callbacks scoped to new race and skip native-handled human Cathay transitions to avoid multiplayer double reset. MIXER registration uses original frontend ID1104464346 and new culture visibility. Lua mocks/identity/graph/criteria/roster/scope/DBlocroundtrip/compact preflight/full diagnostics passed. Native/third-party hardcoded culture-specific events not universally rewritten; full mechanics/campaign UI/recruitment/combat/save compatibility UNVERIFIED. SourceUI/audio/skin still Cathay fallback; no new race artwork. Installed/enabled mc_agents_of_the_moon_v61_aulorians.pack,2335504165bytes,SHA256 6de4ce95806ad3a1c3abba2fd8d908402c8e9280423686d7cd46b4f99cd425d3,order63;V60/older retained disabled,one ownedpack,dependencies/unrelated entries unchanged. 21 oldpayloads changed (faction/art/CB/startpos only); all other V60 bytes exact incl CranetierII/range150,Ironcladspeed92/WS32,Mooncannon20s,skills/items/models/animations/quest scripts/fullEastSea. Input SHA verified; two independent serial H output write-stream hashes matched,fsynced;bothindexes/all edited+added payloads read back. Full output checksum reread NOT performed. Diagnostics{'NoReferenceTableNorColumnFoundNoPak': 339, 'FileOverwrite': 3},zero unexpected. Build/dist immutable hardlink;game independent H copy. No game launch/save edit/Git/LFS/upload. docs/AULORIANS-RACE-V61.md;src/campaign/aulorians.json;tools/*Aulorians*;build/moon-v61-aulorians. FUTURE: extend this SINGLE base; Moon CB permissions target cr_cth_agents_of_the_moon with campaign_exclusive=false, NEVER add Moon back to Cathay MP; new culture/subculture links use Aulorian keys. Earlier Moon preview-only CB policy is superseded for this separate race.
+
+2026-11-28 COMPLETE V60 — CRANE / IRONCLAD / MOON GRAND CANNONS BUILT, USER TEST PENDING
+- ACTIVE COMPLETE V60 THREE UNIT UPDATES (2026-11-28): user resumes build and authorizes all three pending changes in ONE complete pack. Installed/enabled mc_agents_of_the_moon_v60_crane_ironclad_cannons.pack, 2335388704bytes, SHA256 a751dc4593820a90f18bbb60f6d5964508db311085edfb141e625fc2259f7d36, order63; V59/older retained disabled, exactly one owned mc_/edh_ active, dependencies/unrelated launcher entries unchanged. (1) Moon mc_crane_handgunners/Crane Gunners (Handguns): tierII, gunners1/2/3, range150, source90men/armour30/600+150/1turn/5+17AP/22ammo/13s/Yin+forest retained. Three native Nan Gau bodies/heads and two unchanged source gun props/four LODs, original source UI, native hu1e_blunderbuss_sword retained; source mod not required. (2) Ironclad Vanguard existing key: speed78->92 via new private horse entity run9.2 linked ONLY by private gold mount; WS26->32=22+10AP. Armour100/charge85/60men/HP6060/prices/4.7s/native geometry/animation/mass/charge speed10.8 retained. Shared horse entity and Loyalist unchanged. (3) mc_moon_grand_cannons/Grand Cannons: private Moon-only unit+engine+weapon+projectile, base reload22->20s; native450range/88+352AP/22ammo/all other combat fields/costs/models/UI/14unitsets retained. Recruits at same regular gunners2/3; Moon-scoped native recruitment denials, private allowances; faction-exclusive CB permissions for previews, no shared Cathay CB grant. Other Cathay/native cannon stat records untouched; old native cannon save units/queues/garrisons are NOT converted. Only TWO old payloads changed (Ironclad weapon and gold mount); 61 payloads added; every other V59 payload copied unchanged incl starting Levy/character kits/elephants/full East Sea. Input full SHA verified with bounded16MiB reads; two independent H outputs written SERIAL from cached input, identical full output write-stream hashes, fsynced, both indexes/all edited+added payloads read back; native original cannon icons/infopic/minspec fallback copied byte-exact after diagnostic caught missing private minspec; repair verified EVERY pre-repair payload byte, and final FULL output checksums were read back and matched. DB/loc roundtrip/native source equivalence/private scope/key collisions/50material shader assignments/138XMLrefs passed. Diagnostics {'NoReferenceTableNorColumnFoundNoPak': 328, 'FileOverwrite': 3}, zero unexpected. Build/dist one immutable H hardlink; game independent H copy. No game/save/Git/LFS/upload. Runtime recruitment/firing/appearance/horse synchronization/balance unverified. This supersedes all earlier pending V60 notes; no pending items remain from these three requests. docs/MOON-UNIT-UPDATES-V60.md; src/campaign/moon-v60-unit-updates.json; tools/*V60-Unit-Updates*; build/moon-v60-unit-updates. Extend this single complete base, no addons.
+
+2026-11-28 PENDING IRONCLAD SPEED REVISION: user explicitly raises Ironclad Vanguard pending running speed84->92 to match Great Longma ground speed. Prepared private mc_ironclad_vanguard_fast_horse run_speed8.4->9.2 ONLY; canonical active speed78 remains unchanged until a future combined build. All other pending values retained: WS32=22normal+10AP, charge85, armour100,60men,HP/cost/recruitment/animation/mass/charge_speed10.8/attackinterval4.7 unchanged. This supersedes all earlier pending speed84 statements. Moon-only Grand Cannons22->20s and Crane tierII/gunnersI/range150 remain queued unchanged. User explicitly defers build; no pack/install/launcher/game changes. src/campaign/pending-unit-balance.json and build/pending-unit-balance/prepared/db/battle_entities_tables/zz_mc_pending_unit_balance.tsv updated; only two matching speed fields changed in metadata plus TSV run_speed. Active complete V59 retained.
+
+2026-11-28 CONFIRMED PENDING GRAND CANNONS SCOPE: user explicitly chooses Moon-only and requests save for a later combined build. Grand Cannons base reload22->20s for cr_cth_agents_of_the_moon only; damage/range/ammo unchanged. Use private Moon unit/engine/weapon/projectile chain (suggested mc_moon_grand_cannons); NEVER override shared native cannon records or affect other Cathay factions. Existing native cannon units in saves are not automatically converted by a private clone. This resolves the earlier awaiting-scope note. Combine with pending Ironclad speed78->84/WS26->32 and Crane tierII/gunnersI/range150 when user resumes building. DATA SAVED ONLY; no build/install/launcher/game changes; active complete V59 unchanged. src/campaign/pending-unit-balance.json.
+
+2026-11-28 PENDING UNIT BALANCE, BUILD DEFERRED: user leaves Crane Handgunners prepared for later build; requests faster/harder-hitting Ironclad Vanguard and slightly faster Grand Cannons. Prepared Ironclad speed78->84 (private entity run7.8->8.4), weapon18+8AP=26 ->22+10AP=32; existing private mount points to new private entity, shared native horse entity untouched. Mount reference audit: only mc_ironclad_lancers uses mc_ironclad_gold_horse. Charge85, armour100,60men,HP/cost/recruitment/animation/mass/charge speed10.8/attackinterval4.7 retained. Latest user buff supersedes previous regiment damage parity design. Grand Cannons effective chain audited: land->engine wh3_main_cth_art_grand_cannon->missile weapon/projectile wh3_main_cth_grand_cannon_ball; no project cannon overrides. Intended base reload22->20s (~10% theoretical faster firing), damage88+352AP/range450/ammo22 retained. Scope Moon-only private clone vs all-Cathay native change is awaiting user clarification; DO NOT silently apply global change. Data: src/campaign/pending-unit-balance.json; build/pending-unit-balance/prepared. Prepared row checks passed. No build/install/launcher/game/Git changes; canonical complete V59 remains active. Future complete build must combine Crane request AND these balance edits; current Crane-only V60 writer must be updated before use.
+
+2026-11-28 PENDING V60 CRANE HANDGUNNERS: user requests tier II, first gun building and upgrades, range150. Moon-only mc_crane_handgunners prepared with original source models/UI, other effective source stats and unit sets retained. Source/assets/DB authored; no complete build or install. H USB source-pack read stalled; builder termination requested, Windows pending IO not immediately released. Active pack remains complete V59, launcher/game unchanged. Resume build/validate/install/record via tools/*V60* only after H IO recovers. Evidence: build/moon-v60-crane-handgunners/pending-status.json. DO NOT claim V60 integrated or enabled.
+
+2026-11-28 COMPLETE V59 — LEVY HANDGUNNERS RECRUIT FROM PRIMARY LEVEL I; USER TEST PENDING
+- ACTIVE COMPLETE V59 LEVY STARTING RECRUITMENT (2026-11-28): user requestsLevyHandgunners recruitfromstartlikePeasantSpears/Archers. ReplacesONLYv58Levybuilding_units_allowedpayload(3gunnersrows→23Moon-scopedprimarybuildingrows). ExactsharednativePeasantSpear/Archerbuildingintersection:normalCathaymajorI-V/minorI-III,BastionI-V,WeiJinI-V plusACTUALcustomLongVimc_long_vi_cth_settlement_1..5. Includescapital/minor/LongVilevelI;retainsreferenceXP/conditions;factioncr_cth_agents_of_the_moon+enabledtrue. NoRogue/Tigers/otherfactiongrants,nostartingarmy/freeunit/save/Luachanges. ALLotherparentpayloads copiedunchanged inclLevy580/152/1turn/tierI/stats/model/UI/8+20AP,V57Items/skills/mounts/elephants/fullEastSea. Fullcanonicalv58inputSHAverifiedduringonepasscopy;buildandindependentgamestagingreceiveidenticalwritechunksandfsync;bothindexes+changedDBpayloadreadback+roundtrip/referenceproofpassed. SHA256computedoveroutputwritestream,NOTfulloutputchecksumreread;storagebitrotreadbacknotclaimed. Diagnostics{'NoReferenceTableNorColumnFoundNoPak': 304, 'FileOverwrite': 3},0unexpected. Installed/enabled mc_agents_of_the_moon_v59_levy_start_recruitment.pack,2334668076bytes,SHA256 455b281e3c717b004a214c2313121e2a882c8ae9d53ffa447d7e7e43f57d0a02,order63;v58/olderretaineddisabled,oneownedmc_/edh_,deps/unrelatedunchanged. Entireproject/build/dist/gameonH;build/distoneimmutablehardlink,gameindependent;noCjunction. CampaignUI/recruitmentruntimeUNVERIFIED,nogamelaunch/save/Git/LFS/upload. docs/LEVY-START-RECRUITMENT-V59.md;src/campaign/levy-handgunners.json andmoon-v59-levy-start-recruitment.json;tools/*V59*;build/moon-v59-levy-start-recruitment. ExtendthisSINGLEcompletebase,noaddons.
+
+2026-11-28 V58 BUILD RETURNED TO H — VERIFIED
+V58 build storage returned to H (2026-11-28): build=H:\moon_cathay\build\moon-v58-levy-handgunners\mc_agents_of_the_moon_v58_levy_handgunners.pack; distribution=H:\moon_cathay\dist\moon-v58-levy-handgunners is a real H directory, not a junction. Build/dist share one immutable H artifact; installed game copy unchanged and independent. SHA256 c8c9b71180422b9b7701cca45f105ba387dcf6aea6aebd6355a4aa4fc8f50dc4. This supersedes the earlier temporary C storage statement; complete v58 contents/version and launcher are unchanged.
+
+2026-11-28 COMPLETE V58 — MOON-ONLY LEVY HANDGUNNERS; USER RUNTIME TEST PENDING
+- ACTIVE COMPLETE V58 LEVY HANDGUNNERS (2026-11-28): user requests Moon-only PeasantHandgunners5.2.6 conversion and explicitly namesLevyHandgunners. Privateunitmc_levy_handgunners,cr_cth_agents_of_the_moon only;regularrepeatable,tierI,120DBmen,54HP/model,armour15,LD45,speed33,MA8/MD12,charge3,melee21+3AP,range145/ammo22,580/152,1turn. EXACTsourceeffectivecurrentnativerifle8+20AP/base13s copiedintoprivaterifle/bullet;unusedsource5+17/16s draftNOTsubstituted;sourceoriginalactuallypointsnativeCSTrifle. Moon-onlygunners1/2/3 recruitment(settlementII/III/IV),onefactionexclusiveCBpermission;nonativeunitreplacement/sharedCathaygrant/roguebuilding/undeadimmunitycopied. SourceYinHarmony/hideforest/expendable+12unitsets preserved. Source7models(3body/3head/rifle),all4LODs/geometry/weights/UVs/pivots/rawbytes unchanged;allXML/sourceDDSnamespaced,94actualmaterial/VFassignments+262XMLrefs checked;nativehumanoid01/hu1_empire_sword_rifle unchanged. 5unavailableoptionallegacybloodstumpslots omittedonlyprivateVMD;intactgeometry/sourcepackuntouched. Sourcecard/infopic+exactartminspecfallbackreused,noUIrender. 66newpayloads(17DB+loc+48graphics),EVERYexistingv57payloadbyteexact inclall28Items/4CBskills/3mountfixes/Moonveil/Zhao/elephants/fullEastSea. Installed/enabled mc_agents_of_the_moon_v58_levy_handgunners.pack,2334666149bytes,SHA256 c8c9b71180422b9b7701cca45f105ba387dcf6aea6aebd6355a4aa4fc8f50dc4,order63;v57/olderretaineddisabled,ONEownedmc_/edh_,deps/unrelatedunchanged. Runtimeappearance/recruitment/firing/clipping/balanceUNVERIFIED,nogame/save/Git/LFS/upload. Roundtrip/sourceequivalence/assets/fullpayload/hashpassed;diagnostics{'NoReferenceTableNorColumnFoundNoPak': 304, 'FileOverwrite': 3},0unexpected. STORAGE: returnedtoH20261128;build/moon-v58-levy-handgunners/mc_agents_of_the_moon_v58_levy_handgunners.pack anddist/moon-v58-levy-handgunners/mc_agents_of_the_moon_v58_levy_handgunners.pack arelocalHhardlinks;distributionisarealdirectory,nojunctiontoC. TemporaryCstagingissuperseded;installedgamecopyunchangedandindependent;sourceprojectH;futurebaseisinstalledcompletev58. docs/LEVY-HANDGUNNERS-V58.md;src/campaign/levy-handgunners.json andmoon-v58-levy-handgunners.json;tools/*Levy-Handgunners*;build/moon-v58-levy-handgunners. Extendthissinglecompletepack,noaddons.
+
+2026-11-28 COMPLETE V57 — CHARACTER ITEMS AND MOUNT ABILITIES; USER GAME TEST PENDING
+- ACTIVE COMPLETE V57 CHARACTER COMBAT KITS (2026-11-28): user approved the full14type/27form proposal includingCBItems andmountskills. Adds28privateMP-exclusiveCBitemoptions,35privateabilitydefinitions usingUNCHANGEDnativephases/conditions/costs/limits andnativeitemcombatstatbonuses/icons;no globally renamednativeability/item/stat. 4paidCB-onlycoreupgrades:MoonveilMoonforgedArmaments(baseMetallurgyonly),TidecallerUndertowsGrasp(Tauntonly),DaLienMoonlitSanctuary(AuraLady),OrdnancePreparedEmplacements(Entrenchmentwithimmobilization). Nocampaignenableeffects,newskillnodes,inventorygrants/crafting/drops. 3mountrepairs:ONLYBastionCelestialLion getsMoonlionsRoar/FearsomeRoar+MoonlionsDefiance/WoundedPride(50%HPcondition);ONLYMoonveilSkyLantern getsLunarLookout/EyeDragon. AllLuke34sourceabilitylinks retained;engineerDwarfItems/Entrenchmentareapprovedroleborrowings,notlostLukecontent. Private5supersessionrules replaceFoeSeekerwithselectedMoonlitAdvance(3generals),HeinrichHKBwithselectedAdlerhorstsWrath,andDaLienRenewalwithselectedLunarReserve. These configureengineabilitysupersession,NOTprovencheckboxmutual-exclusion;nativeUI/cost/activation/stackingrequiresusertest. Allnewaurasretainnativephaseidentity/targetfilters;noclaimprivateunitrecipientcoverageorperfectbalance. OneexistingpermissionfieldchangedforgenericMoonshadowAssassintoconnectanewCBprofile,nounit/card/permissionadded;2frequency0nameIDs+loc. Existing13characterrecords/presets/rosterfamilies/Zhaomounts unchanged. Moonveil6Light+1Exorcism/oldomissions retained;noMetallurgyvariants/extraConduit/Trophy/Restock/factionmechanics/Neferatakit/freeBlessing/Woundsedits. Existing28itemsleaveHuyen5/DaLienMoonstoneintact. Models/stats/animations/scripts/quests/recruitmentandALLotheroldpayloadsbyteexact;onlyexistingpermissionpayloadchanged. Stage3editorreservedmetadataexcluded. Installed/enabled mc_agents_of_the_moon_v57_character_kits.pack,2314015614bytes,SHA256 553d5a0047496052396e5fa60e402b4be574150df10a4637c2caee3e873c22d3,order63;v56/olderretaineddisabled,ONEownedmc_/edh_,deps/unrelatedunchanged. Build/disthardlinkedimmutable,gameindependenthashverified. Roundtrip/fullpayload/nativeequivalence/semanticchecks passed;diagnostics{'NoReferenceTableNorColumnFoundNoPak': 294, 'FileOverwrite': 3},0unexpected. Nogame/save/Git/LFS/upload. docs/CHARACTER-COMBAT-KITS-V57.md;src/campaign/character-combat-kits.json andmoon-v57-character-kits.json;tools/*V57*;build/moon-v57-character-kits. ExtendthisSINGLEcompletebase,noaddons.
+
+2026-11-28 COMPLETE V56 — ELEPHANTS AND WAR ELEPHANT; USER RUNTIME RETEST PENDING
+- ACTIVE COMPLETE V56 MOON ELEPHANTS (2026-11-28): user choosesBOTH OvNArabyvariants,temporaryoriginalnames. mc_moon_elephants/Elephants:multi-elephant/mahout,TierIV,LongmaPaddocks wh3_main_cth_cavalry_3(settlement4). mc_moon_war_elephant/WarElephant:singlemonster/6autonomousbowcrew,TierIV,CelestialBeacon wh3_main_cth_magic_tower_3(settlement5),regularTerracottaSentinelbuilding. Moon-only,repeatable,2turn;source1300/325 and1450/362;sourcecombatHP/MA/MD/armour/charge/weapons/mass/speeds/scale/crewpoints/geometry/weights/4or5LODs/nativeclips retained. SourceOvNpackNOTneeded/enabled;onlyselectedassets/3profiles plusnativeCathayculturebindings/elephant01skeleton;noArabyfactions/scripts/startpos. 31models,274uniqueprofileclipsresolved,24mountposes/0importwarnings,194materialshaderlinks/0mismatches;geometryrendersviewed. PrivateXMLreferences only:strip5unavailableoptionallegacyhumanstump slots;neutralblackmaskfixesforlegacyplaceholders;unusedlegacyembeddedtexturesnotmistakenforactivemodernmaps. OriginalUIicons/infopics+exactartminspecfallbacks,noUIrender. 340newpayloads,EVERYv55payloadbyteexact inclMagistername/CB44links/Moonveil/Ironclad/fullEastSea. Installed/enabled mc_agents_of_the_moon_v56_elephants.pack,2313925380bytes,SHA256 ac0fa353e1bbc5f8a7d91173ba4be253597b29b4422f0178f0266ac9149cc89f,order63;v55/olderpreserveddisabled,ONEownedmc_/edh_,deps/unrelatedunchanged. Build/distimmutablehardlink,gameindependentcopy. Sourceclosure/DBlocroundtrip/fullpayload/copyhashpass;diagnostics{'NoReferenceTableNorColumnFoundNoPak': 286, 'FileOverwrite': 3},0unexpected(14more schema/cachewarnings thanv55). Nativebattle/recruitment/crewplacement/firing/collision/balanceUNVERIFIED,no game launch/save/Git/LFS/upload. docs/MOON-ELEPHANTS-V56.md;src/campaign/moon-elephants.json andmoon-v56-elephants.json;tools/*Moon*Elephant*/*V56*;reports build/moon-elephant-intake andmoon-v56-elephants. ContinueSINGLEcompletev56base,noaddons.
+
+2026-11-28 COMPLETE V55 — MOONCOURT MAGISTER DISPLAY NAME
+- ACTIVE COMPLETE V55 MOONCOURT MAGISTER NAME (2026-11-28): user renameslordZhaoYixuan→MooncourtMagister. LocalizationONLY:2existinglocpayloads/17rows;subtypeoverride,foot/horse/Longmaunitlabels,fixedCBnames_name_1986113210 andprivateoldname-bearingtooltips. ALLDB/keys/scripts/namesgroups/personalnamegeneration/models/skills/stats/mounts/CBcatalogsunchanged;everyotherv54payloadbyteexact incl44CBlinks/Moonveilbalance/IroncladVanguard/fullEastSea. Existingcampaignpersonalnamesnotforciblyrenamed,nosaveedit. Installed/enabled mc_agents_of_the_moon_v55_mooncourt_magister.pack,2172416106bytes,SHA256 69f32f3f5b431de44d889301f5b19d35ee69ec23d47724ed2439572279843783,order63;v54/olderretaineddisabled,ONEownedmc_/edh_,deps/unrelatedunchanged. Build/distshareONEimmutableNTFShardlinkednewartifact(save2.17GB);gamecopyindependent;NOhistoricalpacklinking/deletion. Locroundtrip/fullpayload/gamecopyhashpass;diagnostics{'NoReferenceTableNorColumnFoundNoPak': 272, 'FileOverwrite': 3},0unexpected. NativeUIunverified,no game launch/Git/LFS/upload. docs/MOONCOURT-MAGISTER-NAME-V55.md;src/campaign/moon-v55-mooncourt-magister.json;tools/*V55*;build/moon-v55-mooncourt-magister. ContinueSINGLEcompletev55base,noaddons.
+
+2026-11-28 COMPLETE V54 — CUSTOM BATTLE COMBAT ABILITY CATALOG; USER RUNTIME RETEST PENDING
+- ACTIVE COMPLETE V54 CB ABILITY CATALOG (2026-11-28): user requests existing combat abilities selectable inCB forALLlords/heroes,keepingMoonveilbalance. Reviewed13characters/26forms;adds44unit→ability links for15forms/6characters:Heinrich6,SariwaEvasion1,HuyenVe4(Rally/SYG/FoeSeeker/HeroicKillingBlow),Assault4×3,Bastion4×4,OrdnanceExtraPowder×5. Each backed byexistingvisibleenabledcampaignskill;nativecanonical effecttargets usedratherthanretired/privatealiases. Onlyis_unit_upgrade=true,is_hidden=false,requires_effect_enabling=true,nonspell/lore abilities admitted. No newskills/globalflags/prices/power;innateMorePowder/Spotter/Frenzy remainnonselectable. MoonveilV52ALLpayloadsbyteexact:6Light+1Exorcism,noextrasrestored. OneNEWDBpayloadonly;EVERYexistingv53payloadbyteexact inclskilltrees/items/CBpermissions/characters/skillsets/scripts/models/DaLienneck/Zhao/IroncladVanguard/fullEastSea. Campaignstillrequiresexistingenableeffects;catalogadditionnotafreecampaignskillgrant. Installed/enabled mc_agents_of_the_moon_v54_cb_abilities.pack,2172415868bytes,SHA256 f44eb0f0d4dbd6b3226a8bc5357ed0f52fdddfcc339df830604336d6c3bd8c60,order63;v53/olderretaineddisabled,ONEownedmc_/edh_,deps/unrelatedunchanged. Provenance/graph/roundtrip/fullpayload/copyhashpassed;diagnostics{'NoReferenceTableNorColumnFoundNoPak': 272, 'FileOverwrite': 3},0unexpected. Actualcheckboxplacement/pricecalculation/activationinbattleUNVERIFIED;no game launch/save/Git/LFS/upload. ExistingregisteredskillUIreports/shared-effectaliasrisksarenotclaimedruntimefixed. docs/CUSTOM-BATTLE-ABILITIES-V54.md;src/campaign/custom-battle-abilities.json andmoon-v54-cb-abilities.json;tools/*V54*;build/moon-v54-cb-abilities. ContinueSINGLEcompletev54base,noaddons.
+
+2026-11-28 COMPLETE V53 — IRONCLAD VANGUARD; USER RUNTIME TEST PENDING
+- ACTIVE COMPLETE V53 IRONCLAD VANGUARD (2026-11-28): user requests renameIroncladLancers→IroncladVanguard and Longma-levelstrength withhighercharge/slightlylowerarmour. Keeps existingmc_ironclad_lancers key/60riders/goldhorse/Celestialmodel/shield/nativehorsegeometry/weights/animations/speed/mass/buildings/prices1100/275/2turn. ActualnativedbLongma24riders:armour110/charge75/MA36/MD34/LD72/weapon45+20AP/4.7s/HP6072. Userexplicitlyselected60riderregiment-normalizeddesign:armour100/charge85/MA36/MD34/LD72/HPbonus93→6060total/weapon18+8AP/4.7s. Per-riderdamageDECREASES24+12→18+8 tocompensate60vs24;notclaimingmeasuredruntimeparity. Nativehorseattackgeometry/splash1/mass/collision preserved,notLongmamonsterphysics.3payloadsonly(land/weapons/loc),LOYALISTandEVERYotherv52byteexact inclMoonveilfix/DaLienneck/Zhao/fullEastSea/scripts/recruitment/UI/models. Installed/enabled mc_agents_of_the_moon_v53_ironclad_vanguard.pack,2172412578bytes,SHA256 6a0263aa2d68129bc154ab0093dd0cfd41a6ad61191f4679c8fc197dee4a472a,order63;v52/olderretaineddisabled,ONEownedmc_/edh_,deps/unrelatedunchanged. Nativecomparison/TSVroundtrip/fullpayload/copyhashpassed;diagnostics{'NoReferenceTableNorColumnFoundNoPak': 272, 'FileOverwrite': 3},0unexpected. Regimentnormalizationisdesignapproximation;runtimebalance/actualchargecontactsUNVERIFIED,no game launch/save/Git/LFS/upload. docs/IRONCLAD-VANGUARD-V53.md;src/campaign/ironclad-vanguard.json andmoon-v53-ironclad-vanguard.json;tools/*V53*;build/moon-v53-ironclad-vanguard. ContinueSINGLEcompletev53base,noaddons.
+
+2026-11-28 COMPLETE V52 — MOONVEIL BALANCE; USER RUNTIME RETEST PENDING
+- ACTIVE COMPLETE V52 MOONVEIL BALANCE (2026-11-28): user approved removing excessive free Moonveil abilities and duplicate Light/Exorcism sources. Removed39directgrants from3forms:21lore(6spells+Exorcism each),18extras(Demagoguery/Wayfarer/TacticiansStandYourGround/Strategist/Evasion/ArcaneConduit each). Retains nativeLightgroup for3forms,8uniqueCBskilllinks and existingcampaignskilltree;startingdummyShems1point,otherLight/Exorcism/Evasion/Conduit nodes0creationpoints. No free extras;Evasion/Conduit requirecampaignskillpurchase. No globalnativeability/price/power edits. OnlyONEexistingDBpayloadchanged;EVERYotherv51byteexact inclstats/prices/models/mounts/DaLienneck/Zhao/Jade/Celestial/Privy/fullEastSea/quests/scripts/recruitment. Installed/enabled mc_agents_of_the_moon_v52_moonveil_balance.pack,2172412472bytes,SHA256 fd8aa9d66a88398af98103819b330e7fcac3576abe7a6091044a145ba16cb7d3,order63;v51/olderpacksretaineddisabled,ONEownedmc_/edh_,deps/unrelatedunchanged. Roundtrip/fullpayload/copyhashpassed;diagnostics{'NoReferenceTableNorColumnFoundNoPak': 272, 'FileOverwrite': 3},0unexpected. ActualCBsinglecheckbox/campaignlearnedspellbehavior/runtimebalanceUNVERIFIED;no game launch/save/Git/LFS/upload. docs/MOONVEIL-BALANCE-V52.md;src/campaign/moon-v52-moonveil-balance.json;tools/*V52*;build/moon-v52-moonveil-balance. ContinueSINGLEcompletev52base,noaddons.
+
+2026-11-28 COMPLETE V51 — DA LIEN NATIVE ROOT FIT; BATTLE RETEST PENDING
+- ACTIVE COMPLETE V51 DA LIEN NECK (2026-11-28): user reports stretched/twisted neck IN BATTLE. Actualv50mesh/native01ba clips reproduced neckstrain8.26x;sourcepreview horizontalroot differs from nativeNeferatastand. Selectedcandidate-v5 ROOT FIT,notreweighting:gameΔ[-0.09352914640866761, 0.0, 0.05666697025299072]m,vertical0;bodybindpoints inverse-fit to commonrigidstandtranslation,staff/swordlocaltranslations matchedbe_prop5/0;all4LODs/boundsupdated. EXACToriginalweights/boneindices/topology/UVs/colours/normals/tangents/materials/textures/attachmentSlots/nativeprofiles/animations preserved. Sourceworkingblend preserved SHA5ce7f79fde35e75e8e11e74b9d2e13525f38cdefa3742790649a3e71983e7238;nooverwrite. Rejectedv1-v4weighttrialsNOTshipped;doNOTapplyrootfixtwice toalreadyfixedmodels. 74motionclips+1bindfile,4463frameevaluations;allthroatstrainpeaks improved,run8.26→2.66;actualreimport/stand/run/attack/cast/fullweaponrendersviewed. Rareknockdown/climb/defendstrain andfullcloth/facial/procedural/transitions/nativecontact stillunproven,notperfectclipping. Installed/enabled mc_agents_of_the_moon_v51_da_lien_neck.pack,2172415160bytes,SHA256 e533685fd5c9475a12bff83dee640eba8dfffa9cc65631af4497d809410f90d7,order63;v50/oldpacksretaineddisabled,ONEactiveownedmc_/edh_,deps/unrelatedunchanged. Only3RMV2payloadschanged,EVERYotherv50byteexact inclDB/scripts/UI/stats/skills/casterbuildings/ZhaoCB+campaign/cavalrycleanup/fullEastSea. Fullpayload/copyhashpass;diagnostics{'NoReferenceTableNorColumnFoundNoPak': 272, 'FileOverwrite': 3},0unexpected. RuntimebattleoutcomeUNVERIFIED,no game launch/save/Git/LFS/upload. docs/DA-LIEN-NECK-ROOT-FIT-V51.md;src/campaign/active-project-pack.json andmoon-v51-da-lien-neck.json;tools/*Da-Lien*Neck* and*Native-Root*,*V51*;reports build/da-lien-neck-audit/candidate-v5 andmoon-v51-da-lien-neck. ContinueSINGLEcompletev51base,noaddons.
+
+2026-11-28 COMPLETE V50 — THREE CASTER BUILDING LINKS; NATIVE UI TEST PENDING
+- ACTIVE COMPLETE V50 CASTER BUILDINGS (2026-11-28): user reports no building-tree recruitment forPyromancer/AstralWeaver/Tidecaller. Extracted CURRENTv49 andnativedb/local_en. Existing9subtypeavailability/buildingrows+portraits/CBgrants present;missing native-style effect→wizard availability bridge. Added3agentavailabilitylinks(NEVERcap),changedONEcontext expression fromRegion.Owner.RecordKey==Moon to nativeOwner.RecordKeyIsOneOf(Moon),nativeIsFactionAislinnpattern;flagsunchanged. IntendedMoon buildings CelestialTower/Observatory/Beacon,settlementtiers3/4/5. All9buildingrows/scopes/nativeunseenflags/values/damagestates/costs/tiers/subtypepermissions/sharedwizardcapacity unchanged. Oneexistingcontextpayloadchanged+one3rowagentpayloadadded;EVERYotherv49byteexact inclCBZhao1family/3forms/v48campaignbinding/cavalrycleanup/fullEastSea. Installed/enabled mc_agents_of_the_moon_v50_caster_buildings.pack,2172415160bytes,SHA256 cce306f3dc1e901b977e117047f683b0f9ac32e8ec94f8cfd06facc84a824e9a,order63;v49/oldpackspreserveddisabled,ONEactiveownedmc_/edh_,deps/unrelated unchanged. Nativecontrols/3graphs/tiers/roundtrip/fullpayload/copyhashpass;diagnostics{'NoReferenceTableNorColumnFoundNoPak': 272, 'FileOverwrite': 3},0unexpected. UIcause remainsinference,nativebuildingbrowser/livehireUNVERIFIED,no game launch/save edit. ExistingcampaignsupportedbyDB,normalsharedcapapplies. No stat/skill/art/script/Git/LFS/upload changes. docs/MOON-CASTER-BUILDINGS-V50.md;src/campaign/active-project-pack.json andmoon-v50-caster-buildings.json;moon-casters.json updated;tools/*V50*;reports build/moon-v50-caster-buildings andmoon-v50-caster-building-audit. ContinueSINGLEcompletev50base,noaddons.
+
+2026-11-28 COMPLETE V49 — HIDE RENAMED JADE LANCER FROM CB; CAMPAIGN RETAINED
+- ACTIVE COMPLETE V49 CB CAVALRY CLEANUP (2026-11-28): user reports extra renamedJadeLancer inCB. Removed2rows fromzz_mc_moon_v41_cavalry CBpermissions:Moon mc_moon_loyalist_lancers and redundantMoon nativeJadeLancer;retainedIroncladrowexact. NativegenericCathay JadeLancerpermission remains. Loyalist campaignclone/recruitment JadeStables+LongmaPaddocks/name/stats/unitsets/appearance/defaultVMDs intact;nativeJadefutureMoonrecruitdenial intact,otherfactions/existingunits untouched. campaign_exclusive is CBfilter,notpreview-only. Installed/enabled mc_agents_of_the_moon_v49_cb_cavalry_cleanup.pack,2172414846bytes,SHA256 88fa9a1f3eb1ccc00bebdac4346e3420bb8b726e31b14205e6decf517c74bba1,order63;v48/oldpacksretaineddisabled,ONEactiveownedmc_/edh_,deps/unrelated unchanged. Exactly1DBpayloadchanged,allotherv48bytesexact inclZhaoCB1family/3forms/v48campaignartbinding/fullEastSea. Sourcehash/roundtrip/fullpayload/copyhashpassed. Diagnostics{'NoReferenceTableNorColumnFoundNoPak': 271, 'FileOverwrite': 3},0unexpected. RosterUI/buildingpreviewsruntimeUNVERIFIED,no game/save/model/Git/LFS/upload changes. Userfreedspace;hardlinkconsolidationSTOPPEDbeforelinking,allhistoricalbuild/distfilesseparatepreserved. docs/MOON-CB-CAVALRY-CLEANUP-V49.md;src/campaign/active-project-pack.json andmoon-v49-cb-cavalry-cleanup.json;tools/*V49*;reports build/moon-v49-cb-cavalry-cleanup. ContinueSINGLEcompletev49base,noaddons.
+
+2026-11-28 COMPLETE V48 — ZHAO CAMPAIGN ART BINDING; RUNTIME VISUAL PENDING
+- ACTIVE COMPLETE V48 ZHAO CAMPAIGN MODEL (2026-11-28): user reports wrong Zhao model ON CAMPAIGN MAP(option1);exact wronglook/save notprovided,staleartcache solecauseUNPROVEN. Added ONE scoped Lua mc_zhao_campaign_appearance.lua calling nativeadd_character_model_override(character,mc_mooncourt_lord_art) for nonwounded mc_mooncourt_lord in Moon/IEE/main_warhammer. Sessionload(existing saves too)afterv36mountrefresh;create/recruit/recovery/faction/selection events,delayedCQIrevalidation/coalescing. Existing approvedfoot+mountedartancillaryjunctions retained,no character/skill/XP/item/stat changes. Installed/enabled mc_agents_of_the_moon_v48_zhao_campaign_model.pack,2172414977bytes,SHA256 7ed64bc645c865989601f5c376c293a86858dca9bb5f528e69ec7d154a9f4991,order63;v47retaineddisabled,ONEactiveownedmc_/edh_,deps/unrelated unchanged. EVERYv47payloadbyteexact inclCBsinglefamily/3forms/2mountlinks/allmodels/fullEastSea/Heinrich/Sariwa;1newLuaonly. Lifecycle/boundaryLuatestspass,nativeYuriAPIcallsreviewed,fullpayloadandcopyhashpass. Diagnostics{'NoReferenceTableNorColumnFoundNoPak': 271, 'FileOverwrite': 3},0unexpected. Nativecampaignmapmodel/mounttransitions/CBUIstillUNVERIFIED,no game launch/save edits. Existing-save script does not require newcampaign;lookfor[mc_zhao_appearance]Bound. No Blender/Git/LFS/upload. docs/ZHAO-CAMPAIGN-MODEL-V48.md;src/campaign/active-project-pack.json andmoon-v48-zhao-campaign-model.json;tools/*V48* andtools/tests/zhao-campaign-appearance.lua;reports build/moon-v48-zhao-campaign-model andzhao-campaign-model-audit. ContinueSINGLEcompletev48base,noaddons.
+
+2026-11-28 FULL INSTALLED ZHAO CB AUDIT — ONE REGISTRATION FAMILY, THREE FORMS; UI RUNTIME PENDING
+- V47 FULL ZHAO CB AUDIT (2026-11-28): user explicitly requested all registrations checked,one choice with foot/horse/Longma. Actual INSTALLED v47 hash matches canonical;all4enabled packs decoded(Moon47,MIXER,MCT,IEE),38482DBrows. Exactly3Zhao permissions,ONE genericCathay noncampaign-exclusive family/commonuniform/portrait/setpiece;ONEfootroot,2mountlinks tohorse/Longma. No duplicate Moon grants or alternate ZhaoYixuan named unit aliases in any enabled pack;nativeZhaoMing is separate. OneCBcharacter/subtype/art1986113200/shareduniform resolve;8unique skillsetlinks,7unique base lore links,no duplicate direct private-lore grants. Main/land/variants/cards/VMD/customassetpaths resolve,all3single-model lord forms preserved,foot unmounted/others1mount. Oneactiveownedpack,noautoloadmoviepacks. All packbytes/gameplay/models/launcher/saves unchanged;NO rebuild needed,continuev47. Data graph verified ONLY;native UI cardcount/mountappearance NOT runtimeverified,no game launch;staleused_mods notproof. docs/ZHAO-CUSTOM-BATTLE-COMPLETE-AUDIT-V47.md;build/zhao-cb-complete-audit-v47/report.json;tools/Audit-Zhao-Custom-Battle-Complete.py andCheck-Zhao-CB-References.py. No Git/LFS/upload.
+
+2026-11-28 COMPLETE V47 — REMOVE REDUNDANT ZHAO CB REGISTRATION; RUNTIME PENDING
+- ACTIVE COMPLETE V47 ZHAO ROSTER (2026-11-28): user clarifies two Zhao cards in generic Cathay are identical,not separate mount groups. IMPORTANT correction: units_custom_battle_permissions.campaign_exclusive is a CB filter(matchmaking/unit-caps),NOT campaign/building-preview-only access. Previous interpretation was wrong. Removed3redundant Moon campaign_exclusive=true Zhao CB rows;retained3generic Cathay false rows(allhuman/warhorse/Longma),matchingnativeYinShugengan permission pattern. Both old sets identical outsidefaction/flag. V46 commonuniform/mountlinks/approvedfoot+mountedVMDs retained. Exactly1existingDBpayloadchanged;EVERYother v46 byte exact,fullEastSea/Heinrich/Sariwa intact. Installed/enabled mc_agents_of_the_moon_v47_zhao_roster.pack,2172412503bytes,SHA256 a4aefeddadbc6c71ddedc9ad1c32a5ad5f98fdc392b5daec817bcbec0350f5d3,order63;v46/oldownedpacks retained disabled,ONE active acrossmc_/edh_,unrelated/deps unchanged. Sourcehash/fullpayloadreadback/DBroundtrippassed;diagnostics{'NoReferenceTableNorColumnFoundNoPak': 271, 'FileOverwrite': 3},0unexpected. Actual duplicate-card resolution/mountvisuals/inheritedcampaignpreview stillUNVERIFIED,no game launch/save changes. User clarification alone does NOT prove v46 was tested/failed. Staleused_mods notcurrentloadoutproof. Do not repurpose campaign_exclusive as hiding or preview-only switch in future builders. No stats/skills/spells/models/animations/campaignrecruitment/factionpermissions/scripts changed,noGit/LFS/upload. docs/ZHAO-ROSTER-REGISTRATION-V47.md;src/campaign/active-project-pack.json andmoon-v47-zhao-roster.json;tools/*V47*;reports build/moon-v47-zhao-roster. Continue thisSINGLEcompletebase,nostandaloneaddons.
+
+2026-11-28 COMPLETE V46 — EAST SEA INCLUDED; ZHAO COMMON CB UNIFORM; RUNTIME PENDING
+- ACTIVE COMPLETE V46 INCLUDING EAST SEA (2026-11-28): user correctly noted earlier all-in-one omitted edh_ packs; user still reports two Zhao choices in generic Cathay CB. Integrated full Moonv45+EastSeaCharterv6+Heinrich/Sariwav4. Installed/enabled mc_agents_of_the_moon_v46_complete_east_sea.pack,2172413019bytes,SHA256 db2babb35ab9c987941e3cb3462e32d381686548bda65a912ea538ce1c593b32,order63;all THREE source packs retained disabled. ExactlyONE active owned project pack across BOTH mc_/edh_ prefixes;MIXER/IEE/MCT/unrelated entries unchanged. EastSea source startpos exact winner;Moon province pair and LongVi building decoded identical,Heinrich515/unit2454/named/immortal/tree verified. All source scripts/models/textures/skills/cards preserved exact;4superseded single-row test DB payloads removed in favor of campaign definitions,1obsolete Heinrich(Test) loc row removed. Zhao all6CB permissions now SAME nonempty mc_mooncourt_lord_uniform,following native IceWitch/Ikit/Shugengan grouping;all3mounts/approved foot+mounted VMDs/stats/spells/campaign unchanged. V37 blank uniform was NOT runtime success. Only2v45payloadschanged(ZhaoCB/startpos),allother v45 exact inclv45 troop defaults. 7730DBrows,zero differing DB/loc conflicts;allpayload hashes/roundtrippassed. Lua22startupcases+39refugeassertions+installedMIXERfrontendcontractpass. Diagnostics{'NoReferenceTableNorColumnFoundNoPak': 271, 'FileOverwrite': 3},0unexpected. Runtime Zhao grouping/troop visibility/cards/EastSea startup remainUNVERIFIED,no game launch/save edits. Choose EastSea in newIEE→Empire→Heinrich;existing saves not converted. Preserve all user scenes/old packs. No Git/LFS/model/pack upload. Continue v46 SINGLE COMPLETE BASE,no standalone addons. docs/MOON-COMPLETE-EAST-SEA-ZHAO-V46.md;src/campaign/active-project-pack.json andmoon-v46-east-sea-zhao.json;tools/*V46*;reports build/moon-v46-east-sea-zhao andmoon-v46-integration-audit. Supersedes activev45 and two edh_ sources,not historical checkpoints.
+
+2026-11-27 COMPLETE V45 — DEFAULT MODEL/CARD LOOKUPS; RUNTIME PENDING
+- ACTIVE COMPLETE V45 DEFAULT VARIANTS (2026-11-27): user post-v44 screenshots confirm reported invisible humans persisted and Privy/Ironclad cards show goblin fallback. V44 NOT a successful runtime fix. Added 3 blank-faction default unit_variants for private mc_privy_falcons,mc_ironclad_lancers,mc_moon_loyalist_lancers;existing Moon-specific rows retained. Defaults reference approved model/card assets already present;private keys only,NO native/global Cathay overrides or recruitment/permission changes. Installed/enabled mc_agents_of_the_moon_v45_default_variants.pack,2067021932bytes,SHA256 62aabbee201fe366f3d4484029bd907ef4c0322dae9b436110691f2a2b277c76,order65;v44 preserved disabled,ONE active project pack,unrelated entries/dependencies unchanged. All v44 payloads byte-identical;one new DB payload only. Encode/decode,full payload hashes,paths and static fallback lookup checked. Diagnostics{'NoReferenceTableNorColumnFoundNoPak': 243, 'FileOverwrite': 3},0unexpected. Actual battle lookup faction not captured;runtime resolution remains UNVERIFIED,no game launch. Stale used_mods log cannot establish screenshot loadout. Preserve all user scenes. No Git/LFS/model/pack upload. Continue v45 complete base,NO standalone addons. docs/MOON-DEFAULT-VARIANTS-V45.md;src/campaign/active-project-pack.json andmoon-v45-default-variants.json;tools/*V45*;reports build/moon-v45-default-variants. Supersedes activev44,not historical checkpoints.
+
+2026-11-27 COMPLETE V44 — MODEL HEADER REPAIR; RUNTIME RETEST PENDING
+- ACTIVE COMPLETE V44 MODEL VISIBILITY CANDIDATE (2026-11-27): user reports Privy Falcons/Ironclad humans invisible in Custom Battle, props/horse visible, close camera does not restore humans. Installed/enabled mc_agents_of_the_moon_v44_model_visibility.pack,2067021525bytes,SHA256 d05bfd4a88fb5ea45d6b1e9f0dce26ddb64cd88839b1b590d7363f19071c2f4b,order65;v43 retained disabled,exactlyONE active project pack,unrelated entries/dependencies unchanged. All v43 content retained. 43 RMV2 payloads receive HEADER-ONLY removal of exporter signature 52 62 00 from upper bytes of full-u32 LOD quality fields,low byte preserved. All geometry/vertices/indices/weights/skeletons/materials/textures/animations/DB/stats/scripts/quests/recruitment/UI unchanged byte-for-byte. Native nonzero padding exists and is preserved; sole cause remains hypothesis,NOT runtime proven. Full payload readback/hash and parsed geometry/material equivalence passed. Diagnostics{'NoReferenceTableNorColumnFoundNoPak': 243, 'FileOverwrite': 3},0unexpected. No game launch; user must retest both units. Other Celestial visibility answer ambiguous. All user scenes/old packs preserved;global exporter not modified. Future builders normalize/reject this known signature before packing. No Git/LFS/model/pack upload. Continue v44 complete base,NO standalone addons. docs/MOON-MODEL-VISIBILITY-V44.md;src/campaign/active-project-pack.json andmoon-v44-model-visibility.json;tools/*V44*;reports build/moon-v44-model-visibility. Supersedes activev43 only,not historical checkpoints.
+
+2026-11-27 COMPLETE ALL-IN-ONE V43 — UI CARDS AUDITED AND UPDATED
+- ACTIVE COMPLETE V43 UI AUDIT (2026-11-27): user requested all cards reviewed, missing ones made and original model-mod art reused. Installed/enabled mc_agents_of_the_moon_v43_ui_cards.pack,2067021525bytes,SHA256 b98cfaa6fdd4cf1f3b5e2d50dd380bfa67ca6100cc45ec73cfb5c08767d5f4d5,order65;v42 retained disabled,exactlyONE active project pack,unrelated launcher/deps unchanged. Entirev42 retained.62PNG added/replaced:29exact donor copies (three Hakutaku,Zhao,Assault,black Moonveil),7face-visible Moonveil portrait/fallbacks,24private Jade/Celestial images(eight cards+companions),2Loyalistcompanions.12already-correct Xiao/Engineer source paths verified unchanged.9Moon-only unit_card values in3DBpayloads changed;no global native image overrides;native low-spec fallback selection not runtime proven. Original donor colours retained in artwork,including caster source palettes;game garment recolours unchanged. Existing masked Privy render retained because RoR ninja.png depicts another unmasked head. Models/textures/animations/stats/skills/quests/scripts/recruitment and all other v42 payloads byte-identical. Native ranged idle/slot visibility used for crossbow cards only,no animation export. All user scenes preserved. 112explicit UIrefs resolve,DB/loc roundtrip and all payload/copy hashes passed. Diagnostics{'NoReferenceTableNorColumnFoundNoPak': 243, 'FileOverwrite': 3},0unexpected;not zero diagnostics. No game launch,runtime UI/cache/low-spec/mount/clipping/migration unverified. No Git/LFS/model/pack upload. Continue from v43 complete pack,NO standalone addons. docs/MOON-UI-CARDS-V43.md;src/campaign/active-project-pack.json andmoon-v43-ui-cards.json;tools/*V43*;reports build/moon-v43-ui-cards. Supersedes activev42 only,not historical checkpoints.
+
+Details: docs/MOON-UI-CARDS-V43.md. Runtime UI review remains for the user.
+
+MOD GỐC DUY NHẤT — AGENTS OF THE MOON COMPLETE V42 [27/11/2026]
+[X] User yêu cầu mọi phần đã dựng của dự án gộp vào mod gốc,không bật addon riêng. Từ nay cập nhật trên nền v42; chỉ làm pack lẻ nếu user nói rõ.
+[X] Đã cài/bật mc_agents_of_the_moon_v42_all_in_one.pack,2,067,037,451bytes,SHA256 cfc66977d88167315b3e6064ec5ec6784ab50afa5061d19122c31b004fb64828,slot65. Chỉ1packmc_đangtácdụng;v41+HuyenVe r7+r8 tắt/giữdựphòng. MIXER/IEE và mod khác giữ nguyên.
+[X] Gộp đủ Moonv41+HuyenVe/questchainr7+LongVicityr8;giữDaAnhđenđỏ,DaLienXiao/Neferata+ảnhgốc,Zhao,Jade,Celestial,KhuMậtƯng,ẩnOnyx,Ironclad/Loyalist. DaLienXiao mới ưu tiên hơn6filecũ tronghaiHpack.
+[X] Ironclad dùngkhiênCelestial+ngựachestnutgiápvàng,riderbody/headchốtgiữnguyên. BakefullatlasDDSgiữalpha/độphângiải;ngựa/khiênrawRMV2đủ4LOD/geometry/weights/pivotsbyte-identicalnative. Mount/variantriêngchỉIronclad;khôngđổi ngựaunitkhác. Profile/tech cưỡingựa gamegốc giữ nguyên;khôngxuấtmontage/seat-offsetpreviewBlender.
+[X] 6956bảnghiDBnguồnkhôngxungđộtkey,khôngscriptnhắmtênpackcũ. 2136payload,4payloadhiệncóđổi(VMD,mountfield,2UI),+25payloadriêng;mọi phầnnguồnkhác giữtừngbyte. DB/loc/hash/readbackWS/RMV2/DDS/4LODpassed,19pose/14materialpaths;diagnostics{'NoReferenceTableNorColumnFoundNoPak': 243, 'FileOverwrite': 3},0loạikhác.
+[ ] User testgame: mount/yên/bànđạp/vải/facial/chuyểnđộng,tuyểnquân,balance,savecũ,questchain. Không mởgameởlượtnày;khôngkhẳngđịnhfitpreviewlàfitruntime.
+[X] Cácý tưởngchưadựng/bảnthửbịbỏkhôngđượcghinhậnlàđãtíchhợp. GiữmọicheckpointBlender/packcũ;khôngpushGit/uploadmodel/pack/thêmLFS.
+[X] docs/MOON-ALL-IN-ONE-V42.md;src/campaign/active-project-pack.json;src/campaign/moon-v42-all-in-one.json;reports build/moon-v42-all-in-one;dist/moon-v42-all-in-one.
+
+KỴ BINH MOON — IRONCLAD LANCERS + SACRED WING LOYALIST LANCERS, V41 [27/11/2026]
+[X] Thiết Đột Quân hiển thị tiếng Anh Ironclad Lancers: Celestial vàng đã chốt cưỡi ngựa bọc giáp native,thương/khiên,shock cavalry,riêngMoon;tuyển LongmaPaddocks/thành4.
+[X] 60người,tier3,giá1100/upkeep275,2lượt,giáp110,tinhthần72,MA32/MD28,xungphong70,vũkhí24+12AP,bonusHP100;ngựa/tốcđộ/profile/animationnativeJade giữ nguyên,Yang/hideforest,không bay/fear/anti-large.
+[X] JadeLancers đổi qua bản clone riêngMoon tên Sacred Wing Loyalist Lancers (Thánh Dực Nghĩa Dũng – Kỵ Thương);giữstats/modelJadeđãreskin/unitsets;tuyểnJadeStables/LongmaPaddocks,thành3/4. User chọn clone;ngừng tuyển nativeJade trongMoon;đội/queue/garrison cũ giữ nguyên,têncũ;phekhác khôngđổi.
+[X] Build/cài/bật mc_moonshadow_heroes_v41_ironclad_lancers.pack,1,692,760,572bytes,SHA256 b89b5bcc45d1a671d6eb6cc2c4eec4cedc68e9886811fe7eaf8db4fb59fff12a,slot65;v40tắt/giữdựphòng. Mọi payloadv40 byte-identical,+19payloadDB/loc/VMD/UI. Không đổi Zhao/DaAnh/DaLien/Onyx/Jade/Celestial/KhuMậtƯng.
+[X] Body/headCelestial4LOD/DDS dùng lại đúngbyte;15pose/5cặpclip rider/ngựa,0importwarnings,ảnhstand/back/walk/run/charge/attackđãxem. RPFMroundtrip/hashpassed,diagnostics{'NoReferenceTableNorColumnFoundNoPak': 188},0loạikhác. CB chỉcampaign-exclusivecho previewnhà,khôngcấpchungCathay.
+[ ] Chờuser test tuyểnquân/campaign/battle/balance/cloth/mount/turn/facial. Eo/váy cònkhe/giaonhau ởmộtsốpose;khôngkhẳngđịnhhếtclipping. Buff/scriptmodngoàinhắmđúngkeynativecóthểkhôngnhậnclone.
+[X] Cậpnhật2tênkỵbinhtrongbảngđãduyệt;bảngtêncòn lại vẫngoal-only. docs/MOON-CAVALRY-V41.md;src/campaign/moon-v41-cavalry.json. Khôngmởgame/pushGit/uploadmodel/pack/thêmLFS.
+
+DA LIEN — XIAO + ANIMATION NEFERATA, MOD TỔNG V40 [27/11/2026]
+[X] Người dùng chốt Xiao với tất đen/giày hiện tại, trượng trăng + kiếm, animation Neferata; không dùng thử nghiệm Damsel/Shugengan.
+[X] Build/cài/bật mc_moonshadow_heroes_v40_da_lien.pack, 1,692,586,957 bytes, SHA256 78a2b7bdcee80e60a31c5606895a000afd092e8b7a3286c53898c339ec9f122b; slot65,v39 tắt/giữ dự phòng,mod khác và HuyenVe r7/r8 không đổi.
+[X] Native humanoid01ba/4LOD/top4/DDS, swordbe_prop_0/staffbe_prop_5; profile battle/campaign Neferata giữ nguyên,không xuất montageBlender.
+[X] Dùng ảnh thẻ/chân dung Xiao gốc:4target byte-identical,ảnh factionleader chỉfit85x115;không chụp/render ảnh thẻ mới.
+[X] ActualRMV2/DDSreimport,27pose/9clip,0importwarnings;hash/DB/locpassed. Toàn bộ payloadv39 giữ nguyên từngbyte,+117asset DaLien;không đổi gameplay/skills/stats/tuyển/quest/Zhao/DaAnh/Jade/Celestial/KhuMậtƯng/Onyx.
+[X] Diagnostics{'NoReferenceTableNorColumnFoundNoPak': 179},0loại lỗi khác;checkpoint gốc được bảo toàn.
+[ ] Người dùng test model battle/campaign,vải/chân/tay/face/chuyển động trong game. Native rig conversion không chứng minh khớp preview ở mọi pose;chưa mởgame.
+[X] docs/DA-LIEN-XIAO-NEFERATA-V40.md;src/campaign/moon-v40-da-lien.json;không pushGit/uploadmodel/buildpack/thêmLFS.
+
+DA ANH — TẠO HÌNH ĐÃ CHỐT, MOD TỔNG V39 [27/11/2026]
+[X] Đã chốt/cập nhật tạo hình nền Zhao: đen–đỏ, váy chủ đạo đen, mũ Moonshadow, dao phải + nỏ tay trái.
+[X] Đã build/cài/bật mc_moonshadow_heroes_v39_da_anh.pack, 1,455,415,355 bytes, SHA256 9488d15e5e27d0711ef5aaa17f7e7188798d8e95fdbdd12b04e4e5f18f8c0cdd; giữ slot65, v38 tắt nhưng giữ dự phòng; mod khác không đổi.
+[X] Model native01d/4LOD, bake DDS/PBR; đúng attach be_prop_1/be_prop_5; profile battle/campaign giữ nguyên. Không xuất montage Blender vào game.
+[X] 27mẫu/9clip native,0importwarnings, actual RMV2/DDS reimport; DB/loc/hashpassed. 5payloadcũđổi(VMD+4UI),51assetriêngthêm; tất cả payloadkhácgiữnguyêntừngbyte, kể cả Zhao/Jade/Onyx/KhuMậtƯng/Celestial/stats/skills/tuyển/script/animation.
+[X] Diagnostic {'NoReferenceTableNorColumnFoundNoPak': 179};0loạilỗikhác. Giữ đủ scene làm việc, snapshot nguồn và báo cáo build/moon-v39-da-anh.
+[ ] Người dùng test battle/campaign/đồ/vải/facial. Mép mũ–cổ chưa sửa; không khẳng định đã liền hoặc hết clipping. Không mởgame ở lượt này.
+[X] docs/DA-ANH-APPEARANCE-V39.md;src/campaign/moon-v39-da-anh.json. Không pushGit/uploadmodel/buildpack/thêmLFS.
+
+MOD TỔNG V38 — GỘP CÁC CẬP NHẬT ĐÃ DỰNG [27/11/2026]
+[X] Theo yêu cầu người dùng: cập nhật trực tiếp mod tổng; từ đây mặc định build phiên bản tổng mới, chỉ tạo addon riêng khi người dùng yêu cầu.
+[X] Đã build/cài/bật mc_moonshadow_heroes_v38_combined.pack tại slot65, 1,379,337,765 bytes, SHA256 379eca24869800fd612bf473c753da6e77d6716734266c15d9d5cfc2a82b4b8f.
+[X] Gồm toàn bộ v37 Zhao/Jade + ẩn Onyx + Khu Mật Ưng v2 + Celestial vàng v1. Tắt4pack nguồn để tránh trùng; giữ file cũ dự phòng. Mod khác/IEE/MIXER giữ nguyên.
+[X] 1.579payload:1.408payloadv37 giữ nguyên từngbyte,+171payloadaddon; bỏ9metadataeditoraddon. Hash tất cả nội dung passed;DB/locđọc lại và so sánh bằng nguồn;179cảnhbáoschema/cache cũ,0loạilỗikhác.
+[ ] Xe trống vẫn chưa đổi người lái: chờ lựa chọn phạm vi crew toàn cục. Celestial mới chỉ áp dụng3unit cơ bản củaMoon, không RoR/Ancestral.
+[ ] Người dùng tựtest game; các giới hạn eo/vải, mắt/facial, Longma/người cưỡi/chuyển động và kiểm tra Zhao save cũ vẫn chưa xác nhậnruntime. Không mởgame ở lượt này.
+[X] docs/MOON-V38-COMBINED.md;src/campaign/moon-v38-combined.json;tools/Build-/Install-Moon-V38-Combined.py. Không pushGit/uploadmodel/buildpack/thêmLFS; bảo toàncheckpointBlender.
+
+CELESTIAL GUARD — RESKIN MODEL 05 V2 [27/11/2026]
+[X] Đã chốt giáp vàng, mắt phải lật từ mắt trái, bỏ miếng che mắt/dây, bỏ đầu rồng eo, chỉnh đai sát bụng. Lưu nguyên các checkpoint Blender và bản snapshot live riêng.
+[X] Ban đầu build addon mc_moon_celestial_reskin_v1.pack; nay đã gộp v38 và tắt addon. 46.818.112 bytes, SHA256 04c5f3c1eca1a1014fca385a2e3ce262301bca28dce497eec2e0baeff256aee6. Riêng Moon: Celestial Dragon Guard, Celestial Dragon Crossbows, người cưỡi Great Longma Riders. Giữ vũ khí/khiên/Longma/card/stats/tuyển/animation gốc; không đổi RoR/Ancestral/phe khác.
+[ ] Zhangu War Drum: chưa đổi người lái. Bản ghi crew/variant dùng toàn cục; đang chờ người dùng chọn giữ nguyên hoặc cho đổi người lái thường trên toàn Cathay. Không tự mở rộng phạm vi hoặc tạo unit bản sao.
+[X] 1 thân/1 đầu đã sửa,4LOD; bake vàng/PBR/DDS, actual RMV2 reimport;54 mẫu pose/18clip cho3unit,0importwarnings; thêm3mẫu idle crew chỉ kiểm tra thăm dò. DB/packedbytes passed;0diagnostic riêng,168schema/cache từv37,0loại khác.
+[ ] Người dùng test runtime: eo/vải còn có thể giao nhau ở một số pose; vị trí người cưỡi/bay/hạ cánh và váy/Longma chưa chứng minh đầy đủ. Không coi finite-pose checks là không clipping.
+[X] Không mở game, sửa save/native/Workshop, push Git/model/pack hoặc thêm LFS. docs/MOON-CELESTIAL-RESKIN-V1.md;src/campaign/moon-celestial-reskin.json;reports build/moon-celestial-reskin-v1.
+
+KHU MẬT ƯNG — PRIVY FALCONS [27/11/2026]
+[X] Tên ẩn dụ chim ưng đã được duyệt; lấy cảm hứng Khu mật viện, không khẳng định quân hiệu lịch sử.
+[X] Bản cuối đã build/cài/bật mc_privy_falcons_v2.pack cùng v37 và bản vá Onyx; giữ nguyên các mod khác. Bản v1 trung gian giữ lại nhưng tắt. V2 sửa shader kiếm tĩnh, không đổi chỉ số/DB/model/texture/UI. Model Death Squad đóng gói riêng, không cần mod RoR gốc; 2 thân/2 đầu/2 lựa chọn kiếm và đủ4LOD, không sửa hình học/weights/pivots.
+[X] Riêng Agents of the Moon; tuyển thường tại nhà bộ binh cấp2 và3, không mở cấp1;1turn,giá700/upkeep175,khônggiớihạnRoR.100quânDB,60HP/người,giáp15,lãnhđạo65,MA34/MD24,charge40,sátthương24+10AP,chốngbộbinh+8,run5.2,khángvậtlý0.
+[X] Stalk + Vanguard Deployment + Devastating Flanker. Không mang9kỹnăng/bom/buff/đánhphép/WeepingBlade của Death Squad. Mạnh lúc xung phong đánh sườn, yếu khi bị giữ giao tranh lâu.
+[X] Nativeprofilehu1d_elf_dual_sword;18mẫupose/6clip/allmodeloptions/propconstraints passed,0importwarnings. Đã xemrendertrước/sau; DB/locroundtrip/packedbytepassed;11cảnhbáoschema/cache riêng,0loạilỗikhác.
+[ ] Người dùng test trong campaign: tuyển ở cấp2/3 riêngMoon,card/model/tànghình/xungphong/rútquân và cân bằng. Chưa có xác nhận runtime; không đưa vào shared Cathay Custom Battle roster.
+[X] Source/thiết kế: docs/PRIVY-FALCONS-V1.md,src/campaign/privy-falcons.json. Không pushGit hoặc uploadmodel/buildpack ở lượt này.
+
 TRẠNG THÁI HIỆN TẠI — ZHAO / JADE / ONYX [27/11/2026]
 [X] Zhao theo thiết kế đã chốt và reskin 5 loại Jade đã tích hợp; bản đang bật là v37, v36 đã tắt.
 [X] V37 sửa nguồn khai báo phép/passive trùng và tách uniform gây hai lựa chọn Zhao trong Custom Battle. Chỉ 2 DB payload đổi; stats/tree/model/Jade và migration giữ nguyên từng byte so với v36.
@@ -28,7 +358,7 @@ V36 — ĐÃ GỘP ZHAO MỚI + RESKIN 5 LOẠI JADE [26/11/2026]
 TÊN ROSTER CATHAY / ĐẠI VIỆT — ĐÃ DUYỆT [26/11/2026]
 [X] Người dùng duyệt toàn bộ bảng dưới đây sau khi rà trang bị, vai trò và cấp tinh nhuệ của 29 đơn vị thường, 7 đơn vị danh tiếng và 1 đơn vị triệu hồi. Chưa gồm lord/hero.
 [X] Peasant dùng Levy; Jade Warriors dùng Thánh Dực Nghĩa Dũng / Sacred Wing Loyalists; Celestial Dragon dùng Thánh Dực Quân / Sacred Wing Guard; Onyx Crowmen chỉ dùng The Skywing Guard.
-[ ] Áp dụng tên vào mod: CHƯA THỰC HIỆN. Bản duyệt này chỉ là thiết kế tên; chưa sửa localization/DB/Lua, chỉ số, tuyển quân, model, pack hoặc launcher. Chưa tích hợp model The Skywing Guard vào game.
+[X] Bảng tên đã áp dụng riêng Aulorians trong mod tổng v63 [28/11/2026]; giữ tên chốt mới hơn Ironclad Vanguard. Cathay giữ tên gốc. Onyx vẫn ẩn; model The Skywing Guard chưa tích hợp. Xem docs/AULORIAN-UNIT-NAMES-V63.md về preview garrison và save cũ.
     Tên có quân hiệu lịch sử làm gốc: Thánh Dực Quân, Thánh Dực Nghĩa Dũng, Thiết Đột, Thần Lôi, Thần Điện. Phân cấp Jade/Celestial và ghép các quân hiệu với trang bị Cathay là quy ước chuyển thể cho mod, không phải khẳng định biên chế lịch sử giống game.
     Thánh Dực Nghĩa Dũng có sử liệu ở trận Bạch Đằng; ghi chú cũ gọi tên này là sáng tạo là sai. Thần Lôi/Thần Điện được đổi từ hai quân Hỏa Đồng; không khẳng định lịch sử chia đúng súng ghém/súng dài. Hỏa Cầu Binh và Liên Châu Hỏa Tiễn là tên ghép dựa trên hỏa khí có tư liệu. Các tên linh thú, khí cụ, RoR còn lại là sáng tạo/mô tả; Phù Đổng Thiên Kỵ lấy cảm hứng truyền thuyết, không phải quân hiệu lịch sử.
     Đây là bảng tên được duyệt mới nhất, thay các bảng đề xuất trước trong hội thoại. Giữ tên file/checkpoint divine-wing-guard và các mốc lịch sử để không đứt đường dẫn.
@@ -59,7 +389,8 @@ Tiger Warrior Stalkers | Hổ Nhân Phục Kích (Phi Luân) | Tiger Stalkers (T
 
 KỴ BINH — Cathay | Tên đề xuất đã duyệt | Tiếng Anh
 Peasant Horsemen | Dân Binh Kỵ Mã | Levy Horsemen
-Jade Lancers | Thiết Đột Quân | Ironclad Lancers
+Jade Lancers (bản riêng Moon) | Thánh Dực Nghĩa Dũng (Kỵ Thương) | Sacred Wing Loyalist Lancers
+Celestial Guard cưỡi ngựa (unit mới riêng Moon) | Thiết Đột Quân | Ironclad Vanguard
 Great Longma Riders | Thánh Dực Thiên Kỵ | Sacred Wing Sky Lancers
     Peasant: kỵ nhẹ trinh sát/đánh vòng, không thêm cung vào trang bị hiện tại. Jade Lancers: giáp nặng, thương/khiên, ngựa thường. Longma thuộc Celestial Host, là kỵ binh bay tinh nhuệ nên dùng họ Thánh Dực.
 
@@ -639,6 +970,168 @@ Audit nhiệm vụ faction hiện tại:
 [ ] Xác minh công cụ, startpos, dữ liệu province/region và AI cần đồng bộ.
 [ ] Mở rộng province/faction sau khi thay đổi hiện tại chạy ổn định.
 [ ] Xác định chính sách campaign mới và khả năng tương thích save cũ.
+
+6A. Ý TƯỞNG UNIT — HAI ĐÀN JADE/JET HỘ PHÁP THU NHỎ [29/11/2026]
+[X] Người dùng mở rộng ý tưởng thành hai đàn, tận dụng model, skeleton/rig và
+    animation native tương ứng; hai loại phải có tác dụng khác nhau.
+[X] Jade Ward-Beasts: đàn Jade Lion thu nhỏ, thay lựa chọn Jade Lion gốc trong
+    roster mục tiêu của dự án (Agents of the Moon/Aulorians).
+[X] Tên chính thức đã chốt: Jet Ward-Beasts, đồng bộ với Jade Ward-Beasts.
+    Đàn Jet Lion thu nhỏ thay lựa chọn Jet Lion gốc trong cùng roster.
+[X] Quy mô đàn lấy mốc đã chốt: 12 cá thể ở Unit Size HIGH cho cả hai loại.
+    Quân số ở các mức Unit Size khác chưa chốt; cần xác minh quy tắc scale khi làm.
+[X] Người dùng chốt hai vai trò: Jade tấn công/đánh sườn và hỗ trợ pháp sư;
+    Jet hộ vệ đội hình và khắc phép đối phương.
+[X] THIẾT KẾ KỸ NĂNG BẢN ĐẦU ĐÃ DUYỆT [29/11/2026] — tên riêng của mod,
+    không phải khẳng định kỹ năng native đã có đúng toàn bộ tác dụng này.
+    JADE WARD-BEASTS:
+    - Magical Attacks: thuộc tính đòn cận chiến gây sát thương phép, tự áp dụng;
+      không phải một nút bấm, không đồng nghĩa với mọi sát thương đều xuyên giáp.
+    - Jade Resonance (Cộng Hưởng Ngọc): kỹ năng bị động dạng aura, tăng Spell
+      Mastery/cường độ phép cho pháp sư đồng minh trong phạm vi. Không tự cấp
+      phép, hồi máu hoặc thêm Winds of Magic. Bản đầu không có kỹ năng chủ động.
+    JET WARD-BEASTS:
+    - Jet Aegis (Hộ Thuẫn Hắc Thạch): kỹ năng bị động dạng aura, tăng kháng sát
+      thương phép cho bản thân và đồng minh gần; không phải kháng mọi sát thương.
+    - Warding Roar (Hộ Pháp Gầm): kỹ năng chủ động, chọn một unit địch trong
+      phạm vi để gây Silenced tạm thời, nhằm ngăn sử dụng phép trong thời gian
+      hiệu lực. Dùng cooldown, không tiêu Winds of Magic; không gây sát thương
+      trực tiếp. Phải kiểm chứng tương tác bound spell/ability trong engine.
+    Quy tắc đã duyệt: aura hoạt động khi unit còn sống và không trong trạng thái
+    tan rã/disintegrating; cùng một aura không cộng dồn từ nhiều đàn. Jade và Jet
+    có thể cùng hỗ trợ một đội hình vì tác dụng khác nhau. Kiểm chứng điều kiện
+    kích hoạt/target filter khi triển khai, không coi mô tả này là runtime đã đạt.
+    Mỗi đàn có một bộ kỹ năng ở cấp unit, không nhân 12 aura hoặc 12 lần cast.
+    Phun lửa và Missile Mirror của bản lion gốc không nằm trong bộ kỹ năng bản đầu.
+[X] Người dùng đã duyệt bộ chỉ số/giá tuyển/upkeep và thông số kỹ năng V1 bên
+    dưới để làm sau; đây là mốc thiết kế, không phải bản đã triển khai/kiểm thử.
+[X] Điều kiện tuyển và các thông số gameplay chưa có thiết kế riêng kế thừa
+    Jade/Jet Lion bị thay tương ứng [30/11/2026]; giữ bộ chỉ số/kỹ năng V1.
+[ ] Chốt kích thước model cuối và quy đổi 12 cá thể High sang các Unit Size
+    khác khi triển khai; không sao chép quân số một cá thể của lion gốc.
+[ ] Kiểm chứng aura không cộng dồn, điều kiện bật/tắt và giữ hiệu lực ở cấp unit
+    khi mất cá thể; không nhân sức mạnh kỹ năng theo số cá thể còn lại.
+[X] BỘ CHỈ SỐ VÀ KỸ NĂNG V1 ĐÃ DUYỆT [29/11/2026] — ĐỂ LÀM SAU:
+    Người dùng yêu cầu CHƯA TRIỂN KHAI. Chỉ cập nhật goal; không build/deploy.
+    Mục tiêu người dùng: mỗi đàn 12 cá thể ở High, sức mạnh và chi phí gần tương
+    đương một Jade/Jet Lion gốc; không lấy chỉ số một lion nhân lên 12 lần.
+    Đã đọc db.pack native 9.0.5 trên H:\SteamLibrary, trích vào
+    reference/local/ward-beasts-native-baseline. Cả hai gốc: tuyển 1200,
+    upkeep 300, 1 lượt, CB 1100, giáp90, tinh thần65, tốc độ75; Jade MA55/MD40,
+    Jet MA40/MD60. DB gốc ghi bonusHP5800 + entityHP8, weapon145+275AP;
+    không coi các giá trị DB thô này là số hiển thị ở High. Native có scaling
+    sát thương single-entity theo size; phải đối chiếu UI/trận cùng mức High.
+    Chỉ số đã duyệt bên dưới là mục tiêu hiển thị ở High, rank0, không buff:
+    - Cả hai: 12 cá thể, tier3, tuyển1200, upkeep300, tuyển1lượt, CB1100,
+      leadership65, kháng đạn15%, Construct; không có bonus chống lớn/bộ binh.
+    - Jade: HP4800 (400/con), giáp80, speed80, MA44/MD34, charge42;
+      weapon48/con (16thường+32AP), đòn phép, attack interval mục tiêu4.0giây;
+      mass300/con, kháng phép cơ bản0%, HarmonyYang.
+    - Jet: HP5040 (420/con), giáp90, speed75, MA34/MD48, charge28;
+      weapon42/con (14thường+28AP), đòn vật lý, attack interval mục tiêu4.0giây;
+      mass350/con, kháng phép cơ bản20%, HarmonyYin. Không Silence mỗi cú đánh.
+    - Jade Resonance: bị động, radius35m, +10điểm phần trăm Spell Mastery
+      cho pháp sư đồng minh trong phạm vi (mốc100% thành110%), không hồi mana.
+      Không cộng dồn với cùng aura; không tự kế thừa thêm buff phép gốc gây trùng.
+    - Jet Aegis: bị động, radius35m, +15điểm phần trăm kháng sát thương phép
+      cho bản thân/đồng minh gần; Jet tự đạt35% khi aura bật và không có buff khác.
+      Không tăng kháng sát thương vật lý/ward save; cùng aura không cộng dồn.
+    - Warding Roar: chủ động, 1unit địch, range70m, Silence12giây, cooldown90giây,
+      initial cooldown30giây, 3lần/trận, cost0Winds, không sát thương; 1cast/đàn.
+    - Aura không có số lần dùng; yêu cầu unit còn sống/không Disintegrating.
+      Khi aura tắt thì buff hết hiệu lực. Cần xác minh aura origin/target filter
+      của unit nhiều cá thể; không vô tình lấy mỗi model làm một nguồn buff.
+    - Bản đầu đề xuất scale khoảng50% mỗi lion; kiểm tra pose/range/collision
+      trước khi chốt kích thước cuối. Không suy mass/collision chỉ từ visual scale.
+    - Chưa thể xác nhận ngang sức từ phép cộng weapon strength: số cá thể thực
+      sự tiếp xúc, splash, attack interval và animation làm DPS khác nhau; mất
+      cá thể làm đàn giảm sát thương. Cần thử cùng High khi triển khai để xác minh
+      cân bằng; việc duyệt thiết kế không xác nhận ngang sức trong engine.
+[ ] Tạo key/graphics/DB riêng; thay tuyển/roster có phạm vi, không sửa dữ liệu
+    native dùng chung hoặc thay Jade/Jet Lion của các faction ngoài mục tiêu.
+    Cách xử lý unit, queue và garrison đã tồn tại cần chốt khi triển khai.
+[ ] Đồng bộ scale hiển thị, collision, mass, formation và combat; kiểm tra
+    chạy/vồ/cắn, giao chiến theo đàn và đủ 12 cá thể mỗi unit ở mức High.
+    TRẠNG THÁI: THIẾT KẾ/CHỈ SỐ/KỸ NĂNG V1 ĐÃ DUYỆT, ĐỂ LÀM SAU;
+    CHƯA TRIỂN KHAI/BUILD/DEPLOY, chưa kiểm thử trong engine.
+
+6B. AULORIAN SKY WARDEN — KẾ HOẠCH NGOẠI HÌNH ĐÃ DUYỆT [29/11/2026]
+[X] Người dùng chốt tên Aulorian Sky Warden cho hướng phát triển từ Celestial
+    Lion/Celestial Winged Lion trong roster của dự án.
+[X] Giữ tạo hình có sẵn của Celestial Lion có cánh: cơ thể, đầu, bờm và cánh;
+    tận dụng model, skeleton/rig và animation gốc.
+[X] Màu đã chốt: thân/lông xanh dương, cánh đỏ. Chỉ đổi màu theo kế hoạch này;
+    không áp dụng các đề xuất trước về sửa đầu/bờm kiểu Tịch Tà, thêm trang sức
+    hoặc phối trắng ngà/vàng đồng.
+[ ] Triển khai recolor và tên riêng khi người dùng yêu cầu thực hiện sau này;
+    dùng asset/đường dẫn riêng, không đổi Celestial Lion native của phe khác.
+    Kế hoạch này không thay chỉ số/kỹ năng, không chuyển thành đàn nhỏ.
+    Tên Celestial Winged Lion ở bảng tên cũ ghi trạng thái trước kế hoạch này;
+    chưa cập nhật localization hay pack đang dùng trong lần ghi goal này.
+    TRẠNG THÁI: TÊN VÀ KẾ HOẠCH NGOẠI HÌNH ĐÃ DUYỆT, ĐỂ LÀM SAU;
+    CHƯA TRIỂN KHAI/BUILD/DEPLOY.
+
+6C. VERDANT WARDEN (MỘC TINH) — MODEL TREEMAN THƯỜNG CỠ TERRACOTTA SENTINEL [29/11/2026]
+[X] Tên tiếng Anh bản thường đã chốt: Verdant Warden [30/11/2026].
+    Bản RoR giữ tên The Thousand-Year Warden; không đổi thiết kế khác.
+    Chỉ cập nhật kế hoạch để làm sau, chưa đổi localization/DB/model/pack.
+[X] Người dùng chốt Treeman thường của Wood Elves làm model nền cho Mộc Tinh,
+    chỉnh tầm vóc to ngang Terracotta Sentinel để thay vai trò model Sentinel
+    trong roster mục tiêu của dự án. Một cá thể quái thú lớn, không phải đàn.
+[X] Tận dụng trọn model/skeleton/rig và animation Treeman thường; không dùng
+    Ancient Treeman cầm gậy hoặc Durthu cầm kiếm làm mẫu đã duyệt.
+[ ] Đặt hai model cạnh nhau khi preview để chốt scale/chiều cao thực tế;
+    đồng bộ entity/collision, animation reach và các đòn tấn công với kích thước.
+    DB native tham khảo: Treeman entity height8.8, Sentinel9.3; đây không phải
+    phép đo chiều cao mesh, không tự coi tỷ lệ9.3/8.8 là scale cuối đã duyệt.
+[X] Người dùng duyệt giữ bộ passive/attributes của Terracotta Sentinel THƯỜNG
+    cho Mộc Tinh, kết hợp model/rig/animation Treeman thường [29/11/2026].
+    Bộ đã duyệt: Battle Harmony Yang, Wounds, Construct với hai passive bất ổn/
+    tan rã, Fear, Terror, Encourage và Yang. Giữ cơ chế Construct/tan rã.
+    Không lấy Redirecting Aura của bản RoR The Green Guardian; không tự thêm
+    kỹ năng chủ động hoặc gộp passive/đặc tính gameplay của Treeman donor.
+[X] Chỉ số, tier, giá tuyển/upkeep/Custom Battle, thời gian và điều kiện tuyển
+    kế thừa Terracotta Sentinel thường bị thay [30/11/2026]. Tên Verdant
+    Warden và bộ passive đã duyệt; chưa triển khai/build/deploy.
+[X] PHỐI MÀU VERDANT WARDEN [30/11/2026]: người dùng giao tự chọn màu phù hợp.
+    Vỏ cây nâu sẫm, các gờ vỏ nâu xám sáng nhẹ để rõ khối; lá xanh ngọc trầm,
+    rêu xanh ôliu ở gốc/rễ. Mắt và một số khe thân ánh ngọc xanh rất nhẹ,
+    giữ bề mặt gỗ tự nhiên, không làm toàn thân phát sáng hoặc thêm trang sức.
+    Giữ model Treeman thường; không thêm rễ/dây leo ngoài model đã duyệt.
+    Bản RoR The Thousand-Year Warden vẫn vỏ cây sẫm, lá vàng như đã chốt.
+    Sky Warden đã chốt thân/lông xanh dương, cánh đỏ ở mục6B, không còn
+    chờ quyết định màu sắc. Chỉ lưu kế hoạch, chưa chỉnh texture/build mod.
+    Không tự thêm rễ/dây leo hoặc thay phối màu theo các gợi ý chưa được chọn.
+    KIỂM TRA KỸ NĂNG NATIVE 9.0.5: Sentinel thường có Battle Harmony Yang,
+    Wounds, Construct với hai passive bất ổn/tan rã; attributes gồm Fear,
+    Terror, Encourage, Construct và Yang. Không có kỹ năng chủ động mặc định
+    trong land_units_to_unit_abilites_junctions native. Bản RoR The Green
+    Guardian có thêm Redirecting Aura; không nhầm với Sentinel thường.
+    Các passive/attributes đã duyệt không cần animation cầm đao của Sentinel;
+    dùng mesh Treeman không tự áp quy tắc sinh vật cây. Khi triển khai phải
+    dùng Treeman visual/animation cùng bộ passive Sentinel thường đã duyệt,
+    không sao chép man_animation/entity/weapon reach/splash của Sentinel rồi
+    chỉ đổi mesh, và không vô tình gộp cả bộ kỹ năng hai donor.
+    TRẠNG THÁI: MODEL, ANIMATION, MỤC TIÊU KÍCH THƯỚC VÀ BỘ PASSIVE
+    SENTINEL THƯỜNG ĐÃ DUYỆT ĐỂ LÀM SAU;
+    CHƯA TRIỂN KHAI/BUILD/DEPLOY, chưa kiểm thử trong engine.
+
+6D. MỘC TINH ROR — THAY THE GREEN GUARDIAN [29/11/2026]
+[X] Người dùng yêu cầu thêm một phiên bản Mộc Tinh riêng để thay Terracotta
+    Sentinel RoR (The Green Guardian) trong roster mục tiêu của dự án.
+    Tách riêng với Mộc Tinh thường ở mục6C; không sửa RoR native của phe khác.
+[X] Người dùng chốt tên chính thức The Thousand-Year Warden [29/11/2026];
+    cùng model/rig/animation Treeman thường và tầm vóc cỡ Sentinel như bản
+    thường. Phối màu đã duyệt: vỏ cây sẫm, lá vàng. Giữ model Treeman thường,
+    không chuyển sang Ancient Treeman hoặc Durthu.
+[X] Người dùng duyệt giữ nguyên chỉ số và toàn bộ passive của Terracotta
+    Sentinel RoR (The Green Guardian), gồm Redirecting Aura. Giữ aura này chỉ
+    cho bản RoR, không đưa sang Mộc Tinh thường; không tự thêm kỹ năng donor.
+[ ] Xác minh baseline RoR và liên kết tuyển/giá khi triển khai; đồng bộ model,
+    collision/tầm đánh/animation Treeman và kiểm tra tác dụng/điều kiện/VFX
+    Redirecting Aura trong engine. Không coi duyệt thiết kế là kiểm thử đạt.
+    TRẠNG THÁI: TÊN, PHỐI MÀU, MODEL/ANIMATION VÀ VIỆC GIỮ CHỈ SỐ/PASSIVE
+    SENTINEL ROR ĐÃ DUYỆT ĐỂ LÀM SAU; CHƯA TRIỂN KHAI/BUILD/DEPLOY.
 
 7. FAMILY TREE VÀ TẠO LORD
 [ ] Thiết kế dữ liệu gia tộc, quan hệ cha mẹ/con cái và giao diện Family Tree.
