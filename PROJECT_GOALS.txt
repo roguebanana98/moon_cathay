@@ -1,3 +1,74 @@
+[BÀN GIAO ĐẦU VIỆC ĐANG DỞ — LORE HAI PHE + CỜ ANCESTRAL COMPACT — 30/11/2026]
+Người dùng yêu cầu ghi lại tiến độ và đẩy Git để người khác làm tiếp. Lượt này đã dừng phát triển để bàn giao; người tiếp theo tiếp tục các mục đang dở, không coi chúng là đã hoàn thành.
+
+PHẠM VI CẦN LÀM TIẾP
+- Cập nhật mọi phần lore thuộc mod Aulorian cho CẢ Agents of the Moon và The Ancestral Compact theo canon bên dưới: giới thiệu/chọn phe/loading, nhân vật, quân, công trình, mô tả kỹ năng và thông báo liên quan. Hai phe cùng tín ngưỡng ba vị thần; cạnh tranh ảnh hưởng không mặc định là chiến tranh/nội chiến. Không tự chốt nguồn gốc/thủ phạm/nguyên nhân kết giới.
+- Thiết kế và tích hợp cờ riêng cho Compact: mặt trăng đỏ cùng họ biểu tượng với Moon, nền đỏ thẫm, giáo/đao thể hiện liên minh quý tộc quân sự. Bản thiết kế v1 đã chọn hướng hai giáo chéo vàng sau trăng đỏ; chưa đóng gói hoặc cài vào mod.
+
+BASE ĐANG CÀI — GIỮ NGUYÊN KHI LÀM TIẾP
+- Pack: F:/SteamLibrary/steamapps/common/Total War WARHAMMER III/data/mc_agents_of_the_moon_v73_fleet_upkeep.pack.
+- SHA256 kỳ vọng theo lần cài gần nhất: 7a3a763afe53fcba96b7b19a2427e5f2d5db86f95f8ced5f72348ed7b4f076b4. Đầu lượt sau phải kiểm tra hash thực tế trước khi build. Báo cáo local: build/thieu-uy-integration/integration-report.json.
+- Leader Compact nay là THIEU UY (Thiệu Uy), tên cổ hai chữ, không kèm họ/tước hiệu. Đã tích hợp model21 Feng Yao với đao/phải, khiên/trái. Giữ subtype edh_heinrich_cb, identity leader515, stats/skills/trang bị/startpos/refuge; Sariwa vẫn đi cùng. Các đoạn lịch sử ghi Heinrich bên dưới là trước lần đổi tên này.
+- Đã giữ các hotfix startup, voi, roster/Extend Roster, campaign và chuyển race Compact; Aulorians có72dạng CB duy nhất, không nhân đôi quyền theo hai phe. Canon83mục trước đó đã có trong bản cài, nhưng chưa đủ coverage toàn bộ lore.
+- DB/loc và kiểm tra tĩnh trước đó qua; không có xác nhận runtime cho Thiệu Uy. Game từng được mở để thử nhưng người dùng nhấn Escape dừng Computer Use trước khi xác nhận main menu/battle. Không ghi runtime=true. Đợt chuyển race/territory Compact trước đây vẫn cần campaign IEE mới.
+
+ĐÃ LÀM Ở ĐẦU VIỆC LORE/CỜ HIỆN TẠI
+- Đã đọc canon và rà bản cài, CHƯA sửa DB/loc/cờ của đầu việc mở rộng này, CHƯA build/deploy pack mới cho lore/cờ.
+- Đã xác định nhiều land_units Aulorian vẫn trỏ historical_description_text/short_description_text sang key native Cathay. Huyen Ve còn trỏ mô tả Yuan Bo/Jade Dragon. Cần chuyển sang key mô tả RIÊNG, thêm bản ghi unit_description_historical_texts/short_texts và loc tương ứng; giữ tên/chỉ số/kỹ năng/quyền tuyển.
+- Có224record building_culture_variants trong pack, gồm các biến thể Aulorian/shared/faction và tàu. Cần rà field description/short_description để gắn lore riêng theo culture/faction, giữ native Cathay của phe khác. Long Vi là hải cảng kinh tế/tôn giáo/văn hóa; Đại Loa là trung tâm quân sự Compact, Preenn thuộc Compact.
+- frontend_faction_leaders Compact vẫn có Karl Franz composite/video và loading Empire. Cần bỏ nội dung lệch phe, dùng portrait Thiệu Uy và asset/fallback phù hợp đã kiểm chứng; không tùy tiện gắn video/nhân vật Cathay khác.
+- Cần rà kỹ năng/mô tả riêng còn Sigmar/Lady/Empire/Dragon Emperor/WWD. Chỉ thay lore/display aliases thuộc Aulorian; không override loc native dùng chung làm thay phe khác, không đổi cơ chế kỹ năng.
+- Đã tạo ảnh AI mới và lưu Git assets/authored/ancestral-compact/red-moon-spears-flag-v1.png (cờ đầy đủ) và red-moon-spears-emblem-v1.png (huy hiệu rời). Xem README trong cùng thư mục để biết prompt/nguồn và hạn chế alpha.
+
+CỜ — ĐIỂM NỐI KỸ THUẬT CẦN HOÀN THIỆN
+- Moon hiện dùng ui/flags/cr_cth_agents_of_the_moon/, nguồn IEE. Compact hiện còn flags_path ui\flags\wh_main_emp_nordland. Tuyệt đối không ghi đè folder Nordland/native hoặc cờ xanh Moon.
+- Tạo folder riêng đề xuất ui/flags/mc_ancestral_compact/; đổi flags_path của đúng mixer_emp_vaults_gigasdongo.
+- Bộ template Moon đã xem: mon_24.png 24x24 RGBA; mon_64.png 64x64; mon_256.png 256x256 (cờ có viền/tua); mon_icon.png 256x256 (biểu tượng rời); mon_rotated.png 112x90 (cờ nghiêng nhỏ); mon_banner.dds 256x256,9mips,BC3_UNORM_SRGB/DXGI78 (biểu tượng rời, không khung cờ).
+- Cần tạo đầy đủ bộ kích thước/UI/banner DDS, giữ alpha/mips, kiểm tra độ rõ ở24/64px và các chấm màu rời trên alpha ảnh AI. Hai PNG hiện là master thiết kế, chưa phải bộ runtime. Có thể đồng bộ màu banner/chiến lược sang đỏ thẫm; chưa chốt/đổi màu quân phục, không tự nhuộm toàn bộ model.
+
+TÀI LIỆU / KIỂM CHỨNG / CÁCH TIẾP TỤC
+- Bàn giao chi tiết: docs/AULORIAN-LORE-FLAG-HANDOFF.md. Lore nền local: src/campaign/aulorian-lore.json; source leader local: src/campaign/thieu-uy.json; docs/THIEU-UY-LEADER-INTEGRATION.md.
+- Rà/extract local mới nhất cho đầu việc này: reference/local/aulorian-lore-flag/current/{db,text}; flag template Moon tại reference/local/aulorian-lore-flag/ui/flags/cr_cth_agents_of_the_moon và mon_banner.png đã convert để xem. Đây là reference local, không commit game asset.
+- Các source/builder/báo cáo/pack của những lần sửa mod trước còn nhiều thay đổi LOCAL CHƯA COMMIT. Commit bàn giao này chỉ gồm goal, tài liệu bàn giao và2ảnh AI+README; người làm trên máy khác cần workspace/base pack đúnghash, không giả định mọi đường dẫn local đã có trên Git.
+- Làm tiếp: audit đầy đủ coverage -> author lore riêng và route đúng -> hoàn thiện6asset cờ -> build trên base7a3... -> DB/loc roundtrip + reference/alpha/mip tests + giữ72CB/35troop/6hero của mỗi phe + so hash payload ngoài phạm vi -> deploy khi game đóng, cùng filename/loadorder -> xác nhận trong game.
+- Baseline RPFM gần nhất420metadata/schema-cache warnings+13dependency override reports,0loại khác; không gọi đây là zero diagnostics. Không sửa save/native/Workshop hoặc thêm cơ chế kết giới. Người dùng chưa yêu cầu push game pack/asset trích xuất.
+
+[SỬA ROSTER CUSTOM BATTLE AULORIAN BỊ NHÂN ĐÔI — 30/11/2026]
+- Bỏ 67 đăng ký CB trùng của Compact; giữ roster chung qua Moon và hai mục riêng Heinrich/Sariwa. 72 dạng đơn vị còn đủ, một đăng ký mỗi dạng trong race cho cả thường/Extend Roster. Chỉ 1 payload đổi, 3585 payload còn lại nguyên vẹn. Không dùng campaign_exclusive=true để che mục trùng vì Extend Roster vẫn hiện. Chỉ cần restart cho hotfix này; không cần tạo lại campaign chỉ vì sửa CB. Chưa xác nhận UI trong game. Trạng thái cài: build/moon-v73-cb-duplicates/hotfix-report.json.
+
+[LORE AULORIAN — CANON ĐÃ CHỐT — 30/11/2026]
+
+1. NGUỒN GỐC VÀ BA VỊ THẦN
+- Người Aulorian được Nguyệt Mẫu sinh ra.
+- Thấy con dân đói khổ, Nguyệt Mẫu tạo ra cây lúa, ban lịch mặt trăng và phong thủy để giúp họ sinh sống, trồng trọt và có cái ăn.
+- Hạn hán kéo dài làm ruộng đồng khô cạn, nhiều người chết đói. Nguyệt Mẫu sinh ra Thủy Thần để giúp con dân trị thủy, dẫn nước và tưới tiêu, nuôi sống cộng đồng.
+- Khi đời sống đã tốt hơn, người dân thường xuyên bị quái thú tấn công. Nguyệt Mẫu sinh ra Hỏa Thần để dùng lửa bảo vệ họ.
+- Người Aulorian tôn thờ cả ba vị: Nguyệt Mẫu, Thủy Thần và Hỏa Thần. Đây là nền móng văn hóa và tín ngưỡng chung của dân tộc.
+
+2. HAI PHE CHÍNH
+- Agents of the Moon: tổ chức có vai trò tương tự tòa thánh, là trung tâm văn hóa và tín ngưỡng. Thủ phủ Long Vi là một hải cảng, đồng thời là trung tâm kinh tế của người Aulorian.
+- The Ancestral Compact: liên minh các gia tộc quý tộc lâu đời ở phía tây. Thủ phủ Dai Loa là trung tâm quân sự của Aulorian. Preenn cũng thuộc The Ancestral Compact.
+- Cả hai phe đều là người Aulorian và cùng tôn thờ một tôn giáo với ba vị thần trên.
+- Hai phe tranh giành ảnh hưởng trong nước. Không mô tả họ là hai tôn giáo đối địch; cạnh tranh chính trị không mặc định là nội chiến hoặc chiến tranh công khai từ đầu game.
+
+3. KẾT GIỚI VÀ THỜI ĐIỂM BẮT ĐẦU GAME
+- Một kết giới bao quanh vùng đất Aulorian đã cách biệt họ với thế giới bên ngoài từ rất lâu.
+- Không ai biết chắc kết giới có phải do Nguyệt Mẫu tạo ra để bảo vệ con dân hay do một thế lực khác tạo nên.
+- Nguồn gốc, người tạo, thời điểm hình thành và mục đích thực sự của kết giới vẫn là bí ẩn. Không khẳng định giả thuyết Nguyệt Mẫu tạo kết giới là sự thật.
+- Thời điểm bắt đầu game, một biến cố khiến kết giới bị phá bỏ. Nguyên nhân và thủ phạm chưa được chốt.
+- Sau khi kết giới sụp đổ, người Aulorian bắt đầu liên lạc trở lại với thế giới, mở ra bối cảnh của campaign.
+- Chưa chốt tên biến cố, niên đại cụ thể hoặc lời giải cho bí ẩn kết giới; không tự thêm các chi tiết này như canon.
+
+4. TRIỂN KHAI TRONG MOD
+- Đã cập nhật 83 mục văn bản. The Ancestral Compact dùng race, roster, công nghệ và tuyển quân Aulorian; giữ Heinrich và Sariwa. Huyen Ve, Da Anh và Da Lien vẫn riêng phe Moon.
+- 24 hiệu ứng chỉ huy Heinrich dùng nhóm quân Aulorian riêng, giữ giá trị và cây kỹ năng. Compact bắt đầu với Dai Loa và Preenn, thủ phủ Dai Loa.
+- Kết giới hiện là bối cảnh lore; chưa triển khai kết giới vật lý, sự kiện phá kết giới hoặc cơ chế riêng trong campaign.
+- Chuyển đầy đủ phe từ Empire sang Aulorian cần campaign IEE MỚI. Riêng hotfix sửa roster CB trùng chỉ cần restart game.
+- Roster Custom Battle dùng chung trong race: 72 dạng đơn vị, mỗi dạng một đăng ký ở cả chế độ thường và Extend Roster; không nhân bản đăng ký cho hai phe.
+- Trạng thái bản cài mới nhất: build/moon-v73-cb-duplicates/hotfix-report.json. SHA256 6b796ad9c15fc16561d6770f430c9dfdfa73d1cf1aaa5e68d8a043edd2b44e44.
+- Kiểm tra DB/loc, quyền tuyển quân, thẻ quân của hai phe và tính nguyên vẹn của startpos đã qua. Chưa xác nhận trực tiếp trong game hoặc thực thi Lua độc lập.
+- Nguồn lore: src/campaign/aulorian-lore.json. Chi tiết: docs/AULORIAN-LORE-ANCESTRAL-COMPACT-V73.md.
+
 [ĐÃ BUILD V73 TRONG PROJECT — CHƯA CHÉP DATA / CHƯA TEST GAME] Giảm ưu đãi upkeep hạm đội — 30/11/2026
 - User đã chốt và yêu cầu tích hợp: Cabin I–V giảm upkeep còn3/5/7/10/12%; công trình hỏng còn nửa1.5/2.5/3.5/5/6%,đổ nát0. Giữ phạm vi nhóm quân hạm đội và tàu sở hữu; không đổi tuyển quân, giá/cấp công trình hay unit sets.
 - Bỏ đúng dòng -10%upkeep trong mc_af_skill_admiral_unique_5; giữ +10%di chuyển sau thắng, +2kinh nghiệm quân và node/điểm kỹ năng. Không reset/refund kỹ năng save cũ. Sea Legs riêng Deckhands giảm upkeep15% thay20%,tooltip cập nhật; standalone75->63.75 trước modifier khác. Giữ MD18/24 và toàn bộ bonus chiến đấu/điều kiện biển của unit.
