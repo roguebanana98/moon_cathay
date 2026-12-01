@@ -1,0 +1,497 @@
+
+[lib] Loading module w/ full path "script/groovy/helpers/extensions.lua"
+[lib] Loading module with name [extensions.lua]
+[lib] [extensions.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/helpers/helpers.lua"
+[lib] Loading module with name [helpers.lua]
+[lib] [helpers.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/helpers/uic.lua"
+[lib] Loading module with name [uic.lua]
+[lib] [uic.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/mp_communicator/main.lua"
+[lib] Loading module with name [main.lua]
+[lib] [main.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/mct/main.lua"
+[lib] Loading module with name [main.lua]
+[lib] Loading module w/ full path "script/groovy/modules/mct/systems/ui/main.lua"
+[lib] Loading module with name [main.lua]
+[lib] [main.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/mct/systems/ui/contexts/campaign.lua"
+[lib] Loading module with name [campaign.lua]
+[lib] [campaign.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/mct/systems/registry/main.lua"
+[lib] Loading module with name [main.lua]
+[lib] [main.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/mct/systems/sync/main.lua"
+[lib] Loading module with name [main.lua]
+[lib] [main.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/mct/systems/profiles/main.lua"
+[lib] Loading module with name [main.lua]
+[lib] [main.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/mct/systems/notifications/main.lua"
+[lib] Loading module with name [main.lua]
+[lib] [main.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/mct/systems/notifications/ui.lua"
+[lib] Loading module with name [ui.lua]
+[lib] [ui.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/mct/objects/control_groups/obj.lua"
+[lib] Loading module with name [obj.lua]
+[lib] [obj.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\control_groups\\types\\array.lua"
+[lib] Loading module with name [array.lua]
+[lib] [array.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\control_groups\\types\\single.lua"
+[lib] Loading module with name [single.lua]
+[lib] [single.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/mct/objects/controls/obj.lua"
+[lib] Loading module with name [obj.lua]
+[lib] [obj.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/mct/objects/options/obj.lua"
+[lib] Loading module with name [obj.lua]
+[lib] [obj.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\options\\types\\action.lua"
+[lib] Loading module with name [action.lua]
+[lib] [action.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\options\\types\\checkbox.lua"
+[lib] Loading module with name [checkbox.lua]
+[lib] [checkbox.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\options\\types\\dropdown.lua"
+[lib] Loading module with name [dropdown.lua]
+[lib] [dropdown.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\options\\types\\dropdown_game_object.lua"
+[lib] Loading module with name [dropdown_game_object.lua]
+[lib] [dropdown_game_object.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\options\\types\\dummy.lua"
+[lib] Loading module with name [dummy.lua]
+[lib] [dummy.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\options\\types\\multibox.lua"
+[lib] Loading module with name [multibox.lua]
+[lib] [multibox.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\options\\types\\radio_button.lua"
+[lib] Loading module with name [radio_button.lua]
+[lib] [radio_button.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\options\\types\\slider.lua"
+[lib] Loading module with name [slider.lua]
+[lib] [slider.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\options\\types\\text_input.lua"
+[lib] Loading module with name [text_input.lua]
+[lib] [text_input.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/mct/objects/mods/obj.lua"
+[lib] Loading module with name [obj.lua]
+[lib] [obj.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/mct/objects/page/obj.lua"
+[lib] Loading module with name [obj.lua]
+[lib] [obj.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\page\\types\\canvas.lua"
+[lib] Loading module with name [canvas.lua]
+[lib] [canvas.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\page\\types\\infobox.lua"
+[lib] Loading module with name [infobox.lua]
+[lib] [infobox.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\page\\types\\main.lua"
+[lib] Loading module with name [main.lua]
+[lib] [main.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\page\\types\\settings.lua"
+[lib] Loading module with name [settings.lua]
+[lib] Loading module w/ full path "script/groovy/modules/mct/helpers/sort_functions/sections.lua"
+[lib] Loading module with name [sections.lua]
+[lib] [sections.lua] loaded successfully!
+[lib] [settings.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\page\\types\\wiki.lua"
+[lib] Loading module with name [wiki.lua]
+[lib] [wiki.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/mct/objects/sections/obj.lua"
+[lib] Loading module with name [obj.lua]
+[lib] Loading module w/ full path "script/groovy/modules/mct/helpers/sort_functions/options.lua"
+[lib] Loading module with name [options.lua]
+[lib] [options.lua] loaded successfully!
+[lib] [obj.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/mct/objects/profiles/obj.lua"
+[lib] Loading module with name [obj.lua]
+[lib] [obj.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/mct/objects/notifications/obj.lua"
+[lib] Loading module with name [obj.lua]
+[lib] [obj.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\notifications\\types\\banner.lua"
+[lib] Loading module with name [banner.lua]
+[lib] [banner.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\notifications\\types\\error.lua"
+[lib] Loading module with name [error.lua]
+[lib] [error.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\mct\\objects\\notifications\\types\\title_and_text.lua"
+[lib] Loading module with name [title_and_text.lua]
+[lib] [title_and_text.lua] loaded successfully!
+[lib] [mct] Loading Mod Settings!
+[lib] Loading module w/ full path "script\\mct\\settings\\cr_iee_campaign_mct.lua"
+[lib] Loading module with name [cr_iee_campaign_mct.lua]
+[lib] Registering mod cr_immortal_empires_expanded
+[lib] Registered mod cr_immortal_empires_expanded
+[lib] [mct] Creating a new option arbaal_to_ind_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [arbaal_to_ind_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on arbaal_to_ind_checkbox
+[lib] [mct] Creating a new option lokhir_to_ind_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [lokhir_to_ind_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on lokhir_to_ind_checkbox
+[lib] [mct] Creating a new option sisters_to_ind_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [sisters_to_ind_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on sisters_to_ind_checkbox
+[lib] [mct] Creating a new option wurrzag_to_ind_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [wurrzag_to_ind_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on wurrzag_to_ind_checkbox
+[lib] [mct] Creating a new option alberic_to_ind_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [alberic_to_ind_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on alberic_to_ind_checkbox
+[lib] [mct] Creating a new option kholek_to_ind_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [kholek_to_ind_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on kholek_to_ind_checkbox
+[lib] [mct] Creating a new option bhashiva_to_ind_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [bhashiva_to_ind_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on bhashiva_to_ind_checkbox
+[lib] [mct] Creating a new option nkari_to_elithis_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [nkari_to_elithis_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on nkari_to_elithis_checkbox
+[lib] [mct] Creating a new option teclis_to_khuresh_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [teclis_to_khuresh_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on teclis_to_khuresh_checkbox
+[lib] [mct] Creating a new option kroqgar_to_khuresh_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [kroqgar_to_khuresh_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on kroqgar_to_khuresh_checkbox
+[lib] [mct] Creating a new option pestilens_to_khuresh_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [pestilens_to_khuresh_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on pestilens_to_khuresh_checkbox
+[lib] [mct] Creating a new option azazel_to_khuresh_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [azazel_to_khuresh_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on azazel_to_khuresh_checkbox
+[lib] [mct] Creating a new option cylostra_to_khuresh_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [cylostra_to_khuresh_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on cylostra_to_khuresh_checkbox
+[lib] [mct] Creating a new option epidermus_to_khuresh_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [epidermus_to_khuresh_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on epidermus_to_khuresh_checkbox
+[lib] [mct] Creating a new option drycha_to_khuresh_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [drycha_to_khuresh_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on drycha_to_khuresh_checkbox
+[lib] [mct] Creating a new option drazhoath_to_khuresh_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [drazhoath_to_khuresh_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on drazhoath_to_khuresh_checkbox
+[lib] [mct] Creating a new option eshin_to_nippon_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [eshin_to_nippon_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on eshin_to_nippon_checkbox
+[lib] [mct] Creating a new option volkmar_to_nippon_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [volkmar_to_nippon_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on volkmar_to_nippon_checkbox
+[lib] [mct] Creating a new option grimgor_to_nippon_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [grimgor_to_nippon_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on grimgor_to_nippon_checkbox
+[lib] [mct] Creating a new option skarbrand_to_nippon_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [skarbrand_to_nippon_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on skarbrand_to_nippon_checkbox
+[lib] [mct] Creating a new option mannfred_to_nippon_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [mannfred_to_nippon_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on mannfred_to_nippon_checkbox
+[lib] [mct] Creating a new option belakor_to_nippon_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [belakor_to_nippon_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on belakor_to_nippon_checkbox
+[lib] [mct] Creating a new option noctilus_to_nippon_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [noctilus_to_nippon_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on noctilus_to_nippon_checkbox
+[lib] [mct] Creating a new option rakarth_to_nippon_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [rakarth_to_nippon_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on rakarth_to_nippon_checkbox
+[lib] [mct] Creating a new option oxyotl_to_steppes_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [oxyotl_to_steppes_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on oxyotl_to_steppes_checkbox
+[lib] [mct] Creating a new option luthor_to_steppes_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [luthor_to_steppes_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on luthor_to_steppes_checkbox
+[lib] [mct] Creating a new option fecundites_to_steppes_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [fecundites_to_steppes_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on fecundites_to_steppes_checkbox
+[lib] [mct] Creating a new option khazrak_to_steppes_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [khazrak_to_steppes_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on khazrak_to_steppes_checkbox
+[lib] [mct] Creating a new option grombrindal_to_steppes_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [grombrindal_to_steppes_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on grombrindal_to_steppes_checkbox
+[lib] [mct] Creating a new option gorbad_to_steppes_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [gorbad_to_steppes_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on gorbad_to_steppes_checkbox
+[lib] [mct] Creating a new option khatep_to_khuresh_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [khatep_to_khuresh_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on khatep_to_khuresh_checkbox
+[lib] [mct] Creating a new option skulltaker_to_steppes_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [skulltaker_to_steppes_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on skulltaker_to_steppes_checkbox
+[lib] [mct] Creating a new option kemmler_to_khosun_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [kemmler_to_khosun_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on kemmler_to_khosun_checkbox
+[lib] [mct] Creating a new option thorek_to_khosun_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [thorek_to_khosun_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on thorek_to_khosun_checkbox
+[lib] [mct] Creating a new option mors_to_khosun_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [mors_to_khosun_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on mors_to_khosun_checkbox
+[lib] [mct] Creating a new option ostankya_to_dolganyeir_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [ostankya_to_dolganyeir_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on ostankya_to_dolganyeir_checkbox
+[lib] [mct] Creating a new option golgfag_to_golgfag_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [golgfag_to_golgfag_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on golgfag_to_golgfag_checkbox
+[lib] [mct] Creating a new option malus_to_south_wastes_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [malus_to_south_wastes_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on malus_to_south_wastes_checkbox
+[lib] [mct] Creating a new option archaon_to_south_wastes_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [archaon_to_south_wastes_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on archaon_to_south_wastes_checkbox
+[lib] [mct] Creating a new option taurox_to_south_wastes_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [taurox_to_south_wastes_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on taurox_to_south_wastes_checkbox
+[lib] [mct] Creating a new option boris_to_ironfrost_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [boris_to_ironfrost_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on boris_to_ironfrost_checkbox
+[lib] [mct] Creating a new option imrik_to_araby_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [imrik_to_araby_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on imrik_to_araby_checkbox
+[lib] [mct] Creating a new option sartosa_to_bone_island_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [sartosa_to_bone_island_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on sartosa_to_bone_island_checkbox
+[lib] [mct] Creating a new option kairos_to_zermuda_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [kairos_to_zermuda_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on kairos_to_zermuda_checkbox
+[lib] [mct] Creating a new option skrag_to_khosun_checkbox to mod cr_immortal_empires_expanded
+[lib] [mct] Adding option with key [skrag_to_khosun_checkbox] to mod [cr_immortal_empires_expanded].
+[lib] [mct] MCT.Option init on skrag_to_khosun_checkbox
+[lib] [cr_iee_campaign_mct.lua] loaded successfully!
+[lib] Loading mod cr_iee_campaign_mct!
+[lib] Loading module w/ full path "script\\mct\\settings\\mct.lua"
+[lib] Loading module with name [mct.lua]
+[lib] Registering mod mct_mod
+[lib] Registered mod mct_mod
+[lib] [mct] Creating a new option lib_logging to mod mct_mod
+[lib] [mct] Adding option with key [lib_logging] to mod [mct_mod].
+[lib] [mct] MCT.Option init on lib_logging
+[lib] [mct] Creating a new option game_logging to mod mct_mod
+[lib] [mct] Adding option with key [game_logging] to mod [mct_mod].
+[lib] [mct] MCT.Option init on game_logging
+[lib] [mct.lua] loaded successfully!
+[lib] Loading mod mct!
+[lib] Loading module w/ full path "script\\mct\\settings\\mct_testing.lua"
+[lib] Loading module with name [mct_testing.lua]
+[lib] [mct_testing.lua] loaded successfully!
+[lib] Loading mod mct_testing!
+[lib] Loading module w/ full path "script\\mct\\settings\\mixer.lua"
+[lib] Loading module with name [mixer.lua]
+[lib] Registering mod mixer
+[lib] Registered mod mixer
+[lib] [mct] Creating a new option mixer_minor_bretonnian_factions to mod mixer
+[lib] [mct] Adding option with key [mixer_minor_bretonnian_factions] to mod [mixer].
+[lib] [mct] MCT.Option init on mixer_minor_bretonnian_factions
+[lib] [mct] Creating a new option mixer_show_minor_factions to mod mixer
+[lib] [mct] Adding option with key [mixer_show_minor_factions] to mod [mixer].
+[lib] [mct] MCT.Option init on mixer_show_minor_factions
+[lib] [mct] Creating a new option mixer_reikland to mod mixer
+[lib] [mct] Adding option with key [mixer_reikland] to mod [mixer].
+[lib] [mct] MCT.Option init on mixer_reikland
+[lib] [mct] Creating a new option mixer_random_race_selection to mod mixer
+[lib] [mct] Adding option with key [mixer_random_race_selection] to mod [mixer].
+[lib] [mct] MCT.Option init on mixer_random_race_selection
+[lib] [mct] Creating a new option mixer_roc_comp_patch to mod mixer
+[lib] [mct] Adding option with key [mixer_roc_comp_patch] to mod [mixer].
+[lib] [mct] MCT.Option init on mixer_roc_comp_patch
+[lib] [mct] Creating a new option mixer_ai_minor_faction_potential to mod mixer
+[lib] [mct] Adding option with key [mixer_ai_minor_faction_potential] to mod [mixer].
+[lib] [mct] MCT.Option init on mixer_ai_minor_faction_potential
+[lib] [mct] Creating a new option mixer_bonus_faction_potential to mod mixer
+[lib] [mct] Adding option with key [mixer_bonus_faction_potential] to mod [mixer].
+[lib] [mct] MCT.Option init on mixer_bonus_faction_potential
+[lib] [mixer.lua] loaded successfully!
+[lib] Loading mod mixer!
+[lib] [mct_registry] MCT Load is being called.
+[lib] [main.lua] loaded successfully!
+[lib] Loading module w/ full path "script/groovy/modules/command_manager/main.lua"
+[lib] Loading module with name [main.lua]
+[lib] [main.lua] loaded successfully!
+[lib] Loading module w/ full path "script\\groovy\\modules\\command_manager\\commands\\mct_mod.lua"
+[lib] Loading module with name [mct_mod.lua]
+[lib] [mct_mod.lua] loaded successfully!
+[lib] [mct_registry] Loading MCT.Registry file!
+[lib] [mct] Checking saved settings for mixer
+[lib] [mct] Checking saved settings for mixer.mixer_ai_minor_faction_potential
+[lib] [mct] Checking saved settings for mixer.mixer_bonus_faction_potential
+[lib] [mct] Checking saved settings for mixer.mixer_roc_comp_patch
+[lib] [mct] Checking saved settings for mixer.mixer_random_race_selection
+[lib] [mct] Checking saved settings for mixer.mixer_minor_bretonnian_factions
+[lib] [mct] Checking saved settings for mixer.mixer_show_minor_factions
+[lib] [mct] Checking saved settings for mixer.mixer_reikland
+[lib] [mct_registry] Searching for saved settings for mixer.mixer_ai_minor_faction_potential
+[lib] [mct] Checking saved settings for mixer.mixer_ai_minor_faction_potential
+[lib] [mct_registry] Searching for saved settings for mixer.mixer_bonus_faction_potential
+[lib] [mct] Checking saved settings for mixer.mixer_bonus_faction_potential
+[lib] [mct_registry] Searching for saved settings for mixer.mixer_roc_comp_patch
+[lib] [mct] Checking saved settings for mixer.mixer_roc_comp_patch
+[lib] [mct_registry] Searching for saved settings for mixer.mixer_random_race_selection
+[lib] [mct] Checking saved settings for mixer.mixer_random_race_selection
+[lib] [mct_registry] Searching for saved settings for mixer.mixer_minor_bretonnian_factions
+[lib] [mct] Checking saved settings for mixer.mixer_minor_bretonnian_factions
+[lib] [mct_registry] Searching for saved settings for mixer.mixer_show_minor_factions
+[lib] [mct] Checking saved settings for mixer.mixer_show_minor_factions
+[lib] [mct_registry] Searching for saved settings for mixer.mixer_reikland
+[lib] [mct] Checking saved settings for mixer.mixer_reikland
+[lib] [mct] Checking saved settings for mct_mod
+[lib] [mct] Checking saved settings for mct_mod.lib_logging
+[lib] [mct] mct_mod.lib_logging is global - setting the setting to true
+[lib] [mct] Checking saved settings for mct_mod.game_logging
+[lib] [mct] mct_mod.game_logging is global - setting the setting to false
+[lib] [mct_registry] Searching for saved settings for mct_mod.lib_logging
+[lib] [mct] Checking saved settings for mct_mod.lib_logging
+[lib] [mct] mct_mod.lib_logging is global - setting the setting to true
+[lib] [mct_registry] Searching for saved settings for mct_mod.game_logging
+[lib] [mct] Checking saved settings for mct_mod.game_logging
+[lib] [mct] mct_mod.game_logging is global - setting the setting to false
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.khatep_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.kemmler_to_khosun_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.rakarth_to_nippon_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.golgfag_to_golgfag_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.oxyotl_to_steppes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.cylostra_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.malus_to_south_wastes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.arbaal_to_ind_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.belakor_to_nippon_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.pestilens_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.bhashiva_to_ind_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.drazhoath_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.kairos_to_zermuda_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.drycha_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.sisters_to_ind_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.skulltaker_to_steppes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.lokhir_to_ind_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.grombrindal_to_steppes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.imrik_to_araby_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.khazrak_to_steppes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.sartosa_to_bone_island_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.teclis_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.boris_to_ironfrost_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.taurox_to_south_wastes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.thorek_to_khosun_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.archaon_to_south_wastes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.ostankya_to_dolganyeir_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.mors_to_khosun_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.wurrzag_to_ind_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.skrag_to_khosun_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.azazel_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.volkmar_to_nippon_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.gorbad_to_steppes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.nkari_to_elithis_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.kholek_to_ind_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.epidermus_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.eshin_to_nippon_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.kroqgar_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.fecundites_to_steppes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.alberic_to_ind_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.grimgor_to_nippon_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.luthor_to_steppes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.mannfred_to_nippon_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.noctilus_to_nippon_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.skarbrand_to_nippon_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.khatep_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.khatep_to_khuresh_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.kemmler_to_khosun_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.kemmler_to_khosun_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.rakarth_to_nippon_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.rakarth_to_nippon_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.golgfag_to_golgfag_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.golgfag_to_golgfag_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.oxyotl_to_steppes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.oxyotl_to_steppes_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.cylostra_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.cylostra_to_khuresh_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.malus_to_south_wastes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.malus_to_south_wastes_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.arbaal_to_ind_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.arbaal_to_ind_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.belakor_to_nippon_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.belakor_to_nippon_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.pestilens_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.pestilens_to_khuresh_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.bhashiva_to_ind_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.bhashiva_to_ind_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.drazhoath_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.drazhoath_to_khuresh_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.kairos_to_zermuda_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.kairos_to_zermuda_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.drycha_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.drycha_to_khuresh_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.sisters_to_ind_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.sisters_to_ind_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.skulltaker_to_steppes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.skulltaker_to_steppes_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.lokhir_to_ind_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.lokhir_to_ind_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.grombrindal_to_steppes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.grombrindal_to_steppes_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.imrik_to_araby_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.imrik_to_araby_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.khazrak_to_steppes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.khazrak_to_steppes_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.sartosa_to_bone_island_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.sartosa_to_bone_island_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.teclis_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.teclis_to_khuresh_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.boris_to_ironfrost_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.boris_to_ironfrost_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.taurox_to_south_wastes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.taurox_to_south_wastes_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.thorek_to_khosun_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.thorek_to_khosun_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.archaon_to_south_wastes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.archaon_to_south_wastes_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.ostankya_to_dolganyeir_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.ostankya_to_dolganyeir_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.mors_to_khosun_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.mors_to_khosun_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.wurrzag_to_ind_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.wurrzag_to_ind_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.skrag_to_khosun_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.skrag_to_khosun_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.azazel_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.azazel_to_khuresh_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.volkmar_to_nippon_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.volkmar_to_nippon_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.gorbad_to_steppes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.gorbad_to_steppes_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.nkari_to_elithis_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.nkari_to_elithis_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.kholek_to_ind_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.kholek_to_ind_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.epidermus_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.epidermus_to_khuresh_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.eshin_to_nippon_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.eshin_to_nippon_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.kroqgar_to_khuresh_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.kroqgar_to_khuresh_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.fecundites_to_steppes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.fecundites_to_steppes_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.alberic_to_ind_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.alberic_to_ind_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.grimgor_to_nippon_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.grimgor_to_nippon_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.luthor_to_steppes_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.luthor_to_steppes_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.mannfred_to_nippon_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.mannfred_to_nippon_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.noctilus_to_nippon_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.noctilus_to_nippon_checkbox
+[lib] [mct_registry] Searching for saved settings for cr_immortal_empires_expanded.skarbrand_to_nippon_checkbox
+[lib] [mct] Checking saved settings for cr_immortal_empires_expanded.skarbrand_to_nippon_checkbox
+[lib] [mct_registry] Testing if Registry has pending changes: false
+[lib] [mct_registry] Saving Registry in campaign.
+[lib] [mct_registry] Trying to save Registry in campaign before the model is created! Delaying until first tick.
+[lib] [mct_registry] Loading new campaign index 1
+[lib] [mct_registry] Trigger MctInitialized
+[lib] [mct_ui] Calling create_mct_button!
+[lib] Skinning image icon_options into ui/skins/default/icon_options.png
+[lib] [mct_ui] UI created!
+[lib] [mct_ui] Triggering listeners for fullscreen_panels
+[lib] [mct_ui] UI created!
+[lib] [mct_ui] Triggering listeners for fullscreen_panels

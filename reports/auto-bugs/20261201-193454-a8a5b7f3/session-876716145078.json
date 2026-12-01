@@ -1,0 +1,21 @@
+{
+    "Started":  "\/Date(1796128689099)\/",
+    "Id":  "876716145078",
+    "LuaCount":  3,
+    "Closed":  false,
+    "ExitObserved":  "\/Date(1796129222905)\/",
+    "LuaSuppressed":  48,
+    "Signature":  "1136@2026-12-01T12:38:09.0991243Z",
+    "CrashReport":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-731d5ba8d18c\\report.json",
+    "Observed":  "\/Date(1796128690906)\/",
+    "LuaSeen":  {
+                    "df9b316bbf32f2175136e05416612ef0a8b63c8ed3dc87582adbabb26978f4af":  true,
+                    "6a77a9787264ba498a98279187af905526f0ce04b3e2eb3280aed59a3698c2d9":  true,
+                    "3176ead8b254e5421878272a9ed91e1fc724dee4c05b7779041fee0325990fa5":  true
+                },
+    "Crash":  true,
+    "Hang":  false,
+    "Events":  [
+
+               ]
+}

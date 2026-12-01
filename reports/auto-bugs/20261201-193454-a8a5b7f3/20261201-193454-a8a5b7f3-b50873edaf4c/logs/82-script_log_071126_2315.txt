@@ -1,0 +1,1350 @@
+ [0], interactive: [true]
+[ui] <64.5s>    
+[ui] <67.2s>    
+[ui] <67.2s>    uicomponent 1007
+[ui] <67.2s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1007
+[ui] <67.2s>    	position on screen: [899, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <67.2s>    
+[ui] <67.5s>    
+[ui] <67.5s>    uicomponent 1011
+[ui] <67.5s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1011
+[ui] <67.5s>    	position on screen: [959, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <67.5s>    
+[ui] <67.7s>    
+[ui] <67.7s>    uicomponent 1012
+[ui] <67.7s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1012
+[ui] <67.7s>    	position on screen: [1019, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <67.7s>    
+[ui] <69.8s>    
+[ui] <69.8s>    uicomponent 1002
+[ui] <69.8s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1002
+[ui] <69.8s>    	position on screen: [779, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <69.8s>    
+[ui] <70.1s>    
+[ui] <70.1s>    uicomponent 1003
+[ui] <70.1s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1003
+[ui] <70.1s>    	position on screen: [839, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <70.1s>    
+[ui] <72.7s>    
+[ui] <72.7s>    uicomponent 1004
+[ui] <72.7s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1004
+[ui] <72.7s>    	position on screen: [899, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <72.7s>    
+[ui] <72.9s>    
+[ui] <72.9s>    uicomponent 1005
+[ui] <72.9s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1005
+[ui] <72.9s>    	position on screen: [959, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <72.9s>    
+[ui] <73.5s>    
+[ui] <73.5s>    uicomponent 1006
+[ui] <73.5s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1006
+[ui] <73.5s>    	position on screen: [1019, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <73.5s>    
+[ui] <75.7s>    
+[ui] <75.7s>    uicomponent 1001
+[ui] <75.7s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1001
+[ui] <75.7s>    	position on screen: [1019, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <75.7s>    
+[ui] <80.1s>    
+[ui] <80.1s>    uicomponent 1013
+[ui] <80.1s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1013
+[ui] <80.1s>    	position on screen: [1079, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <80.1s>    
+[ui] <80.8s>    
+[ui] <80.8s>    uicomponent 1016
+[ui] <80.8s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1016
+[ui] <80.8s>    	position on screen: [1439, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <80.8s>    
+[ui] <81.5s>    
+[ui] <81.5s>    uicomponent 1013
+[ui] <81.5s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1013
+[ui] <81.5s>    	position on screen: [1079, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <81.5s>    
+[ui] <82.1s>    
+[ui] <82.1s>    uicomponent 1016
+[ui] <82.1s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1016
+[ui] <82.1s>    	position on screen: [1439, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <82.1s>    
+[ui] <84.1s>    
+[ui] <84.1s>    uicomponent 1020
+[ui] <84.1s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1020
+[ui] <84.1s>    	position on screen: [1499, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <84.1s>    
+[ui] <86.4s>    
+[ui] <86.4s>    uicomponent root
+[ui] <86.4s>    	path from root:	root
+[ui] <86.4s>    	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <86.4s>    
+[ui] <118.0s>   
+[ui] <118.0s>   uicomponent button_behaviour2
+[ui] <118.0s>   	path from root:	root > hud_battle > battle_orders > battle_orders_pane > orders_parent > behaviour_parent > button_slot2 > button_behaviour2
+[ui] <118.0s>   	position on screen: [1044, 1019], size: [55, 55], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <118.0s>   
+[ui] <124.2s>   
+[ui] <124.2s>   uicomponent root
+[ui] <124.2s>   	path from root:	root
+[ui] <124.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <124.2s>   
+[ui] <125.1s>   
+[ui] <125.1s>   uicomponent root
+[ui] <125.1s>   	path from root:	root
+[ui] <125.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <125.1s>   
+[ui] <127.5s>   
+[ui] <127.5s>   uicomponent root
+[ui] <127.5s>   	path from root:	root
+[ui] <127.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <127.5s>   
+[ui] <130.3s>   
+[ui] <130.3s>   uicomponent root
+[ui] <130.3s>   	path from root:	root
+[ui] <130.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <130.3s>   
+[ui] <146.2s>   
+[ui] <146.2s>   uicomponent root
+[ui] <146.2s>   	path from root:	root
+[ui] <146.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <146.2s>   
+[ui] <147.7s>   
+[ui] <147.7s>   uicomponent 1001
+[ui] <147.7s>   	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1001
+[ui] <147.7s>   	position on screen: [1019, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <147.7s>   
+[ui] <150.0s>   
+[ui] <150.0s>   uicomponent root
+[ui] <150.0s>   	path from root:	root
+[ui] <150.0s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <150.0s>   
+[ui] <153.0s>   
+[ui] <153.0s>   uicomponent button_start_deployment
+[ui] <153.0s>   	path from root:	root > winds_of_magic > pre_deployment_parent > button_start_deployment
+[ui] <153.0s>   	position on screen: [831, 392], size: [271, 52], state: [down], visible: [false], priority: [0], interactive: [true]
+[ui] <153.0s>   
+[ui] <153.1s>   Panel closed winds_of_magic_gambler
+[interventions] <153.1s>   
+[interventions] <153.1s>   ##################################################################
+[interventions] <153.1s>   ### start_all_advice_monitors() called
+[interventions] <153.1s>   murderous_prowess not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   player_giant not starting listeners as minimum advice level [2] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   dragon_transformation not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   enemy_visibility not starting listeners as advice key [war.battle.advice.visibility.001] has already been listened to
+[interventions] <153.1s>   enemy_general_wounded not starting listeners as advice key [war.battle.advice.enemy_general.002] has already been listened to
+[interventions] <153.1s>   player_reinforcements not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   player_captures_victory_point not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   player_slaanesh_eye_of_tzeentch not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   DEPLOYMENT_minor_settlement_battle_attack_scripted_tour not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   player_unit_rallies not starting listeners as advice key [war.battle.advice.rallying.001] has already been listened to
+[interventions] <153.1s>   player_khorne_blood_god not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   player_fatigue_during_battle not starting listeners as advice key [war.battle.advice.fatigue.002] has already been listened to
+[interventions] <153.1s>   player_has_high_ground not starting listeners as minimum advice level [2] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   DEPLOYMENT_minor_settlement_battle_defence_scripted_tour not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   enemy_reinforcements not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   receiving_missile_fire not starting listeners as advice key [war.battle.advice.missile_fire.001] has already been listened to
+[interventions] <153.1s>   player_general_dead not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   realm_of_souls not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   player_nurgle_plaguelord_blessing not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   player_being_flanked not starting listeners as advice key [war.battle.advice.flanking.001] has already been listened to
+[interventions] <153.1s>   rampaging not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   DEPLOYMENT_unit_types_tour not starting listeners as advice key [wh3_main_st_battle_unit_types_0001] has already been listened to
+[interventions] <153.1s>   player_approaches_victory_location not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   player_visibility not starting listeners as minimum advice level [2] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   player_unit_routing not starting listeners as advice key [war.battle.advice.routing.002] has already been listened to
+[interventions] <153.1s>   fire_at_will not starting listeners as minimum advice level [2] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   tactical_maps not starting listeners as minimum advice level [2] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   DEPLOYMENT_major_siege_battle_defence_scripted_tour not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   player_general_wounded not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   player_units_hidden not starting listeners as minimum advice level [2] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   enemy_cavalry not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   player_harmony not starting listeners as advice key [wh3_main_battle_advice_cathay_harmony_01] has already been listened to
+[interventions] <153.1s>   player_fatigue_battle_start not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   storm_of_magic_deployment not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   enemy_capturing_victory_point not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   enemy_artillery not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   vampire_coast_extra_powder not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   enemy_capture_victory_point not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   player_attacking_capture_points not starting listeners as advice key [war.battle.advice.capture_points.002] has already been listened to
+[interventions] <153.1s>   enemy_giant not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   player_ogre_wallbreaker not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   storm_of_magic_early_battle not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   unit_positioning not starting listeners as advice key [wh2.battle.advice.positioning.001] has already been listened to
+[interventions] <153.1s>   enemy_unit_routing not starting listeners as advice key [war.battle.advice.routing.001] has already been listened to
+[interventions] <153.1s>   player_artillery not starting listeners as advice key [war.battle.advice.artillery.002] has already been listened to
+[interventions] <153.1s>   formations not starting listeners as minimum advice level [2] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   player_slaanesh_batle_captives not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   enemy_capturing_gates not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   magic_overcasting not starting listeners as advice key [war.battle.advice.spells.001] has already been listened to
+[interventions] <153.1s>   DEPLOYMENT_major_siege_battle_attacking_scripted_tour not starting listeners as advice key [wh3_main_battle_advice_major_settlement_attack_01] has already been listened to
+[interventions] <153.1s>   player_cathay_elemental_winds not starting listeners as advice key [wh3_main_battle_advice_cathay_mastery_of_the_elemental_winds_01] has already been listened to
+[interventions] <153.1s>   enemy_harmony not starting listeners as minimum advice level [2] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   winds_of_magic_blowing not starting listeners as advice key [war.battle.advice.winds_of_magic.001] has already been listened to
+[interventions] <153.1s>   enemy_units_hidden not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   player_general_routing not starting listeners as advice key [war.battle.advice.general.003] has already been listened to
+[interventions] <153.1s>   army_abilities not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   DEPLOYMENT_tour not starting listeners as advice key [war.battle.advice.deployment.001] has already been listened to
+[interventions] <153.1s>   DEPLOYMENT_fundamentals_tour not starting listeners as advice key [wh3_main_st_battle_fundamentals_0001] has already been listened to
+[interventions] <153.1s>   enemy_has_high_ground not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   siege_attacker_start not starting listeners as minimum advice level [1] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   enemy_general_routing not starting listeners as advice key [war.battle.advice.enemy_general.003] has already been listened to
+[interventions] <153.1s>   enemy_general_dead not starting listeners as advice key [war.battle.advice.enemy_general.001] has already been listened to
+[interventions] <153.1s>   player_cavalry not starting listeners as minimum advice level [2] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   enemy_flying_units not starting listeners as advice key [war.battle.advice.flying_units.001] has already been listened to
+[interventions] <153.1s>   player_flying_units not starting listeners as minimum advice level [2] is greater than current advice level setting [0] (0 = no advice, 1 = low advice, 2 = high advice)
+[interventions] <153.1s>   ##################################################################
+[interventions] <153.1s>   
+[interventions] <153.1s>   *** Deployment phase has begun and the Winds of Magic gambler has been dismissed or wasn't shown :: triggering event ScriptEventDeploymentPhaseBegins ***
+[interventions] <153.1s>   
+[ui] <158.4s>   
+[ui] <158.4s>   uicomponent 1013
+[ui] <158.4s>   	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1013
+[ui] <158.4s>   	position on screen: [1079, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <158.4s>   
+[ui] <159.8s>   
+[ui] <159.8s>   uicomponent 1017
+[ui] <159.8s>   	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1017
+[ui] <159.8s>   	position on screen: [1199, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <159.8s>   
+[ui] <169.5s>   
+[ui] <169.5s>   uicomponent button_battle_start
+[ui] <169.5s>   	path from root:	root > finish_deployment > deployment_end_sp > button_battle_start
+[ui] <169.5s>   	position on screen: [825, 131], size: [271, 87], state: [inactive], visible: [true], priority: [60], interactive: [true]
+[ui] <169.5s>   
+<169.6s><141600ms> 	Battle is now entering phase: Deployed
+[interventions] <169.6s>   *** Conflict phase beginning :: triggering event ScriptEventConflictPhaseBegins ***
+[interventions] <169.6s>   
+[ui] <169.7s>   Panel closed finish_deployment
+[ui] <175.2s>   
+[ui] <175.2s>   uicomponent root
+[ui] <175.2s>   	path from root:	root
+[ui] <175.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <175.2s>   
+[ui] <182.3s>   
+[ui] <182.3s>   uicomponent root
+[ui] <182.3s>   	path from root:	root
+[ui] <182.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <182.3s>   
+[ui] <203.9s>   
+[ui] <203.9s>   uicomponent root
+[ui] <203.9s>   	path from root:	root
+[ui] <203.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <203.9s>   
+[ui] <209.8s>   
+[ui] <209.8s>   uicomponent root
+[ui] <209.8s>   	path from root:	root
+[ui] <209.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <209.8s>   
+<210.3s><182300ms> ScriptEventBattleArmiesEngaging event triggered, distance between forces is 98.443832397461 and proportion under fire is 0
+[ui] <213.2s>   
+[ui] <213.2s>   uicomponent root
+[ui] <213.2s>   	path from root:	root
+[ui] <213.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <213.2s>   
+[ui] <215.9s>   
+[ui] <215.9s>   uicomponent root
+[ui] <215.9s>   	path from root:	root
+[ui] <215.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <215.9s>   
+[ui] <225.6s>   
+[ui] <225.6s>   uicomponent pause
+[ui] <225.6s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > pause
+[ui] <225.6s>   	position on screen: [1671, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <225.6s>   
+[ui] <225.9s>   
+[ui] <225.9s>   uicomponent root
+[ui] <225.9s>   	path from root:	root
+[ui] <225.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <225.9s>   
+[ui] <232.6s>   
+[ui] <232.6s>   uicomponent 1008
+[ui] <232.6s>   	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1008
+[ui] <232.6s>   	position on screen: [359, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <232.6s>   
+[ui] <233.6s>   
+[ui] <233.6s>   uicomponent root
+[ui] <233.6s>   	path from root:	root
+[ui] <233.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <233.6s>   
+[ui] <240.8s>   
+[ui] <240.8s>   uicomponent root
+[ui] <240.8s>   	path from root:	root
+[ui] <240.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <240.8s>   
+[ui] <244.4s>   
+[ui] <244.4s>   uicomponent root
+[ui] <244.4s>   	path from root:	root
+[ui] <244.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <244.4s>   
+[ui] <247.1s>   
+[ui] <247.1s>   uicomponent root
+[ui] <247.1s>   	path from root:	root
+[ui] <247.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <247.1s>   
+[ui] <248.9s>   
+[ui] <248.9s>   uicomponent root
+[ui] <248.9s>   	path from root:	root
+[ui] <248.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <248.9s>   
+[ui] <251.7s>   
+[ui] <251.7s>   uicomponent root
+[ui] <251.7s>   	path from root:	root
+[ui] <251.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <251.7s>   
+[ui] <253.8s>   
+[ui] <253.8s>   uicomponent root
+[ui] <253.8s>   	path from root:	root
+[ui] <253.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <253.8s>   
+[ui] <257.1s>   
+[ui] <257.1s>   uicomponent root
+[ui] <257.1s>   	path from root:	root
+[ui] <257.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <257.1s>   
+[ui] <257.7s>   
+[ui] <257.7s>   uicomponent root
+[ui] <257.7s>   	path from root:	root
+[ui] <257.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <257.7s>   
+[ui] <259.4s>   
+[ui] <259.4s>   uicomponent root
+[ui] <259.4s>   	path from root:	root
+[ui] <259.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <259.4s>   
+[ui] <261.2s>   
+[ui] <261.2s>   uicomponent root
+[ui] <261.2s>   	path from root:	root
+[ui] <261.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <261.2s>   
+[ui] <263.8s>   
+[ui] <263.8s>   uicomponent 1008
+[ui] <263.8s>   	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1008
+[ui] <263.8s>   	position on screen: [359, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <263.8s>   
+[ui] <266.6s>   
+[ui] <266.6s>   uicomponent root
+[ui] <266.6s>   	path from root:	root
+[ui] <266.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <266.6s>   
+[ui] <267.5s>   
+[ui] <267.5s>   uicomponent root
+[ui] <267.5s>   	path from root:	root
+[ui] <267.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <267.5s>   
+[ui] <267.9s>   
+[ui] <267.9s>   uicomponent root
+[ui] <267.9s>   	path from root:	root
+[ui] <267.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <267.9s>   
+[ui] <268.8s>   
+[ui] <268.8s>   uicomponent root
+[ui] <268.8s>   	path from root:	root
+[ui] <268.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <268.8s>   
+[ui] <269.5s>   
+[ui] <269.5s>   uicomponent root
+[ui] <269.5s>   	path from root:	root
+[ui] <269.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <269.5s>   
+[ui] <273.9s>   
+[ui] <273.9s>   uicomponent 1007
+[ui] <273.9s>   	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1007
+[ui] <273.9s>   	position on screen: [539, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <273.9s>   
+[ui] <274.2s>   
+[ui] <274.2s>   uicomponent 1011
+[ui] <274.2s>   	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1011
+[ui] <274.2s>   	position on screen: [599, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <274.2s>   
+[ui] <274.5s>   
+[ui] <274.5s>   uicomponent 1012
+[ui] <274.5s>   	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1012
+[ui] <274.5s>   	position on screen: [659, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <274.5s>   
+[ui] <277.2s>   
+[ui] <277.2s>   uicomponent root
+[ui] <277.2s>   	path from root:	root
+[ui] <277.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <277.2s>   
+[ui] <279.6s>   
+[ui] <279.6s>   uicomponent root
+[ui] <279.6s>   	path from root:	root
+[ui] <279.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <279.6s>   
+[ui] <285.5s>   
+[ui] <285.5s>   uicomponent root
+[ui] <285.5s>   	path from root:	root
+[ui] <285.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <285.5s>   
+[ui] <286.4s>   
+[ui] <286.4s>   uicomponent root
+[ui] <286.4s>   	path from root:	root
+[ui] <286.4s>   	position on screen: [0, 0], size: [2286, 1080], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <286.4s>   
+[ui] <288.1s>   
+[ui] <288.1s>   uicomponent root
+[ui] <288.1s>   	path from root:	root
+[ui] <288.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <288.1s>   
+[ui] <291.3s>   
+[ui] <291.3s>   uicomponent play
+[ui] <291.3s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > play
+[ui] <291.3s>   	position on screen: [1747, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <291.3s>   
+[ui] <291.7s>   
+[ui] <291.7s>   uicomponent root
+[ui] <291.7s>   	path from root:	root
+[ui] <291.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <291.7s>   
+[ui] <299.2s>   
+[ui] <299.2s>   uicomponent pause
+[ui] <299.2s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > pause
+[ui] <299.2s>   	position on screen: [1671, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <299.2s>   
+[ui] <307.3s>   
+[ui] <307.3s>   uicomponent spacer
+[ui] <307.3s>   	path from root:	root > unit_id_holder > 1009 > modular_parent > spacer
+[ui] <307.3s>   	position on screen: [1117, 325], size: [44, 6], state: [NewState], visible: [true], priority: [-1], interactive: [true]
+[ui] <307.3s>   
+[ui] <309.5s>   
+[ui] <309.5s>   uicomponent button_ability
+[ui] <309.5s>   	path from root:	root > hud_battle > porthole_parent > ability_parent > button_slot1 > button_ability
+[ui] <309.5s>   	position on screen: [96, 809], size: [120, 120], state: [hover], visible: [true], priority: [0], interactive: [true]
+[ui] <309.5s>   
+[ui] <312.1s>   
+[ui] <312.1s>   uicomponent icon_harmony
+[ui] <312.1s>   	path from root:	root > unit_id_holder > 1007 > modular_parent > icon_harmony
+[ui] <312.1s>   	position on screen: [1219, 552], size: [26, 26], state: [yang_harmony], visible: [true], priority: [-1], interactive: [true]
+[ui] <312.1s>   
+[ui] <313.6s>   
+[ui] <313.6s>   uicomponent root
+[ui] <313.6s>   	path from root:	root
+[ui] <313.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <313.6s>   
+[ui] <315.1s>   
+[ui] <315.1s>   uicomponent root
+[ui] <315.1s>   	path from root:	root
+[ui] <315.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <315.1s>   
+[ui] <316.8s>   
+[ui] <316.8s>   uicomponent root
+[ui] <316.8s>   	path from root:	root
+[ui] <316.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <316.8s>   
+[ui] <318.6s>   
+[ui] <318.6s>   uicomponent root
+[ui] <318.6s>   	path from root:	root
+[ui] <318.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <318.6s>   
+[ui] <319.9s>   
+[ui] <319.9s>   uicomponent root
+[ui] <319.9s>   	path from root:	root
+[ui] <319.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <319.9s>   
+[ui] <321.2s>   
+[ui] <321.2s>   uicomponent root
+[ui] <321.2s>   	path from root:	root
+[ui] <321.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <321.2s>   
+[ui] <322.8s>   
+[ui] <322.8s>   uicomponent root
+[ui] <322.8s>   	path from root:	root
+[ui] <322.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <322.8s>   
+[ui] <327.5s>   
+[ui] <327.5s>   uicomponent root
+[ui] <327.5s>   	path from root:	root
+[ui] <327.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <327.5s>   
+[ui] <330.3s>   
+[ui] <330.3s>   uicomponent root
+[ui] <330.3s>   	path from root:	root
+[ui] <330.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <330.3s>   
+[ui] <331.5s>   
+[ui] <331.5s>   uicomponent root
+[ui] <331.5s>   	path from root:	root
+[ui] <331.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <331.5s>   
+[ui] <333.0s>   
+[ui] <333.0s>   uicomponent root
+[ui] <333.0s>   	path from root:	root
+[ui] <333.0s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <333.0s>   
+[ui] <333.8s>   
+[ui] <333.8s>   uicomponent icon_harmony
+[ui] <333.8s>   	path from root:	root > unit_id_holder > 1010 > modular_parent > icon_harmony
+[ui] <333.8s>   	position on screen: [1004, 560], size: [26, 26], state: [yang_harmony], visible: [true], priority: [-1], interactive: [true]
+[ui] <333.8s>   
+[ui] <335.1s>   
+[ui] <335.1s>   uicomponent play
+[ui] <335.1s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > play
+[ui] <335.1s>   	position on screen: [1747, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <335.1s>   
+[ui] <335.8s>   
+[ui] <335.8s>   uicomponent root
+[ui] <335.8s>   	path from root:	root
+[ui] <335.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <335.8s>   
+[ui] <342.2s>   
+[ui] <342.2s>   uicomponent root
+[ui] <342.2s>   	path from root:	root
+[ui] <342.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <342.2s>   
+[ui] <343.3s>   
+[ui] <343.3s>   uicomponent root
+[ui] <343.3s>   	path from root:	root
+[ui] <343.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <343.3s>   
+[ui] <345.4s>   
+[ui] <345.4s>   uicomponent root
+[ui] <345.4s>   	path from root:	root
+[ui] <345.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <345.4s>   
+[ui] <346.6s>   
+[ui] <346.6s>   uicomponent pause
+[ui] <346.6s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > pause
+[ui] <346.6s>   	position on screen: [1671, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <346.6s>   
+[ui] <346.9s>   
+[ui] <346.9s>   uicomponent root
+[ui] <346.9s>   	path from root:	root
+[ui] <346.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <346.9s>   
+[ui] <347.8s>   
+[ui] <347.8s>   uicomponent root
+[ui] <347.8s>   	path from root:	root
+[ui] <347.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <347.9s>   
+[ui] <353.1s>   
+[ui] <353.1s>   uicomponent root
+[ui] <353.1s>   	path from root:	root
+[ui] <353.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <353.1s>   
+[ui] <354.1s>   
+[ui] <354.1s>   uicomponent root
+[ui] <354.1s>   	path from root:	root
+[ui] <354.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <354.1s>   
+[ui] <359.0s>   
+[ui] <359.0s>   uicomponent root
+[ui] <359.0s>   	path from root:	root
+[ui] <359.0s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <359.0s>   
+[ui] <360.6s>   
+[ui] <360.6s>   uicomponent root
+[ui] <360.6s>   	path from root:	root
+[ui] <360.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <360.6s>   
+[ui] <362.6s>   
+[ui] <362.6s>   uicomponent button_spell2
+[ui] <362.6s>   	path from root:	root > hud_battle > winds_of_magic > spell_parent > button_slot2 > button_spell2
+[ui] <362.6s>   	position on screen: [1855, 877], size: [120, 120], state: [hover], visible: [true], priority: [0], interactive: [true]
+[ui] <362.6s>   
+[ui] <373.3s>   
+[ui] <373.3s>   uicomponent root
+[ui] <373.3s>   	path from root:	root
+[ui] <373.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <373.3s>   
+[ui] <378.7s>   
+[ui] <378.7s>   uicomponent root
+[ui] <378.7s>   	path from root:	root
+[ui] <378.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <378.7s>   
+[ui] <381.3s>   
+[ui] <381.3s>   uicomponent play
+[ui] <381.3s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > play
+[ui] <381.3s>   	position on screen: [1747, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <381.3s>   
+[ui] <386.1s>   
+[ui] <386.1s>   uicomponent pause
+[ui] <386.1s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > pause
+[ui] <386.1s>   	position on screen: [1671, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <386.1s>   
+[ui] <386.9s>   
+[ui] <386.9s>   uicomponent root
+[ui] <386.9s>   	path from root:	root
+[ui] <386.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <386.9s>   
+[ui] <392.1s>   
+[ui] <392.1s>   uicomponent root
+[ui] <392.1s>   	path from root:	root
+[ui] <392.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <392.1s>   
+[ui] <392.6s>   
+[ui] <392.6s>   uicomponent root
+[ui] <392.6s>   	path from root:	root
+[ui] <392.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <392.6s>   
+[ui] <396.1s>   
+[ui] <396.1s>   uicomponent root
+[ui] <396.1s>   	path from root:	root
+[ui] <396.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <396.1s>   
+[ui] <397.5s>   
+[ui] <397.5s>   uicomponent root
+[ui] <397.5s>   	path from root:	root
+[ui] <397.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <397.5s>   
+[ui] <398.1s>   
+[ui] <398.1s>   uicomponent root
+[ui] <398.1s>   	path from root:	root
+[ui] <398.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <398.1s>   
+[ui] <400.8s>   
+[ui] <400.8s>   uicomponent root
+[ui] <400.8s>   	path from root:	root
+[ui] <400.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <400.8s>   
+[ui] <403.0s>   
+[ui] <403.0s>   uicomponent root
+[ui] <403.0s>   	path from root:	root
+[ui] <403.0s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <403.0s>   
+[ui] <404.2s>   
+[ui] <404.2s>   uicomponent root
+[ui] <404.2s>   	path from root:	root
+[ui] <404.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <404.2s>   
+[ui] <404.9s>   
+[ui] <404.9s>   uicomponent root
+[ui] <404.9s>   	path from root:	root
+[ui] <404.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <404.9s>   
+[ui] <406.2s>   
+[ui] <406.2s>   uicomponent root
+[ui] <406.2s>   	path from root:	root
+[ui] <406.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <406.2s>   
+[ui] <409.2s>   
+[ui] <409.2s>   uicomponent root
+[ui] <409.2s>   	path from root:	root
+[ui] <409.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <409.2s>   
+[ui] <414.3s>   
+[ui] <414.3s>   uicomponent root
+[ui] <414.3s>   	path from root:	root
+[ui] <414.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <414.3s>   
+[ui] <415.8s>   
+[ui] <415.8s>   uicomponent root
+[ui] <415.8s>   	path from root:	root
+[ui] <415.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <415.8s>   
+[ui] <418.0s>   
+[ui] <418.0s>   uicomponent play
+[ui] <418.0s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > play
+[ui] <418.0s>   	position on screen: [1747, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <418.0s>   
+[ui] <418.5s>   
+[ui] <418.5s>   uicomponent root
+[ui] <418.5s>   	path from root:	root
+[ui] <418.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <418.5s>   
+<420.6s><224400ms> <<< triggering event ScriptEventEnemyUnitRouts >>>
+[ui] <426.4s>   
+[ui] <426.4s>   uicomponent root
+[ui] <426.4s>   	path from root:	root
+[ui] <426.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <426.4s>   
+[ui] <427.8s>   
+[ui] <427.8s>   uicomponent pause
+[ui] <427.8s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > pause
+[ui] <427.8s>   	position on screen: [1671, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <427.8s>   
+[ui] <428.9s>   
+[ui] <428.9s>   uicomponent root
+[ui] <428.9s>   	path from root:	root
+[ui] <428.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <428.9s>   
+[ui] <429.9s>   
+[ui] <429.9s>   uicomponent root
+[ui] <429.9s>   	path from root:	root
+[ui] <429.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <429.9s>   
+[ui] <431.9s>   
+[ui] <431.9s>   uicomponent spacer
+[ui] <431.9s>   	path from root:	root > unit_id_holder > 1036 > modular_parent > spacer
+[ui] <431.9s>   	position on screen: [720, 393], size: [44, 6], state: [NewState], visible: [true], priority: [-1], interactive: [true]
+[ui] <431.9s>   
+[ui] <432.8s>   
+[ui] <432.8s>   uicomponent root
+[ui] <432.8s>   	path from root:	root
+[ui] <432.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <432.8s>   
+[ui] <433.8s>   
+[ui] <433.8s>   uicomponent root
+[ui] <433.8s>   	path from root:	root
+[ui] <433.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <433.8s>   
+[ui] <434.7s>   
+[ui] <434.7s>   uicomponent root
+[ui] <434.7s>   	path from root:	root
+[ui] <434.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <434.7s>   
+[ui] <435.4s>   
+[ui] <435.4s>   uicomponent root
+[ui] <435.4s>   	path from root:	root
+[ui] <435.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <435.4s>   
+[ui] <437.7s>   
+[ui] <437.7s>   uicomponent root
+[ui] <437.7s>   	path from root:	root
+[ui] <437.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <437.7s>   
+[ui] <441.4s>   
+[ui] <441.4s>   uicomponent root
+[ui] <441.4s>   	path from root:	root
+[ui] <441.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <441.4s>   
+[ui] <443.0s>   
+[ui] <443.0s>   uicomponent root
+[ui] <443.0s>   	path from root:	root
+[ui] <443.0s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <443.0s>   
+[ui] <445.5s>   
+[ui] <445.5s>   uicomponent root
+[ui] <445.5s>   	path from root:	root
+[ui] <445.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <445.5s>   
+[ui] <446.3s>   
+[ui] <446.3s>   uicomponent root
+[ui] <446.3s>   	path from root:	root
+[ui] <446.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <446.3s>   
+[ui] <448.9s>   
+[ui] <448.9s>   uicomponent root
+[ui] <448.9s>   	path from root:	root
+[ui] <448.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <448.9s>   
+[ui] <449.9s>   
+[ui] <449.9s>   uicomponent play
+[ui] <449.9s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > play
+[ui] <449.9s>   	position on screen: [1747, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <449.9s>   
+[ui] <450.5s>   
+[ui] <450.5s>   uicomponent root
+[ui] <450.5s>   	path from root:	root
+[ui] <450.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <450.5s>   
+[ui] <455.3s>   
+[ui] <455.3s>   uicomponent pause
+[ui] <455.3s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > pause
+[ui] <455.3s>   	position on screen: [1671, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <455.3s>   
+[ui] <457.6s>   
+[ui] <457.6s>   uicomponent button_spell2
+[ui] <457.6s>   	path from root:	root > hud_battle > winds_of_magic > spell_parent > button_slot2 > button_spell2
+[ui] <457.6s>   	position on screen: [1855, 877], size: [120, 120], state: [hover], visible: [true], priority: [0], interactive: [true]
+[ui] <457.6s>   
+[ui] <467.6s>   
+[ui] <467.6s>   uicomponent root
+[ui] <467.6s>   	path from root:	root
+[ui] <467.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <467.6s>   
+[ui] <468.5s>   
+[ui] <468.5s>   uicomponent play
+[ui] <468.5s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > play
+[ui] <468.5s>   	position on screen: [1747, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <468.5s>   
+[ui] <472.7s>   
+[ui] <472.7s>   uicomponent root
+[ui] <472.7s>   	path from root:	root
+[ui] <472.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <472.7s>   
+[ui] <473.3s>   
+[ui] <473.3s>   uicomponent root
+[ui] <473.3s>   	path from root:	root
+[ui] <473.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <473.3s>   
+[ui] <477.3s>   
+[ui] <477.3s>   uicomponent root
+[ui] <477.3s>   	path from root:	root
+[ui] <477.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <477.3s>   
+[ui] <478.5s>   
+[ui] <478.5s>   uicomponent root
+[ui] <478.5s>   	path from root:	root
+[ui] <478.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <478.5s>   
+[ui] <479.7s>   
+[ui] <479.7s>   uicomponent root
+[ui] <479.7s>   	path from root:	root
+[ui] <479.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <479.7s>   
+[ui] <480.4s>   
+[ui] <480.4s>   uicomponent root
+[ui] <480.4s>   	path from root:	root
+[ui] <480.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <480.4s>   
+[ui] <481.1s>   
+[ui] <481.1s>   uicomponent root
+[ui] <481.1s>   	path from root:	root
+[ui] <481.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <481.1s>   
+[ui] <484.4s>   
+[ui] <484.4s>   uicomponent pause
+[ui] <484.4s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > pause
+[ui] <484.4s>   	position on screen: [1671, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <484.4s>   
+[ui] <485.6s>   
+[ui] <485.6s>   uicomponent button_spell
+[ui] <485.6s>   	path from root:	root > hud_battle > winds_of_magic > spell_parent > button_slot1 > button_spell
+[ui] <485.6s>   	position on screen: [1777, 832], size: [120, 120], state: [hover], visible: [true], priority: [0], interactive: [true]
+[ui] <485.6s>   
+[ui] <487.0s>   
+[ui] <487.0s>   uicomponent root
+[ui] <487.0s>   	path from root:	root
+[ui] <487.0s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <487.0s>   
+[ui] <488.2s>   
+[ui] <488.2s>   uicomponent play
+[ui] <488.2s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > play
+[ui] <488.2s>   	position on screen: [1747, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <488.2s>   
+[ui] <490.5s>   
+[ui] <490.5s>   uicomponent pause
+[ui] <490.5s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > pause
+[ui] <490.5s>   	position on screen: [1671, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <490.5s>   
+[ui] <491.1s>   
+[ui] <491.1s>   uicomponent root
+[ui] <491.1s>   	path from root:	root
+[ui] <491.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <491.1s>   
+[ui] <493.8s>   
+[ui] <493.8s>   uicomponent root
+[ui] <493.8s>   	path from root:	root
+[ui] <493.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <493.8s>   
+[ui] <496.3s>   
+[ui] <496.3s>   uicomponent root
+[ui] <496.3s>   	path from root:	root
+[ui] <496.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <496.3s>   
+[ui] <498.1s>   
+[ui] <498.1s>   uicomponent root
+[ui] <498.1s>   	path from root:	root
+[ui] <498.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <498.1s>   
+[ui] <499.6s>   
+[ui] <499.6s>   uicomponent root
+[ui] <499.6s>   	path from root:	root
+[ui] <499.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <499.6s>   
+[ui] <502.4s>   
+[ui] <502.4s>   uicomponent root
+[ui] <502.4s>   	path from root:	root
+[ui] <502.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <502.4s>   
+[ui] <502.9s>   
+[ui] <502.9s>   uicomponent root
+[ui] <502.9s>   	path from root:	root
+[ui] <502.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <502.9s>   
+[ui] <503.8s>   
+[ui] <503.8s>   uicomponent root
+[ui] <503.8s>   	path from root:	root
+[ui] <503.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <503.8s>   
+[ui] <504.6s>   
+[ui] <504.6s>   uicomponent root
+[ui] <504.6s>   	path from root:	root
+[ui] <504.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <504.6s>   
+[ui] <507.4s>   
+[ui] <507.4s>   uicomponent root
+[ui] <507.4s>   	path from root:	root
+[ui] <507.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <507.4s>   
+[ui] <509.0s>   
+[ui] <509.0s>   uicomponent root
+[ui] <509.0s>   	path from root:	root
+[ui] <509.0s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <509.0s>   
+[ui] <509.4s>   
+[ui] <509.4s>   uicomponent root
+[ui] <509.4s>   	path from root:	root
+[ui] <509.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <509.4s>   
+[ui] <510.8s>   
+[ui] <510.8s>   uicomponent root
+[ui] <510.8s>   	path from root:	root
+[ui] <510.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <510.8s>   
+[ui] <511.3s>   
+[ui] <511.3s>   uicomponent root
+[ui] <511.3s>   	path from root:	root
+[ui] <511.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <511.3s>   
+[ui] <511.8s>   
+[ui] <511.8s>   uicomponent root
+[ui] <511.8s>   	path from root:	root
+[ui] <511.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <511.8s>   
+[ui] <512.4s>   
+[ui] <512.4s>   uicomponent root
+[ui] <512.4s>   	path from root:	root
+[ui] <512.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <512.4s>   
+[ui] <514.8s>   
+[ui] <514.8s>   uicomponent root
+[ui] <514.8s>   	path from root:	root
+[ui] <514.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <514.8s>   
+[ui] <515.8s>   
+[ui] <515.8s>   uicomponent root
+[ui] <515.8s>   	path from root:	root
+[ui] <515.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <515.8s>   
+[ui] <517.4s>   
+[ui] <517.4s>   uicomponent play
+[ui] <517.4s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > play
+[ui] <517.4s>   	position on screen: [1747, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <517.4s>   
+[ui] <518.0s>   
+[ui] <518.0s>   uicomponent root
+[ui] <518.0s>   	path from root:	root
+[ui] <518.0s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <518.0s>   
+[ui] <523.5s>   
+[ui] <523.5s>   uicomponent root
+[ui] <523.5s>   	path from root:	root
+[ui] <523.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <523.5s>   
+[ui] <524.5s>   
+[ui] <524.5s>   uicomponent root
+[ui] <524.5s>   	path from root:	root
+[ui] <524.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <524.5s>   
+[ui] <526.7s>   
+[ui] <526.7s>   uicomponent root
+[ui] <526.7s>   	path from root:	root
+[ui] <526.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <526.7s>   
+[ui] <527.3s>   
+[ui] <527.3s>   uicomponent root
+[ui] <527.3s>   	path from root:	root
+[ui] <527.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <527.3s>   
+[ui] <528.3s>   
+[ui] <528.3s>   uicomponent root
+[ui] <528.3s>   	path from root:	root
+[ui] <528.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <528.3s>   
+[ui] <531.2s>   
+[ui] <531.2s>   uicomponent pause
+[ui] <531.2s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > pause
+[ui] <531.2s>   	position on screen: [1671, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <531.2s>   
+[ui] <532.1s>   
+[ui] <532.1s>   uicomponent button_spell2
+[ui] <532.1s>   	path from root:	root > hud_battle > winds_of_magic > spell_parent > button_slot2 > button_spell2
+[ui] <532.1s>   	position on screen: [1855, 877], size: [120, 120], state: [hover], visible: [true], priority: [0], interactive: [true]
+[ui] <532.1s>   
+[ui] <544.2s>   
+[ui] <544.2s>   uicomponent root
+[ui] <544.2s>   	path from root:	root
+[ui] <544.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <544.2s>   
+[ui] <545.4s>   
+[ui] <545.4s>   uicomponent play
+[ui] <545.4s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > play
+[ui] <545.4s>   	position on screen: [1747, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <545.4s>   
+[ui] <556.2s>   
+[ui] <556.2s>   uicomponent root
+[ui] <556.2s>   	path from root:	root
+[ui] <556.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <556.2s>   
+[ui] <556.8s>   
+[ui] <556.8s>   uicomponent root
+[ui] <556.8s>   	path from root:	root
+[ui] <556.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <556.8s>   
+[ui] <559.4s>   
+[ui] <559.4s>   uicomponent root
+[ui] <559.4s>   	path from root:	root
+[ui] <559.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <559.4s>   
+[ui] <560.2s>   
+[ui] <560.2s>   uicomponent pause
+[ui] <560.2s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > pause
+[ui] <560.2s>   	position on screen: [1671, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <560.2s>   
+[ui] <560.8s>   
+[ui] <560.8s>   uicomponent root
+[ui] <560.8s>   	path from root:	root
+[ui] <560.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <560.8s>   
+[ui] <563.4s>   
+[ui] <563.4s>   uicomponent root
+[ui] <563.4s>   	path from root:	root
+[ui] <563.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <563.4s>   
+[ui] <564.7s>   
+[ui] <564.7s>   uicomponent root
+[ui] <564.7s>   	path from root:	root
+[ui] <564.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <564.7s>   
+[ui] <565.7s>   
+[ui] <565.7s>   uicomponent root
+[ui] <565.7s>   	path from root:	root
+[ui] <565.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <565.7s>   
+[ui] <566.5s>   
+[ui] <566.5s>   uicomponent root
+[ui] <566.5s>   	path from root:	root
+[ui] <566.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <566.5s>   
+[ui] <567.4s>   
+[ui] <567.4s>   uicomponent root
+[ui] <567.4s>   	path from root:	root
+[ui] <567.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <567.4s>   
+[ui] <571.4s>   
+[ui] <571.4s>   uicomponent root
+[ui] <571.4s>   	path from root:	root
+[ui] <571.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <571.4s>   
+[ui] <572.9s>   
+[ui] <572.9s>   uicomponent root
+[ui] <572.9s>   	path from root:	root
+[ui] <572.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <572.9s>   
+[ui] <573.7s>   
+[ui] <573.7s>   uicomponent root
+[ui] <573.7s>   	path from root:	root
+[ui] <573.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <573.7s>   
+[ui] <575.3s>   
+[ui] <575.3s>   uicomponent root
+[ui] <575.3s>   	path from root:	root
+[ui] <575.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <575.3s>   
+[ui] <575.7s>   
+[ui] <575.7s>   uicomponent root
+[ui] <575.7s>   	path from root:	root
+[ui] <575.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <575.7s>   
+[ui] <576.2s>   
+[ui] <576.2s>   uicomponent root
+[ui] <576.2s>   	path from root:	root
+[ui] <576.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <576.2s>   
+[ui] <578.1s>   
+[ui] <578.1s>   uicomponent root
+[ui] <578.1s>   	path from root:	root
+[ui] <578.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <578.1s>   
+[ui] <578.6s>   
+[ui] <578.6s>   uicomponent root
+[ui] <578.6s>   	path from root:	root
+[ui] <578.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <578.6s>   
+[ui] <579.0s>   
+[ui] <579.0s>   uicomponent root
+[ui] <579.0s>   	path from root:	root
+[ui] <579.0s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <579.0s>   
+[ui] <580.2s>   
+[ui] <580.2s>   uicomponent root
+[ui] <580.2s>   	path from root:	root
+[ui] <580.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <580.2s>   
+[ui] <581.7s>   
+[ui] <581.7s>   uicomponent spacer
+[ui] <581.7s>   	path from root:	root > unit_id_holder > 1001 > modular_parent > spacer
+[ui] <581.7s>   	position on screen: [805, 459], size: [44, 6], state: [NewState], visible: [true], priority: [-1], interactive: [true]
+[ui] <581.7s>   
+[ui] <582.8s>   
+[ui] <582.8s>   uicomponent root
+[ui] <582.8s>   	path from root:	root
+[ui] <582.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <582.8s>   
+[ui] <584.1s>   
+[ui] <584.1s>   uicomponent root
+[ui] <584.1s>   	path from root:	root
+[ui] <584.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <584.1s>   
+[ui] <584.9s>   
+[ui] <584.9s>   uicomponent play
+[ui] <584.9s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > play
+[ui] <584.9s>   	position on screen: [1747, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <584.9s>   
+[ui] <585.8s>   
+[ui] <585.8s>   uicomponent root
+[ui] <585.8s>   	path from root:	root
+[ui] <585.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <585.8s>   
+[ui] <594.1s>   
+[ui] <594.1s>   uicomponent root
+[ui] <594.1s>   	path from root:	root
+[ui] <594.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <594.1s>   
+[ui] <594.9s>   
+[ui] <594.9s>   uicomponent root
+[ui] <594.9s>   	path from root:	root
+[ui] <594.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <594.9s>   
+[ui] <596.0s>   
+[ui] <596.0s>   uicomponent root
+[ui] <596.0s>   	path from root:	root
+[ui] <596.0s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <596.0s>   
+[ui] <597.7s>   
+[ui] <597.7s>   uicomponent button_spell2
+[ui] <597.7s>   	path from root:	root > hud_battle > winds_of_magic > spell_parent > button_slot2 > button_spell2
+[ui] <597.7s>   	position on screen: [1855, 877], size: [120, 120], state: [hover], visible: [true], priority: [0], interactive: [true]
+[ui] <597.7s>   
+[ui] <599.0s>   
+[ui] <599.0s>   uicomponent slow_mo
+[ui] <599.0s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > slow_mo
+[ui] <599.0s>   	position on screen: [1709, 1], size: [40, 40], state: [selected_down], visible: [true], priority: [0], interactive: [true]
+[ui] <599.0s>   
+[ui] <601.2s>   
+[ui] <601.2s>   uicomponent pause
+[ui] <601.2s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > pause
+[ui] <601.2s>   	position on screen: [1671, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <601.2s>   
+[ui] <614.9s>   
+[ui] <614.9s>   uicomponent root
+[ui] <614.9s>   	path from root:	root
+[ui] <614.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <614.9s>   
+[ui] <615.9s>   
+[ui] <615.9s>   uicomponent play
+[ui] <615.9s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > play
+[ui] <615.9s>   	position on screen: [1747, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <615.9s>   
+[ui] <619.8s>   
+[ui] <619.8s>   uicomponent root
+[ui] <619.8s>   	path from root:	root
+[ui] <619.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <619.8s>   
+[ui] <620.8s>   
+[ui] <620.8s>   uicomponent root
+[ui] <620.8s>   	path from root:	root
+[ui] <620.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <620.8s>   
+[ui] <621.9s>   
+[ui] <621.9s>   uicomponent root
+[ui] <621.9s>   	path from root:	root
+[ui] <621.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <621.9s>   
+[ui] <622.8s>   
+[ui] <622.8s>   uicomponent root
+[ui] <622.8s>   	path from root:	root
+[ui] <622.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <622.8s>   
+[ui] <623.8s>   
+[ui] <623.8s>   uicomponent root
+[ui] <623.8s>   	path from root:	root
+[ui] <623.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <623.8s>   
+[ui] <624.9s>   
+[ui] <624.9s>   uicomponent root
+[ui] <624.9s>   	path from root:	root
+[ui] <624.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <624.9s>   
+[ui] <625.8s>   
+[ui] <625.8s>   uicomponent root
+[ui] <625.8s>   	path from root:	root
+[ui] <625.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <625.8s>   
+[ui] <626.8s>   
+[ui] <626.8s>   uicomponent root
+[ui] <626.8s>   	path from root:	root
+[ui] <626.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <626.8s>   
+[ui] <628.2s>   
+[ui] <628.2s>   uicomponent root
+[ui] <628.2s>   	path from root:	root
+[ui] <628.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <628.2s>   
+<632.4s><314700ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+[ui] <635.3s>   
+[ui] <635.3s>   uicomponent button_ability
+[ui] <635.3s>   	path from root:	root > hud_battle > porthole_parent > ability_parent > button_slot1 > button_ability
+[ui] <635.3s>   	position on screen: [96, 809], size: [120, 120], state: [hover], visible: [true], priority: [0], interactive: [true]
+[ui] <635.3s>   
+[ui] <637.1s>   
+[ui] <637.1s>   uicomponent root
+[ui] <637.1s>   	path from root:	root
+[ui] <637.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <637.1s>   
+[ui] <643.3s>   
+[ui] <643.3s>   uicomponent root
+[ui] <643.3s>   	path from root:	root
+[ui] <643.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <643.3s>   
+<643.4s><324400ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+<643.7s><324700ms> <<< triggering event ScriptEventMainEnemyGeneralRouts >>>
+[ui] <644.2s>   
+[ui] <644.2s>   uicomponent root
+[ui] <644.2s>   	path from root:	root
+[ui] <644.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <644.2s>   
+[ui] <647.3s>   
+[ui] <647.3s>   uicomponent root
+[ui] <647.3s>   	path from root:	root
+[ui] <647.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <647.3s>   
+[ui] <647.5s>   
+[ui] <647.5s>   uicomponent root
+[ui] <647.5s>   	path from root:	root
+[ui] <647.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <647.5s>   
+[ui] <647.8s>   
+[ui] <647.8s>   uicomponent root
+[ui] <647.8s>   	path from root:	root
+[ui] <647.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <647.8s>   
+[ui] <650.0s>   
+[ui] <650.0s>   uicomponent root
+[ui] <650.0s>   	path from root:	root
+[ui] <650.0s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <650.0s>   
+[ui] <650.2s>   
+[ui] <650.2s>   uicomponent root
+[ui] <650.2s>   	path from root:	root
+[ui] <650.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <650.2s>   
+<652.2s><333200ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+[ui] <652.3s>   
+[ui] <652.3s>   uicomponent pause
+[ui] <652.3s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > pause
+[ui] <652.3s>   	position on screen: [1671, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <652.3s>   
+[ui] <656.6s>   
+[ui] <656.6s>   uicomponent root
+[ui] <656.6s>   	path from root:	root
+[ui] <656.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <656.6s>   
+[ui] <659.3s>   
+[ui] <659.3s>   uicomponent root
+[ui] <659.3s>   	path from root:	root
+[ui] <659.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <659.3s>   
+[ui] <660.5s>   
+[ui] <660.5s>   uicomponent root
+[ui] <660.5s>   	path from root:	root
+[ui] <660.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <660.5s>   
+[ui] <660.8s>   
+[ui] <660.8s>   uicomponent root
+[ui] <660.8s>   	path from root:	root
+[ui] <660.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <660.8s>   
+[ui] <661.9s>   
+[ui] <661.9s>   uicomponent bar_holder
+[ui] <661.9s>   	path from root:	root > unit_id_holder > 1016 > modular_parent > bar_holder
+[ui] <661.9s>   	position on screen: [1160, 514], size: [43, 22], state: [NewState], visible: [true], priority: [-1], interactive: [true]
+[ui] <661.9s>   
+[ui] <662.1s>   
+[ui] <662.1s>   uicomponent root
+[ui] <662.1s>   	path from root:	root
+[ui] <662.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <662.1s>   
+[ui] <663.9s>   
+[ui] <663.9s>   uicomponent root
+[ui] <663.9s>   	path from root:	root
+[ui] <663.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <663.9s>   
+[ui] <664.6s>   
+[ui] <664.6s>   uicomponent root
+[ui] <664.6s>   	path from root:	root
+[ui] <664.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <664.6s>   
+[ui] <665.4s>   
+[ui] <665.4s>   uicomponent play
+[ui] <665.4s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > play
+[ui] <665.4s>   	position on screen: [1747, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <665.4s>   
+[ui] <666.6s>   
+[ui] <666.6s>   uicomponent root
+[ui] <666.6s>   	path from root:	root
+[ui] <666.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <666.6s>   
+[ui] <668.4s>   
+[ui] <668.4s>   uicomponent root
+[ui] <668.4s>   	path from root:	root
+[ui] <668.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <668.4s>   
+[ui] <669.2s>   
+[ui] <669.2s>   uicomponent root
+[ui] <669.2s>   	path from root:	root
+[ui] <669.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <669.2s>   
+[ui] <670.7s>   
+[ui] <670.7s>   uicomponent root
+[ui] <670.7s>   	path from root:	root
+[ui] <670.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <670.7s>   
+[ui] <673.1s>   
+[ui] <673.1s>   uicomponent root
+[ui] <673.1s>   	path from root:	root
+[ui] <673.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <673.1s>   
+<674.1s><342000ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+[ui] <674.2s>   
+[ui] <674.2s>   uicomponent root
+[ui] <674.2s>   	path from root:	root
+[ui] <674.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <674.2s>   
+<674.3s><342100ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+[ui] <674.7s>   
+[ui] <674.7s>   uicomponent root
+[ui] <674.7s>   	path from root:	root
+[ui] <674.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <674.7s>   
+[ui] <675.3s>   
+[ui] <675.3s>   uicomponent root
+[ui] <675.3s>   	path from root:	root
+[ui] <675.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <675.3s>   
+<675.6s><343500ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+<677.0s><344900ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+<677.2s><345100ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+<677.3s><345200ms> 	Battle is now entering phase: VictoryCountdown
+<677.4s><345300ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+[ui] <677.6s>   
+[ui] <677.6s>   uicomponent root
+[ui] <677.6s>   	path from root:	root
+[ui] <677.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <677.6s>   
+<677.6s><345500ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+<677.8s><345700ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+[ui] <678.3s>   
+[ui] <678.3s>   uicomponent root
+[ui] <678.3s>   	path from root:	root
+[ui] <678.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <678.3s>   
+[ui] <682.3s>   
+[ui] <682.3s>   uicomponent root
+[ui] <682.3s>   	path from root:	root
+[ui] <682.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <682.3s>   
+[ui] <685.2s>   
+[ui] <685.2s>   uicomponent root
+[ui] <685.2s>   	path from root:	root
+[ui] <685.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <685.2s>   
+[ui] <685.9s>   
+[ui] <685.9s>   uicomponent button_end_battle
+[ui] <685.9s>   	path from root:	root > hud_battle > popups_list > end_battle_switch > battle_won_frame > button_end_battle
+[ui] <685.9s>   	position on screen: [788, 64], size: [343, 54], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <685.9s>   
+<686.0s><353900ms> 	Battle is now entering phase: Complete
+[ui] <686.1s>   Panel opened in_battle_results_popup
+[ui] <687.3s>   Panel closed in_battle_results_popup
+[ui] <687.3s>   
+[ui] <687.3s>   uicomponent button_dismiss_results
+[ui] <687.3s>   	path from root:	in_battle_results_popup > background > button_background > button_parent > button_dismiss_results
+[ui] <687.3s>   	position on screen: [794, 628], size: [339, 52], state: [down], visible: [false], priority: [60], interactive: [true]
+[ui] <687.3s>   
+<688.1s><355900ms> 
+<688.1s><355900ms> ********************************************************************************
+<688.1s><355900ms> event has occurred:: UIDestroyed
+<688.1s><355900ms> ********************************************************************************
+<688.1s><355900ms> ********************************************************************************
+<688.1s><355900ms> 
+
+*** clear_battle_event_callbacks() called, 25 callbacks cleared ***

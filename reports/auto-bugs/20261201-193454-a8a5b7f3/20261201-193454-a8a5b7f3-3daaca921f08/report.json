@@ -1,0 +1,52 @@
+{
+    "Message":  "stack traceback:",
+    "Id":  "20261201-193454-a8a5b7f3-3daaca921f08",
+    "Kind":  "LUA_ERROR",
+    "SessionId":  "876716145078",
+    "Report":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-3daaca921f08\\report.json",
+    "Evidence":  {
+                     "Fingerprint":  "6a77a9787264ba498a98279187af905526f0ce04b3e2eb3280aed59a3698c2d9",
+                     "Path":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1941.txt",
+                     "PriorContext":  [
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] zzzzzz_mc_aulorian_coastal_plunder.lua:124",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] edh_east_sea_charter_refuge.lua:199",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] edh_sariwa_campaign_appearance.lua:38",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] mc_assault_campaign_appearance.lua:40",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] mc_zhao_campaign_appearance.lua:44",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_compact_mc_assault_campaign_appearance.lua:40",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_compact_mc_zhao_campaign_appearance.lua:44",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_thieu_uy_identity.lua:45",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] edh_east_sea_charter_refuge.lua:199",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] edh_sariwa_campaign_appearance.lua:38",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] mc_assault_campaign_appearance.lua:40",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] mc_zhao_campaign_appearance.lua:44",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] mc_zhao_v36_migration.lua:100",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_aulorian_fleet_admiral.lua:103",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_compact_fleet_admiral.lua:103",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_compact_mc_assault_campaign_appearance.lua:40",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_compact_mc_zhao_campaign_appearance.lua:44",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_thieu_uy_identity.lua:45",
+                                          "[out] \u003c110.6s\u003e   \t[MC_QA_CHARACTER] zzzzzzzzzzzzzzzzzzzz_mc_dec01_character_cleanup.lua:26",
+                                          "[out] \u003c110.6s\u003e   \tSaved profiles table is table: 0000000168357520",
+                                          "[out] \u003c110.6s\u003e   \tSaved profiles string is {",
+                                          "}",
+                                          "[out] \u003c110.6s\u003e   \tLoading script script\\campaign\\main_warhammer\\faction_intro\\main_warhammer_faction_intro.lua",
+                                          "[out] \u003c110.6s\u003e   \tscript\\campaign\\main_warhammer\\faction_intro\\main_warhammer_faction_intro.lua script loaded",
+                                          "********************",
+                                          "SCRIPT ERROR, timestamp \u003c110.6s\u003e",
+                                          "ERROR: Couldn\u0027t run intro for campaign \u0027main_warhammer\u0027, faction \u0027cr_cth_agents_of_the_moon\u0027. Faction key did not have an entry under this campaign. Please add it to script/campaign/main_warhammer/faction_intro/main_warhammer_faction_intro.lua",
+                                          "",
+                                          "",
+                                          "stack traceback:"
+                                      ],
+                     "Line":  "stack traceback:"
+                 },
+    "Time":  "2026-12-01T19:43:42.9100141+07:00",
+    "TestNote":  "test bug chọn và điều khiển lord bị crash",
+    "Pack":  {
+                 "MetadataPath":  "D:\\Warhammer3_Modding\\moon_cathay\\src\\campaign\\active-project-pack.json",
+                 "HashSource":  "project metadata; full pack hash NOT recomputed by watcher",
+                 "Warning":  "Project pack metadata is missing"
+             },
+    "Status":  "NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash"
+}

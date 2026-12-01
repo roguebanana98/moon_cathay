@@ -1,0 +1,18 @@
+{
+    "Message":  "Nguoi dung bam Ghi moc test; day khong phai bao cao crash.",
+    "Id":  "20261201-193454-a8a5b7f3-7f4cb2630fdb",
+    "Kind":  "MANUAL_SNAPSHOT",
+    "SessionId":  "NO_MATCHING_GAME_SESSION",
+    "Report":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-7f4cb2630fdb\\report.json",
+    "Evidence":  {
+
+                 },
+    "Time":  "2026-12-01T19:36:03.9038647+07:00",
+    "TestNote":  "",
+    "Pack":  {
+                 "MetadataPath":  "D:\\Warhammer3_Modding\\moon_cathay\\src\\campaign\\active-project-pack.json",
+                 "HashSource":  "project metadata; full pack hash NOT recomputed by watcher",
+                 "Warning":  "Project pack metadata is missing"
+             },
+    "Status":  "OBSERVED - thong tin phien test, khong phai ket luan bug"
+}

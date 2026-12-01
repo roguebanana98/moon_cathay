@@ -1,0 +1,303 @@
+
+creating logfile script_log_011226_0126.txt
+
+[out] <0.0s>     battle_scripted.lua loaded: a new battle is being initialised
+[out] <0.0s>     
+*************************************************************************************************************
+*************************************************************************************************************
+[out] <35.0s>    lib_header.lua :: script libraries reloaded in battle configuration
+[out] <35.0s>    	loading took 0.06500244140625s
+[out] <35.0s>    	Lua version is Lua 5.1
+[out] <35.0s>    
+<35.0s><100ms> battle_manager created, script path of battle script is script\battle\default_battle\battle_start.lua
+<35.0s><100ms> battle_manager: constructed 8 script_unit objects
+<35.0s><100ms> alliance 1 army 1:
+<35.0s><100ms> 	sunits_generated_1_1_main created with 3 units
+<35.0s><100ms> alliance 2 army 1:
+<35.0s><100ms> 	sunits_generated_2_1_main created with 5 units
+[help_pages] <35.0s>    
+[help_pages] <35.0s>    
+[help_pages] <35.0s>    
+[help_pages] <35.0s>    *** help page system initialising ***
+[help_pages] <35.0s>    
+[help_pages] <35.0s>    
+[help_pages] <35.0s>    ***
+[help_pages] <35.0s>    *** setup_battle_help_pages() called
+[help_pages] <35.0s>    ***
+[ui] <35.0s>    *** output_uicomponent_on_click() called ***
+<35.0s><100ms> 
+<35.0s><100ms> ****************************
+<35.0s><100ms> Loading Mods
+<35.0s><100ms> 	Loading mod file [script\_lib\mod\!glib_init.lua]
+<35.0s><100ms> 		MCT.Init
+<35.0s><100ms> 		Done loading mods!
+<35.0s><100ms> 	Mod [script\_lib\mod\!glib_init.lua] loaded successfully
+<35.0s><100ms> 	Loading mod file [script\_lib\mod\debugging_helpers.lua]
+<35.0s><100ms> 		qa_console.lua loaded
+<35.0s><100ms> 	Mod [script\_lib\mod\debugging_helpers.lua] loaded successfully
+<35.0s><100ms> 	Loading mod file [script\_lib\mod\mixer_lib.lua]
+<35.0s><100ms> 	Mod [script\_lib\mod\mixer_lib.lua] loaded successfully
+<35.0s><100ms> 	Loading mod file [script\_lib\mod\mixer_lib_campaign.lua]
+<35.0s><100ms> 	Mod [script\_lib\mod\mixer_lib_campaign.lua] loaded successfully
+<35.0s><100ms> 	Loading mod file [script\_lib\mod\mixer_lib_frontend.lua]
+<35.0s><100ms> 	Mod [script\_lib\mod\mixer_lib_frontend.lua] loaded successfully
+<35.0s><100ms> 	Loading mod file [script\_lib\mod\qa_console.lua]
+<35.0s><100ms> 		qa_console.lua loaded
+<35.0s><100ms> 	Mod [script\_lib\mod\qa_console.lua] loaded successfully
+<35.0s><100ms> 	Loading mod file [script\_lib\mod\test_script_here.lua]
+<35.0s><100ms> 		
+<35.0s><100ms> 		*** test_script_here.lua loaded - if you want to add test scripts to campaign, battle or the frontend, see the lua file working_data\script\_lib\mod\test_script_here.lua ***
+<35.0s><100ms> 		
+<35.0s><100ms> 	Mod [script\_lib\mod\test_script_here.lua] loaded successfully
+<35.0s><100ms> ****************************
+<35.0s><100ms> 
+<35.1s><100ms> Saved profiles table is table: 00000001613F0720
+<35.1s><100ms> Saved profiles string is {
+}
+<35.1s><100ms> 
+<35.1s><100ms> * No battle script defined - default script loaded *
+<35.1s><100ms> 
+<35.1s><100ms> 	Not loading advice
+<35.1s><100ms> ********************************************************************
+<35.1s><100ms> *** loaded collapse composite scene script
+<35.1s><100ms> ********************************************************************
+<35.1s><100ms> 
+<35.1s><100ms> wh2_intro_battle.lua loaded
+[scripted_tours] <35.1s>    
+[scripted_tours] <35.1s>    Battle Fundamentals scripted tour is working out what units/battlefield area to use
+[scripted_tours] <35.1s>    	player sunits:
+[scripted_tours] <35.1s>    		1: 1003 of type mc_moon_war_elephant at position [-17.933137893677, 22.387512207031, -280.21713256836] with strategic value 2000
+[scripted_tours] <35.1s>    		2: 1002 of type mc_moon_elephants at position [-43.571697235107, 21.575656890869, -291.90270996094] with strategic value 1500
+[scripted_tours] <35.1s>    	
+[scripted_tours] <35.1s>    	enemy sunits:
+[scripted_tours] <35.1s>    		1: 1005 of type wh3_main_cth_inf_peasant_spearmen_1 at position [-194.84524536133, 28.333843231201, 13.705845832825] with strategic value 350
+[scripted_tours] <35.1s>    		2: 1007 of type wh3_main_cth_inf_peasant_spearmen_1 at position [-205.9239654541, 28.654716491699, 2.4407613277435] with strategic value 350
+[scripted_tours] <35.1s>    	suitability score for obb at [-29.168497085571, 16.601922988892, -226.21871948242] with bearing 0.9722900390625 (deg), width 27.599998474121 and depth 220 is [87.5]
+[scripted_tours] <35.1s>    	suitability score for obb at [-329.1252746582, 16.601922988892, -221.12814331055] with bearing 0.9722900390625 (deg), width 27.599998474121 and depth 220 is [0] - area is not clear of terrain obstructions
+[scripted_tours] <35.1s>    	suitability score for obb at [-229.13967895508, 16.601922988892, -222.82501220703] with bearing 0.9722900390625 (deg), width 27.599998474121 and depth 220 is [65.625]
+[scripted_tours] <35.1s>    	suitability score for obb at [-129.15408325195, 16.601922988892, -224.52185058594] with bearing 0.9722900390625 (deg), width 27.599998474121 and depth 220 is [82.8125]
+[scripted_tours] <35.1s>    	suitability score for obb at [70.817092895508, 16.601922988892, -227.91558837891] with bearing 0.9722900390625 (deg), width 27.599998474121 and depth 220 is [78.125]
+[scripted_tours] <35.1s>    	suitability score for obb at [170.80270385742, 16.601922988892, -229.61242675781] with bearing 0.9722900390625 (deg), width 27.599998474121 and depth 220 is [92.1875]
+[scripted_tours] <35.1s>    	suitability score for obb at [270.78829956055, 16.601922988892, -231.3092956543] with bearing 0.9722900390625 (deg), width 27.599998474121 and depth 220 is [87.5]
+[scripted_tours] <35.1s>    Chosen bounding box at [170.80270385742, 16.601922988892, -229.61242675781] with bearing 0.9722900390625 as the tour combat area
+[ui] <35.1s>    Panel opened finish_deployment
+[ui] <35.1s>    Panel closed winds_of_magic_gambler
+<35.1s><200ms> 	Battle is now entering phase: Startup
+<35.2s><300ms> 	Battle is now entering phase: PrebattleWeather
+<35.4s><500ms> 	Battle is now entering phase: PrebattleCinematic
+<35.5s><700ms> 	Battle is now entering phase: Deployment
+[ui] <40.3s>    
+[ui] <40.3s>    uicomponent button_battle_start
+[ui] <40.3s>    	path from root:	root > finish_deployment > deployment_end_sp > button_battle_start
+[ui] <40.3s>    	position on screen: [825, 131], size: [271, 87], state: [inactive], visible: [true], priority: [60], interactive: [true]
+[ui] <40.3s>    
+<40.5s><5800ms> 	Battle is now entering phase: Deployed
+[ui] <40.6s>    Panel closed finish_deployment
+[ui] <40.9s>    
+[ui] <40.9s>    uicomponent root
+[ui] <40.9s>    	path from root:	root
+[ui] <40.9s>    	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <40.9s>    
+[ui] <41.9s>    
+[ui] <41.9s>    uicomponent root
+[ui] <41.9s>    	path from root:	root
+[ui] <41.9s>    	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <41.9s>    
+[ui] <42.8s>    
+[ui] <42.8s>    uicomponent root
+[ui] <42.8s>    	path from root:	root
+[ui] <42.8s>    	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <42.8s>    
+[ui] <48.6s>    
+[ui] <48.7s>    uicomponent root
+[ui] <48.7s>    	path from root:	root
+[ui] <48.7s>    	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <48.7s>    
+[ui] <51.4s>    
+[ui] <51.4s>    uicomponent root
+[ui] <51.4s>    	path from root:	root
+[ui] <51.4s>    	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <51.4s>    
+[ui] <53.8s>    
+[ui] <53.8s>    uicomponent root
+[ui] <53.8s>    	path from root:	root
+[ui] <53.8s>    	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <53.8s>    
+[ui] <56.0s>    
+[ui] <56.0s>    uicomponent root
+[ui] <56.0s>    	path from root:	root
+[ui] <56.0s>    	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <56.0s>    
+[ui] <56.6s>    
+[ui] <56.6s>    uicomponent 1001
+[ui] <56.6s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1001
+[ui] <56.6s>    	position on screen: [809, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <56.6s>    
+[ui] <57.5s>    
+[ui] <57.5s>    uicomponent root
+[ui] <57.5s>    	path from root:	root
+[ui] <57.5s>    	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <57.5s>    
+[ui] <66.6s>    
+[ui] <66.6s>    uicomponent root
+[ui] <66.6s>    	path from root:	root
+[ui] <66.6s>    	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <66.6s>    
+[ui] <69.7s>    
+[ui] <69.7s>    uicomponent root
+[ui] <69.7s>    	path from root:	root
+[ui] <69.7s>    	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <69.7s>    
+[ui] <86.2s>    
+[ui] <86.2s>    uicomponent button_behaviour
+[ui] <86.2s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > orders_parent > behaviour_parent > button_slot1 > button_behaviour
+[ui] <86.2s>    	position on screen: [989, 1019], size: [55, 55], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <86.2s>    
+[ui] <87.2s>    
+[ui] <87.2s>    uicomponent button_behaviour
+[ui] <87.2s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > orders_parent > behaviour_parent > button_slot1 > button_behaviour
+[ui] <87.2s>    	position on screen: [989, 1019], size: [55, 55], state: [hover], visible: [true], priority: [0], interactive: [true]
+[ui] <87.2s>    
+[ui] <101.9s>   
+[ui] <101.9s>   uicomponent root
+[ui] <101.9s>   	path from root:	root
+[ui] <101.9s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <101.9s>   
+[ui] <106.7s>   
+[ui] <106.7s>   uicomponent root
+[ui] <106.7s>   	path from root:	root
+[ui] <106.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <106.7s>   
+[ui] <109.5s>   
+[ui] <109.5s>   uicomponent root
+[ui] <109.5s>   	path from root:	root
+[ui] <109.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <109.5s>   
+[ui] <132.6s>   
+[ui] <132.6s>   uicomponent root
+[ui] <132.6s>   	path from root:	root
+[ui] <132.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <132.6s>   
+[ui] <134.4s>   
+[ui] <134.4s>   uicomponent root
+[ui] <134.4s>   	path from root:	root
+[ui] <134.4s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <134.4s>   
+[ui] <137.1s>   
+[ui] <137.1s>   uicomponent button_ability2
+[ui] <137.1s>   	path from root:	root > hud_battle > porthole_parent > ability_parent > button_slot2 > button_ability2
+[ui] <137.1s>   	position on screen: [166, 839], size: [120, 120], state: [hover], visible: [true], priority: [0], interactive: [true]
+[ui] <137.1s>   
+[ui] <145.1s>   
+[ui] <145.1s>   uicomponent button_ability4
+[ui] <145.1s>   	path from root:	root > hud_battle > porthole_parent > ability_parent > button_slot4 > button_ability4
+[ui] <145.1s>   	position on screen: [162, 981], size: [120, 120], state: [hover], visible: [true], priority: [0], interactive: [true]
+[ui] <145.1s>   
+[ui] <150.3s>   
+[ui] <150.3s>   uicomponent root
+[ui] <150.3s>   	path from root:	root
+[ui] <150.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <150.3s>   
+[ui] <151.3s>   
+[ui] <151.3s>   uicomponent root
+[ui] <151.3s>   	path from root:	root
+[ui] <151.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <151.3s>   
+[ui] <155.6s>   
+[ui] <155.6s>   uicomponent root
+[ui] <155.6s>   	path from root:	root
+[ui] <155.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <155.6s>   
+[ui] <164.1s>   
+[ui] <164.1s>   uicomponent button_ability5
+[ui] <164.1s>   	path from root:	root > hud_battle > porthole_parent > ability_parent > button_slot5 > button_ability5
+[ui] <164.1s>   	position on screen: [28, 841], size: [120, 120], state: [hover], visible: [true], priority: [0], interactive: [true]
+[ui] <164.1s>   
+[ui] <164.6s>   
+[ui] <164.6s>   uicomponent button_ability
+[ui] <164.6s>   	path from root:	root > hud_battle > porthole_parent > ability_parent > button_slot1 > button_ability
+[ui] <164.6s>   	position on screen: [96, 809], size: [120, 120], state: [hover], visible: [true], priority: [0], interactive: [true]
+[ui] <164.6s>   
+[ui] <165.7s>   
+[ui] <165.7s>   uicomponent button_ability3
+[ui] <165.7s>   	path from root:	root > hud_battle > porthole_parent > ability_parent > button_slot3 > button_ability3
+[ui] <165.7s>   	position on screen: [194, 911], size: [120, 120], state: [hover], visible: [true], priority: [0], interactive: [true]
+[ui] <165.7s>   
+[ui] <166.6s>   
+[ui] <166.6s>   uicomponent button_ability6
+[ui] <166.6s>   	path from root:	root > hud_battle > porthole_parent > ability_parent > button_slot6 > button_ability6
+[ui] <166.6s>   	position on screen: [2, 913], size: [120, 120], state: [hover], visible: [true], priority: [0], interactive: [true]
+[ui] <166.6s>   
+[ui] <171.0s>   
+[ui] <171.0s>   uicomponent root
+[ui] <171.0s>   	path from root:	root
+[ui] <171.0s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <171.0s>   
+[ui] <174.8s>   
+[ui] <174.8s>   uicomponent spacer
+[ui] <174.8s>   	path from root:	root > unit_id_holder > 1005 > modular_parent > spacer
+[ui] <174.8s>   	position on screen: [1140, 491], size: [44, 6], state: [NewState], visible: [true], priority: [-1], interactive: [true]
+[ui] <174.8s>   
+[ui] <175.4s>   
+[ui] <175.5s>   uicomponent root
+[ui] <175.5s>   	path from root:	root
+[ui] <175.5s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <175.5s>   
+[ui] <182.6s>   
+[ui] <182.6s>   uicomponent root
+[ui] <182.6s>   	path from root:	root
+[ui] <182.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <182.6s>   
+[ui] <183.1s>   
+[ui] <183.1s>   uicomponent root
+[ui] <183.1s>   	path from root:	root
+[ui] <183.1s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <183.1s>   
+[ui] <195.3s>   
+[ui] <195.3s>   uicomponent root
+[ui] <195.3s>   	path from root:	root
+[ui] <195.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <195.3s>   
+[ui] <197.0s>   
+[ui] <197.0s>   uicomponent root
+[ui] <197.0s>   	path from root:	root
+[ui] <197.0s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <197.0s>   
+[ui] <197.4s>   
+[ui] <197.4s>   uicomponent button_cheat_sheet
+[ui] <197.4s>   	path from root:	root > esc_menu > main > menu_left > menu_buttons > frame_options > button_cheat_sheet
+[ui] <197.4s>   	position on screen: [178, 459], size: [100, 96], state: [selected], visible: [true], priority: [100], interactive: [true]
+[ui] <197.4s>   
+[ui] <197.4s>   Panel opened esc_menu
+[ui] <198.7s>   
+[ui] <198.7s>   uicomponent button_concede
+[ui] <198.7s>   	path from root:	root > esc_menu > main > menu_left > menu_buttons > holder_resume_concede > frame_concede > button_concede
+[ui] <198.7s>   	position on screen: [18, 366], size: [186, 100], state: [hover], visible: [false], priority: [100], interactive: [true]
+[ui] <198.7s>   
+[ui] <199.4s>   
+[ui] <199.4s>   uicomponent dialogue_box
+[ui] <199.4s>   	path from root:	root > dialogue_box
+[ui] <199.4s>   	position on screen: [750, 406], size: [420, 332], state: [NewState], visible: [true], priority: [250], interactive: [true]
+[ui] <199.4s>   
+[ui] <199.8s>   Panel closed esc_menu
+[ui] <199.8s>   
+[ui] <199.8s>   uicomponent button_tick
+[ui] <199.8s>   	path from root:	dialogue_box > both_group > button_tick
+[ui] <199.8s>   	position on screen: [904, 607], size: [56, 56], state: [down_off], visible: [false], priority: [250], interactive: [true]
+[ui] <199.8s>   
+<199.9s><162800ms> 	Battle is now entering phase: Complete
+[ui] <200.0s>   Panel opened in_battle_results_popup
+[ui] <201.4s>   Panel closed in_battle_results_popup
+[ui] <201.4s>   
+[ui] <201.4s>   uicomponent button_dismiss_results
+[ui] <201.4s>   	path from root:	in_battle_results_popup > background > button_background > button_parent > button_dismiss_results
+[ui] <201.4s>   	position on screen: [794, 658], size: [339, 52], state: [down], visible: [false], priority: [60], interactive: [true]
+[ui] <201.4s>   
+<202.2s><164900ms> 
+<202.2s><164900ms> ********************************************************************************
+<202.2s><164900ms> event has occurred:: UIDestroyed
+<202.2s><164900ms> ********************************************************************************
+<202.2s><164900ms> ********************************************************************************
+<202.2s><164900ms> 
+
+*** clear_battle_event_callbacks() called, 23 callbacks cleared ***

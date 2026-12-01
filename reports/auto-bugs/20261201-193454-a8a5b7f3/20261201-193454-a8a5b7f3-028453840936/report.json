@@ -1,0 +1,52 @@
+{
+    "Message":  "[out] \u003c117.7s\u003e   \t[MC_QA_STATE_ERROR] [string \"script\\campaign\\mod\\zzzzzzzzzzzzzzzzzzzzzz_mc_qa_runtime_state.lua\"]:7: bad argument #1 to \u0027getinfo\u0027 (function or level expected)",
+    "Id":  "20261201-193454-a8a5b7f3-028453840936",
+    "Kind":  "LUA_ERROR",
+    "SessionId":  "876716145078",
+    "Report":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-028453840936\\report.json",
+    "Evidence":  {
+                     "Fingerprint":  "df9b316bbf32f2175136e05416612ef0a8b63c8ed3dc87582adbabb26978f4af",
+                     "Path":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1941.txt",
+                     "PriorContext":  [
+                                          "[out] \u003c117.6s\u003e   \t[MC_QA_CHARACTER] mc_zhao_v36_migration.lua:100",
+                                          "[out] \u003c117.6s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_aulorian_fleet_admiral.lua:103",
+                                          "[out] \u003c117.6s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_compact_fleet_admiral.lua:103",
+                                          "[out] \u003c117.6s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_compact_mc_assault_campaign_appearance.lua:40",
+                                          "[out] \u003c117.6s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_compact_mc_zhao_campaign_appearance.lua:44",
+                                          "[out] \u003c117.6s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_thieu_uy_identity.lua:45",
+                                          "[out] \u003c117.6s\u003e   \t[MC_QA_CHARACTER] zzzzzzzzzzzzzzzzzzzz_mc_dec01_character_cleanup.lua:26",
+                                          "[design] \u003c117.6s\u003e   * killing character with cqi [1442], their unit, and their military force",
+                                          "[out] \u003c117.6s\u003e   \t[MC_QA_CHARACTER] edh_east_sea_charter_refuge.lua:199",
+                                          "[out] \u003c117.6s\u003e   \t[MC_QA_CHARACTER] edh_sariwa_campaign_appearance.lua:38",
+                                          "[out] \u003c117.6s\u003e   \t[MC_QA_CHARACTER] mc_assault_campaign_appearance.lua:40",
+                                          "[out] \u003c117.6s\u003e   \t[MC_QA_CHARACTER] mc_zhao_campaign_appearance.lua:44",
+                                          "[out] \u003c117.6s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_compact_mc_assault_campaign_appearance.lua:40",
+                                          "[out] \u003c117.6s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_compact_mc_zhao_campaign_appearance.lua:44",
+                                          "[out] \u003c117.6s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_thieu_uy_identity.lua:45",
+                                          "[out] \u003c117.7s\u003e   \t[MC_QA_CHARACTER] edh_east_sea_charter_refuge.lua:199",
+                                          "[out] \u003c117.7s\u003e   \t[MC_QA_CHARACTER] edh_sariwa_campaign_appearance.lua:38",
+                                          "[out] \u003c117.7s\u003e   \t[MC_QA_CHARACTER] mc_assault_campaign_appearance.lua:40",
+                                          "[out] \u003c117.7s\u003e   \t[MC_QA_CHARACTER] mc_zhao_campaign_appearance.lua:44",
+                                          "[out] \u003c117.7s\u003e   \t[MC_QA_CHARACTER] mc_zhao_v36_migration.lua:100",
+                                          "[out] \u003c117.7s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_aulorian_fleet_admiral.lua:103",
+                                          "[out] \u003c117.7s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_compact_fleet_admiral.lua:103",
+                                          "[out] \u003c117.7s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_compact_mc_assault_campaign_appearance.lua:40",
+                                          "[out] \u003c117.7s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_compact_mc_zhao_campaign_appearance.lua:44",
+                                          "[out] \u003c117.7s\u003e   \t[MC_QA_CHARACTER] zzzz_mc_thieu_uy_identity.lua:45",
+                                          "[out] \u003c117.7s\u003e   \t[MC_QA_CHARACTER] zzzzzzzzzzzzzzzzzzzz_mc_dec01_character_cleanup.lua:26",
+                                          "[out] \u003c117.7s\u003e   \t[mc_aulorians] faction=cr_cth_agents_of_the_moon culture=mc_aulorians subculture=mc_sc_aulorians; no save migration performed",
+                                          "[out] \u003c117.7s\u003e   \t++ triggering incident from db mc_sea_introduction for faction cr_cth_agents_of_the_moon, fire_immediately: true",
+                                          "[out] \u003c117.7s\u003e   \t[MC_QA_STATE] first tick, environment=1 core=table listeners=table",
+                                          "[out] \u003c117.7s\u003e   \t[MC_QA_STATE_ERROR] [string \"script\\campaign\\mod\\zzzzzzzzzzzzzzzzzzzzzz_mc_qa_runtime_state.lua\"]:7: bad argument #1 to \u0027getinfo\u0027 (function or level expected)"
+                                      ],
+                     "Line":  "[out] \u003c117.7s\u003e   \t[MC_QA_STATE_ERROR] [string \"script\\campaign\\mod\\zzzzzzzzzzzzzzzzzzzzzz_mc_qa_runtime_state.lua\"]:7: bad argument #1 to \u0027getinfo\u0027 (function or level expected)"
+                 },
+    "Time":  "2026-12-01T19:43:48.9028822+07:00",
+    "TestNote":  "test bug chọn và điều khiển lord bị crash",
+    "Pack":  {
+                 "MetadataPath":  "D:\\Warhammer3_Modding\\moon_cathay\\src\\campaign\\active-project-pack.json",
+                 "HashSource":  "project metadata; full pack hash NOT recomputed by watcher",
+                 "Warning":  "Project pack metadata is missing"
+             },
+    "Status":  "NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash"
+}

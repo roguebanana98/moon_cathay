@@ -1,0 +1,500 @@
+[
+    {
+        "TailBytes":  677,
+        "OriginalBytes":  677,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\0-desync_report.txt",
+        "Source":  "C:\\Users\\ADMIN\\AppData\\Roaming\\The Creative Assembly\\Warhammer3\\logs\\desync_report.txt"
+    },
+    {
+        "TailBytes":  123,
+        "OriginalBytes":  123,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\1-gfx.log.txt",
+        "Source":  "C:\\Users\\ADMIN\\AppData\\Roaming\\The Creative Assembly\\Warhammer3\\logs\\gfx.log.txt"
+    },
+    {
+        "TailBytes":  365,
+        "OriginalBytes":  365,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\2-modified.log",
+        "Source":  "C:\\Users\\ADMIN\\AppData\\Roaming\\The Creative Assembly\\Warhammer3\\logs\\modified.log"
+    },
+    {
+        "TailBytes":  11394,
+        "OriginalBytes":  11394,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\3-mp_log.txt",
+        "Source":  "C:\\Users\\ADMIN\\AppData\\Roaming\\The Creative Assembly\\Warhammer3\\logs\\mp_log.txt"
+    },
+    {
+        "TailBytes":  6431,
+        "OriginalBytes":  6431,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\4-!custom_lords_log.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\!custom_lords_log.txt"
+    },
+    {
+        "TailBytes":  40807,
+        "OriginalBytes":  40807,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\5-!groove_log.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\!groove_log.txt"
+    },
+    {
+        "TailBytes":  19111,
+        "OriginalBytes":  19111,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\6-lua_mod_log.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\lua_mod_log.txt"
+    },
+    {
+        "TailBytes":  2497,
+        "OriginalBytes":  2497,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\7-mixu_log.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\mixu_log.txt"
+    },
+    {
+        "TailBytes":  3922,
+        "OriginalBytes":  3922,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\8-script_log_011226_0007.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_0007.txt"
+    },
+    {
+        "TailBytes":  3922,
+        "OriginalBytes":  3922,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\9-script_log_011226_0031.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_0031.txt"
+    },
+    {
+        "TailBytes":  20765,
+        "OriginalBytes":  20765,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\10-script_log_011226_0034.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_0034.txt"
+    },
+    {
+        "TailBytes":  4984,
+        "OriginalBytes":  4984,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\11-script_log_011226_0039.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_0039.txt"
+    },
+    {
+        "TailBytes":  85483,
+        "OriginalBytes":  85483,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\12-script_log_011226_0043.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_0043.txt"
+    },
+    {
+        "TailBytes":  3922,
+        "OriginalBytes":  3922,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\13-script_log_011226_0123.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_0123.txt"
+    },
+    {
+        "TailBytes":  18374,
+        "OriginalBytes":  18374,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\14-script_log_011226_0126.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_0126.txt"
+    },
+    {
+        "TailBytes":  4242,
+        "OriginalBytes":  4242,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\15-script_log_011226_0129.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_0129.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  761967,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\16-script_log_011226_0130.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_0130.txt"
+    },
+    {
+        "TailBytes":  4083,
+        "OriginalBytes":  4083,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\17-script_log_011226_0846.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_0846.txt"
+    },
+    {
+        "TailBytes":  3922,
+        "OriginalBytes":  3922,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\18-script_log_011226_0908.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_0908.txt"
+    },
+    {
+        "TailBytes":  3735,
+        "OriginalBytes":  3735,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\19-script_log_011226_0938.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_0938.txt"
+    },
+    {
+        "TailBytes":  4059,
+        "OriginalBytes":  4059,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\20-script_log_011226_1113.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1113.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  784082,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\21-script_log_011226_1115.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1115.txt"
+    },
+    {
+        "TailBytes":  4059,
+        "OriginalBytes":  4059,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\22-script_log_011226_1444.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1444.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  730940,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\23-script_log_011226_1447.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1447.txt"
+    },
+    {
+        "TailBytes":  4059,
+        "OriginalBytes":  4059,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\24-script_log_011226_1503.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1503.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  760761,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\25-script_log_011226_1505.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1505.txt"
+    },
+    {
+        "TailBytes":  3733,
+        "OriginalBytes":  3733,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\26-script_log_011226_1513.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1513.txt"
+    },
+    {
+        "TailBytes":  3735,
+        "OriginalBytes":  3735,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\27-script_log_011226_1524.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1524.txt"
+    },
+    {
+        "TailBytes":  304731,
+        "OriginalBytes":  304731,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\28-script_log_011226_1525.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1525.txt"
+    },
+    {
+        "TailBytes":  4059,
+        "OriginalBytes":  4059,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\29-script_log_011226_1540.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1540.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  753248,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\30-script_log_011226_1541.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1541.txt"
+    },
+    {
+        "TailBytes":  3735,
+        "OriginalBytes":  3735,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\31-script_log_011226_1552.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1552.txt"
+    },
+    {
+        "TailBytes":  304731,
+        "OriginalBytes":  304731,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\32-script_log_011226_1553.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1553.txt"
+    },
+    {
+        "TailBytes":  3735,
+        "OriginalBytes":  3735,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\33-script_log_011226_1602.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1602.txt"
+    },
+    {
+        "TailBytes":  304731,
+        "OriginalBytes":  304731,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\34-script_log_011226_1606.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1606.txt"
+    },
+    {
+        "TailBytes":  57704,
+        "OriginalBytes":  57704,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\35-script_log_011226_1614.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1614.txt"
+    },
+    {
+        "TailBytes":  298658,
+        "OriginalBytes":  298658,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\36-script_log_011226_1623.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1623.txt"
+    },
+    {
+        "TailBytes":  290218,
+        "OriginalBytes":  290218,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\37-script_log_011226_1643.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1643.txt"
+    },
+    {
+        "TailBytes":  4059,
+        "OriginalBytes":  4059,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\38-script_log_011226_1938.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1938.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  1332081,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\39-script_log_011226_1941.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_1941.txt"
+    },
+    {
+        "TailBytes":  3207,
+        "OriginalBytes":  3207,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\40-script_log_031126_1616.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_1616.txt"
+    },
+    {
+        "TailBytes":  10418,
+        "OriginalBytes":  10418,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\41-script_log_031126_1620.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_1620.txt"
+    },
+    {
+        "TailBytes":  3207,
+        "OriginalBytes":  3207,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\42-script_log_031126_1624.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_1624.txt"
+    },
+    {
+        "TailBytes":  10034,
+        "OriginalBytes":  10034,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\43-script_log_031126_1627.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_1627.txt"
+    },
+    {
+        "TailBytes":  3203,
+        "OriginalBytes":  3203,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\44-script_log_031126_1634.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_1634.txt"
+    },
+    {
+        "TailBytes":  4112,
+        "OriginalBytes":  4112,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\45-script_log_031126_2032.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_2032.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  703273,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\46-script_log_031126_2036.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_2036.txt"
+    },
+    {
+        "TailBytes":  4112,
+        "OriginalBytes":  4112,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\47-script_log_031126_2048.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_2048.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  684270,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\48-script_log_031126_2050.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_2050.txt"
+    },
+    {
+        "TailBytes":  4111,
+        "OriginalBytes":  4111,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\49-script_log_031126_2105.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_2105.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  707967,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\50-script_log_031126_2106.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_2106.txt"
+    },
+    {
+        "TailBytes":  3207,
+        "OriginalBytes":  3207,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\51-script_log_031126_2109.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_2109.txt"
+    },
+    {
+        "TailBytes":  19734,
+        "OriginalBytes":  19734,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\52-script_log_031126_2110.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_2110.txt"
+    },
+    {
+        "TailBytes":  3207,
+        "OriginalBytes":  3207,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\53-script_log_031126_2125.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_2125.txt"
+    },
+    {
+        "TailBytes":  3207,
+        "OriginalBytes":  3207,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\54-script_log_031126_2151.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_2151.txt"
+    },
+    {
+        "TailBytes":  15392,
+        "OriginalBytes":  15392,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\55-script_log_031126_2153.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_2153.txt"
+    },
+    {
+        "TailBytes":  3207,
+        "OriginalBytes":  3207,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\56-script_log_031126_2157.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_031126_2157.txt"
+    },
+    {
+        "TailBytes":  3207,
+        "OriginalBytes":  3207,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\57-script_log_041126_1014.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_041126_1014.txt"
+    },
+    {
+        "TailBytes":  7320,
+        "OriginalBytes":  7320,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\58-script_log_041126_1019.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_041126_1019.txt"
+    },
+    {
+        "TailBytes":  3206,
+        "OriginalBytes":  3206,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\59-script_log_041126_1032.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_041126_1032.txt"
+    },
+    {
+        "TailBytes":  3207,
+        "OriginalBytes":  3207,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\60-script_log_041126_2003.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_041126_2003.txt"
+    },
+    {
+        "TailBytes":  4112,
+        "OriginalBytes":  4112,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\61-script_log_041126_2008.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_041126_2008.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  701457,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\62-script_log_041126_2010.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_041126_2010.txt"
+    },
+    {
+        "TailBytes":  4111,
+        "OriginalBytes":  4111,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\63-script_log_041126_2015.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_041126_2015.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  3745345,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\64-script_log_041126_2016.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_041126_2016.txt"
+    },
+    {
+        "TailBytes":  79389,
+        "OriginalBytes":  79389,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\65-script_log_041126_2048.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_041126_2048.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  1964855,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\66-script_log_041126_2058.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_041126_2058.txt"
+    },
+    {
+        "TailBytes":  137467,
+        "OriginalBytes":  137467,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\67-script_log_041126_2108.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_041126_2108.txt"
+    },
+    {
+        "TailBytes":  4298,
+        "OriginalBytes":  4298,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\68-script_log_071126_2001.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_071126_2001.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  8915803,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\69-script_log_071126_2002.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_071126_2002.txt"
+    },
+    {
+        "TailBytes":  124440,
+        "OriginalBytes":  124440,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\70-script_log_071126_2108.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_071126_2108.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  1753595,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\71-script_log_071126_2124.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_071126_2124.txt"
+    },
+    {
+        "TailBytes":  4292,
+        "OriginalBytes":  4292,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\72-script_log_071126_2134.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_071126_2134.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  1999108,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\73-script_log_071126_2149.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_071126_2149.txt"
+    },
+    {
+        "TailBytes":  54372,
+        "OriginalBytes":  54372,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\74-script_log_071126_2157.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_071126_2157.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  2418493,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\75-script_log_071126_2201.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_071126_2201.txt"
+    },
+    {
+        "TailBytes":  63795,
+        "OriginalBytes":  63795,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\76-script_log_071126_2215.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_071126_2215.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  4278152,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\77-script_log_071126_2222.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_071126_2222.txt"
+    },
+    {
+        "TailBytes":  55652,
+        "OriginalBytes":  55652,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\78-script_log_071126_2240.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_071126_2240.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  3436996,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\79-script_log_071126_2246.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_071126_2246.txt"
+    },
+    {
+        "TailBytes":  66030,
+        "OriginalBytes":  66030,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\80-script_log_071126_2302.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_071126_2302.txt"
+    },
+    {
+        "TailBytes":  524288,
+        "OriginalBytes":  1380189,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\81-script_log_071126_2308.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_071126_2308.txt"
+    },
+    {
+        "TailBytes":  81419,
+        "OriginalBytes":  96122,
+        "Copy":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-193454-a8a5b7f3\\20261201-193454-a8a5b7f3-b50873edaf4c\\logs\\82-script_log_071126_2315.txt",
+        "Source":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_071126_2315.txt"
+    }
+]
