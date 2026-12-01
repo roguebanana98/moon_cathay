@@ -1,0 +1,11 @@
+{
+    "Pack":  {
+                 "MetadataPath":  "D:\\Warhammer3_Modding\\moon_cathay\\src\\campaign\\active-project-pack.json",
+                 "HashSource":  "project metadata; full pack hash NOT recomputed by watcher",
+                 "Warning":  "Project pack metadata is missing"
+             },
+    "Started":  "\/Date(1796139314702)\/",
+    "ProjectRoot":  "D:\\Warhammer3_Modding\\moon_cathay",
+    "RunId":  "20261201-223514-dd76430e",
+    "GameRoot":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III"
+}

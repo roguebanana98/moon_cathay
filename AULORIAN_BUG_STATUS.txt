@@ -1,6 +1,34 @@
 AULORIAN — NHẬT KÝ BUG, TEST, FIX VÀ BÀN GIAO
 Cập nhật: 01/12/2026 — sau test không crash và báo cáo horde/Hải Thương/sự kiện
 
+=== MỚI NHẤT — USER BÁC MIỄN ATTRITION; HAI SỬA HIỂN THỊ c6da ĐÃ THẤT BẠI ===
+- User muốn GIỮ tiêu hao để đọc nguyên nhân, không che bug bằng miễn dịch.
+  Việc thêm sea-immunity trong c6da là sai hướng yêu cầu. Không thêm lại miễn/
+  giảm attrition khi chưa chẩn đoán và được yêu cầu rõ ràng.
+- Ảnh55285e1b: thuyền vẫn có nền đảo đá, deep water không gây hại do override.
+  Ảnhc1b74970: browser Fleet vẫn trống. Đánh dấu hai thử nghiệm hiển thị c6da FAILED.
+- Đã tìm bằng chứng UI gốc: building_browser.twui.xml:8851 dùng HordeContext.
+  BuildingSetList;9chainmc_af chưa có building_set_to_building_junctions.
+  Bản mới gắn vào3nhóm visible native Aislinn (settlement/recruitment/structure),
+  không thêm lại Lua duyệt slot từng gây crash. Chưa engine test browser sau sửa.
+- Cảnh đảo: thay blank scene key bằng scene rỗng có file CSC hợp lệ (copy native
+  empty.csc), vẫn chỉ groupAulorian+caravan-master. Blank key cũ đã không có tác dụng;
+  chưa khẳng định scene rỗng mới đã được engine chọn đúng hoặc gỡ nền đảo.
+- ATTRITION RESTORE: bỏ payload junction cấp miễn dịch; giữ bundle definition
+  trống để tương thích save. Lua gỡ bundle cũ trên private convoy khi load/pulse/
+  spawn/query, không cấp lại. Không sửa save file, native Cathay hoặc network đất.
+  Giữ event bão/cướp biển và các modifier attrition nguyên gốc khác để chẩn đoán.
+- Candidate fb05ade3c23681db7267cbbdfcb34ad63ab05116383d897c112c21c7fc18b7d2.
+- ĐÃ CÀI đúng hash này vào local data V74 sau khi game đóng; chưa chạy engine sau cài.
+  Base c6da2640442d7c976c5683e1f164b3ea22b4b9a8087fcb45b82c3f9d2f77417b.
+  Report build/v74-live-qa/attrition-restore-horde-groups/report.json xác nhận cài.
+ 3payload đổi,3thêm,1immunity payload bỏ,4412khác giữ nguyên. DB/Loc roundtrip và
+ fixture Lua cleanup2faction PASS; browser/platform/attrition sau load CHƯA TEST engine.
+- Chi tiết docs/V74-HORDE-UI-AND-ATTRITION-RESTORE.md. Tools Prepare-V74-Attrition-
+ Restore-Horde-Groups.py, Check-V74-Horde-Maritime-UI.py --restore.
+- User tự test; không CUA, không Workshop/Git. Không đánh dấu hai lỗi display RESOLVED.
+
+=== LỊCH SỬ c6da — KHÔNG CÀI LẠI MIỄN ATTRITION CỦA BẢN NÀY ===
 === TRẠNG THÁI MỚI NHẤT — CAM-001 PARTIAL PASS; BA BUG UI/HẢI THƯƠNG ===
 YÊU CẦU CHỐT: không bắt người chơi đợi5giây sau khi tuyển Admiral.
 5giây chỉ là thời gian của ca chẩn đoán đã chạy, KHÔNG phải workaround được chấp nhận.
@@ -792,5 +820,57 @@ Ghi chu thao tac (nguoi test): test ấn lord crash sau khi tuyển admiral
 Pack: 
 SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
 Bang chung: reports/auto-bugs/20261201-220449-311ba9db/20261201-220449-311ba9db-aeb851d7b7dd/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T22:35:19.6897780+07:00 ===
+AUTO-ID: 20261201-223514-dd76430e-da23522e85b4
+Loai: SESSION_STARTED
+Phien test: 0e53834cba49
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-223514-dd76430e/20261201-223514-dd76430e-da23522e85b4/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T22:38:03.6878173+07:00 ===
+AUTO-ID: 20261201-223514-dd76430e-1da39fb7280a
+Loai: LUA_ERROR
+Phien test: 0e53834cba49
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: SCRIPT ERROR, timestamp <49.2s>
+Ghi chu thao tac (nguoi test): xxzz
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-223514-dd76430e/20261201-223514-dd76430e-1da39fb7280a/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T22:38:03.6878173+07:00 ===
+AUTO-ID: 20261201-223514-dd76430e-124738c25375
+Loai: LUA_ERROR
+Phien test: 0e53834cba49
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: stack traceback:
+Ghi chu thao tac (nguoi test): xxzz
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-223514-dd76430e/20261201-223514-dd76430e-124738c25375/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T23:07:31.5380534+07:00 ===
+AUTO-ID: 20261201-223514-dd76430e-a6bc68e0fd59
+Loai: WATCHER_STOPPED
+Phien test: 0e53834cba49
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
+Ghi chu thao tac (nguoi test): xxzz
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-223514-dd76430e/20261201-223514-dd76430e-a6bc68e0fd59/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===

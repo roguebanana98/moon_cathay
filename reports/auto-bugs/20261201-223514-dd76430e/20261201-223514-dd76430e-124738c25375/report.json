@@ -1,0 +1,52 @@
+{
+    "Message":  "stack traceback:",
+    "Id":  "20261201-223514-dd76430e-124738c25375",
+    "Kind":  "LUA_ERROR",
+    "SessionId":  "0e53834cba49",
+    "Report":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-223514-dd76430e\\20261201-223514-dd76430e-124738c25375\\report.json",
+    "Evidence":  {
+                     "Fingerprint":  "70be4e2585f771ac64fb39cfe9f2c54f292c6168490beba12cb7ee545a487a2a",
+                     "Path":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_2237.txt",
+                     "PriorContext":  [
+                                          "[ui] \u003c48.9s\u003e    ",
+                                          "[ui] \u003c48.9s\u003e    uicomponent button_commodities",
+                                          "[ui] \u003c48.9s\u003e    \tpath from root:\troot \u003e hud_campaign \u003e search_panel_holder \u003e search_panel \u003e panel_landmarks \u003e button_list \u003e button_commodities",
+                                          "[ui] \u003c48.9s\u003e    \tposition on screen: [222, 144], size: [40, 40], state: [selected_hover], visible: [false], priority: [1], interactive: [true]",
+                                          "[ui] \u003c48.9s\u003e    ",
+                                          "[ui] \u003c48.9s\u003e    ",
+                                          "[ui] \u003c48.9s\u003e    uicomponent 25",
+                                          "[ui] \u003c48.9s\u003e    \tpath from root:\troot \u003e hud_campaign \u003e twitch_settings_panel_holder \u003e twitch_settings_panel \u003e dilemma_settings_holder \u003e twitch_dilemma_settings \u003e auto_end_poll \u003e auto_end_poll_buttongroup \u003e 25",
+                                          "[ui] \u003c48.9s\u003e    \tposition on screen: [765, 290], size: [210, 28], state: [selected_roll], visible: [false], priority: [60], interactive: [true]",
+                                          "[ui] \u003c48.9s\u003e    ",
+                                          "[ui] \u003c49.0s\u003e    ",
+                                          "[ui] \u003c49.0s\u003e    uicomponent button_predicted",
+                                          "[ui] \u003c49.0s\u003e    \tpath from root:\troot \u003e hud_campaign \u003e custom_overlay_keys \u003e key_region_happiness \u003e public_order_filter_parent \u003e button_predicted",
+                                          "[ui] \u003c49.0s\u003e    \tposition on screen: [1780, 665], size: [161, 26], state: [selected_roll], visible: [false], priority: [60], interactive: [true]",
+                                          "[ui] \u003c49.0s\u003e    ",
+                                          "[ui] \u003c49.2s\u003e    ",
+                                          "[ui] \u003c49.2s\u003e    uicomponent button_both",
+                                          "[ui] \u003c49.2s\u003e    \tpath from root:\troot \u003e advice_interface \u003e options_panel \u003e ButtonGroup \u003e button_both",
+                                          "[ui] \u003c49.2s\u003e    \tposition on screen: [131, 298], size: [149, 26], state: [selected_roll], visible: [false], priority: [100], interactive: [true]",
+                                          "[ui] \u003c49.2s\u003e    ",
+                                          "[out] \u003c49.2s\u003e    ",
+                                          "[out] \u003c49.2s\u003e    ********************************************************************************",
+                                          "[out] \u003c49.2s\u003e    event has occurred:: UICreated, environment is Campaign UI",
+                                          "[out] \u003c49.2s\u003e    ********************************************************************************",
+                                          "********************",
+                                          "SCRIPT ERROR, timestamp \u003c49.2s\u003e",
+                                          "main_warhammer ERROR: get_local_faction_name() called before game has been created",
+                                          "",
+                                          "",
+                                          "stack traceback:"
+                                      ],
+                     "Line":  "stack traceback:"
+                 },
+    "Time":  "2026-12-01T22:38:03.6878173+07:00",
+    "TestNote":  "xxzz",
+    "Pack":  {
+                 "MetadataPath":  "D:\\Warhammer3_Modding\\moon_cathay\\src\\campaign\\active-project-pack.json",
+                 "HashSource":  "project metadata; full pack hash NOT recomputed by watcher",
+                 "Warning":  "Project pack metadata is missing"
+             },
+    "Status":  "NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash"
+}

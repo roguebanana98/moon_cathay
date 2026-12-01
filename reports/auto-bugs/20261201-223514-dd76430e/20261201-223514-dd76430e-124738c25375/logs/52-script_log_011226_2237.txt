@@ -1,0 +1,919 @@
+
+creating logfile script_log_011226_2237.txt
+
+[out] <0.0s>     campaign_scripted.lua loaded: a new campaign is being initialised
+[out] <0.0s>     
+*************************************************************************************************************
+*************************************************************************************************************
+[out] <0.9s>     lib_header.lua :: script libraries reloaded in campaign configuration
+[out] <0.9s>     	loading took 0.12799835205078s
+[out] <0.9s>     	Lua version is Lua 5.1
+[out] <0.9s>     
+[help_pages] <0.9s>     
+[help_pages] <0.9s>     
+[help_pages] <0.9s>     
+[help_pages] <0.9s>     *** help page system initialising ***
+[help_pages] <0.9s>     
+[out] <0.9s>     Starting campaign manager, name is not currently set
+[out] <0.9s>     Campaign name has been set to main_warhammer
+[ui] <0.9s>     *** output_uicomponent_on_click() called ***
+[interventions] <1.0s>     
+[interventions] <1.0s>     
+[interventions] <1.0s>     *********************************
+[interventions] <1.0s>     intervention_manager:new() called
+[interventions] <1.0s>     max session cost: 100
+[interventions] <1.0s>     *********************************
+[interventions] <1.0s>     pre_field_battle_options added trigger condition for event ScriptEventPreBattlePanelOpenedField
+[interventions] <1.0s>     pre_field_battle_options_victory_unsure added trigger condition for event ScriptEventPreBattlePanelOpenedField
+[interventions] <1.0s>     pre_field_battle_options_victory_unlikely added trigger condition for event ScriptEventPreBattlePanelOpenedField
+[interventions] <1.0s>     autoresolving added trigger condition for event ScriptEventTriggerAutoresolvingAdvice
+[interventions] <1.0s>     autoresolving added trigger condition for event ScriptEventPreBattlePanelOpenedField
+[interventions] <1.0s>     pre_minor_settlement_battle_options added trigger condition for event ScriptEventPreBattlePanelOpenedMinorSettlement
+[interventions] <1.0s>     post_normal_battle_victory_options added trigger condition for event PanelOpenedCampaign
+[interventions] <1.0s>     post_battle_defeat_options added trigger condition for event PanelOpenedCampaign
+[interventions] <1.0s>     post_siege_battle_victory_options added trigger condition for event PanelOpenedCampaign
+[interventions] <1.0s>     ambush_defence added trigger condition for event ScriptEventPreBattlePanelOpenedAmbushPlayerDefender
+[interventions] <1.0s>     commandment_warning added trigger condition for event ScriptEventCommandmentWarningIssued
+[interventions] <1.0s>     war_warning added trigger condition for event ScriptEventMoveOptionsPanelOpened
+[interventions] <1.0s>     public_order set turn countdown restart value to 8
+[interventions] <1.0s>     public_order added trigger condition for event ScriptEventFactionTurnStartLowestPublicOrder
+[interventions] <1.0s>     revolt_imminent added trigger condition for event ScriptEventFactionTurnStartLowestPublicOrder
+[interventions] <1.0s>     buildings_damaged set turn countdown restart value to 5
+[interventions] <1.0s>     buildings_damaged added trigger condition for event ScriptEventPlayerBattleSequenceCompleted
+[interventions] <1.0s>     diplomacy_screen added trigger condition for event ScriptEventPlayerOpensDiplomacyPanel
+[interventions] <1.0s>     diplomacy added trigger condition for event ScriptEventDiplomacyPanelOpened
+[interventions] <1.0s>     war added trigger condition for event ScriptEventDiplomacyPanelOpened
+[interventions] <1.0s>     alliances added trigger condition for event ScriptEventDiplomacyPanelOpened
+[interventions] <1.0s>     trade_agreement_sought added trigger condition for event ScriptEventDiplomacyPanelOpened
+[interventions] <1.0s>     non_aggression_pacts added trigger condition for event ScriptEventDiplomacyPanelOpened
+[interventions] <1.0s>     region_rebels added trigger condition for event ScriptEventRegionRebels
+[interventions] <1.0s>     movement_points_exhausted added trigger condition for event ScriptEventPlayerCharacterFinishedMovingEvent
+[interventions] <1.0s>     greenskins added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     empire added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     dwarfs added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     vampire_counts added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_vampires_racial_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_vampires_raising_dead_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     bloodlines added trigger condition for event PooledResourceChanged
+[interventions] <1.0s>     chaos added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     beastmen added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     money added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     near_bankruptcy added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     bankruptcy added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     hero_action_suffered added trigger condition for event ScriptEventAgentActionSuccessAgainstCharacter
+[interventions] <1.0s>     hero_action_suffered added trigger condition for event ScriptEventAgentActionFailureAgainstCharacter
+[interventions] <1.0s>     hero_action_suffered added trigger condition for event ScriptEventAgentActionSuccessAgainstGarrison
+[interventions] <1.0s>     hero_action_suffered added trigger condition for event ScriptEventAgentActionFailureAgainstGarrison
+[interventions] <1.0s>     unit_recruitment added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     building_construction added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     stances added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     ambush_stance added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     help_pages added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     enemy_reinforcements added trigger condition for event ScriptEventPreBattlePanelOpened
+[interventions] <1.0s>     player_reinforcements added trigger condition for event ScriptEventPreBattlePanelOpened
+[interventions] <1.0s>     enemy_raiding added trigger condition for event ForceRaidingPlayerTerritory
+[interventions] <1.0s>     unit_exchange added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     raiding_stance_possible added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     archaon_encountered added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     archaon_defeated added trigger condition for event ScriptEventHumanWinsBattle
+[interventions] <1.0s>     player_besieged added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     enemy_port added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     player_army_near_coast added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     resources added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     settlement_climate added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     unit_merging added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     winds_of_magic_changed added trigger condition for event ScriptEventPlayerRegionWindsOfMagicChanged
+[interventions] <1.0s>     enemy_province_capital added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     hordes added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     attrition_chaos added trigger condition for event CharacterEntersAttritionalArea
+[interventions] <1.0s>     attrition_vampire added trigger condition for event CharacterEntersAttritionalArea
+[interventions] <1.0s>     attrition_general added trigger condition for event CharacterEntersAttritionalArea
+[interventions] <1.0s>     vmp_attrition_untainted added trigger condition for event CharacterEntersAttritionalArea
+[interventions] <1.0s>     enemy_threaten_settlement added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     foreign_hero added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     global_recruitment added trigger condition for event PanelOpenedCampaign
+[interventions] <1.0s>     horde_growth added trigger condition for event MilitaryForceDevelopmentPointChange
+[interventions] <1.0s>     elven_council added trigger condition for event PanelOpenedCampaign
+[interventions] <1.0s>     elven_halls added trigger condition for event SettlementSelected
+[interventions] <1.0s>     asrai_lookouts added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     worldroots added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     wef_final_battle added trigger condition for event MissionIssued
+[interventions] <1.0s>     wood_elves added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_wood_elves_racial_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_peasant_recruited added trigger condition for event UnitTrained
+[interventions] <1.0s>     in_peasant_negative added trigger condition for event ScriptEventNegativePeasantEconomy
+[interventions] <1.0s>     in_peasant_positive added trigger condition for event ScriptEventPositivePeasantEconomy
+[interventions] <1.0s>     in_add_blessing_lady set turn countdown restart value to 1
+[interventions] <1.0s>     in_add_blessing_lady added trigger condition for event ScriptEventAddBlessing
+[interventions] <1.0s>     in_remove_blessing_lady set turn countdown restart value to 1
+[interventions] <1.0s>     in_remove_blessing_lady added trigger condition for event ScriptEventRemoveBlessing
+[interventions] <1.0s>     in_first_chivalry_gained added trigger condition for event CharacterCompletedBattle
+[interventions] <1.0s>     in_first_chivalry_lost added trigger condition for event ScriptEventFoodValueDown
+[interventions] <1.0s>     in_chivalry_negative added trigger condition for event ScriptEventFoodValueDown
+[interventions] <1.0s>     in_chivalry_level_up set turn countdown restart value to 1
+[interventions] <1.0s>     in_chivalry_level_up added trigger condition for event ScriptEventFoodLevelUp
+[interventions] <1.0s>     in_chivalry_level_up_repanse set turn countdown restart value to 1
+[interventions] <1.0s>     in_chivalry_level_up_repanse added trigger condition for event ScriptEventFoodLevelUp
+[interventions] <1.0s>     in_chivalry_level_down set turn countdown restart value to 1
+[interventions] <1.0s>     in_chivalry_level_down added trigger condition for event ScriptEventFoodLevelDown
+[interventions] <1.0s>     in_green_knight_intro added trigger condition for event ScriptEventFoodValueUp
+[interventions] <1.0s>     in_green_knight_available added trigger condition for event ScriptEventFoodLevelUp
+[interventions] <1.0s>     in_green_knight_summon added trigger condition for event ScriptEventGreenKnightSummoned
+[interventions] <1.0s>     in_green_knight_faded added trigger condition for event ScriptEventGreenKnightFade
+[interventions] <1.0s>     in_errantry_war_dilemma added trigger condition for event ScriptEventFoodLevelUp
+[interventions] <1.0s>     in_errantry_war_dilemma_repanse added trigger condition for event ScriptEventFoodLevelUp
+[interventions] <1.0s>     bretonnia added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_brt_racial_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_hef_racial_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     high_elves added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_def_racial_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     dark_elves added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_lzd_racial_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     lizardmen added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_skv_racial_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     skaven added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_tmb_racial_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     tomb_kings added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_hef_influence_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_hef_intrigue_at_the_court_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_skv_skaven_underworld_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_skv_skaven_food_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_skv_stalking_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_lzd_astromancy_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_lzd_geomantic_web_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_rites added trigger condition for event ScriptEventRiteUnlocked
+[interventions] <1.0s>     in_rite_pestilent_scheme added trigger condition for event ScriptEventRiteUnlocked
+[interventions] <1.0s>     in_rite_doom added trigger condition for event ScriptEventRiteUnlocked
+[interventions] <1.0s>     in_def_black_arks added trigger condition for event ScriptEventRiteUnlocked
+[interventions] <1.0s>     in_def_black_arks added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_loyalty added trigger condition for event ScriptEventRecruitLordPanelOpened
+[interventions] <1.0s>     in_low_loyalty set turn countdown restart value to 8
+[interventions] <1.0s>     in_low_loyalty added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     civil_war added trigger condition for event FactionCivilWarOccured
+[interventions] <1.0s>     corruption_chaos set turn countdown restart value to 10
+[interventions] <1.0s>     corruption_chaos added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     corruption_vampires set turn countdown restart value to 10
+[interventions] <1.0s>     corruption_vampires added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     corruption_untainted set turn countdown restart value to 10
+[interventions] <1.0s>     corruption_untainted added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     corruption_skaven set turn countdown restart value to 10
+[interventions] <1.0s>     corruption_skaven added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     skv_skaven_corruption added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     multi_turn_recruitment added trigger condition for event RecruitmentItemIssuedByPlayer
+[interventions] <1.0s>     black_arks added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     skv_menace_below added trigger condition for event ScriptEventPreBattlePanelOpened
+[interventions] <1.0s>     skaven_underworld added trigger condition for event GarrisonResidenceExposedToFaction
+[interventions] <1.0s>     plague added trigger condition for event MilitaryForceInfectionEvent
+[interventions] <1.0s>     plague added trigger condition for event RegionInfectionEvent
+[interventions] <1.0s>     in_death_night_turn_one added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_death_night_respected added trigger condition for event ScriptEventDeathNightLevel3
+[interventions] <1.0s>     in_death_night_depleted added trigger condition for event ScriptEventDeathNightLevel1
+[interventions] <1.0s>     in_death_night_ready added trigger condition for event ScriptEventRiteUnlocked
+[interventions] <1.0s>     in_death_night_triggered added trigger condition for event ScriptEventDeathNightTriggered
+[interventions] <1.0s>     in_death_night_morathi added trigger condition for event ScriptEventDeathMorathiDefeated
+[interventions] <1.0s>     in_death_night_alarielle added trigger condition for event ScriptEventDeathAlarielleDefeated
+[interventions] <1.0s>     in_blood_voyage_spawned added trigger condition for event ScriptEventDeathBloodVoyage
+[interventions] <1.0s>     in_blood_voyage_destroyed added trigger condition for event ScriptEventDeathBloodVoyageDead
+[interventions] <1.0s>     in_sword_of_khaine_available added trigger condition for event ScriptEventSwordAvailable
+[interventions] <1.0s>     in_sword_of_khaine_player_claimed added trigger condition for event ScriptEventSwordClaimedByPlayer
+[interventions] <1.0s>     in_sword_of_khaine_ai_claimed added trigger condition for event ScriptEventSwordClaimedByAI
+[interventions] <1.0s>     in_sword_of_khaine_stuck added trigger condition for event ScriptEventSwordStuck
+[interventions] <1.0s>     in_sword_of_khaine_returned added trigger condition for event ScriptEventSwordReturned
+[interventions] <1.0s>     in_sword_of_khaine_dilemma added trigger condition for event ScriptEventSwordDilemmaFirst
+[interventions] <1.0s>     assassination_targets_first_targets added trigger condition for event ScriptEventCampaignIntroComplete
+[interventions] <1.0s>     assassination_targets_first_kill added trigger condition for event ScriptEventAssassinationFirstTargetKilled
+[interventions] <1.0s>     assassination_targets_kill_all_targets added trigger condition for event ScriptEventAssassinationAllTargetsKilled
+[interventions] <1.0s>     assassination_targets_new_targets added trigger condition for event ScriptEventAssassinationNewTargets
+[interventions] <1.0s>     in_protector_of_ulthuan_inner_gained added trigger condition for event ScriptEventDefenderOfUlthuanInnerRegained
+[interventions] <1.0s>     in_protector_of_ulthuan_inner_lost added trigger condition for event ScriptEventDefenderOfUlthuanInnerLost
+[interventions] <1.0s>     in_protector_of_ulthuan_unity added trigger condition for event ScriptEventDefenderOfUlthuanUnited
+[interventions] <1.0s>     in_protector_of_ulthuan_outer_lost added trigger condition for event ScriptEventDefenderOfUlthuanOuterLost
+[interventions] <1.0s>     in_power_of_nature added trigger condition for event ScriptEventPowerOfNatureTriggered
+[interventions] <1.0s>     in_mortal_worlds_torment_stage_one added trigger condition for event ScriptEventMortalWorldsTorment1
+[interventions] <1.0s>     in_mortal_worlds_torment_stage_two added trigger condition for event ScriptEventMortalWorldsTorment2
+[interventions] <1.0s>     in_mortal_worlds_torment_stage_three added trigger condition for event ScriptEventMortalWorldsTorment3
+[interventions] <1.0s>     in_treasure_map_mission added trigger condition for event ScriptEventIssueTreasureMapMission
+[interventions] <1.0s>     in_full_treasure_map_log added trigger condition for event ScriptEventIssueTreasureMapMissionFullLog
+[interventions] <1.0s>     in_first_treasure_map_mission_succeeded added trigger condition for event ScriptEventFirstTreasureMapMissionSucceeded
+[interventions] <1.0s>     in_fifth_treasure_map_mission_succeeded added trigger condition for event ScriptEventFifthTreasureMapMissionSucceeded
+[interventions] <1.0s>     in_treasure_not_found added trigger condition for event ScriptEventTreasureSearchFailed
+[interventions] <1.0s>     in_ulthuan_monster_first_attack added trigger condition for event ScriptEventUlthuanMonsterAttacksSea
+[interventions] <1.0s>     in_ulthuan_monster_first_attack added trigger condition for event ScriptEventUlthuanMonsterAttacksSettlement
+[interventions] <1.0s>     in_ulthuan_monster_second_attack added trigger condition for event ScriptEventUlthuanMonsterAttacksSea
+[interventions] <1.0s>     in_ulthuan_monster_second_attack added trigger condition for event ScriptEventUlthuanMonsterAttacksSettlement
+[interventions] <1.0s>     in_ulthuan_monster_attacks_player_settlement added trigger condition for event ScriptEventUlthuanMonsterAttacksSettlement
+[interventions] <1.0s>     in_ulthuan_monster_under_player_control added trigger condition for event ScriptEventUlthuanMonsterUnderPlayerControl
+[interventions] <1.0s>     in_player_infamy_grows added trigger condition for event ScriptEventPlayerInfamyIncreases
+[interventions] <1.0s>     in_player_climbs_infamy_list added trigger condition for event ScriptEventPlayerClimbsInfamyList
+[interventions] <1.0s>     in_player_tops_infamy_list added trigger condition for event ScriptEventPlayerTopsInfamyList
+[interventions] <1.0s>     in_rogue_army_sighted added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_pieces_of_eight_tab_opened added trigger condition for event ComponentLClickUp
+[interventions] <1.0s>     in_first_piece_of_eight_collected added trigger condition for event ScriptEventPieceOfEightCollected
+[interventions] <1.0s>     in_fourth_piece_of_eight_collected added trigger condition for event ScriptEventPieceOfEightCollected
+[interventions] <1.0s>     in_all_pieces_of_eight_collected added trigger condition for event ScriptEventPieceOfEightCollected
+[interventions] <1.0s>     post_normal_battle_pirate_loyalty added trigger condition for event ScriptEventHumanWinsFieldBattle
+[interventions] <1.0s>     in_low_pirate_loyalty set turn countdown restart value to 8
+[interventions] <1.0s>     in_low_pirate_loyalty added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     pirate_civil_war added trigger condition for event FactionCivilWarOccured
+[interventions] <1.0s>     fleet_office added trigger condition for event PanelOpenedCampaign
+[interventions] <1.0s>     post_siege_battle_pirate_cove added trigger condition for event ScriptEventPlayerWinsSettlementBattle
+[interventions] <1.0s>     pre_island_battle_options added trigger condition for event ScriptEventPreBattlePanelOpenedField
+[interventions] <1.0s>     puzzle_dice added trigger condition for event DilemmaIssuedEvent
+[interventions] <1.0s>     puzzle_clock added trigger condition for event DilemmaIssuedEvent
+[interventions] <1.0s>     puzzle_numbers added trigger condition for event DilemmaIssuedEvent
+[interventions] <1.0s>     puzzle_odd_one_out added trigger condition for event DilemmaIssuedEvent
+[interventions] <1.0s>     in_sacrifices_to_sotek_post_battle_option added trigger condition for event ScriptEventHumanWinsFieldBattle
+[interventions] <1.0s>     in_sacrifices_to_sotek_pooled_increase added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_sacrifices_to_sotek_sacrifice_ready added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_sacrifices_to_sotek_sotek_available added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_sacrifices_to_sotek_unlocked_tier_2 added trigger condition for event ScriptEventSacrificeTier2Unlocked
+[interventions] <1.0s>     in_sacrifices_to_sotek_unlocked_tier_3 added trigger condition for event ScriptEventSacrificeTier3Unlocked
+[interventions] <1.0s>     in_prophecy_turn_one added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_prophecy_stage_1_completed added trigger condition for event ScriptEventPoSStage1Completed
+[interventions] <1.0s>     in_prophecy_stage_2_completed added trigger condition for event ScriptEventPoSStage2Completed
+[interventions] <1.0s>     in_prophecy_stage_3_completed added trigger condition for event ScriptEventSacrificeTier5Unlocked
+[interventions] <1.0s>     in_bretonnian_vows_button_clicked added trigger condition for event ScriptEventBretonnianVowsButtonClicked
+[interventions] <1.0s>     in_bretonnian_vows_knights_vow_completed added trigger condition for event ScriptEventBretonniaKnightsVowCompleted
+[interventions] <1.0s>     in_bretonnian_vows_questing_vow_completed added trigger condition for event ScriptEventBretonniaQuestingVowCompleted
+[interventions] <1.0s>     in_bretonnian_vows_grail_vow_completed added trigger condition for event ScriptEventBretonniaGrailVowCompleted
+[interventions] <1.0s>     in_ikit_workshop_turn_one added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_ikit_workshop_button_clicked added trigger condition for event ScriptEventForbiddenWorkshopButtonClicked
+[interventions] <1.0s>     in_ikit_workshop_panel_opened added trigger condition for event ScriptEventIkitWorkshopPanelOpened
+[interventions] <1.0s>     in_ikit_workshop_upgrade_ready added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_ikit_workshop_completed_2_upgrades added trigger condition for event ScriptEventPlayer2WorkshopUpgrades
+[interventions] <1.0s>     in_ikit_workshop_first_victory added trigger condition for event ScriptEventHumanWinsBattle
+[interventions] <1.0s>     in_ikit_workshop_nuke_purchase_available added trigger condition for event ScriptEventPlayerNukeReadyToBuy
+[interventions] <1.0s>     in_ikit_workshop_completed_5_upgrades added trigger condition for event ScriptEventPlayer5WorkshopUpgrades
+[interventions] <1.0s>     in_ikit_workshop_upgraded_workshop added trigger condition for event ScriptEventPlayerWorkshopUpgraded
+[interventions] <1.0s>     in_ikit_workshop_prebattle_with_nuke added trigger condition for event ScriptEventPreBattlePanelOpened
+[interventions] <1.0s>     in_ikit_workshop_10_warp_fuel added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_under_empire_post_settlement_battle added trigger condition for event ScriptEventPlayerWinsSettlementBattle
+[interventions] <1.0s>     in_under_empire_player_establishes added trigger condition for event ScriptEventPlayerUnderEmpireEstablished
+[interventions] <1.0s>     in_under_empire_building_completed added trigger condition for event ScriptEventUnderEmpireDoomsphereStarted
+[interventions] <1.0s>     in_under_empire_player_discovered added trigger condition for event ScriptEventUnderEmpirePlayerDiscovered
+[interventions] <1.0s>     in_under_empire_ai_discovered added trigger condition for event ScriptEventUnderEmpireAIDiscovered
+[interventions] <1.0s>     in_under_empire_player_removes added trigger condition for event ScriptEventUnderEmpireRemovedByPlayer
+[interventions] <1.0s>     in_under_empire_doomsphere_started added trigger condition for event ScriptEventUnderEmpireDoomsphereStarted
+[interventions] <1.0s>     in_under_empire_doomsphere_completed added trigger condition for event ScriptEventUnderEmpireDoomsphereCompleted
+[interventions] <1.0s>     in_under_empire_player_war_camp_completed added trigger condition for event ScriptEventUnderEmpirePlayerWarCamp
+[interventions] <1.0s>     in_under_empire_ai_war_camp_completed added trigger condition for event ScriptEventUnderEmpireAIWarCamp
+[interventions] <1.0s>     in_under_empire_agent_in_region added trigger condition for event ScriptEventUnderEmpireAgentInRegion
+[interventions] <1.0s>     in_under_empire_ai_doomsphere_completed added trigger condition for event ScriptEventUnderEmpireAIDoomsphereCompleted
+[interventions] <1.0s>     in_under_empire_ai_doomsphere_completed_followup added trigger condition for event ScriptEventUnderEmpireAIDoomsphereCompletedFollowUp
+[interventions] <1.0s>     in_empire_racial_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_elector_counts_open_panel added trigger condition for event ScriptEventElectorCountButtonClicked
+[interventions] <1.0s>     in_elector_counts_occupy_capital added trigger condition for event ScriptEventElectorCapitalTaken
+[interventions] <1.0s>     in_elector_counts_appoint_elector added trigger condition for event ScriptEventElectorAppointed
+[interventions] <1.0s>     in_imperial_authority_low_negative_authority added trigger condition for event PooledResourceEffectChangedEvent
+[interventions] <1.0s>     in_imperial_authority_high_negative_authority added trigger condition for event PooledResourceEffectChangedEvent
+[interventions] <1.0s>     in_imperial_authority_civil_war added trigger condition for event DilemmaIssuedEvent
+[interventions] <1.0s>     in_imperial_authority_political_event added trigger condition for event DilemmaIssuedEvent
+[interventions] <1.0s>     in_imperial_authority_invasion_event added trigger condition for event DilemmaIssuedEvent
+[interventions] <1.0s>     in_imperial_authority_confederation_event added trigger condition for event DilemmaIssuedEvent
+[interventions] <1.0s>     in_imperial_authority_declare_war_on_elector added trigger condition for event ScriptEventImperialAuthorityWarDeclaredOnElector
+[interventions] <1.0s>     in_imperial_authority_elector_killed added trigger condition for event ScriptEventImperialAuthorityElectorKilled
+[interventions] <1.0s>     in_prestige_gained added trigger condition for event ScriptEventPrestigeGained
+[interventions] <1.0s>     in_gotrek_and_felix_pub_built added trigger condition for event ScriptEventGotrekAndFelixPubBuilt
+[interventions] <1.0s>     in_gotrek_and_felix_dilemma_event added trigger condition for event DilemmaIssuedEvent
+[interventions] <1.0s>     in_gotrek_and_felix_departed added trigger condition for event ScriptEventGotrekAndFelixDepart
+[interventions] <1.0s>     in_mandate_gained added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_mandate_level_2 added trigger condition for event PooledResourceEffectChangedEvent
+[interventions] <1.0s>     in_mandate_level_3 added trigger condition for event PooledResourceEffectChangedEvent
+[interventions] <1.0s>     in_mandate_losing_settlement added trigger condition for event ScriptEventMandateLostSettlement
+[interventions] <1.0s>     in_mandate_supplies_dilemma added trigger condition for event DilemmaIssuedEvent
+[interventions] <1.0s>     in_hostility_gained added trigger condition for event PooledResourceEffectChangedEvent
+[interventions] <1.0s>     in_hostility_level_1 added trigger condition for event PooledResourceEffectChangedEvent
+[interventions] <1.0s>     in_hostility_level_3 added trigger condition for event PooledResourceEffectChangedEvent
+[interventions] <1.0s>     in_hostility_level_5 added trigger condition for event PooledResourceEffectChangedEvent
+[interventions] <1.0s>     in_hostility_defeat_spawned_army added trigger condition for event CharacterConvalescedOrKilled
+[interventions] <1.0s>     in_hostility_resource_degrades added trigger condition for event ScriptEventHostilityDecreased
+[interventions] <1.0s>     in_hostility_level_degrades added trigger condition for event PooledResourceEffectChangedEvent
+[interventions] <1.0s>     in_hunters_open_panel added trigger condition for event ScriptEventWulfhartsHuntersButtonClicked
+[interventions] <1.0s>     in_hunters_first_hunter_unlocked added trigger condition for event HunterUnlocked
+[interventions] <1.0s>     in_hunters_first_hunter_story_complete added trigger condition for event ScriptEventHunterStoryCompleted
+[interventions] <1.0s>     in_hunters_all_hunters_unlocked added trigger condition for event HunterUnlocked
+[interventions] <1.0s>     in_hunters_all_hunters_stories_completed added trigger condition for event ScriptEventHunterStoryCompleted
+[interventions] <1.0s>     in_wulfhart_campaign_gorrok_defeated added trigger condition for event GorRokDefeated
+[interventions] <1.0s>     in_wulfhart_campaign_final_battle added trigger condition for event MissionIssued
+[interventions] <1.0s>     in_chaos_racial_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_defence_of_the_great_plan_first_settlement_victory added trigger condition for event ScriptEventPlayerWinsSettlementBattle
+[interventions] <1.0s>     in_defence_of_the_great_plan_first_time_gifting added trigger condition for event CharacterPerformsSettlementOccupationDecision
+[interventions] <1.0s>     in_defence_of_the_great_plan_open_panel added trigger condition for event ScriptEventDotGPButtonClicked
+[interventions] <1.0s>     in_defence_of_the_great_plan_5_temples added trigger condition for event ScriptEventDotGP5Temples
+[interventions] <1.0s>     in_defence_of_the_great_plan_temple_unit_available added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_defence_of_the_great_plan_1_god_complete added trigger condition for event ScriptEventDotGPGodCompleted
+[interventions] <1.0s>     in_defence_of_the_great_plan_2_gods_complete added trigger condition for event ScriptEventDotGPGodCompleted
+[interventions] <1.0s>     in_defence_of_the_great_plan_3_gods_complete added trigger condition for event ScriptEventDotGPGodCompleted
+[interventions] <1.0s>     in_jungle_nexus added trigger condition for event CharacterCreated
+[interventions] <1.0s>     in_warm_blood_invaders_turn_2 added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_warm_blood_invaders_hunter_killed added trigger condition for event ScriptEventWarmbloodInvadersHunterKilled
+[interventions] <1.0s>     in_warm_blood_invaders_all_hunters_killed added trigger condition for event ScriptEventWarmbloodInvadersHunterKilled
+[interventions] <1.0s>     in_nakai_campaign_final_battle added trigger condition for event MissionIssued
+[interventions] <1.0s>     in_desert_thirst added trigger condition for event CharacterEntersGarrison
+[interventions] <1.0s>     in_shadowy_dealings_open_panel added trigger condition for event ScriptEventShadowyDealingsPanelOpened
+[interventions] <1.0s>     in_shadowy_dealings_clan_contracts added trigger condition for event ScriptEventClanButtonClicked
+[interventions] <1.0s>     in_shadowy_dealings_action_completed added trigger condition for event RitualCompletedEvent
+[interventions] <1.0s>     in_possession_start added trigger condition for event ScriptEventPlayerStartsOpenCampaignFromNormal
+[interventions] <1.0s>     in_possession_elixir added trigger condition for event ScriptEventElixirButtonClicked
+[interventions] <1.0s>     in_possession_full_control added trigger condition for event PooledResourceEffectChangedEvent
+[interventions] <1.0s>     in_possession_full_possession added trigger condition for event ScriptEventMalusPossessedPostBattle
+[interventions] <1.0s>     in_possession_5 added trigger condition for event PooledResourceEffectChangedEvent
+[interventions] <1.0s>     in_whispers_issued added trigger condition for event MissionIssued
+[interventions] <1.0s>     in_whispers_succeeded added trigger condition for event MissionSucceeded
+[interventions] <1.0s>     in_malekith_favour added trigger condition for event ScriptEventWitchKingRiteUnlocked
+[interventions] <1.0s>     in_malus_scrolls_early added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_malus_scrolls_mid added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_imrik_dragon_spawn added trigger condition for event ScriptEventImrikDragonMarkerSpawn
+[interventions] <1.0s>     in_imrik_dragon_enter added trigger condition for event ScriptEventImrikDragonMarkerEnter
+[interventions] <1.0s>     in_imrik_dragon_quest_trigger added trigger condition for event ScriptEventImrikDragonBattleSpawn
+[interventions] <1.0s>     in_imrik_dragon_quest_success_one added trigger condition for event ScriptEventImrikDragonBattleWinOne
+[interventions] <1.0s>     in_imrik_dragon_quest_success_two added trigger condition for event ScriptEventImrikDragonBattleWinTwo
+[interventions] <1.0s>     in_imrik_dragon_quest_success_five added trigger condition for event ScriptEventImrikDragonBattleWinFive
+[interventions] <1.0s>     in_imrik_dragon_dilemma_non_quest added trigger condition for event ScriptEventImrikDragonDilemmaNonBattle
+[interventions] <1.0s>     in_imrik_dragon_encounter_generic added trigger condition for event ScriptEventImrikDragonEncounterGeneric
+[interventions] <1.0s>     in_greenskins_underway_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     raiding_camp_stance_possible added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     wagh_resource_gained added trigger condition for event ScriptEventWaghBattle
+[interventions] <1.0s>     wagh_trigger added trigger condition for event ScriptEventWaghResourceMax
+[interventions] <1.0s>     wagh_trigger_reminder added trigger condition for event ScriptEventWaghReminder
+[interventions] <1.0s>     wagh_select added trigger condition for event ScriptEventWaghSelect
+[interventions] <1.0s>     wagh_god_select added trigger condition for event ScriptEventWaghSelect
+[interventions] <1.0s>     wagh_success added trigger condition for event PlayerWaghEndedSuccessful
+[interventions] <1.0s>     wagh_failure added trigger condition for event PlayerWaghEndedUnsuccessful
+[interventions] <1.0s>     wagh_transported_army added trigger condition for event ScriptEventWaghTransportedArmies
+[interventions] <1.0s>     yvresse_warning added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_mists_of_yvresse_unlocked added trigger condition for event ScriptEventMistsOfYvresseUnlocked
+[interventions] <1.0s>     in_mists_of_yvresse_activated added trigger condition for event RitualCompletedEvent
+[interventions] <1.0s>     in_yvresse_defence_introduction added trigger condition for event ScriptEventPlayerStartsOpenCampaignFromNormal
+[interventions] <1.0s>     in_yvresse_defence_reminder added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_yvresse_defence_increased_1 added trigger condition for event ScriptEventYvresseDefenceOne
+[interventions] <1.0s>     in_yvresse_defence_increased_2 added trigger condition for event ScriptEventYvresseDefenceTwo
+[interventions] <1.0s>     in_yvresse_defence_increased_3 added trigger condition for event ScriptEventYvresseDefenceThree
+[interventions] <1.0s>     in_athel_tamarha_panel_open added trigger condition for event ScriptEventAthelTamarhaPanelOpened
+[interventions] <1.0s>     in_athel_tamarha_mistwalker added trigger condition for event UnitTrained
+[interventions] <1.0s>     in_athel_tamarha_prisoner added trigger condition for event IncidentOccuredEvent
+[interventions] <1.0s>     in_athel_tamarha_prison_action added trigger condition for event PrisonActionTakenEvent
+[interventions] <1.0s>     in_athel_tamarha_upgrade added trigger condition for event RitualCompletedEvent
+[interventions] <1.0s>     in_groms_waaagh added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_food_merchant_first_appears added trigger condition for event ScriptEventFoodMerchantSpawned
+[interventions] <1.0s>     in_food_merchant_dilemma added trigger condition for event DilemmaIssuedEvent
+[interventions] <1.0s>     in_groms_cauldron_panel_open added trigger condition for event ScriptEventGromsCauldronPanelOpened
+[interventions] <1.0s>     in_groms_cauldron_ingredient added trigger condition for event IngredientUnlocked
+[interventions] <1.0s>     in_groms_cauldron_recipe added trigger condition for event FactionCookedDish
+[interventions] <1.0s>     in_salvage_post_battle added trigger condition for event ScriptEventPlayerWinsBattle
+[interventions] <1.0s>     in_salvage_acquired added trigger condition for event CharacterSelectedWithUnitUpgradeUnlockedAndAffordable
+[interventions] <1.0s>     in_salvage_upgraded added trigger condition for event UnitEffectPurchased
+[interventions] <1.0s>     in_forge_of_daith added trigger condition for event ScriptEventForgeOfDaithFirstIncident
+[interventions] <1.0s>     in_worldroots_pacification added trigger condition for event ScriptEventPlayerWinsFieldBattle
+[interventions] <1.0s>     in_worldroots_oak_of_ages added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_worldroots_markers added trigger condition for event ScriptEventMarkerSpawned
+[interventions] <1.0s>     in_worldroots_button added trigger condition for event ScriptEventWorldrootsButtonClicked
+[interventions] <1.0s>     in_worldroots_button added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_worldroots_teleport added trigger condition for event ScriptEventDeeprootsUnlocked
+[interventions] <1.0s>     in_worldroots_amber added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_worldroots_rebirth added trigger condition for event ScriptEventForestRitualAvailable
+[interventions] <1.0s>     in_worldroots_invasions added trigger condition for event ScriptEventMarkerSpawned
+[interventions] <1.0s>     in_aspects added trigger condition for event CharacterSelected
+[interventions] <1.0s>     in_wild_spirits added trigger condition for event CharacterSelected
+[interventions] <1.0s>     in_spites added trigger condition for event ScriptEventRaiseForceButtonClicked
+[interventions] <1.0s>     in_flesh_lab_growth_juice added trigger condition for event ScriptEventPlayerWinsBattle
+[interventions] <1.0s>     in_flesh_lab_monster_pack added trigger condition for event IncidentOccuredEvent
+[interventions] <1.0s>     in_flesh_lab_augment_unlocked added trigger condition for event UnitEffectPurchased
+[interventions] <1.0s>     in_flesh_lab_upgrades added trigger condition for event RitualCompletedEvent
+[interventions] <1.0s>     in_rakarth_monster_pens added trigger condition for event ScriptEventRakarthBeastIncidentGenerated
+[interventions] <1.0s>     in_rakarth_raiding added trigger condition for event ScriptEventRakarthBeastIncidentGenerated
+[interventions] <1.0s>     in_rakarth_settlements added trigger condition for event CharacterPerformsSettlementOccupationDecision
+[interventions] <1.0s>     in_rakarth_rite added trigger condition for event ScriptEventRakarthRiteUnlocked
+[interventions] <1.0s>     in_silent_sanctums_point_gained added trigger condition for event ScriptEventOxyFirstStoneGained
+[interventions] <1.0s>     in_silent_sanctums_constructed added trigger condition for event ScriptEventOxyFirstSanctumConstructed
+[interventions] <1.0s>     in_threat_map_first_mission_issued added trigger condition for event ScriptEventOxyThreatMapCreated
+[interventions] <1.0s>     in_threat_map_panel_open_1 added trigger condition for event PanelOpenedCampaign
+[interventions] <1.0s>     in_threat_map_in_threat_map_panel_open_2 added trigger condition for event PanelOpenedCampaign
+[interventions] <1.0s>     in_threat_map_in_threat_map_panel_open_3 added trigger condition for event PanelOpenedCampaign
+[interventions] <1.0s>     in_threat_map_first_mission_complete added trigger condition for event ScriptEventOxyThreatMapSuccess
+[interventions] <1.0s>     in_taurox_rampage_first_battle added trigger condition for event ScriptEventPlayerWinsBattle
+[interventions] <1.0s>     in_taurox_rampage_first_threshold added trigger condition for event ScriptEventTauroxRampageThresholdReached
+[interventions] <1.0s>     in_taurox_rampage_momentum_lost added trigger condition for event ScriptEventTauroxRampageMomentumLost
+[interventions] <1.0s>     in_taurox_rampage_over added trigger condition for event ScriptEventTauroxRampageOver
+[interventions] <1.0s>     in_taurox_rampage_success added trigger condition for event ScriptEventTauroxRampageSuccess
+[interventions] <1.0s>     in_beastmen_racial_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_beastmen_horde_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_beastmen_bestial_rage_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     low_bestial_rage added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_beastmen_beast_paths_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_beastmen_hidden_encampment_stance_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_beastmen_hidden_encampment_stance_advice added trigger condition for event ScriptEventPlayerBattleSequenceCompleted
+[interventions] <1.0s>     in_bloodgrounds_herdstone added trigger condition for event ScriptEventPlayerWinsSettlementAttackBattle
+[interventions] <1.0s>     in_bloodgrounds_regions added trigger condition for event ScriptEventBloodgroundsHerdstoneCreated
+[interventions] <1.0s>     in_bloodgrounds_settlements added trigger condition for event ScriptEventPlayerWinsSettlementAttackBattle
+[interventions] <1.0s>     in_bloodgrounds_first_raze added trigger condition for event CharacterPerformsSettlementOccupationDecision
+[interventions] <1.0s>     in_bloodgrounds_all_razed added trigger condition for event ScriptEventRitualofRuinUnlocked
+[interventions] <1.0s>     in_bloodgrounds_ritual_complete added trigger condition for event ScriptEventRitualofRuinPerformed
+[interventions] <1.0s>     in_beastmen_technology_panel_opened added trigger condition for event ScriptEventTechnologyPanelOpened
+[interventions] <1.0s>     in_marks_of_ruination_turn_two added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_marks_of_ruination_first_threshold added trigger condition for event ScriptEventMarksofRuinationThreshold
+[interventions] <1.0s>     in_marks_of_ruination_completed added trigger condition for event ScriptEventMarksofRuinationCompleted
+[interventions] <1.0s>     in_forge_opened added trigger condition for event ScriptEventDwarfForgePanelOpened
+[interventions] <1.0s>     in_forge_first_part_recovered added trigger condition for event ScriptEventForgeArtefactPartReceived
+[interventions] <1.0s>     in_artefacts_first_pair_recovered added trigger condition for event ScriptEventForgeArtefactPair
+[interventions] <1.0s>     in_artefacts_first_artefact_forged added trigger condition for event ScriptEventArtefactsForgedOne
+[interventions] <1.0s>     in_artefacts_third_artefact_forged added trigger condition for event ScriptEventArtefactsForgedThree
+[interventions] <1.0s>     in_artefacts_all_artefact_forged added trigger condition for event ScriptEventArtefactsForgedAll
+[interventions] <1.0s>     grudges_advice added trigger condition for event ScriptEventPlayerAcceptsMission
+[interventions] <1.0s>     in_dwarfs_racial_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_dwarfs_underway_advice added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_oathgold added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     in_dwarf_runes added trigger condition for event RitualCompletedEvent
+[interventions] <1.0s>     in_grudges_low_severity added trigger condition for event CampaignEffectsBundleAwarded
+[interventions] <1.0s>     in_grudges_high_severity added trigger condition for event CampaignEffectsBundleAwarded
+[interventions] <1.0s>     storm_of_magic_pre_battle added trigger condition for event PanelOpenedCampaign
+[interventions] <1.0s>     daemon_prince_post_battle added trigger condition for event PanelOpenedCampaign
+[interventions] <1.0s>     khorne_ascendancy added trigger condition for event ScriptEventNewGodAscendant
+[interventions] <1.0s>     nurgle_ascendancy added trigger condition for event ScriptEventNewGodAscendant
+[interventions] <1.0s>     tzeentch_ascendancy added trigger condition for event ScriptEventNewGodAscendant
+[interventions] <1.0s>     slaanesh_ascendancy added trigger condition for event ScriptEventNewGodAscendant
+[interventions] <1.0s>     ogre_meat_pre_battle added trigger condition for event PanelOpenedCampaign
+[interventions] <1.0s>     ogre_contracts added trigger condition for event ScriptEventOgreContractsIssued
+[interventions] <1.0s>     low_devotion added trigger condition for event ScriptEventChaosIncursionAgainstFaction
+[interventions] <1.0s>     motherland_ritual_player added trigger condition for event ScriptEventFactionPerformsMotherlandRitual
+[interventions] <1.0s>     motherland_ritual_other_player added trigger condition for event ScriptEventFactionPerformsMotherlandRitual
+[interventions] <1.0s>     motherland_ritual_other_player_followers added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     slaanesh_resurrect_faction added trigger condition for event PanelOpenedCampaign
+[interventions] <1.0s>     winds_of_magic_weak added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     winds_of_magic_low_reserve added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     winds_of_magic_high_reserve added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     exalted_greater_daemon added trigger condition for event ScriptEventHeraldUpgradeChance
+[interventions] <1.0s>     item_fusing added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     ogre_merc_recruitment added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     daemonic_progression_item added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     request_foreign_army added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     khorne added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     nurgle added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     slaanesh added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     tzeentch added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     kislev added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     cathay added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     ogres added trigger condition for event ScriptEventPlayerFactionTurnStart
+[interventions] <1.0s>     ataman_dilemma added trigger condition for event ProvinceGovernorshipNewDecisionAvailable
+[interventions] <1.0s>     in_plans_scroll added trigger condition for event ComponentLClickUp
+[interventions] <1.0s>     item_sets added trigger condition for event FactionGainedAncillary
+[interventions] <1.1s>     in_daemon_prince_customisation added trigger condition for event PanelClosedCampaign
+[interventions] <1.1s>     in_daemon_prince_customisation added trigger condition for event NavigableToursStarted
+[interventions] <1.1s>     in_changing_of_the_ways added trigger condition for event PanelClosedCampaign
+[interventions] <1.1s>     in_changing_of_the_ways added trigger condition for event NavigableToursStarted
+[interventions] <1.1s>     in_changing_of_the_ways added trigger condition for event MissionIssued
+[interventions] <1.1s>     in_caravans added trigger condition for event PanelOpenedCampaign
+[interventions] <1.1s>     in_bhashiva_caravans added trigger condition for event PanelOpenedCampaign
+[interventions] <1.1s>     in_end_turn_camera added trigger condition for event FactionTurnStart
+[interventions] <1.1s>     in_witchs_hut added trigger condition for event PanelClosedCampaign
+[interventions] <1.1s>     in_hexes added trigger condition for event PanelClosedCampaign
+[interventions] <1.1s>     in_blessings added trigger condition for event ScriptEventPreBattlePanelOpened
+[interventions] <1.1s>     in_curses added trigger condition for event ScriptEventPreBattlePanelOpened
+[interventions] <1.1s>     in_schemes added trigger condition for event PanelClosedCampaign
+[interventions] <1.1s>     in_formless_horror added trigger condition for event ScriptEventChangelingGainsForm
+[interventions] <1.1s>     in_matters_of_state added trigger condition for event PanelOpenedCampaign
+[interventions] <1.1s>     in_empowering_the_compass added trigger condition for event FactionTurnStart
+[narrative] <1.1s>     * wh3_ie_narrative_events.lua loaded
+[narrative] <1.1s>     * wh3_narrative_loader.lua loaded
+[narrative] <1.1s>     * wh3_narrative_event_templates.lua loaded
+[narrative] <1.1s>     * wh3_narrative_shared_faction_data.lua loaded
+[narrative] <1.1s>     * wh3_narrative_shared_chains.lua loaded
+[design] <1.2s>     *** Caravans script loaded ***
+[narrative] <1.2s>     [EVENT]nagash_begin_narrative(wh3_dlc29_nag_host_of_nagash): started, trigger condition monitors established for message StartPostHowTheyPlay
+[out] <1.4s>     #### Adding ulric_decrees_initiatives_config ####
+[design] <1.4s>     *** Schemers script loaded ***
+[design] <1.5s>     *** Chaotic plans script loaded ***
+[out] <3.6s>     
+[out] <3.6s>     ****************************
+[out] <3.6s>     Loading Mods
+[out] <3.6s>     	Loading mod file [script\_lib\mod\!glib_init.lua]
+[out] <3.6s>     		MCT.Init
+[out] <3.7s>     		Done loading mods!
+[out] <3.7s>     	Mod [script\_lib\mod\!glib_init.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\_lib\mod\debugging_helpers.lua]
+[out] <3.7s>     		qa_console.lua loaded
+[out] <3.7s>     	Mod [script\_lib\mod\debugging_helpers.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\_lib\mod\mixer_lib.lua]
+[out] <3.7s>     	Mod [script\_lib\mod\mixer_lib.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\_lib\mod\mixer_lib_campaign.lua]
+[out] <3.7s>     	Mod [script\_lib\mod\mixer_lib_campaign.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\_lib\mod\mixer_lib_frontend.lua]
+[out] <3.7s>     	Mod [script\_lib\mod\mixer_lib_frontend.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\_lib\mod\qa_console.lua]
+[out] <3.7s>     		qa_console.lua loaded
+[out] <3.7s>     	Mod [script\_lib\mod\qa_console.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\_lib\mod\test_script_here.lua]
+[out] <3.7s>     		
+[out] <3.7s>     		*** test_script_here.lua loaded - if you want to add test scripts to campaign, battle or the frontend, see the lua file working_data\script\_lib\mod\test_script_here.lua ***
+[out] <3.7s>     		
+[out] <3.7s>     	Mod [script\_lib\mod\test_script_here.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\!mixer_global_functions.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\!mixer_global_functions.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\!mixer_overrides.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\!mixer_overrides.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\battle_logging.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\battle_logging.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\building_logging.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\building_logging.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\can_equip_ancillary_test.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\can_equip_ancillary_test.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\cr_iee_campaign_ai.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\cr_iee_campaign_ai.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\cr_iee_mixer_unlocker.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\cr_iee_mixer_unlocker.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\cr_iee_ror_locks.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\cr_iee_ror_locks.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\cr_iee_wide_ruined_settlement_ui_fix.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\cr_iee_wide_ruined_settlement_ui_fix.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\edh_east_sea_charter_refuge.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\edh_east_sea_charter_refuge.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\edh_east_sea_charter_start.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\edh_east_sea_charter_start.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\edh_sariwa_campaign_appearance.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\edh_sariwa_campaign_appearance.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\mc_assault_campaign_appearance.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\mc_assault_campaign_appearance.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\mc_da_lien_crimson_moonstone.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\mc_da_lien_crimson_moonstone.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\mc_da_lien_skill_migration.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\mc_da_lien_skill_migration.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\mc_da_lien_visual_test.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\mc_da_lien_visual_test.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\mc_huyen_ve_campaign_test_items.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\mc_huyen_ve_campaign_test_items.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\mc_huyen_ve_name.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\mc_huyen_ve_name.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\mc_huyen_ve_quest_campaign.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\mc_huyen_ve_quest_campaign.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\mc_huyen_ve_quest_chain.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\mc_huyen_ve_quest_chain.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\mc_huyen_ve_quest_rewards.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\mc_huyen_ve_quest_rewards.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\mc_huyen_ve_quest_state.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\mc_huyen_ve_quest_state.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\mc_huyen_ve_start_at_long_vi.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\mc_huyen_ve_start_at_long_vi.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\mc_moonshadow_start.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\mc_moonshadow_start.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\mc_zhao_campaign_appearance.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\mc_zhao_campaign_appearance.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\mc_zhao_v36_migration.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\mc_zhao_v36_migration.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\mixer_unlocker.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\mixer_unlocker.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\rhox_vmp_confed_scroll.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\rhox_vmp_confed_scroll.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\show_realms_of_chaos.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\show_realms_of_chaos.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\siege_logging.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\siege_logging.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\spawn_characters_for_animators.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\spawn_characters_for_animators.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\waaagh_logging.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\waaagh_logging.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\zzzz_mc_aulorian_fleet_admiral.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\zzzz_mc_aulorian_fleet_admiral.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\zzzz_mc_aulorian_unit_names.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\zzzz_mc_aulorian_unit_names.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\zzzz_mc_aulorians.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\zzzz_mc_aulorians.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\zzzz_mc_compact_fleet_admiral.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\zzzz_mc_compact_fleet_admiral.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\zzzz_mc_compact_mc_assault_campaign_appearance.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\zzzz_mc_compact_mc_assault_campaign_appearance.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\zzzz_mc_compact_mc_zhao_campaign_appearance.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\zzzz_mc_compact_mc_zhao_campaign_appearance.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\zzzz_mc_compact_zzzz_mc_aulorian_unit_names.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\zzzz_mc_compact_zzzz_mc_aulorian_unit_names.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\zzzz_mc_thieu_uy_identity.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\zzzz_mc_thieu_uy_identity.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\zzzzzz_mc_aulorian_coastal_plunder.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\zzzzzz_mc_aulorian_coastal_plunder.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\zzzzzz_mc_aulorian_maritime_trade.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\zzzzzz_mc_aulorian_maritime_trade.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\zzzzzz_mc_fleet_deckhands.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\zzzzzz_mc_fleet_deckhands.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\zzzzzzzz_mc_aulorian_faction_identity.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\zzzzzzzz_mc_aulorian_faction_identity.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\zzzzzzzzzzzz_mc_v74_building_migration.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\zzzzzzzzzzzz_mc_v74_building_migration.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\zzzzzzzzzzzzzzzzzz_mc_no_tigers.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\zzzzzzzzzzzzzzzzzz_mc_no_tigers.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\zzzzzzzzzzzzzzzzzzzz_mc_dec01_character_cleanup.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\zzzzzzzzzzzzzzzzzzzz_mc_dec01_character_cleanup.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\mod\zzzzzzzzzzzzzzzzzzzzzz_mc_qa_runtime_state.lua]
+[out] <3.7s>     	Mod [script\campaign\mod\zzzzzzzzzzzzzzzzzzzzzz_mc_qa_runtime_state.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_campaign_chd_tower_of_zharr.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_campaign_chd_tower_of_zharr.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_campaign_norscan_vassal_personality.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_campaign_norscan_vassal_personality.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_endgame_will_of_hashut.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_endgame_will_of_hashut.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_episode_chaos_invasion.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_episode_chaos_invasion.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_fix_monster_hunt_button.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_fix_monster_hunt_button.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_khosun_forts.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_khosun_forts.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_load_wh3_main_combi_mods.lua]
+[out] <3.7s>     		
+[out] <3.7s>     		****************************
+[out] <3.7s>     		Loading Mods
+[out] <3.7s>     		****************************
+[out] <3.7s>     		
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_load_wh3_main_combi_mods.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_mct_options.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_mct_options.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_sea_lanes.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_sea_lanes.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh2_campaign_encounters_at_sea.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh2_campaign_encounters_at_sea.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh2_dlc16_wef_worldroots.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh2_dlc16_wef_worldroots.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh2_dlc17_bloodgrounds.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh2_dlc17_bloodgrounds.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh2_dlc17_bst_ruination_progression.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh2_dlc17_bst_ruination_progression.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_caravans_core.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_caravans_core.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_great_game.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_great_game.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_minor_cults.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_minor_cults.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_nurgle_plagues.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_nurgle_plagues.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_subjugation.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_subjugation.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc24_mother_ostankya.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc24_mother_ostankya.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc24_the_changeling.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc24_the_changeling.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc26_ogre_camps.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc26_ogre_camps.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc27_asur_domination.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc27_asur_domination.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc27_nor_pillaging.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc27_nor_pillaging.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc29_land_of_the_dead.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc29_land_of_the_dead.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc29_nag_black_pyramid.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc29_nag_black_pyramid.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc29_vampire_lairs.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc29_vampire_lairs.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_main_legendary_characters.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_main_legendary_characters.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh_campaign_setup.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh_campaign_setup.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh_dlc08_monster_hunt.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh_dlc08_monster_hunt.lua] loaded successfully
+[out] <3.7s>     	Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh_dlc08_monster_hunt_new_trophy_hunts.lua]
+[out] <3.7s>     	Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh_dlc08_monster_hunt_new_trophy_hunts.lua] loaded successfully
+[out] <3.7s>     ****************************
+[out] <3.7s>     
+[out] <3.7s>     
+[out] <3.7s>     ********************************************************************************
+[out] <3.7s>     main_warhammer event has occurred:: LoadingGame
+[out] <3.7s>     	output is shown on the savegame console spool - unique counter for this output is [1]
+[savegame] <3.7s>     
+[savegame] <3.7s>     ********************************************************************************
+[savegame] <3.7s>     main_warhammer event has occurred:: LoadingGame
+[savegame] <3.7s>     	unique counter for this output is [1]
+[savegame] <3.7s>     	Loading value long_savegame_strings_map [table: 0000000171792290]
+[savegame] <3.7s>     	Loading value __save_counter [1]
+[savegame] <3.7s>     	Loading value Invasion_Manager [table: 0000000171792810]
+[savegame] <3.7s>     		table: 0000000171792810
+[invasions] <3.7s>     Loaded invasion manager
+[savegame] <3.7s>     		There are no saved invasions
+[invasions] <3.7s>     	There are no saved invasions
+[savegame] <3.7s>     	load_override_state() called, output stamp is 1
+[ui] <3.7s>     nil
+[ui] <3.7s>     ****************
+[ui] <3.7s>     load_override_state() called, output stamp is 1
+[ui] <3.7s>     ending load_override_state() output, stamp 1
+[ui] <3.7s>     ****************
+[savegame] <3.7s>     	Loading value reemergence_persistent [table: 0000000171794020]
+[savegame] <3.7s>     	Loading value TRAIT_LORDS_RECORDS [table: 0000000171794498]
+[savegame] <3.7s>     	Loading value encounter_sea_spots [table: 0000000171794808]
+[savegame] <3.7s>     	Loading confed missions data
+[savegame] <3.7s>     	Finished loading confed missions data
+[savegame] <3.7s>     	Loading value episodes_manager [table: 0000000171794EE8]
+[savegame] <3.7s>     	Loading value wild_hunt_end_turn [-1]
+[savegame] <3.7s>     	Loading value wef_ai_personality_duration [60]
+[savegame] <3.7s>     	Loading value turns_until_event [25]
+[savegame] <3.7s>     	Loading value BLESSING_CURRENT_ARMIES [table: 0000000171795FC0]
+[savegame] <3.7s>     	Loading value BRET_LORDS_RECORDS [table: 0000000171796330]
+[savegame] <3.7s>     	Loading value NORSCA_ADVICE [table: 00000001717966A0]
+[savegame] <3.7s>     	Loading value Monster_hunts [table: 0000000171796A10]
+[savegame] <3.7s>     	Loading value Monster_hunts_ui_persistent [table: 0000000171796D80]
+[savegame] <3.7s>     	Loading value Monster_hunts_dev_force_enabled [false]
+[savegame] <3.7s>     	Loading value NURGLE_PLAGUE_LIST [table: 0000000171797EB0]
+[savegame] <3.7s>     	Loading value NURGLE_PLAGUE_LIST_COOLDOWNS [table: 0000000171798220]
+[savegame] <3.7s>     	Loading value NURGLE_PLAGUE_EVENT_COOLDOWN [0]
+[savegame] <3.7s>     	Loading value books_collected [0]
+[savegame] <3.7s>     	Loading value books_collected_list [table: 0000000171798850]
+[savegame] <3.7s>     	Loading value books_mission_regions [table: 0000000171798B68]
+[savegame] <3.7s>     	Loading value books_mission_characters [table: 0000000171798E80]
+[savegame] <3.7s>     	Loading value books_on_cooldown [table: 0000000171799198]
+[savegame] <3.7s>     	Loading value defender_of_ulthuan_level [1]
+[savegame] <3.7s>     	Loading value power_of_nature_regions [table: 00000001717996C0]
+[savegame] <3.7s>     	Loading value assassination_targets [table: 0000000171799A30]
+[savegame] <3.7s>     	Loading value harkon_personality [table: 0000000171799E50]
+[savegame] <3.7s>     	Loading value noctilus_war_counter [5]
+[savegame] <3.7s>     	Loading value treasure_map_list [table: 000000017179A270]
+[savegame] <3.7s>     	Loading value map_chance [15]
+[savegame] <3.7s>     	Loading value active_treasure [1]
+[savegame] <3.7s>     	Loading value level3_missions [1]
+[savegame] <3.7s>     	Loading value map_chance_increase_per_turn [0]
+[savegame] <3.7s>     	Loading value SotekProphecies [table: 000000017179B298]
+[savegame] <3.7s>     	Loading value gotrek_details [table: 000000017179BBE0]
+[savegame] <3.7s>     	Loading value ActiveBloodgrounds [table: 000000017179BFA8]
+[savegame] <3.7s>     	Loading value dancing_characters_fatigue_data [table: 000000017179C2C0]
+[savegame] <3.7s>     	Loading value dance_completed_record [table: 000000017179C5D8]
+[savegame] <3.7s>     	Loading value tech_bonuses [table: 000000017179C8F0]
+[savegame] <3.7s>     	Loading value characters_reforging [table: 000000017179CC60]
+[savegame] <3.7s>     	Loading value masque_of_attraction_invasion_keys [table: 000000017179CF78]
+[savegame] <3.8s>     	Loading value dlc27_nor_kinfolk [table: 000000017179D238]
+[savegame] <3.8s>     	Loading value exploited_regions [table: 000000017179D5A8]
+[savegame] <3.8s>     	Loading value traded_regions [table: 000000017179D8C0]
+[savegame] <3.8s>     	Loading value nag_mortarchs_persistent [table: 000000017179DC30]
+[savegame] <3.8s>     	Loading value MINOR_CULT_REGIONS [table: 000000017179DFA0]
+[savegame] <3.8s>     	Loading value MinorCult_mc_order_of_vaul [table: 000000017179E2B8]
+[savegame] <3.8s>     	Loading value MinorCult_mc_cult_of_painted_skin [table: 000000017179E5D0]
+[savegame] <3.8s>     	Loading value MinorCult_mc_silver_pinnacle [table: 000000017179E8E8]
+[savegame] <3.8s>     	Loading value MinorCult_mc_order_sacred_scythe [table: 000000017179EC00]
+[savegame] <3.8s>     	Loading value MinorCult_mc_dwarf_miners [table: 000000017179EF18]
+[savegame] <3.8s>     	Loading value MinorCult_mc_black_ark [table: 000000017179F230]
+[savegame] <3.8s>     	Loading value MinorCult_mc_cult_of_haendryk [table: 000000017179F548]
+[savegame] <3.8s>     	Loading value MinorCult_mc_cult_of_illumination [table: 000000017179F860]
+[savegame] <3.8s>     	Loading value MinorCult_mc_cult_of_ulric [table: 000000017179FB78]
+[savegame] <3.8s>     	Loading value MinorCult_mc_cult_of_myrmidia [table: 000000017179FE90]
+[savegame] <3.8s>     	Loading value MinorCult_mc_cult_of_ranald [table: 00000001717A01A8]
+[savegame] <3.8s>     	Loading value MinorCult_mc_cult_of_yellow_fang [table: 00000001717A04C0]
+[savegame] <3.8s>     	Loading value MinorCult_mc_cult_of_exquisite_cadaver [table: 00000001717A07D8]
+[savegame] <3.8s>     	Loading value MinorCult_mc_tilean_traders [table: 00000001717A0AF0]
+[savegame] <3.8s>     	Loading value MinorCult_mc_witch_hunters [table: 00000001717A0E08]
+[savegame] <3.8s>     	Loading value MinorCult_mc_cult_of_shallya [table: 00000001717A1120]
+[savegame] <3.8s>     	Loading value MinorCult_mc_dwarf_rangers [table: 00000001717A1438]
+[savegame] <3.8s>     	Loading value MinorCult_mc_grail_knight_grave [table: 00000001717A1750]
+[savegame] <3.8s>     	Loading value MinorCult_mc_assassins [table: 00000001717A1A68]
+[savegame] <3.8s>     	Loading value MinorCult_mc_cult_of_possessed [table: 00000001717A1D80]
+[savegame] <3.8s>     	Loading value MinorCult_mc_carnival_of_chaos [table: 00000001717A2098]
+[savegame] <3.8s>     	Loading value MinorCult_mc_warpstone_meteor [table: 00000001717A23B0]
+[savegame] <3.8s>     	Loading value MinorCult_mc_dwarf_builders [table: 00000001717A26C8]
+[savegame] <3.8s>     	Loading value MinorCult_mc_forge_of_hashut [table: 00000001717A29E0]
+[savegame] <3.8s>     	Loading value MinorCult_mc_ogre_mercs [table: 00000001717A2CF8]
+[savegame] <3.8s>     	Loading value MinorCult_mc_unearthed_tomb [table: 00000001717A3010]
+[savegame] <3.8s>     	Loading value MinorCult_mc_spawning_pool [table: 00000001717A3328]
+[savegame] <3.8s>     	Loading value MinorCult_mc_crimson_plague [table: 00000001717A3640]
+[savegame] <3.8s>     	Loading value MinorCult_mc_sartosan_vault [table: 00000001717A3958]
+[savegame] <3.8s>     	Loading value MinorCult_mc_cathayan_caravan [table: 00000001717A3C70]
+[savegame] <3.8s>     	Loading value MinorCult_mc_peg_street_pawnshop [table: 00000001717A3F88]
+[savegame] <3.8s>     	Loading value MinorCult_mc_purple_hand [table: 00000001717A42A0]
+[savegame] <3.8s>     	Loading value MinorCult_mc_underworld_sea [table: 00000001717A45B8]
+[savegame] <3.8s>     	Loading value MinorCult_mc_doomsphere [table: 00000001717A48D0]
+[savegame] <3.8s>     	Loading value MinorCult_mc_dark_gift [table: 00000001717A4BE8]
+[savegame] <3.8s>     	Loading value MinorCult_mc_chaos_portal [table: 00000001717A4F00]
+[savegame] <3.8s>     	Loading value MinorCult_mc_crimson_skull [table: 00000001717A5218]
+[savegame] <3.8s>     	Loading value MinorCult_mc_cult_of_pleasure [table: 00000001717A5530]
+[savegame] <3.8s>     	Loading value MinorCult_mc_the_cabal [table: 00000001717A5848]
+[savegame] <3.8s>     	Loading value MinorCult_mc_elven_enclave [table: 00000001717A5B60]
+[savegame] <3.8s>     ********************************************************************************
+[savegame] <3.8s>     
+[out] <3.8s>     ********************************************************************************
+[out] <3.8s>     
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FB7A8)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FB7C0)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FB868)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FB838)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FB7D8)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FB7F0)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FBB50)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FBC40)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FBAC0)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FBB80)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FBBE0)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FBAA8)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FB5F8)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FB928)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FBA48)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FBA30)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FB8F8)
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder refresh begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder eligible begin
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder before general_character
+[out] <17.0s>    [MC_ADMIRAL_TRACE] plunder general_character returned CHARACTER_SCRIPT_INTERFACE (000000011D3FB9A0)
+[ui] <48.6s>    
+[ui] <48.6s>    uicomponent button_predicted
+[ui] <48.6s>    	path from root:	root > campaign_space_bar_options > background > options_holder > key_parent > overlay_keys > key_region_happiness > public_order_filter_parent > button_predicted
+[ui] <48.6s>    	position on screen: [1780, -220], size: [161, 26], state: [selected_roll], visible: [false], priority: [60], interactive: [true]
+[ui] <48.6s>    
+[ui] <48.8s>    
+[ui] <48.8s>    uicomponent apply_player
+[ui] <48.8s>    	path from root:	root > hud_campaign > settings_panel > camera_settings > buttons_list > apply_player
+[ui] <48.8s>    	position on screen: [152, 81], size: [42, 42], state: [selected_hover], visible: [true], priority: [1], interactive: [true]
+[ui] <48.8s>    
+[ui] <48.9s>    
+[ui] <48.9s>    uicomponent button_search
+[ui] <48.9s>    	path from root:	root > hud_campaign > search_panel_holder > search_panel > buttons_list > button_search
+[ui] <48.9s>    	position on screen: [82, 93], size: [187, 46], state: [selected_hover], visible: [false], priority: [1], interactive: [true]
+[ui] <48.9s>    
+[ui] <48.9s>    
+[ui] <48.9s>    uicomponent button_settlement
+[ui] <48.9s>    	path from root:	root > hud_campaign > search_panel_holder > search_panel > panel_search > button_list > button_settlement
+[ui] <48.9s>    	position on screen: [182, 144], size: [40, 40], state: [selected_hover], visible: [false], priority: [1], interactive: [true]
+[ui] <48.9s>    
+[ui] <48.9s>    
+[ui] <48.9s>    uicomponent button_commodities
+[ui] <48.9s>    	path from root:	root > hud_campaign > search_panel_holder > search_panel > panel_landmarks > button_list > button_commodities
+[ui] <48.9s>    	position on screen: [222, 144], size: [40, 40], state: [selected_hover], visible: [false], priority: [1], interactive: [true]
+[ui] <48.9s>    
+[ui] <48.9s>    
+[ui] <48.9s>    uicomponent 25
+[ui] <48.9s>    	path from root:	root > hud_campaign > twitch_settings_panel_holder > twitch_settings_panel > dilemma_settings_holder > twitch_dilemma_settings > auto_end_poll > auto_end_poll_buttongroup > 25
+[ui] <48.9s>    	position on screen: [765, 290], size: [210, 28], state: [selected_roll], visible: [false], priority: [60], interactive: [true]
+[ui] <48.9s>    
+[ui] <49.0s>    
+[ui] <49.0s>    uicomponent button_predicted
+[ui] <49.0s>    	path from root:	root > hud_campaign > custom_overlay_keys > key_region_happiness > public_order_filter_parent > button_predicted
+[ui] <49.0s>    	position on screen: [1780, 665], size: [161, 26], state: [selected_roll], visible: [false], priority: [60], interactive: [true]
+[ui] <49.0s>    
+[ui] <49.2s>    
+[ui] <49.2s>    uicomponent button_both
+[ui] <49.2s>    	path from root:	root > advice_interface > options_panel > ButtonGroup > button_both
+[ui] <49.2s>    	position on screen: [131, 298], size: [149, 26], state: [selected_roll], visible: [false], priority: [100], interactive: [true]
+[ui] <49.2s>    
+[out] <49.2s>    
+[out] <49.2s>    ********************************************************************************
+[out] <49.2s>    event has occurred:: UICreated, environment is Campaign UI
+[out] <49.2s>    ********************************************************************************
+********************
+SCRIPT ERROR, timestamp <49.2s>
+main_warhammer ERROR: get_local_faction_name() called before game has been created
+
+
+stack traceback:
+	[string "script\_lib\lib_campaign_manager.lua"]:3784: in function 'get_local_faction_name'
+	[string "script\campaign\mod\zzzzzzzzzzzzzzzzzzzzzz_mc_qa_runtime_state.lua"]:5: in function 'scoped'
+	[string "script\campaign\mod\zzzzzzzzzzzzzzzzzzzzzz_mc_qa_runtime_state.lua"]:42: in function 'is_uicomponent'
+	[string "script\_lib\lib_common.lua"]:416: in function 'find_uicomponent'
+	[string "script\groovy\modules\mct\systems\ui\contexts\campaign.lua"]:15: in function 'ui_created'
+	[string "script\groovy\modules\mct\systems\ui\contexts\campaign.lua"]:10: in function '?'
+	[string "script\_lib\lib_core.lua"]:319: in function 'ui_created'
+	[string "script\_lib\lib_core.lua"]:179: in function <[string "script\_lib\lib_core.lua"]:178>
+	(tail call): ?
+	[string "script\_lib\lib_core.lua"]:2007: in function 'event_callback'
+	[string "script\_lib\lib_core.lua"]:2067: in function <[string "script\_lib\lib_core.lua"]:2067>
+********************
+[out] <49.3s>    ********************************************************************************
+[out] <49.3s>    
