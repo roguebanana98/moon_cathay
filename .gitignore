@@ -4,6 +4,8 @@
 /build/
 /dist/
 /logs/
+/reports/auto-bugs/
+/config/aulorian-watch.local.json
 *.pack
 !/releases/moon-jade-warriors-reskin-v1/mc_moon_jade_warriors_reskin_v1.pack
 *.esf

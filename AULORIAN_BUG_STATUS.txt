@@ -1,0 +1,271 @@
+AULORIAN — NHẬT KÝ BUG, TEST, FIX VÀ BÀN GIAO
+Cập nhật: 01/12/2026 19:12 (Asia/Saigon)
+
+MỤC ĐÍCH
+Đây là file tiến độ để đưa lên Git và đọc ở máy khác. Cập nhật file này sau
+mỗi phát hiện/test/fix/cài pack; giữ cả kết quả thất bại và phần chưa xác nhận.
+Không đánh dấu RESOLVED chỉ vì Lua test hoặc kiểm tra dữ liệu đã qua.
+
+PHẠM VI ĐANG LÀM
+Người dùng yêu cầu tập trung sửa crash khi chọn/điều khiển lord Aulorian trong
+campaign. Áp dụng cho Agents of the Moon và The Ancestral Compact.
+Chưa có thông tin đủ để khẳng định subtype hoặc thao tác điều khiển nào là
+nguyên nhân duy nhất. Không yêu cầu người dùng tự xác định tên kỹ thuật lord.
+
+BUG CAM-001 — CRASH KHI CHỌN / ĐIỀU KHIỂN LORD AULORIAN
+Trạng thái: OPEN — có bản giảm rủi ro đã qua test; CHƯA xác nhận hết crash.
+Triệu chứng do người dùng báo: chọn và điều khiển lord trong campaign gây crash.
+Điều kiện tái hiện chi tiết, campaign mới/save cũ, stack trace: chưa xác định.
+Không giả định mọi lord cùng một nguyên nhân hoặc mọi crash đều là lỗi Lua.
+
+NỀN CHÍNH XÁC ĐÃ ĐỌC
+- Operational pack: mc_agents_of_the_moon_v74_lore_flag.pack.
+- Revision trước sửa: data-refresh-dec01-aislinn.
+- Dung lượng: 3,042,032,299 byte.
+- SHA256: 7256db7e0fec97607f2820399ed74e7b4a71fc9ff57cbea2e95e36bdcf147686.
+- Đường dẫn máy này:
+  H:\SteamLibrary\steamapps\common\Total War WARHAMMER III\data\mc_agents_of_the_moon_v74_lore_flag.pack
+- 4,407 payload; không nén; dependencies !b_mixer.pack và
+  !cr_immortal_empires_expanded.pack. Launcher bật đúng pack, order 63.
+- Bản này đã có hệ tàu DRAGONSHIP_HORDE_AISLINN, công trình/stance Aislinn,
+  portraits và các thay đổi V74 trước đó. KHÔNG dùng build/dist V74 cũ làm nền.
+- Tại lúc bắt đầu: game không chạy. Không tự chạy/đóng game hoặc sửa save.
+
+BẰNG CHỨNG ĐÃ THU
+- Đã trích toàn bộ 36 Lua thực tế từ operational pack để kiểm tra.
+- Log hiện có chỉ ghi frontend/menu; không có đoạn crash campaign phù hợp.
+- Không tìm được dump hoặc Windows Application Error phù hợp trong các vị trí
+  đã kiểm tra. Không khẳng định máy chưa từng tạo dump ở vị trí khác.
+- Profile Windows hiện tại: thư mục save_games không có save để tái hiện.
+- Đã gom bằng chứng trước sửa tại reports/campaign-crashes/20261201-175318-257.
+- Bản đồ entry point chọn/di chuyển/model: build/campaign-lord-crash-dec01/
+  all-lua-syntax.json. Các file build chỉ có trên máy này, Git bỏ qua /build/.
+
+PHÁT HIỆN CAM-001-A — ÉP GẮN LẠI MODEL MỖI LẦN CHỌN LORD
+Đã xác nhận hành vi thừa trong năm Lua:
+1. script/campaign/mod/mc_assault_campaign_appearance.lua
+2. script/campaign/mod/mc_zhao_campaign_appearance.lua
+3. script/campaign/mod/zzzz_mc_compact_mc_assault_campaign_appearance.lua
+4. script/campaign/mod/zzzz_mc_compact_mc_zhao_campaign_appearance.lua
+5. script/campaign/mod/zzzz_mc_thieu_uy_identity.lua
+
+Các listener CharacterSelected ép gọi cm:add_character_model_override sau
+0,2 giây kể cả khi model đã được gắn. Trong test, 20 lần chọn gây thêm 20 lần
+gắn model ở mỗi script. Đây là ứng viên xung đột selection/UI/movement;
+CHƯA chứng minh được lời gọi này là nguyên nhân native crash của người dùng.
+Huyen Ve/Fleet Admiral và các lord khác chưa được loại trừ bằng runtime test.
+
+FIX ĐANG ÁP DỤNG — GIẢM RỦI RO, CHƯA PHẢI ROOT-CAUSE FIX ĐÃ CHỨNG MINH
+- Bỏ riêng CharacterSelected khỏi năm listener appearance ở trên.
+- Giữ nguyên các hook tải campaign, lượt, tạo/tuyển, hồi phục, đổi faction
+  vốn có trong từng script; giữ kiểm tra lại nhân vật trước callback.
+- Chọn lord không còn ép sửa appearance nếu script khác vừa đổi nó trong
+  cùng session. Tải lại campaign vẫn áp dụng appearance theo cơ chế có sẵn.
+- Không đổi DB, model/animation, stats, kỹ năng, save, hệ tàu hoặc launcher.
+- Chỉ năm Lua thay đổi; không thêm/xóa payload trong pack.
+
+KẾT QUẢ TEST ĐÃ CHẠY
+PASS — tools/Test-Campaign-Lord-Crash-Dec01.py, runtime lupa.lua51:
+  10 lượt chạy độc lập (5 script thực tế trước sửa + 5 script staged sau sửa).
+  Bản cũ: 21 lần bind = 1 lúc tải + 20 lần chọn.
+  Bản sửa: vẫn 1 lần bind sau 20 lần chọn, không có lời gọi thừa do selection.
+  Kiểm tra kèm theo: bind lúc tải; lượt không lặp; tạo nhân vật; hồi phục;
+  callback bỏ qua nhân vật bị xóa hoặc đổi chủ; không bind nhân vật wounded.
+PASS — fixture tools/tests/assault-campaign-appearance.lua với payload staged:
+  male/female, campaign boundaries, lifecycle, selection không rebuild,
+  giữ progression và persistent identity.
+PASS — fixture tools/tests/zhao-campaign-appearance.lua với payload staged:
+  load/reload, foot/horse/Longma, lifecycle, faction/campaign boundaries,
+  delayed callback guards, inventory/progression.
+PASS — kiểm tra cú pháp Lua 5.1 cho toàn bộ 36 Lua sau áp patch staged.
+PASS — tools/Collect-Aulorian-Crash-Evidence.ps1 đã chạy và gom log hiện có.
+CHƯA CHẠY — tái hiện crash trong engine trước sửa.
+CHƯA CHẠY — kiểm chứng trong engine sau sửa, di chuyển/stance/skill UI.
+Không có test Lua thất bại trong các lượt nêu trên. Python ban đầu không có
+trên PATH; đã dùng config/local.json -> D:\Test\tooling\python\Scripts\python.exe.
+Kiểm tra bàn giao cuối từng lỗi đọc AGENTS.md bằng mặc định cp1252; đã sửa
+lệnh kiểm tra dùng UTF-8 và chạy lại thành công. Không phải lỗi game/Lua.
+
+TRẠNG THÁI CÀI ĐẶT CUỐI PHIÊN
+ĐÃ CÀI VÀ KIỂM CHỨNG FILE — CHƯA KIỂM CHỨNG HẾT CRASH TRONG GAME.
+- Operational pack: mc_agents_of_the_moon_v74_lore_flag.pack.
+- Revision mới: campaign-lord-selection-mitigation-dec01.
+- Dung lượng giữ nguyên: 3,042,032,299 byte.
+- SHA256 HIỆN HÀNH SAU VÁ:
+  d38982190c74eab86e7fedd8baffddf9b263c03710e3ce9f78c52e3d236c2678
+- SHA256 nền trước vá / full backup:
+  7256db7e0fec97607f2820399ed74e7b4a71fc9ff57cbea2e95e36bdcf147686
+- Đúng 5 Lua thay đổi; 4,402 payload còn lại byte-identical.
+  Không thêm/xóa payload; header/index/offset/size/dependencies giữ nguyên.
+- Thay token CharacterSelected bằng khoảng trắng cùng độ dài; ghi tại chỗ
+  đúng 5 payload sau khi kiểm tra game/launcher đóng. Có rollback payload
+  nếu lỗi, không phải atomic replace toàn pack.
+- ĐÃ đọc toàn bộ file cài cuối cùng; đồng thời tính SHA bản mới và SHA tái
+  dựng bản cũ bằng cách thay ngược 5 Lua trong stream hash. SHA tái dựng
+  trùng chính xác SHA nền trước vá, chứng minh mọi byte ngoài 5 Lua không đổi.
+- Full backup đã xác thực trước khi ghi:
+  build/campaign-lord-crash-dec01/backup/mc_agents_of_the_moon_v74_lore_flag.pack.
+- Launcher không đổi; vẫn order 63; không thêm addon/đổi tên pack.
+- Năm Lua src và hai metadata active/latest-built đã đồng bộ sau xác thực.
+- Lần build full candidate ban đầu đã dừng có chủ đích để giảm I/O. Candidate
+  dở dang không được cài; đã dọn đúng file candidate do phiên này tạo.
+- Bằng chứng chi tiết máy này: build/campaign-lord-crash-dec01/installation.json.
+- Chưa chạy game, chưa sửa save, chưa commit/push/Git/LFS.
+- CAM-001 vẫn OPEN: bản này là mitigation có bằng chứng code/test, chưa phải
+  kết luận nguyên nhân gốc và chưa chứng minh sửa hết crash khi điều khiển lord.
+
+CÔNG CỤ / FILE MÃ NGUỒN ĐỂ ĐƯA LÊN GIT
+- File này: AULORIAN_BUG_STATUS.txt (không bị .gitignore loại trừ).
+- docs/AULORIAN-CAMPAIGN-LORD-CRASH.md: giải thích kỹ thuật và giới hạn.
+- tools/Prepare-Campaign-Lord-Crash-Dec01.py: sinh 5 Lua staged từ live snapshot.
+- tools/Test-Campaign-Lord-Crash-Dec01.py: kiểm chứng baseline và bản sửa.
+- tools/Patch-Campaign-Lord-Crash-Dec01.py: cách đã chọn; kiểm tra game/launcher/
+  base, ghi 5 payload cùng kích thước, full readback + hash tái dựng bản cũ,
+  rollback payload nếu lỗi; đồng bộ source/metadata khi thành công.
+- tools/Build-Campaign-Lord-Crash-Dec01.py và Install-Campaign-Lord-Crash-Dec01.py:
+  phương án full candidate ban đầu; đã dừng build, không dùng để cài ở phiên này.
+- tools/Collect-Aulorian-Crash-Evidence.ps1: gom log/dump/Windows errors/config.
+- Hai fixture appearance đã cập nhật theo hành vi selection mới.
+- Đã đồng bộ năm Lua trong src/script/campaign/mod/ và hai metadata
+  src/campaign/active-project-pack.json, latest-built-project-pack.json
+  sang đúng nội dung thực tế đã cài.
+- File .pack, build/, dist/, native cache và local config bị Git bỏ qua.
+  Git pull mã nguồn/nhật ký KHÔNG tự cập nhật pack trong game ở máy khác.
+- Phiên này chưa commit/push hoặc thay Git/LFS; yêu cầu hiện tại là ghi file
+  để chuyển tiến độ, chưa có yêu cầu đẩy remote.
+
+VIỆC CÒN LẠI / ĐIỂM TIẾP TỤC Ở MÁY KHÁC
+1. Đọc mục build/cài đặt mới nhất trong file này và metadata hiện hành.
+2. Xác thực SHA pack thực tế ở máy đó; điều chỉnh local path theo máy,
+   không ghi đè bằng base V74 cũ, không giả định artifact đã được Git chuyển.
+3. Kiểm chứng cùng campaign/save gây lỗi: chọn -> di chuyển -> chọn lại ->
+   mở kỹ năng -> đổi stance. Nếu crash, ghi thao tác cuối và thời gian.
+4. Ngay sau crash chạy trong PowerShell:
+   & <project>\tools\Collect-Aulorian-Crash-Evidence.ps1
+   Output: reports/campaign-crashes/<thời gian>.
+   Không sửa save/launcher, không tự khởi động/đóng game. Dump >300 MB chỉ
+   ghi vị trí trong inventory, không copy tự động.
+5. Đối chiếu thời điểm/exception/module/event/script cuối để xác định nhóm
+   lỗi tiếp theo. Lua error và native crash phải được phân biệt bằng bằng chứng.
+6. Nếu vẫn crash, CAM-001 vẫn OPEN; không đánh dấu bản giảm rủi ro là đã chữa
+   mọi lord hoặc mọi thao tác. Cập nhật file này sau mỗi lần test.
+
+PHÁT HIỆN THÊM FLEET-002 — COASTAL PLUNDER CÒN FORCE FILTER CŨ
+Trạng thái: OPEN — xác nhận lệch điều kiện bằng đọc code, chưa test trong game.
+- Live zzzzzz_mc_aulorian_coastal_plunder.lua đặt FORCE=
+  mc_aulorian_fleet_horde, và eligible() yêu cầu force type đúng chuỗi này.
+- Live fleet-admiral scripts/DB hiện hành tạo DRAGONSHIP_HORDE_AISLINN.
+- Theo logic hiện tại, force Aislinn không qua eligible() của coastal-plunder;
+  bonus Prize Hold/coastal có nguy cơ bị bỏ qua sau chuyển hệ tàu.
+- CHƯA chứng minh liên quan đến native crash. KHÔNG sửa ở patch CAM-001.
+- Khi xử lý phải kiểm tra luôn API horde/slot/building của native Aislinn;
+  không chỉ đổi chuỗi FORCE rồi giả định API slot_list/building object tương thích.
+- Nguồn: build/campaign-lord-crash-dec01/live/script/campaign/mod/
+  zzzzzz_mc_aulorian_coastal_plunder.lua và zzzz_mc_aulorian_fleet_admiral.lua.
+
+BUG ĐÃ ĐƯỢC GHI NHẬN TRƯỚC PHIÊN NÀY, CHƯA ĐƯỢC XỬ LÝ Ở ĐÂY
+CB-HP-001: báo cáo HP Huyen Ve/Thieu Uy khoảng 2.000 trong Custom Battle.
+Nguồn: docs/V74-DATA-REFRESH-DEC01.md. DB gốc Huyen Ve 8.424, Thieu Uy 6.000.
+Chưa có kiểm chứng runtime hoặc kết luận nguyên nhân. Không sửa HP khi làm
+CAM-001 và không đánh dấu bug HP đã giải quyết.
+
+
+=== WATCHER-001 — CÔNG CỤ TỰ GHI BUG KHI TEST | 01/12/2026 19:12 Asia/Saigon ===
+Trạng thái: READY — đã tạo và test công cụ; chưa test bằng một crash game thật.
+Yêu cầu: không cần AI điều khiển khi test; tự ghi nhận sự cố và bằng chứng.
+
+CÁCH DÙNG
+1. Nhấp đúp Start-Aulorian-Test.cmd ở gốc project TRƯỚC khi test.
+2. Mở game như bình thường. Watcher tự nhận Warhammer3 và bắt đầu phiên.
+3. Có thể điền ghi chú thao tác đang thử; Ghi moc test để lưu snapshot chủ động.
+4. X chỉ ẩn xuống khay hệ thống, vẫn theo dõi. Dung theo doi mới dừng công cụ.
+5. Sau khi game đóng, để watcher thêm khoảng25giây nhận lỗi Windows trễ.
+Không cần Python/admin/AI; dùng Windows PowerShell5.1/.NET/Windows Forms.
+Không cài autorun Windows, không tự chạy/đóng game, không thay mod/launcher/save.
+Đây là công cụ ngoài game, dùng log đã có trong mod; không thêm payload vào pack.
+
+HÀNH VI ĐÃ LÀM
+- Theo dõi process Warhammer3, log mới, Windows Application events1000/1001/1002
+  và dump mới (signatureMDMP). Theo dõi nhiều phiên liên tiếp khi còn mở.
+- SESSION_STARTED / LUA_ERROR / CONFIRMED_CRASH / GAME_HANG / GAME_EXIT_UNKNOWN.
+  Game thoát không có bằng chứng vẫn UNKNOWN; không gọi mọi lần thoát là crash.
+- Lỗi Lua chỉ là lỗi log, chưa xác định mod gây ra, không đồng nghĩa native crash.
+- Nối mục AUTO-ID vào cuối AULORIAN_BUG_STATUS.txt, giữ toàn bộ ghi chú/fix cũ.
+  Ghi timestamp, phiên, ghi chú người test, hash tham chiếu và đường dẫn report.
+- TXT bị khóa: report + pending queue còn trên đĩa; retry khi mở khóa hoặc mở lại
+  watcher. AUTO-ID chống ghi trùng. Không tự đánh dấu bug đã fix/RESOLVED/PASS.
+- Windows1000/1001 trùng được gộp; dump đến sau đính kèm crash đã ghi.
+- Log UTF-8/UTF-16 BOM, UTF-8 chia giữa các lần ghi, truncate/ghi lại; dòng cuối
+  thiếu newline được xử lý khi phiên đóng. Bỏ qua lỗi lịch sử có trước watcher.
+- Tối đa10 lỗi Lua khác nhau/phiên; đếm số lặp/bị giới hạn trong session/exit.
+- Snapshot: đuôi mỗi log tối đa512KiB, tổng log12MiB; dump128MiB/file, budget
+  snapshot160MiB. File quá lớn giữ vị trí nguồn; không chỉnh WER/Registry.
+- Hash chỉ tham chiếu metadata, KHÔNG khẳng định đã hash file đang được game nạp.
+  JSON có đường dẫn/kích thước/mtime thực tế và cảnh báo nếu không khớp/không có.
+- Công cụ không biết thao tác chuột nếu game không ghi log; ô ghi chú là tùy chọn.
+- Watcher phải đang chạy. Không đảm bảo ghi sự kiện khi tắt nguồn/kill watcher,
+  không tự tạo dump nếu Windows/game không có, không phân tích nguyên nhân gốc.
+
+TEST CUỐI — PASS
+25 kiểm tra tình huống trong thư mục TEMP, chạy bằng Windows PowerShell5.1:
+  historical-log skip; fresh Lua; timestamp dedup; preserve notes; unanalysed
+  status; partial line/UTF8; exact Vietnamese UTF8; truncate; timestamp-only
+  touch; spam cap; ordinary exit UNKNOWN; delayed confirmed crash; WER dedup;
+  late dump attach; foreign-app exclusion; historical Windows event exclusion;
+  locked TXT durable queue; retry exactly once; restart recovery; invalid dump
+  rejection; MDMP discovery; dump dedup; stop watcher not fake exit/PASS;
+  final line without newline; configured launcher snapshot.
+- PASS real-path headless startup/shutdown: không có game đang chạy, không tạo
+  incident giả hoặc thay nhật ký thật.
+- PASS single-instance: watcher thứ hai bị từ chối, watcher đầu vẫn hoạt động.
+- PASS GUI/timer/tray: mở UI thật rồi tự đóng theo timeout; heartbeat không lỗi.
+- Các test dùng log/event/process/dump giả trong project TEMP riêng. Không cố
+  tình crash game, không chèn bug giả vào file này. CAM-001 vẫn OPEN như cũ.
+- Test ban đầu từng FAIL do fixture .Count của object đơn trên PowerShell5.1;
+  đã sửa ép mảng, chạy lại PASS. Startup smoke từng FAIL do PSScriptRoot chưa
+  có ở param default trên PS5.1; đã chuyển tính root sau param, chạy lại PASS.
+- Source PS có UTF8 BOM để PS5.1 đọc đúng tiếng Việt.
+
+FILE ĐỂ GIT / BÀN GIAO
+Start-Aulorian-Test.cmd
+ tools/Watch-Aulorian-Test.ps1
+ tools/AulorianWatcher.Core.psm1
+ tools/tests/aulorian-watcher.tests.ps1
+ docs/AULORIAN-TEST-WATCHER.md
+ .gitignore (thêm reports/auto-bugs và config/aulorian-watch.local.json)
+ AULORIAN_BUG_STATUS.txt, AGENTS.md, PROJECT_GOALS.txt
+Bằng chứng thô: reports/auto-bugs/<watcher-run>/<incident-id>/report.json,
+logs/, dumps/, inventory.json; session JSON, runtime-state.json, pending-status.
+Các báo cáo thô/local config không đưa Git mặc định; chép riêng incident khi
+cần máy khác phân tích. TXT này vẫn có summary để người tiếp theo đọc được.
+GameRoot tự tìm từ local config/metadata hợp lệ/Steam libraries; máy khác có
+thể đặt config/aulorian-watch.local.json theo tài liệu nếu đường dẫn khác.
+Không commit/push Git trong yêu cầu tạo công cụ này.
+
+VIỆC CÒN LẠI
+Mở launcher công cụ trước lần test campaign thật tiếp theo. Kiểm tra report
+thực tế sau lỗi/crash; dùng bằng chứng đó tiếp tục phân tích CAM-001.
+Chưa kết luận CAM-001/FLEET-002/CB-HP-001 đã được sửa nhờ watcher.
+=== END WATCHER-001 ===
+
+
+=== GIT HANDOFF — BUG STATUS + AUTOMATIC WATCHER | 01/12/2026 ===
+Người dùng đã yêu cầu đưa nhật ký và tính năng ghi bug lên origin/main.
+Phạm vi bàn giao: TXT, launcher CMD, watcher PS1/module, test, tài liệu,
+ignore reports/local config và hai ghi chú hướng dẫn watcher trong AGENTS/Goals.
+Các model/pack/dump/log thô và thay đổi gameplay khác không nằm trong commit này.
+
+LƯU Ý HAI MÁY / HAI TRẠNG THÁI PACK
+Remote main tại9ffb131 có PROJECT_GOALS ghi các sửa campaign lần2 với SHA
+369f1a1128e41634b31531b8b99647bb6246a38e7e3abd9a9440bed08829a6f8.
+Pack operational quan sát tại H của phiên ghi nhật ký này là SHA
+d38982190c74eab86e7fedd8baffddf9b263c03710e3ce9f78c52e3d236c2678.
+Đây là hai trạng thái đã được ghi nhận ở các môi trường, không tự coi SHA
+trong nhật ký máy này là bản toàn cục mới nhất để ghi đè bản của máy khác.
+Khi chuyển máy, đối chiếu pack thật và metadata local trước mọi vá gameplay;
+giữ các sửa đã có của máy đó. Commit watcher không chép/cài pack hoặc đảo
+các sửa campaign trên remote. Các phần PROJECT_GOALS của remote được giữ
+nguyên trong commit, chỉ thêm ghi chú watcher ở đầu.
+Xem git log để lấy commit bàn giao và kết quả push; không nhúng commit hash
+của chính file này vào nội dung để tránh vòng lặp hash.
+=== END GIT HANDOFF ===
