@@ -1,0 +1,75 @@
+========================================
+Custom Lords Creation - Debug Log
+========================================
+Configuration:
+  Timestamps: true
+  Labels: true
+  Context: true
+  Uppercase: true
+========================================
+
+[09:26:35.424] [Frontend] [!custom_lords_frontend_main.lua] INFO: ========================================
+[09:26:35.424] [Frontend] [!custom_lords_frontend_main.lua] INFO: Custom Lords Frontend Entry Point
+[09:26:35.424] [Frontend] [!custom_lords_frontend_main.lua] INFO: ========================================
+[09:26:35.424] [Frontend] [!custom_lords_frontend_main.lua] INFO: Frontend module is now deprecated.
+[09:26:35.424] [Frontend] [!custom_lords_frontend_main.lua] INFO: ========================================
+[09:26:35.424] [Frontend] [!custom_lords_frontend_main.lua] INFO: Frontend entry point complete
+[09:26:35.424] [Frontend] [!custom_lords_frontend_main.lua] INFO: ========================================
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO: CustomLords MCT Settings Initialized:
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   show_all_factions = true
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   show_heroes = true
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   no_cost_spawn = false
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   edit_mode = true
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   pool_edit_mode = true
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   direct_mode = true
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   pool_mode = true
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   keep_innate_traits = true
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   filter_innate_skills = true
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   lord_base_cost = 1200
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   hero_base_cost = 800
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   trait_cost_per_level = 2500
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   base_cost_multiplier = 1
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   trait_cost_multiplier = 1
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_multiplier = 1
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   ability_cost_multiplier = 1
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_hit_points = 1000
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_armour = 1800
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_leadership = 2200
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_speed = 1400
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_melee_attack = 2200
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_melee_defence = 2400
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_weapon_strength = 2200
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_charge_bonus = 1000
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_ammunition = 2200
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_range = 2200
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_missile_strength = 2200
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_ward_save = 3000
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_bonus_vs_large = 2200
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_mod_bonus_vs_large = 2200
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_bonus_vs_infantry = 2200
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_reload_time_reduction = 2200
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_ap_damage = 2200
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_ap_missile_damage = 2200
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_physical_resistance = 2600
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_missile_resistance = 1400
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_magic_resistance = 1000
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_fire_resistance = 1000
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_leadership_aura_size = 1800
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_miscast = 1800
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_charge_bonus_pct = 1800
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_missile_block = 1800
+[09:26:35.444] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_weapon_strength_base = 2200
+[09:26:35.445] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_unit_mass = 2200
+[09:26:35.445] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_enable_magic_attacks = 2500
+[09:26:35.445] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_enable_poison_attacks = 2500
+[09:26:35.445] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_enable_flaming_attacks = 2500
+[09:26:35.445] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_enable_sundering_attacks = 2500
+[09:26:35.445] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_enable_discourage_attacks = 2500
+[09:26:35.445] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_enable_contaminated_attacks = 2500
+[09:26:35.445] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_enable_dampening_attacks = 2500
+[09:26:35.445] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_enable_slow_death_attacks = 2500
+[09:26:35.445] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_enable_weeping_strike = 2500
+[09:26:35.445] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_enable_vanguard_deployment = 3000
+[09:26:35.445] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_spell_mastery = 2600
+[09:26:35.445] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_splash_attack_power = 2300
+[09:26:35.445] [Frontend] [custom_lords_settings.lua] INFO:   stat_cost_healing_cap = 2000

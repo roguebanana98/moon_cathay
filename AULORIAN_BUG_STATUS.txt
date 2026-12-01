@@ -1,5 +1,75 @@
 AULORIAN — NHẬT KÝ BUG, TEST, FIX VÀ BÀN GIAO
-Cập nhật: 01/12/2026 — sau phân tích crash 21:13:41 (Asia/Saigon)
+Cập nhật: 01/12/2026 — sau test không crash và báo cáo horde/Hải Thương/sự kiện
+
+=== TRẠNG THÁI MỚI NHẤT — CAM-001 PARTIAL PASS; BA BUG UI/HẢI THƯƠNG ===
+YÊU CẦU CHỐT: không bắt người chơi đợi5giây sau khi tuyển Admiral.
+5giây chỉ là thời gian của ca chẩn đoán đã chạy, KHÔNG phải workaround được chấp nhận.
+Tiêu chí xác nhận tiếp theo: tuyển Admiral rồi chọn ngay lord bất kỳ, trước và
+trong khi các callback tuyển còn pending; không crash, không đổi nhầm lord.
+Bản đang cài đã bỏ đoạn duyệt slot gây crash; không có khóa chuột hoặc yêu cầu
+chờ5giây. Callback nội bộ lấy lại nhân vật theo CQI đã bắt, không dùng lord đang chọn.
+Đã chạy tools/Check-V74-Admiral-Rapid-Selection.py trên2Lua đọc trực tiếp từ pack:
+6ca PASS (2faction x đổi lord ngay / nhân vật bị xóa / đổi chủ trước callback).
+Giả lập chọn lord khác giữa các callback, context hết hạn,3event lifecycle cùng
+queue: không đọc slot, không dùng context cũ, không cấp điểm trùng/cho nhân vật sai.
+Đây là fixture Lua5.3; engine fast-click vẫn CHƯA XÁC NHẬN, không đánh dấu RESOLVED.
+Report build/v74-live-qa/rapid-selection-regression/report.json. Không đổi pack
+trong lượt kiểm tra này; bản c6da2640... vẫn là bản hiện cài. User giữ quyền test.
+
+CAM-001: PARTIAL RUNTIME PASS trên bản dc8fbac0, chưa đóng mọi trường hợp crash.
+- User xác nhận tuyển Admiral, chờ5giây rồi chọn lord không còn crash.
+- Log script_log_011226_2127.txt:171.2s ghi MC_FLEET_NATIVE initialized force1439;
+  grant điểm phát triển đã hoàn tất. Dump mới nhất vẫn21:13:41, trước ca test này.
+- Không khẳng định thao tác chọn ngay lập tức, cả2faction hay mọi save đều PASS.
+
+FLEET-003 — ADMIRAL HORDE BUILDING BROWSER TRỐNG
+OPEN — bản vá dữ liệu đã chuẩn bị; trạng thái cài trong report bên dưới.
+- Ảnh fd678246: browser trống, nhưng bên dưới có core/các ô và2growth points.
+- Các chain tàu đang in_encyclopedia=false. Bậttrue cho9chain được giữ trong roster;
+  thêm9quyền trực tiếp cho horde_primary_aislinn/horde_secondary thay vì chỉ chain set.
+- Không thay tiền, thời gian xây, quân tuyển, tăng trưởng, tier hoặc bật Tiger Den.
+- Đây là ứng viên sửa hiển thị/quyền slot; chưa chứng minh đã sửa browser trong engine.
+  Menu xây thực tế và nâng cấp cũng cần test riêng, không đánh dấu RESOLVED.
+
+SEA-001 — HẢI THƯƠNG HIỆN TRẠI/ĐẢO TRÊN BIỂN VÀ TIÊU HAO
+OPEN — user không chắc tooltip nguyên nhân attrition; không gán nguyên nhân đã chứng minh.
+- Ảnh db09be48 cho thấy thuyền kèm nền trại. Native master dùng FIXED_CAMP ->
+  composite scene cth_caravan. Thêm group ưu tiên100, chỉ culture mc_aulorians +
+  subtype caravan master, dùng scene rỗng (mẫu native cũng có scene rỗng).
+  Không sửa group/scene chung của Cathay hoặc chuyển loại quân đội của caravan.
+- Lua chỉ áp bundle bảo vệ môi trường biển cho private network mc_sea_trade_iee
+  của Aulorians; áp khi spawn/load/pulse/query, một lần/force/session.
+- Native effect bảo vệ8record: deep_sea,reef,sea_monster_storm,storm_level_1..5.
+  Không miễn dịch khí hậu/tiếp tế/dịch bệnh trên đất. Không thay sự kiện bão mất
+  hàng, cướp biển, tuyến đường, tiền/hàng hay army hiện có. Nếu attrition do nguồn
+  khác thì bản này chưa chứng minh sẽ giải quyết; phải đọc tooltip/test thực tế.
+
+DIL-001 — TÊN LỰA CHỌN TRỐNG, HAI PAYLOAD HIỆN DO NOTHING
+OPEN — đã xác nhận sai dữ liệu/code, bản sửa chờ kiểm chứng UI.
+- Ảnh f0806e13: Unsealed Crates có title/mô tả, trống2nhãn lựa chọn, đều Do nothing.
+- Loc cũ dùng dilemma_choice_localised_mc_sea_*_FIRST, không khớp native key:
+  cdir_events_dilemma_choice_details_localised_choice_label_mc_sea_*FIRST.
+- Thêm đúng14nhãn của7loại dilemma và14campaign_payload_ui_details cùng mô tả.
+  Thay2dummy_do_nothing trong builder bằng lookup riêng theo kind/choice.
+- Giữ nguyên xử lý index0/1, chance, cargo/reputation/battle/reward của từng event.
+  Dilemma đã tạo trước patch có thể còn payload cũ; test sự kiện mới sau reload.
+
+BẢN VÁ GỘP / KIỂM CHỨNG
+- Nền: dc8fbac0ef19624e1116cba296e62ae71ba9dc4c0114864ea24ac6994e1ad2c9.
+- Candidate: c6da2640442d7c976c5683e1f164b3ea22b4b9a8087fcb45b82c3f9d2f77417b.
+- ĐÃ CÀI đúng hash này vào local data V74 khi game đã đóng; chưa chạy game sau cài.
+- Report: build/v74-live-qa/horde-maritime-ui/report.json (deployed là trạng thái cài).
+-3payload cũ đổi,9thêm,4404payload khác giữ; không khôi phục Lua duyệt horde gây crash.
+- PASS: DB/Loc encode-decode roundtrip;14nhãn+14mô tả tham chiếu đầy đủ;
+ 9chain bật hiển thị+9permission; Lua fixture2faction chỉ cấp bảo vệ đúng network,
+ không cấp cho Cathay/network đất, không lặp cùng force. Chưa engine test bản gộp.
+- Tools: Prepare-V74-Horde-Maritime-UI.py; Check-V74-Horde-Maritime-UI.py;
+ Build-V74-QA-Payload-Delta.py; Deploy-V74-Aislinn-Horde-Repair.py --output
+ build/v74-live-qa/horde-maritime-ui. Không sửa save/launcher, không Workshop/Git.
+- User giữ quyền điều khiển test. Cần test browser/actual construction, hình đoàn
+ thương và attrition qua lượt, nhãn/payload của dilemma mới; các bug trên vẫn OPEN.
+
+=== LỊCH SỬ TRƯỚC CA TEST KHÔNG CRASH — PHẦN DƯỚI ĐÃ ĐƯỢC CẬP NHẬT Ở TRÊN ===
 
 === TRẠNG THÁI MỚI NHẤT — CAM-001 / NATIVE HORDE INITIALIZATION ===
 OPEN — BẢN e0ad49 ĐÃ TEST THẤT BẠI; BẢN THỬ MỚI CHỜ ENGINE TEST.
@@ -657,5 +727,70 @@ Ghi chu thao tac (nguoi test): test crash khi ấn vào lord. đợi 5s sau khi 
 Pack: 
 SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
 Bang chung: reports/auto-bugs/20261201-212538-741744dd/20261201-212538-741744dd-0f6ec7e22faf/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T22:05:02.6669748+07:00 ===
+AUTO-ID: 20261201-220449-311ba9db-0144e5ab0f61
+Loai: MANUAL_SNAPSHOT
+Phien test: NO_MATCHING_GAME_SESSION
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Nguoi dung bam Ghi moc test; day khong phai bao cao crash.
+Ghi chu thao tac (nguoi test): test ấn lord crash sau khi tuyển admiral
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-220449-311ba9db/20261201-220449-311ba9db-0144e5ab0f61/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T22:05:29.9176473+07:00 ===
+AUTO-ID: 20261201-220449-311ba9db-b396c1adfbf6
+Loai: SESSION_STARTED
+Phien test: ac80da76e397
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): test ấn lord crash sau khi tuyển admiral
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-220449-311ba9db/20261201-220449-311ba9db-b396c1adfbf6/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T22:10:41.9355539+07:00 ===
+AUTO-ID: 20261201-220449-311ba9db-2ec50e893da2
+Loai: LUA_ERROR
+Phien test: ac80da76e397
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: SCRIPT ERROR, timestamp <51.2s>
+Ghi chu thao tac (nguoi test): test ấn lord crash sau khi tuyển admiral
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-220449-311ba9db/20261201-220449-311ba9db-2ec50e893da2/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T22:10:41.9355539+07:00 ===
+AUTO-ID: 20261201-220449-311ba9db-c5090cac41f7
+Loai: LUA_ERROR
+Phien test: ac80da76e397
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: stack traceback:
+Ghi chu thao tac (nguoi test): test ấn lord crash sau khi tuyển admiral
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-220449-311ba9db/20261201-220449-311ba9db-c5090cac41f7/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T22:26:18.5002537+07:00 ===
+AUTO-ID: 20261201-220449-311ba9db-aeb851d7b7dd
+Loai: WATCHER_STOPPED
+Phien test: ac80da76e397
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
+Ghi chu thao tac (nguoi test): test ấn lord crash sau khi tuyển admiral
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-220449-311ba9db/20261201-220449-311ba9db-aeb851d7b7dd/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
