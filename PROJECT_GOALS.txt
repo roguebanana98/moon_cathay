@@ -1,3 +1,57 @@
+[ĐÃ CÀI V74 VÁ CAMPAIGN LẦN 2 — CHỜ NGƯỜI DÙNG TEST GAME] 01/12/2026
+- Đã cài cùng file mc_agents_of_the_moon_v74_lore_flag.pack, SHA256 369f1a1128e41634b31531b8b99647bb6246a38e7e3abd9a9440bed08829a6f8. Supersede hash793 bên dưới. Backup nguyên bản793 và báo cáo: build/v74-campaign-repair2/repair-report.json. Không mở game, không sửa save/launcher/Workshop hoặc push Git; giữ lựa chọn “Cài bản vá, tôi thử sau”.
+- Thieu Uy dùng ảnh người dùng gửi e00fd40e; Moonshadow Assassin dùng ảnh401141fa. Giữ nguyên ảnh gốc trong assets/authored, chỉ crop/resize. Sariwa lấy lại ảnh từ mod gốc edh_heinrich_sariwa_v4.pack. Giữ tên Thieu Uy, không đổi thành Hieu Uy theo lỗi gõ. Crop nút chọn race600x100 và các strip theo đúng texture native, bỏ lỗi ép panorama vào ảnh dọc.
+- Sửa main-unit key tên lord Moon thành mc_moon_warden_human và trả tham chiếu names_name chuẩn ở preopen. Garrison dùng31 nhóm Aulorian riêng;36 level/9 chain công trình riêng bảo toàn garrison Cathay cho phe khác. Mở set xây nhà đủ land+LongVi+fleet cho cả2phe; bổ sung tên và ruin variant. New campaign đổi36 record quân khởi đầu/garrison và3 instance công trình, giữ CQI/nhân vật/army/stats. Save cũ dùng callback chuyển quân và migrate công trình đã hoàn thành, còn nguyên máu; không phá nhà/hủy queue/chữa miễn phí.
+- Admiral: gom sự kiện khởi tạo Cabin thành tối đa1lệnh/force/lượt, đợi slot chính active, chỉ cấp điểm1lần, không refill pool trong callback tuyển. Dump crash0xc0000005 chưa đủ để chứng minh nguyên nhân native; KHÔNG tuyên bố đã test hết crash. Dao Da Anh campaign dùng variant riêng static be_prop_1; giữ nguyên dao weighted/binding battle.
+- 539 kiểm tra tĩnh, DB/loc roundtrip/checksum và đối chiếu world đã qua;6Lua syntax+2fleet regression fixtures qua. RPFM462 metadata+19combined-key reports,0invalid reference/structural report khác. Runtime vẫn chờ: tuyển Admiral, xây nhà/browser, garrison, tên lord, ảnh thẻ, dao campaign; new campaign để kiểm chứng rõ quân khởi đầu. Các sửa voi/loading/effects/map lần trước được giữ. Chi tiết docs/V74-CAMPAIGN-SECOND-REPAIRS.md. Các mục nhiệm vụ/lore Ancestral chưa triển khai vẫn giữ nguyên.
+
+[LỊCH SỬ: V74 VÁ LỖI UI/VOI LẦN 1 — HASH ĐÃ ĐƯỢC THAY BỞI BẢN TRÊN] 01/12/2026
+- Người dùng báo xạ thủ War Elephant không bắn, quản tượng lơ lửng, Sariwa sai ảnh, Thieu Uy và Sacred Wing Captain thiếu ảnh thẻ, chọn race/phe còn Cathay/Di Ju, effects trống/sai, bản đồ không khớp và loading campaign trắng không thấy thanh tiến trình. Yêu cầu tạo nền Aulorian. Người dùng chọn “Cài bản vá, tôi thử sau”; KHÔNG mở WH3 kiểm thử ở lượt này.
+- Đã sao lưu và thay ĐÚNG file data/mc_agents_of_the_moon_v74_lore_flag.pack, giữ filename/load order, không sửa launcher/save/Workshop/native hoặc push Git. Base V74 gốc SHA256 e093b9ae5ef9f4928785d24c4c73cb86bf1cd51d62ab4b20a3921d6a130d63aa; bản V74 vá đang cài SHA256 793af5edfcbafc8e2e7ad0837b42750731a3e833d7b973946b1ecd9d83d777d5. Báo cáo và đường dẫn backup: build/v74-reported-repairs/repair-report.json. Đây là base mới, supersede các hash V73/bản V74 trước trong lịch sử.
+- Xạ thủ: chuyển sang cặp profile/entity native autonomous Sky Junk gunner, súng crane-gun gắn weapon_1 khớp animation. Giữ 6 xạ thủ và projectile/damage/range/ammo Iron Hail đang có; không lấy chỉ số súng native donor. Chỉ cấu hình/asset đã kiểm tra, CHƯA xác nhận có đạn bắn trong engine.
+- Người cưỡi: ẩn visual humanoid chính ở generic mount origin; dùng người cưỡi explicit tại socket. Voi thường có 1 quản tượng, War Elephant có 1 quản tượng tại ap_mahoutposition_0 và 6 xạ thủ. Không đổi mesh/rig/scale/seat/stat. Đã xem cảnh Blender với model/clip/socket thật; thử hạ thêm người xuống bị chìm giáp nên BỎ offset thử đó. Tiếp xúc/chuyển động trong game vẫn chờ test; không coi Blender là bằng chứng runtime hoặc khẳng định đã chứng minh duy nhất nguyên nhân lơ lửng.
+- Render lại Sariwa từ body V74, cả 2 đầu Sacred Wing Captain; dùng render model Thieu Uy đã duyệt. Tạo ảnh alpha đúng khung card/porthole/infopic/low-spec, portrait_settings theo art-set cho cả leader/politician states; bỏ full-path portrait/card trực tiếp ở campaign_character_arts, sửa politician filenames. Cần kiểm tra recruitment/campaign/CB thật.
+- Đã dùng built-in image_gen tạo nền quê hương Aulorian (sông/cảng, ruộng lúa, núi rừng, voi bọc giáp, cờ hai phe). Master assets/authored/aulorian-race/aulorian-homeland-v1.png; prompt và nguồn trong README cùng thư mục. Đã đóng private panorama/race button/strip và ảnh loading 1920x1080, giữ art Cathay native.
+- Chọn campaign: sửa tên Huyen Ve/Thieu Uy, cờ Compact, preview quân Aulorian và dữ liệu PREOPEN. Moon hiển thị Long Vi + Leilou; Compact hiển thị Đại Loa + Preenn; Avauka vẫn Snakebiters. Ghim thủ phủ lấy từ tọa độ garrison: Long Vi logical (1406,281), normalized (0.87929959,0.28954148); Đại Loa logical (1338,306), normalized (0.83677302,0.31530138). Phép đổi tọa độ đối chiếu 438 faction. Toàn bộ COMPRESSED_DATA campaign trong startpos giữ nguyên byte; quyền sở hữu thực tế vẫn do script new-campaign hiện có chuyển. Không migration đất/save cũ.
+- Faction/lord effects: chỉ đổi context expression frontend cho đúng 2 phe sang các bundle V74 mc_identity_moon/mc_identity_compact và mc_identity_huyen_stewardship/mc_identity_thieu_discipline; giữ expression native cho phe khác. Không thêm/đổi buff/stat/skill. Cần xác nhận CCO/UI hiển thị trong game, không coi static XML parse là render proof.
+- Loading: đăng ký 2 ID leader IEE với custom loading key riêng, dùng layout native custom_loading_screen_no_quote có thanh tiến trình engine và ảnh opaque mới; không override layout loading toàn game, không giả thanh load/timeout. Log gốc đã tới Campaign UI/UICreated khoảng 46 giây, ảnh trắng chưa chứng minh engine treo. Chưa xác nhận loading route mới trong game hoặc khẳng định đã sửa mọi nguyên nhân stall/performance.
+- 38 payload hiện hữu đổi + 56 mới, 4244 còn lại byte-identical. DB/loc roundtrip, readback/checksum pack đầy đủ và 106 kiểm tra tĩnh qua. Diagnostics owned-pack cả source/candidate: 460 metadata/cache + 19 DuplicatedCombinedKeys, KHÔNG có báo cáo mới; không gọi là zero diagnostics. Docs/V74-REPORTED-REPAIRS.md và tools/*V74*Reported*/Prepare-V74-* ghi cách build/validate/deploy.
+- Người dùng cần restart và thử menu race/chọn 2 phe, ảnh thẻ/effects/map; loading và đất đầu campaign mới; 2 loại voi bắn khi đứng/di chuyển/cận chiến, quản tượng theo thân voi và khi có thương vong. Save cũ giữ đất cũ. Hai tuyến nhiệm vụ Ancestral bên dưới vẫn CHƯA TRIỂN KHAI, không bị gộp vào lần vá này.
+
+[ĐÃ LƯU THIẾT KẾ — CHƯA TRIỂN KHAI] HAI TUYẾN NHIỆM VỤ ANCESTRAL COMPACT — 01/12/2026
+- Người dùng yêu cầu lưu bản thiết kế dưới đây vào goal. Chỉ cập nhật tài liệu; chưa sửa DB/Lua/loc/item/battle/pack, chưa build/cài hoặc kiểm thử. Không tự coi các nhiệm vụ và trang bị là đã có trong game.
+- Thiết kế thay thế các đề xuất Ancestral trước trong cuộc trò chuyện: tách HAI TUYẾN chạy song song như Moon, không trộn mọi nhiệm vụ thành một chuỗi truyện. Tuyến cốt truyện riêng cho Thiệu Uy; bộ nhiệm vụ campaign thông thường độc lập, không phải điều kiện bắt buộc để đi tiếp cốt truyện.
+- Bám canon: Compact là liên minh gia tộc quý tộc lâu đời phía tây, thủ phủ Đại Loa, sở hữu Preenn; hai phe cùng thờ Nguyệt Mẫu, Thủy Thần và Hỏa Thần. Nguyệt Hội và cơ cấu biểu quyết đã chốt thuộc Agents of the Moon, không tự áp sang Compact. Không biến cạnh tranh ảnh hưởng thành nội chiến mặc định, không giải đáp nguồn gốc hoặc nguyên nhân kết giới sụp đổ.
+- Các tình tiết tranh chấp, người môi giới, nghĩa vụ gia tộc và tên item dưới đây thuộc thiết kế nhiệm vụ để phát triển tiếp; chưa phải sự kiện lịch sử đã xảy ra hoặc luật tổ chức chung của Compact. Chưa chốt tên gia tộc, phe địch, tọa độ/map, cấp mở chương, trị số thưởng, giá tiền và thời hạn hiệu ứng; phải thiết kế/kiểm chứng trước khi triển khai.
+
+A. TUYẾN CỐT TRUYỆN — “ĐẤT GIỮ LỜI THỀ” — 6 CHƯƠNG, CHỈ 1 QUEST BATTLE
+Tiền đề: sau khi kết giới sụp đổ, các gia tộc mở rộng đất đai và quan hệ bên ngoài. Tranh chấp quyền thu tô và nghĩa vụ đóng quân tại Preenn buộc Thiệu Uy phân xử. Mạch truyện xoay quanh đất đai, đặc quyền và trách nhiệm bảo hộ của quý tộc, giữ liên minh trong khi dân chúng và quân đội cùng đòi hỏi hành động. Các chương nối tiếp theo diễn biến, không dùng “thắng trận bất kỳ” làm chương truyện rời rạc.
+1. HAI NHÀ, MỘT THỬA ĐẤT: hai gia tộc cùng nhận quyền quản lý một vùng Preenn, dân bị thu tô hai lần. Đưa Thiệu Uy tới Preenn; chọn tạm đình thu tô và dùng ngân khố bù thiếu hụt, hoặc yêu cầu hai nhà ứng tiền duy trì địa phương trong lúc điều tra (gây bất mãn tạm thời). Thưởng kinh nghiệm và Gia Ấn — talisman hỗ trợ Leadership; mở điều tra.
+2. RANH GIỚI TRONG KÝ ỨC: mốc đất trên giấy không khớp thực địa; người già và người giữ sổ có lời giải thích khác nhau. Dùng một hero bất kỳ khảo sát hai địa điểm rồi trở về Đại Loa đối chiếu hồ sơ; không dùng hero action có xác suất, không khóa vào hero riêng phe Moon. Thưởng tiền và follower Người Giữ Địa Bạ, hỗ trợ quản trị hoặc giảm chi phí xây dựng.
+3. ĐẶC QUYỀN VÀ NGHĨA VỤ: hồ sơ cho thấy quyền quản lý vùng đất đi cùng nghĩa vụ duy trì đường sá, kho lương và quân bảo vệ; lợi tức vẫn được nhận nhưng nghĩa vụ bị bỏ bê. Chọn buộc các nhà góp tiền sửa chữa hoặc Compact đầu tư trước và thu hồi dần; hoàn thành công trình hậu cần được chỉ định, công trình đủ cấp sẵn có được công nhận. Thưởng hiệu ứng kinh tế hoặc quân sự theo lựa chọn; các nhà đóng góp lại.
+4. NGƯỜI ĐỨNG GIỮA: người môi giới hứa riêng với từng nhà rằng họ sẽ hưởng lợi nếu tranh chấp kéo dài. Bị phát hiện, hắn thuê quân bên ngoài để chặn đoàn tiếp tế tới Preenn. Hero tới marker xác định đường đi; đưa quân Thiệu Uy tới điểm tập kết gần Preenn. Có lựa chọn trả tiền chuẩn bị thêm quân hộ tống. Mở quest battle; đầu tư làm quân hộ tống trong trận mạnh hơn, không phải một trận riêng thứ hai.
+5. CON ĐƯỜNG TỚI PREENN: QUEST BATTLE DUY NHẤT. Cứu đoàn tiếp tế bị ghìm tại vị trí phòng thủ, bảo vệ người/hàng rồi đánh bại lực lượng chặn đường; không bắt giết mọi toán bỏ chạy. Quân địch định cướp hàng và dùng thiếu lương ép các nhà nhận thỏa thuận mới. Thưởng Khiên Hộ Dân — armour riêng Thiệu Uy, tăng phòng thủ và kỹ năng hỗ trợ quân gần giữ đội hình. Map, roster, số người/hàng phải sống, ngưỡng thắng/thua và cân bằng chưa chốt.
+6. LỜI THỀ CÓ GIÁ: trở về Đại Loa giải quyết quyền quản lý và chia tổn thất. Chọn giữ quyền quản lý cho các nhà kèm nghĩa vụ đóng góp rõ ràng, hoặc đưa vùng tranh chấp vào quản lý trực tiếp Compact và bồi thường. Thưởng Đao Định Ước — weapon riêng Thiệu Uy và hiệu ứng kết tuyến. Nhánh giữ quyền gia tộc thiên tuyển quân/giảm chi phí huy động, kinh tế trực tiếp ít hơn; nhánh quản lý trực tiếp thiên thu nhập/kiểm soát nhưng có phí bồi thường ban đầu. Đây là thỏa thuận cho vụ việc, không mặc định thành luật toàn Compact.
+- Moon có thể xuất hiện qua thư hoặc đề nghị làm chứng, nhưng quan hệ/sự tồn tại của Moon không được trở thành điều kiện bắt buộc khiến tuyến mắc kẹt. Không lấy cơ cấu Nguyệt Hội hoặc quyền chỉ huy pháp sư của Tiên tri làm quyền sẵn có của Thiệu Uy.
+- Trang bị độc nhất nhận qua các chặng truyện, không tự cấp cả bộ đầu campaign; không tự thêm quest battle chỉ vì có item. Thiết kế stats/slot/kỹ năng, trao đúng một lần, save/load, thua/đánh lại, lord/hero bị thương và mục tiêu không còn phải được xử lý khi triển khai. Chưa yêu cầu đổi ngoại hình 3D đao/khiên hiện tại theo item.
+
+B. BỘ NHIỆM VỤ CAMPAIGN THÔNG THƯỜNG — ĐỘC LẬP VỚI CỐT TRUYỆN
+- Quân/nhân vật hợp lệ bất kỳ của phe đều có thể thực hiện, trừ nhiệm vụ ghi rõ người nhận. Mở theo tiến độ chơi; tối đa 2 nhiệm vụ chung cùng lúc bên cạnh chương truyện hiện tại. Mỗi mốc chỉ thưởng một lần; nếu thiết kế nhiệm vụ lặp sau thì thưởng nhỏ hơn, không tự nhân bản item độc nhất.
+1. THẮNG TRẬN ĐẦU TIÊN: thắng một trận bất kỳ -> tiền và consumable thường, ví dụ thuốc tăng sức mạnh.
+2. QUÂN KỲ THÊM ĐÔNG: tuyển thêm 4 đơn vị -> tiền và giảm chi phí tuyển quân ngắn hạn.
+3. ĐẠI LOA LUYỆN BINH: xây/nâng công trình tuyển quân -> tiền và kinh nghiệm cho lord đang đóng tại vùng nếu có; không khóa thưởng chính khi không có lord.
+4. LÍNH ĐÃ QUA LỬA: có 3 đơn vị đạt cấp kinh nghiệm 3 -> một banner thường gắn đơn vị.
+5. MỞ MANG LÃNH ĐỊA: chiếm một khu định cư của phe đang chiến tranh -> tiền và item thường ngẫu nhiên; không tự tuyên chiến.
+6. YÊN DÂN: đưa tỉnh đang kiểm soát âm về không âm và giữ vài lượt -> tăng trưởng/thu nhập địa phương tạm thời.
+7. LƯƠNG ĐỦ, QUÂN BỀN: hoàn thành công trình nông nghiệp/hậu cần -> tiền và hồi phục quân tạm thời trong tỉnh.
+8. TAI MẮT NGOÀI THÀNH: thực hiện thành công hero action phù hợp -> kinh nghiệm cho hero và follower thường.
+9. KHÁCH TỪ PHƯƠNG XA: ký hiệp định thương mại mới -> tiền và tăng thu nhập thương mại ngắn hạn.
+10. CHUYẾN HÀNG TRỞ VỀ: hoàn thành một chuyến The Maritime Silk Road -> tiền và item/follower liên quan giao thương. Không dùng lại điều kiện Ivory Road đã bỏ khỏi Aulorians.
+11. GIỮ VỮNG BỜ CÕI: đánh bại đạo quân địch trong lãnh thổ Compact -> tiền và armour thường ngẫu nhiên.
+12. BINH PHÁP ĐƯỢC NGHIỆM: hoàn thành công nghệ quân sự -> giảm chi phí tuyển quân hoặc tăng kinh nghiệm tuyển mới trong vài lượt.
+- Item/follower/consumable thường cần chọn từ pool hợp lệ, không cấp nhầm đồ độc nhất phe khác, đồ arcane cho người không dùng được hoặc nhân bản phần thưởng truyện. Chưa chốt giá trị và điều kiện mở của từng mission.
+- Khi triển khai phải kiểm tra các mission nền/narrative hiện có trước khi thêm mới để tránh phát hai nhiệm vụ cùng nội dung và thưởng trùng. Không thay Short/Long/Domination hoặc nhiệm vụ Moon chỉ vì thêm bộ nhiệm vụ Ancestral.
+
 [BÀN GIAO ĐẦU VIỆC ĐANG DỞ — LORE HAI PHE + CỜ ANCESTRAL COMPACT — 30/11/2026]
 Người dùng yêu cầu ghi lại tiến độ và đẩy Git để người khác làm tiếp. Lượt này đã dừng phát triển để bàn giao; người tiếp theo tiếp tục các mục đang dở, không coi chúng là đã hoàn thành.
 
@@ -44,6 +98,10 @@ TÀI LIỆU / KIỂM CHỨNG / CÁCH TIẾP TỤC
 - Hạn hán kéo dài làm ruộng đồng khô cạn, nhiều người chết đói. Nguyệt Mẫu sinh ra Thủy Thần để giúp con dân trị thủy, dẫn nước và tưới tiêu, nuôi sống cộng đồng.
 - Khi đời sống đã tốt hơn, người dân thường xuyên bị quái thú tấn công. Nguyệt Mẫu sinh ra Hỏa Thần để dùng lửa bảo vệ họ.
 - Người Aulorian tôn thờ cả ba vị: Nguyệt Mẫu, Thủy Thần và Hỏa Thần. Đây là nền móng văn hóa và tín ngưỡng chung của dân tộc.
+- Thông thường, một người Aulorian thờ cả ba vị thần, không phải chỉ chọn thờ một trong ba. Không chia dân chúng thành ba nhóm tín đồ chỉ thờ riêng từng vị.
+- Sự gắn bó của một nghề nghiệp, chức vụ hoặc lực lượng với một vị thần không đồng nghĩa với việc từ bỏ hai vị còn lại. Ví dụ, pháp sư dùng lửa vẫn có thể thờ cả Nguyệt Mẫu, Thủy Thần và Hỏa Thần.
+- Chức danh Tiên tri của Nguyệt Mẫu không có nghĩa Dạ Liên hoặc Agents of the Moon chỉ thờ riêng Nguyệt Mẫu. Cả hai phe cùng chia sẻ tín ngưỡng thờ cả ba vị thần.
+- Từ “thông thường” mô tả tập quán phổ biến; chưa xác lập các ngoại lệ, giáo phái hoặc dị giáo cụ thể.
 
 2. HAI PHE CHÍNH
 - Agents of the Moon: tổ chức có vai trò tương tự tòa thánh, là trung tâm văn hóa và tín ngưỡng. Thủ phủ Long Vi là một hải cảng, đồng thời là trung tâm kinh tế của người Aulorian.
@@ -51,7 +109,53 @@ TÀI LIỆU / KIỂM CHỨNG / CÁCH TIẾP TỤC
 - Cả hai phe đều là người Aulorian và cùng tôn thờ một tôn giáo với ba vị thần trên.
 - Hai phe tranh giành ảnh hưởng trong nước. Không mô tả họ là hai tôn giáo đối địch; cạnh tranh chính trị không mặc định là nội chiến hoặc chiến tranh công khai từ đầu game.
 
-3. KẾT GIỚI VÀ THỜI ĐIỂM BẮT ĐẦU GAME
+3. NGUYỆT HỘI — THE MOONLIT CONCLAVE
+- Agents of the Moon được lãnh đạo bởi Nguyệt Hội (The Moonlit Conclave), tập hợp những người có quyền lực nhất trong faction. Tên hội đồng được đề xuất theo yêu cầu đặt tên của người dùng.
+- Trên danh nghĩa, đứng đầu hội đồng là Tiên tri của Nguyệt Mẫu — Seer of the Moon Mother. Người giữ chức hiện tại là Dạ Liên (Da Lien).
+- Quyết định của hội đồng được thông qua bằng biểu quyết; Tiên tri không được tự mình quyết định thay hội đồng.
+- Mỗi thành viên có trọng số lá phiếu là 1 hoặc 2, tùy cấp bậc. Chưa phân bổ trọng số cụ thể cho từng chức vụ; không tự mặc định Tiên tri có 2 phiếu, quyền phủ quyết hoặc lá phiếu phá hòa.
+
+THÀNH PHẦN HỘI ĐỒNG
+- Tiên tri của Nguyệt Mẫu: Dạ Liên, đứng đầu hội đồng trên danh nghĩa và đứng đầu các lực lượng pháp sư.
+- Guardian of Long Vi: danh hiệu được kế thừa qua các đời; người giữ chức hiện tại là Huyen Ve, Thống đốc Long Vi. Chưa chốt việc kế thừa có phải cha truyền con nối hay không.
+- Đại đô đốc tổng quản hải quân.
+- Trưởng hội thương nhân.
+- Tổng quan Khu Mật Sứ: đứng đầu cơ quan tình báo, quản lý Moonshadow Assassins, Privy Falcons và các lực lượng thuộc cơ quan này.
+- Điện tiền chỉ huy sứ: quản lý Sacred Wing Guard và Loyalist.
+- Tổng quản Thần Cơ Doanh: phụ trách vũ khí, khí tài và lực lượng chuyên trách tương ứng.
+- Quan chức phụ trách nông nghiệp.
+- Các nguyên lão: những người quản lý các địa phương/giáo xứ. Chưa chốt số lượng địa phương, số ghế nguyên lão hoặc quy trình chọn thành viên.
+
+QUAN HỆ CHỈ HUY
+- Các nhánh quân sự như bộ binh, hải quân, Thần Cơ Doanh và lực lượng do Điện tiền chỉ huy sứ quản lý đều dưới quyền Thống đốc Long Vi; các người đứng đầu nhánh này đồng thời có ghế trong Nguyệt Hội.
+- Các lực lượng pháp sư dưới quyền Tiên tri của Nguyệt Mẫu.
+- Các nguyên lão không có cấp trên trực tiếp.
+- Khu Mật Sứ là cơ quan độc lập, không có cấp trên trực tiếp. Không đặt cơ quan này dưới Thống đốc hoặc Tiên tri; Moonshadow Assassins và Privy Falcons thuộc hệ thống tình báo này, dù có thể tham chiến.
+- Chưa xác định tuyến quản lý trực tiếp của Trưởng hội thương nhân và quan chức nông nghiệp; không tự đặt họ dưới quyền Thống đốc hoặc Tiên tri.
+- Chưa chốt ngưỡng thông qua nghị quyết, số người tối thiểu dự họp, xử lý ngang phiếu, cách bổ nhiệm hoặc nhiệm kỳ. Không bổ sung các quy tắc này như canon khi chưa được người dùng quyết định.
+- Đây là bổ sung lore/cơ cấu tổ chức; chưa triển khai cơ chế hội đồng, trọng số biểu quyết hoặc chuỗi chỉ huy thành tính năng trong game.
+
+4. NĂNG LỰC PHÉP THUẬT VÀ CÁC VAI TRÒ ĐẶC BIỆT — BỔ SUNG 01/12/2026
+
+BỘC PHÁT NĂNG LỰC
+- Từ khi còn nhỏ, người Aulorian đã có khả năng bộc phát sức mạnh thuộc một hệ nào đó. Đây là khả năng xuất hiện ở một bộ phận dân chúng; đa phần người Aulorian không có sức mạnh phép thuật.
+- Những người có sức mạnh thuộc nhiều hệ rất hiếm. Chưa chốt tỷ lệ cụ thể, danh sách đầy đủ các hệ, tính di truyền hoặc điều kiện kích hoạt năng lực.
+- Hệ sức mạnh không phải sự lựa chọn thờ riêng một vị thần: người có phép thuật vẫn thuộc tập quán thờ cả Nguyệt Mẫu, Thủy Thần và Hỏa Thần.
+
+NHÁNH SỨC MẠNH MẶT TRĂNG
+- Người bộc lộ sức mạnh mặt trăng nhưng có năng lực yếu chỉ có thể học được hệ Light. Các pháp sư Light này chính là Moonveil Adept; họ có thể trở thành pháp sư phục vụ quân đội.
+- Người có năng lực cao hơn và làm chủ hoàn toàn sức mạnh mặt trăng trở thành Astral Weaver.
+- Các Astral Weaver là ứng viên cho chức Tiên tri của Nguyệt Mẫu. Danh hiệu Astral Weaver không tự động đồng nghĩa với việc trở thành Tiên tri; chưa chốt thủ tục tuyển chọn hoặc kế nhiệm.
+- Moonveil Adept và Astral Weaver thuộc các lực lượng pháp sư dưới quyền Tiên tri theo cơ cấu đã chốt.
+- Đây là phân tầng năng lực trong lore; chưa chốt hoặc triển khai cơ chế nâng cấp đơn vị/hero Moonveil Adept thành Astral Weaver trong game.
+
+KHU MẬT SỨ
+- Da Anh là sát thủ và mật thám số một của Khu Mật Sứ. Điều này không tự xác lập Da Anh là Tổng quan hoặc người đứng đầu toàn bộ cơ quan.
+- Privy Falcons là cảm tử quân của Khu Mật Sứ; không thuộc chuỗi chỉ huy bộ binh thông thường của Thống đốc.
+- “Cảm tử quân” xác định vai trò của lực lượng trong lore; chưa chốt cơ chế tự sát, tự nổ hoặc bắt buộc tử trận trong gameplay.
+- Các bổ sung này cập nhật goal/nguồn lore, chưa thay đổi loc, chỉ số, kỹ năng, tuyển quân hoặc pack đang cài.
+
+5. KẾT GIỚI VÀ THỜI ĐIỂM BẮT ĐẦU GAME
 - Một kết giới bao quanh vùng đất Aulorian đã cách biệt họ với thế giới bên ngoài từ rất lâu.
 - Không ai biết chắc kết giới có phải do Nguyệt Mẫu tạo ra để bảo vệ con dân hay do một thế lực khác tạo nên.
 - Nguồn gốc, người tạo, thời điểm hình thành và mục đích thực sự của kết giới vẫn là bí ẩn. Không khẳng định giả thuyết Nguyệt Mẫu tạo kết giới là sự thật.
@@ -59,7 +163,7 @@ TÀI LIỆU / KIỂM CHỨNG / CÁCH TIẾP TỤC
 - Sau khi kết giới sụp đổ, người Aulorian bắt đầu liên lạc trở lại với thế giới, mở ra bối cảnh của campaign.
 - Chưa chốt tên biến cố, niên đại cụ thể hoặc lời giải cho bí ẩn kết giới; không tự thêm các chi tiết này như canon.
 
-4. TRIỂN KHAI TRONG MOD
+6. TRIỂN KHAI TRONG MOD
 - Đã cập nhật 83 mục văn bản. The Ancestral Compact dùng race, roster, công nghệ và tuyển quân Aulorian; giữ Heinrich và Sariwa. Huyen Ve, Da Anh và Da Lien vẫn riêng phe Moon.
 - 24 hiệu ứng chỉ huy Heinrich dùng nhóm quân Aulorian riêng, giữ giá trị và cây kỹ năng. Compact bắt đầu với Dai Loa và Preenn, thủ phủ Dai Loa.
 - Kết giới hiện là bối cảnh lore; chưa triển khai kết giới vật lý, sự kiện phá kết giới hoặc cơ chế riêng trong campaign.
