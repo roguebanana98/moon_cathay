@@ -1,5 +1,96 @@
 AULORIAN — NHẬT KÝ BUG, TEST, FIX VÀ BÀN GIAO
-Cập nhật: 01/12/2026 19:12 (Asia/Saigon)
+Cập nhật: 01/12/2026 — sau phân tích crash 21:13:41 (Asia/Saigon)
+
+=== TRẠNG THÁI MỚI NHẤT — CAM-001 / NATIVE HORDE INITIALIZATION ===
+OPEN — BẢN e0ad49 ĐÃ TEST THẤT BẠI; BẢN THỬ MỚI CHỜ ENGINE TEST.
+- Log script_log_011226_2110.txt / dump D2026-12-01_T21-13-41.mdmp.
+  Native crash0xc0000005/read0/offset2452d27 vẫn tái hiện.
+- 207.9s: coastal plunder chạy xong.209.6s: MC_FLEET_SLOT list returned,
+  nhưng không có scan end. Getter danh sách đã trả về; lỗi nằm trong vòng duyệt
+  còn lại (num_items/item_at/has_building/building), chưa tách được từng lệnh.
+- KẾT LUẬN THỬ NGHIỆM: bỏ active/template_key KHÔNG đủ sửa crash.
+- Bản mới bỏ TOÀN BỘ đọc/duyệt slot horde và fallback thêm Cabin bằng Lua ở cả
+  Moon/Compact; để dữ liệu native Aislinn quản lý tạo slot/core. Save QA1439 đã
+  xác nhận primary slot/Cabin tồn tại; vẫn cần kiểm chứng Admiral tuyển mới.
+- Giữ cơ chế tuyển lặp lại, grant2development points một lần và saved-value key.
+  Chưa chứng minh API growth hoặc horde construction hoạt động trong engine.
+- Candidate SHA256 mới:
+  dc8fbac0ef19624e1116cba296e62ae71ba9dc4c0114864ea24ac6994e1ad2c9
+- ĐÃ CÀI hash này vào local data cùng filename V74; deploy xác nhận thành công.
+  runtime_verified=false, crash_fix_proven=false; chưa có engine test sau cài.
+- Nền e0ad49b315113b42a7333a6a9db7c9536ef07744b331b32a3c7bb5b47f88b9ff.
+  Chỉ2fleetLua thay đổi,4405payload khác giữ nguyên; không sửa DB/save/launcher.
+- Kết quả2fixture PASS: cố ý báo lỗi nếu Lua gọi horde_details hoặc seed building;
+  kiểm tra growth một lần và tuyển lặp lại. Đây là Lua5.3 fixture, không phải PASS engine.
+- Bản/report/original Lua: build/v74-live-qa/native-horde-initialization/.
+  report.json là nguồn xác nhận trạng thái deployed/hash thực tế.
+- Tools: Prepare-V74-Native-Horde-Initialization.py;
+  Check-V74-Fleet-Slot-Repair.py --native; builder/deployer delta như bản trước.
+- Việc tiếp: người dùng tự tuyển Admiral, chờ5giây rồi chọn lord khác; nếu qua
+  được thì kiểm tra Cabin/menu xây và lượt kế tiếp. AI không điều khiển game.
+- CAM-001 vẫn OPEN; còn marker chẩn đoán cần gỡ trước release. Không Workshop/Git.
+
+=== LỊCH SỬ BẢN e0ad49 — THẤT BẠI 21:13:41, ĐÃ CÓ BẢN THỬ MỚI ===
+Trạng thái: OPEN — ĐÃ CÀI BẢN VÁ THỬ; CHƯA TEST ENGINE SAU VÁ.
+Mục này thay thế các mô tả triệu chứng/hash/path hiện hành ở phần lịch sử dưới.
+Giữ nguyên các báo cáo cũ để đối chiếu, không coi mitigation cũ là đã sửa crash.
+
+TRIỆU CHỨNG NGƯỜI DÙNG ĐÃ XÁC NHẬN
+- Trước khi tuyển Admiral: Huyen Ve chọn và di chuyển bình thường.
+- Sau khi tuyển Fleet Admiral: chọn bất kỳ lord nào cũng có thể crash.
+  Vì vậy phải lấy TUYỂN ADMIRAL làm bước kích hoạt, không chỉ tên lord được bấm.
+- Người dùng tự thao tác test; AI đã dừng Computer Use, không tự chạy game.
+
+BẰNG CHỨNG MỚI / ĐÃ LOẠI TRỪ
+- Log: F:\SteamLibrary\steamapps\common\Total War WARHAMMER III\script_log_011226_2100.txt
+- Dump: %APPDATA%\The Creative Assembly\Warhammer3\crash_report\D2026-12-01_T21-04-10.mdmp
+- 193.5s: Admiral CQI1817 được tuyển/chọn. Coastal plunder lấy character và
+  military_force thành công, force CQI1439; cuối cùng ghi "plunder changed end".
+  Do đó callback coastal plunder đã hoàn tất trong lần tái hiện này.
+- 195.2s: callback tuyển Admiral chạy trễ bắt đầu initialize_ship; qua kiểm tra
+  eligibility và horde_details; dòng cuối là "before slot list".
+  Không có "slots scanned", chưa tới thêm Cabin hay cấp development points.
+- Đã khoanh vùng failure vào military_force_slot_list hoặc vòng duyệt slot ngay
+  sau đó. CHƯA phân biệt chắc chắn getter danh sách với từng lệnh trong vòng lặp.
+  Không tuyên bố active()/template_key() đã được chứng minh là lệnh gây crash.
+- Dump20:38:54 và20:53:47 đã phân tích: native access violation0xc0000005,
+  offset2452d27. Dump Huyen Ve16:26:32 có offset2452e1f KHÁC; không gộp nguyên nhân.
+- Các lỗi narrative faction=nil xuất hiện sớm hơn; chưa chứng minh liên quan.
+
+BẢN VÁ THỬ HIỆN ĐÃ CÀI
+- Operational pack: mc_agents_of_the_moon_v74_lore_flag.pack.
+- Path máy đang test:
+  F:\SteamLibrary\steamapps\common\Total War WARHAMMER III\data\mc_agents_of_the_moon_v74_lore_flag.pack
+- SHA256 hiện cài:
+  e0ad49b315113b42a7333a6a9db7c9536ef07744b331b32a3c7bb5b47f88b9ff
+- SHA256 nền ngay trước bản này:
+  fb8a9d540a5aa613afa5a5735d5a92b16c2659c13280c6dc20ccb34f3941fc5c
+- Đổi đúng2Lua fleet-admiral của Moon và Compact;4405payload khác giữ nguyên.
+- Bỏ active()/template_key() và primary guard tương ứng trong vòng duyệt horde;
+  dùng cách native victory_objectives_config_utils.lua:2384-2387 đang dùng:
+  military_force_slot_list, num_items/item_at, has_building, building string.
+- Giữ faction/culture/subtype/force-type guard, valid horde, kiểm tra Cabin đã có,
+  chống seed trùng, development points một lần và cơ chế tuyển lặp lại.
+- Giữ các sửa appearance/CAM-001 guard mới từ nền40a2ed...; không cài đè bản7256 cũ.
+- Manifest/report/source trước-sau: build/v74-live-qa/fleet-slot-repair/.
+  report.json xác nhận deployed=true, runtime_verified=false, crash_fix_proven=false.
+- Tool tái lập: tools/Prepare-V74-Fleet-Slot-Repair.py,
+  tools/Check-V74-Fleet-Slot-Repair.py, tools/Build-V74-QA-Payload-Delta.py,
+  tools/Deploy-V74-Aislinn-Horde-Repair.py --output build/v74-live-qa/fleet-slot-repair.
+
+KIỂM TRA / PHẦN CHƯA XONG
+- PASS2fixture Lua cho hai faction; mock horde slot cố ý báo lỗi nếu gọi
+  active/template_key; kiểm tra seed không trùng, points một lần, pool tuyển lặp.
+  Đây là Lua5.3 fixture, không thay thế WH3 Lua5.1/engine runtime.
+- CHƯA TEST trong game sau bản e0ad49...; CAM-001 vẫn OPEN.
+- Người dùng cần tuyển Admiral, chờ ít nhất5giây, rồi chọn Huyen Ve/lord khác;
+  sau đó thử horde construction/browser và tuyển lại ở lượt sau nếu không crash.
+- Bản hiện vẫn chứa marker chẩn đoán; phải gỡ probe trước release cuối.
+- FLEET-002 force filter coastal plunder cũ vẫn OPEN, chưa sửa trong bản này.
+  Horde construction, voi/ảnh/dao và các bug khác chưa được bản này xác nhận.
+- Không sửa save, không upload Workshop, không commit/push Git.
+- Tài liệu phân tích: docs/V74-ADMIRAL-CRASH-DEC01-EVENING.md.
+=== KẾT THÚC CẬP NHẬT MỚI NHẤT — PHẦN DƯỚI LÀ LỊCH SỬ ===
 
 MỤC ĐÍCH
 Đây là file tiến độ để đưa lên Git và đọc ở máy khác. Cập nhật file này sau
@@ -449,5 +540,122 @@ Ghi chu thao tac (nguoi test): test tiếp lỗi crash khi ấn vào lord - flee
 Pack: 
 SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
 Bang chung: reports/auto-bugs/20261201-203327-fbefe137/20261201-203327-fbefe137-d077a04002ce/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T21:13:03.1018961+07:00 ===
+AUTO-ID: 20261201-211302-3dfa32cb-ed7d8fddb468
+Loai: SESSION_STARTED
+Phien test: 2bc4377b2806
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-211302-3dfa32cb/20261201-211302-3dfa32cb-ed7d8fddb468/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T21:13:45.8616777+07:00 ===
+AUTO-ID: 20261201-211302-3dfa32cb-3f1c097b9d70
+Loai: CONFIRMED_CRASH
+Phien test: 2bc4377b2806
+Trang thai: NEW - crash co bang chung Windows/dump; chua phan tich
+Ghi nhan: Phat hien file minidump moi (MDMP); chua phan tich nguyen nhan.
+Ghi chu thao tac (nguoi test): test tiếp crash khi ấn vào lord
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-211302-3dfa32cb/20261201-211302-3dfa32cb-3f1c097b9d70/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T21:14:17.5520801+07:00 ===
+AUTO-ID: 20261201-211302-3dfa32cb-c7e1ed42a3f0
+Loai: MANUAL_SNAPSHOT
+Phien test: 2bc4377b2806
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Nguoi dung bam Ghi moc test; day khong phai bao cao crash.
+Ghi chu thao tac (nguoi test): test tiếp crash khi ấn vào lord
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-211302-3dfa32cb/20261201-211302-3dfa32cb-c7e1ed42a3f0/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T21:14:19.1907212+07:00 ===
+AUTO-ID: 20261201-211302-3dfa32cb-4b559fa19819
+Loai: WATCHER_STOPPED
+Phien test: 2bc4377b2806
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
+Ghi chu thao tac (nguoi test): test tiếp crash khi ấn vào lord
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-211302-3dfa32cb/20261201-211302-3dfa32cb-4b559fa19819/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T21:26:10.0775662+07:00 ===
+AUTO-ID: 20261201-212538-741744dd-9d461142e0cf
+Loai: MANUAL_SNAPSHOT
+Phien test: NO_MATCHING_GAME_SESSION
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Nguoi dung bam Ghi moc test; day khong phai bao cao crash.
+Ghi chu thao tac (nguoi test): test crash khi ấn vào lord. đợi 5s sau khi tuyển admiral
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-212538-741744dd/20261201-212538-741744dd-9d461142e0cf/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T21:26:14.8670230+07:00 ===
+AUTO-ID: 20261201-212538-741744dd-479e74a8717e
+Loai: SESSION_STARTED
+Phien test: 30fc6d93b644
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): test crash khi ấn vào lord. đợi 5s sau khi tuyển admiral
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-212538-741744dd/20261201-212538-741744dd-479e74a8717e/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T21:28:26.8623825+07:00 ===
+AUTO-ID: 20261201-212538-741744dd-e78bafeae1d8
+Loai: LUA_ERROR
+Phien test: 30fc6d93b644
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: SCRIPT ERROR, timestamp <47.5s>
+Ghi chu thao tac (nguoi test): test crash khi ấn vào lord. đợi 5s sau khi tuyển admiral
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-212538-741744dd/20261201-212538-741744dd-e78bafeae1d8/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T21:28:26.8623825+07:00 ===
+AUTO-ID: 20261201-212538-741744dd-daa1af5395da
+Loai: LUA_ERROR
+Phien test: 30fc6d93b644
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: stack traceback:
+Ghi chu thao tac (nguoi test): test crash khi ấn vào lord. đợi 5s sau khi tuyển admiral
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-212538-741744dd/20261201-212538-741744dd-daa1af5395da/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T21:53:28.1840532+07:00 ===
+AUTO-ID: 20261201-212538-741744dd-0f6ec7e22faf
+Loai: WATCHER_STOPPED
+Phien test: 30fc6d93b644
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
+Ghi chu thao tac (nguoi test): test crash khi ấn vào lord. đợi 5s sau khi tuyển admiral
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-212538-741744dd/20261201-212538-741744dd-0f6ec7e22faf/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
