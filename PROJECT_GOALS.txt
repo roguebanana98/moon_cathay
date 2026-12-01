@@ -1,3 +1,8 @@
+[2026-12-01 — ĐÃ TẠO CÔNG CỤ TỰ GHI BUG KHI TEST]
+- Mở Start-Aulorian-Test.cmd trước khi test game: theo dõi nền/tray, tự nối bug status và lưu log/dump Windows không cần AI. X ẩn cửa sổ; Dung theo doi mới tắt.
+- Mã/tài liệu: tools/Watch-Aulorian-Test.ps1, tools/AulorianWatcher.Core.psm1, docs/AULORIAN-TEST-WATCHER.md. 25testPS5.1 + smoke headless/single-instance/GUI qua test; chưa crash game thật. Không sửa pack/save/launcher/Registry hoặc tự chạy/đóng game.
+- Tóm tắt và kết quả bàn giao trong AULORIAN_BUG_STATUS.txt, mục WATCHER-001. Evidence thô reports/auto-bugs gitignored; local GameRoot config cũng gitignored. Crash/unknown exit/Lua error tách biệt, không tự claim root cause/fix/PASS. CAM-001 vẫn OPEN.
+
 [ĐÃ CÀI V74 VÁ CAMPAIGN LẦN 2 — CHỜ NGƯỜI DÙNG TEST GAME] 01/12/2026
 - Đã cài cùng file mc_agents_of_the_moon_v74_lore_flag.pack, SHA256 369f1a1128e41634b31531b8b99647bb6246a38e7e3abd9a9440bed08829a6f8. Supersede hash793 bên dưới. Backup nguyên bản793 và báo cáo: build/v74-campaign-repair2/repair-report.json. Không mở game, không sửa save/launcher/Workshop hoặc push Git; giữ lựa chọn “Cài bản vá, tôi thử sau”.
 - Thieu Uy dùng ảnh người dùng gửi e00fd40e; Moonshadow Assassin dùng ảnh401141fa. Giữ nguyên ảnh gốc trong assets/authored, chỉ crop/resize. Sariwa lấy lại ảnh từ mod gốc edh_heinrich_sariwa_v4.pack. Giữ tên Thieu Uy, không đổi thành Hieu Uy theo lỗi gõ. Crop nút chọn race600x100 và các strip theo đúng texture native, bỏ lỗi ép panorama vào ảnh dọc.
