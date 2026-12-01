@@ -1,0 +1,18 @@
+{
+    "Message":  "Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.",
+    "Id":  "20261201-203327-fbefe137-d077a04002ce",
+    "Kind":  "WATCHER_STOPPED",
+    "SessionId":  "2a44ed24231b",
+    "Report":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-203327-fbefe137\\20261201-203327-fbefe137-d077a04002ce\\report.json",
+    "Evidence":  {
+
+                 },
+    "Time":  "2026-12-01T20:39:32.8298403+07:00",
+    "TestNote":  "test tiếp lỗi crash khi ấn vào lord - fleet admiral",
+    "Pack":  {
+                 "MetadataPath":  "D:\\Warhammer3_Modding\\moon_cathay\\src\\campaign\\active-project-pack.json",
+                 "HashSource":  "project metadata; full pack hash NOT recomputed by watcher",
+                 "Warning":  "Project pack metadata is missing"
+             },
+    "Status":  "OBSERVED - thong tin phien test, khong phai ket luan bug"
+}

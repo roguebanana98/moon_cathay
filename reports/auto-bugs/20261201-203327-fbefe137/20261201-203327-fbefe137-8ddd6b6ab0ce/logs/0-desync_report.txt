@@ -1,0 +1,12 @@
+Campaign DESYNC DETECTED at game tick 1962
+---------------------------------------------------------------------------------------------
+F:\SteamLibrary\steamapps\common\Total War WARHAMMER III\Warhammer3.exe
+---------------------------------------------------------------------------------------------
+IN SYNC: 
+PerryThePlatypus
+OO SYNC: 
+Doofenshmirtz
+---------------------------------------------------------------------------------------------
+
+LOG FOR TICK 1962 (sum AB52FE53, 1 items logged / 1 items) Destroyed: false Log fails: 0
+0: CAMPAIGN_MODEL::advance_turn_after_all_end_turn_phases_handled		6AD4BBFE	0	0		LINE 4520		entry 0 (14)     checksum AB52FE53

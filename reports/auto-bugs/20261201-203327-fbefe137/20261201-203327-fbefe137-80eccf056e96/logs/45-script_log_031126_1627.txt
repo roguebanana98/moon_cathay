@@ -1,0 +1,143 @@
+
+creating logfile script_log_031126_1627.txt
+
+[out] <0.0s>     battle_scripted.lua loaded: a new battle is being initialised
+[out] <0.0s>     
+*************************************************************************************************************
+*************************************************************************************************************
+[out] <35.0s>    lib_header.lua :: script libraries reloaded in battle configuration
+[out] <35.0s>    	loading took 0.060989379882813s
+[out] <35.0s>    	Lua version is Lua 5.1
+[out] <35.0s>    
+<35.0s><100ms> battle_manager created, script path of battle script is script\battle\quest_battles\mc_huyen_ve\rescue\battle_script.lua
+<35.0s><100ms> battle_manager: constructed 23 script_unit objects
+<35.0s><100ms> alliance 1 army 1:
+<35.0s><100ms> 	sunits_generated_1_1_main created with 9 units
+<35.0s><100ms> alliance 1 army 2:
+<35.0s><100ms> 	sunits_generated_1_2_main created with 5 units
+<35.0s><100ms> alliance 2 army 1:
+<35.0s><100ms> 	sunits_generated_2_1_main created with 9 units
+[help_pages] <35.0s>    
+[help_pages] <35.0s>    
+[help_pages] <35.0s>    
+[help_pages] <35.0s>    *** help page system initialising ***
+[help_pages] <35.0s>    
+[help_pages] <35.0s>    
+[help_pages] <35.0s>    ***
+[help_pages] <35.0s>    *** setup_battle_help_pages() called
+[help_pages] <35.0s>    ***
+[ui] <35.0s>    *** output_uicomponent_on_click() called ***
+<35.0s><100ms> 
+<35.0s><100ms> ****************************
+<35.0s><100ms> Loading Mods
+<35.0s><100ms> 	Loading mod file [script\_lib\mod\!glib_init.lua]
+<35.0s><100ms> 		MCT.Init
+<35.1s><100ms> 		Done loading mods!
+<35.1s><100ms> 	Mod [script\_lib\mod\!glib_init.lua] loaded successfully
+<35.1s><100ms> 	Loading mod file [script\_lib\mod\debugging_helpers.lua]
+<35.1s><100ms> 		qa_console.lua loaded
+<35.1s><100ms> 	Mod [script\_lib\mod\debugging_helpers.lua] loaded successfully
+<35.1s><100ms> 	Loading mod file [script\_lib\mod\mixer_lib.lua]
+<35.1s><100ms> 	Mod [script\_lib\mod\mixer_lib.lua] loaded successfully
+<35.1s><100ms> 	Loading mod file [script\_lib\mod\mixer_lib_campaign.lua]
+<35.1s><100ms> 	Mod [script\_lib\mod\mixer_lib_campaign.lua] loaded successfully
+<35.1s><100ms> 	Loading mod file [script\_lib\mod\mixer_lib_frontend.lua]
+<35.1s><100ms> 	Mod [script\_lib\mod\mixer_lib_frontend.lua] loaded successfully
+<35.1s><100ms> 	Loading mod file [script\_lib\mod\qa_console.lua]
+<35.1s><100ms> 		qa_console.lua loaded
+<35.1s><100ms> 	Mod [script\_lib\mod\qa_console.lua] loaded successfully
+<35.1s><100ms> 	Loading mod file [script\_lib\mod\test_script_here.lua]
+<35.1s><100ms> 		
+<35.1s><100ms> 		*** test_script_here.lua loaded - if you want to add test scripts to campaign, battle or the frontend, see the lua file working_data\script\_lib\mod\test_script_here.lua ***
+<35.1s><100ms> 		
+<35.1s><100ms> 	Mod [script\_lib\mod\test_script_here.lua] loaded successfully
+<35.1s><100ms> ****************************
+<35.1s><100ms> 
+<35.1s><100ms> Saved profiles table is table: 000000016A5E97F0
+<35.1s><100ms> Saved profiles string is {
+}
+<35.1s><100ms> ==============================
+<35.1s><100ms> ==============================
+<35.1s><100ms> == generated_battle created ==
+<35.1s><100ms> ==============================
+<35.1s><100ms> ==============================
+<35.1s><100ms>  
+<35.1s><100ms> Armies report:
+<35.1s><100ms> 	Alliance 1 of 2
+<35.1s><100ms> 		Army 1 of 2
+<35.1s><100ms> 			generated_army_1:1:1:mc_rescue_player contains 9 units, script name is mc_rescue_player
+<35.1s><100ms> 				1: [1001] mc_moon_warden_human at position [-292.8616027832, 19.946283340454, -99.298866271973]
+<35.1s><100ms> 				2: [1002] wh3_main_cth_inf_jade_warriors_0 at position [-257.3616027832, 16.570913314819, -84.198875427246]
+<35.1s><100ms> 				3: [1003] wh3_main_cth_inf_jade_warriors_0 at position [-257.3616027832, 16.939916610718, -99.998870849609]
+<35.1s><100ms> 				4: [1004] wh3_main_cth_inf_jade_warriors_0 at position [-257.3616027832, 17.153505325317, -115.79886627197]
+<35.1s><100ms> 				5: [1005] wh3_main_cth_inf_peasant_spearmen_1 at position [-258.36157226563, 16.88335609436, -63.998878479004]
+<35.1s><100ms> 				6: [1006] wh3_main_cth_inf_peasant_spearmen_1 at position [-258.36157226563, 16.846752166748, -134.59886169434]
+<35.1s><100ms> 				7: [1007] wh3_main_cth_inf_jade_warrior_crossbowmen_0 at position [-286.76159667969, 19.992105484009, -79.998863220215]
+<35.1s><100ms> 				8: [1008] wh3_main_cth_inf_peasant_archers_0 at position [-288.36157226563, 19.229280471802, -98.59886932373]
+<35.1s><100ms> 				9: [1009] wh3_main_cth_inf_peasant_archers_0 at position [-288.36157226563, 18.350828170776, -117.19886016846]
+<35.1s><100ms> 		Army 2 of 2
+<35.1s><100ms> 			generated_army_1:2:1:mc_rescue_escort contains 4 units, script name is mc_rescue_escort
+<35.1s><100ms> 				1: [1010] wh3_main_cth_cha_lord_magistrate_0 at position [-52.899997711182, 3.1296203136444, 212.84999084473]
+<35.1s><100ms> 				2: [1012] wh3_main_cth_inf_jade_warriors_0 at position [-46, 3.1533122062683, 191.75003051758]
+<35.1s><100ms> 				3: [1013] wh3_main_cth_inf_jade_warriors_0 at position [-61.799999237061, 1.8634469509125, 191.75003051758]
+<35.1s><100ms> 				4: [1014] wh3_main_cth_inf_peasant_archers_0 at position [-38.199996948242, 3.6903915405273, 210.95001220703]
+<35.1s><100ms> 			generated_army_1:2:2:mc_da_lien_proxy contains 1 unit, script name is mc_da_lien_proxy
+<35.1s><100ms> 				1: [1011] mc_da_lien_human at position [-56.299995422363, 3.2761311531067, 212.84999084473]
+<35.1s><100ms> 	Alliance 2 of 2
+<35.1s><100ms> 		Army 1 of 1
+<35.1s><100ms> 			generated_army_2:1:1:mc_rescue_besiegers contains 9 units, script name is mc_rescue_besiegers
+<35.1s><100ms> 				1: [1015] wh_main_chs_cha_chaos_lord_0 at position [14.915468215942, 2.5501132011414, -273.43743896484]
+<35.1s><100ms> 				2: [1016] wh_main_chs_inf_chaos_marauders_0 at position [54.3801612854, 1.9012361764908, -297.56680297852]
+<35.1s><100ms> 				3: [1017] wh_main_chs_inf_chaos_marauders_0 at position [33.311752319336, 2.3369619846344, -297.08560180664]
+<35.1s><100ms> 				4: [1018] wh_main_chs_inf_chaos_marauders_0 at position [11.82587146759, 3.9043664932251, -297.62057495117]
+<35.1s><100ms> 				5: [1019] wh_main_chs_inf_chaos_marauders_0 at position [-8.9868650436401, 5.1373462677002, -296.57391357422]
+<35.1s><100ms> 				6: [1020] wh_main_chs_inf_chaos_marauders_1 at position [-32.442832946777, 6.7237176895142, -295.29779052734]
+<35.1s><100ms> 				7: [1021] wh_main_chs_cav_marauder_horsemen_0 at position [-48.541278839111, 5.8746213912964, -308.75518798828]
+<35.1s><100ms> 				8: [1022] wh_main_chs_mon_chaos_warhounds_0 at position [-54.27897644043, 7.6765794754028, -293.27600097656]
+<35.1s><100ms> 				9: [1023] wh_main_chs_mon_chaos_warhounds_0 at position [54.116931915283, 1.8552083969116, -322.09237670898]
+<35.1s><100ms> ==============================
+<35.1s><100ms> [mc_rescue] Script loaded: allied Hero, escort and enemy labels resolved
+[ui] <35.1s>    Panel opened finish_deployment
+[ui] <35.1s>    Panel closed winds_of_magic_gambler
+<35.1s><200ms> 	Battle is now entering phase: Startup
+<35.2s><300ms> 	Battle is now entering phase: PrebattleWeather
+<35.4s><500ms> 	Battle is now entering phase: PrebattleCinematic
+<35.5s><700ms> 	Battle is now entering phase: Deployment
+<35.5s><700ms> Starting deployment.
+[ui] <94.7s>    
+[ui] <94.7s>    uicomponent button_battle_start
+[ui] <94.7s>    	path from root:	root > finish_deployment > deployment_end_sp > button_battle_start
+[ui] <94.7s>    	position on screen: [825, 131], size: [271, 87], state: [inactive], visible: [true], priority: [60], interactive: [true]
+[ui] <94.7s>    
+<94.7s><60000ms> 	Battle is now entering phase: Deployed
+<94.7s><60000ms> Starting generated battle
+<94.7s><60000ms> 	generated_battle:message_on_time_offset() is starting timer having received start message battle_started, will trigger message mc_rescue_start in 1000ms
+[ui] <94.8s>    Panel closed finish_deployment
+<95.7s><61000ms> generated_battle:message_on_time_offset() triggering message mc_rescue_start
+<95.7s><61000ms> 	[mc_rescue] Battle started: setting defence and exact-death watch
+<95.7s><61000ms> 	generated_army_2:1:1:mc_rescue_besiegers responding to message mc_rescue_start, being told to attack
+<95.8s><61000ms> generated_battle:set_objective_on_message() now adding objective mc_rescue_defeat_besiegers
+<95.8s><61000ms> generated_battle:set_objective_on_message() now adding objective mc_rescue_protect_da_lien
+[ui] <175.7s>   
+[ui] <175.7s>   uicomponent ffwd
+[ui] <175.7s>   	path from root:	root > hud_battle > radar_holder > speed_controls > speed_buttons > ffwd
+[ui] <175.7s>   	position on screen: [1823, 1], size: [40, 40], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <175.7s>   
+<225.2s><338700ms> 	Battle is now entering phase: VictoryCountdown
+<225.2s><338700ms> generated_battle is ending
+<235.2s><348900ms> 	Battle is now entering phase: Complete
+[ui] <235.3s>   Panel opened in_battle_results_popup
+[ui] <368.8s>   Panel closed in_battle_results_popup
+[ui] <368.8s>   
+[ui] <368.8s>   uicomponent button_dismiss_results
+[ui] <368.8s>   	path from root:	in_battle_results_popup > background > button_background > button_parent > button_dismiss_results
+[ui] <368.8s>   	position on screen: [794, 658], size: [339, 52], state: [down], visible: [false], priority: [60], interactive: [true]
+[ui] <368.8s>   
+<369.7s><483300ms> 
+<369.7s><483300ms> ********************************************************************************
+<369.7s><483300ms> event has occurred:: UIDestroyed
+<369.7s><483300ms> ********************************************************************************
+<369.7s><483300ms> ********************************************************************************
+<369.7s><483300ms> 
+
+*** clear_battle_event_callbacks() called, 22 callbacks cleared ***

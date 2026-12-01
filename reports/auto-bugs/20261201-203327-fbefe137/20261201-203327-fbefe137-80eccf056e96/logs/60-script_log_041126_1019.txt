@@ -1,0 +1,128 @@
+
+creating logfile script_log_041126_1019.txt
+
+[out] <0.0s>     battle_scripted.lua loaded: a new battle is being initialised
+[out] <0.0s>     
+*************************************************************************************************************
+*************************************************************************************************************
+[out] <33.2s>    lib_header.lua :: script libraries reloaded in battle configuration
+[out] <33.2s>    	loading took 0.06298828125s
+[out] <33.2s>    	Lua version is Lua 5.1
+[out] <33.2s>    
+<33.2s><100ms> battle_manager created, script path of battle script is script\battle\default_battle\battle_start.lua
+<33.2s><100ms> battle_manager: constructed 4 script_unit objects
+<33.2s><100ms> alliance 1 army 1:
+<33.2s><100ms> 	sunits_generated_1_1_main created with 1 units
+<33.2s><100ms> alliance 2 army 1:
+<33.2s><100ms> 	sunits_generated_2_1_main created with 3 units
+[help_pages] <33.2s>    
+[help_pages] <33.2s>    
+[help_pages] <33.2s>    
+[help_pages] <33.2s>    *** help page system initialising ***
+[help_pages] <33.2s>    
+[help_pages] <33.2s>    
+[help_pages] <33.2s>    ***
+[help_pages] <33.2s>    *** setup_battle_help_pages() called
+[help_pages] <33.2s>    ***
+[ui] <33.2s>    *** output_uicomponent_on_click() called ***
+<33.2s><100ms> 
+<33.2s><100ms> ****************************
+<33.2s><100ms> Loading Mods
+<33.2s><100ms> 	Loading mod file [script\_lib\mod\!glib_init.lua]
+<33.2s><100ms> 		MCT.Init
+<33.3s><100ms> 		Done loading mods!
+<33.3s><100ms> 	Mod [script\_lib\mod\!glib_init.lua] loaded successfully
+<33.3s><100ms> 	Loading mod file [script\_lib\mod\debugging_helpers.lua]
+<33.3s><100ms> 		qa_console.lua loaded
+<33.3s><100ms> 	Mod [script\_lib\mod\debugging_helpers.lua] loaded successfully
+<33.3s><100ms> 	Loading mod file [script\_lib\mod\mixer_lib.lua]
+<33.3s><100ms> 	Mod [script\_lib\mod\mixer_lib.lua] loaded successfully
+<33.3s><100ms> 	Loading mod file [script\_lib\mod\mixer_lib_campaign.lua]
+<33.3s><100ms> 	Mod [script\_lib\mod\mixer_lib_campaign.lua] loaded successfully
+<33.3s><100ms> 	Loading mod file [script\_lib\mod\mixer_lib_frontend.lua]
+<33.3s><100ms> 	Mod [script\_lib\mod\mixer_lib_frontend.lua] loaded successfully
+<33.3s><100ms> 	Loading mod file [script\_lib\mod\qa_console.lua]
+<33.3s><100ms> 		qa_console.lua loaded
+<33.3s><100ms> 	Mod [script\_lib\mod\qa_console.lua] loaded successfully
+<33.3s><100ms> 	Loading mod file [script\_lib\mod\test_script_here.lua]
+<33.3s><100ms> 		
+<33.3s><100ms> 		*** test_script_here.lua loaded - if you want to add test scripts to campaign, battle or the frontend, see the lua file working_data\script\_lib\mod\test_script_here.lua ***
+<33.3s><100ms> 		
+<33.3s><100ms> 	Mod [script\_lib\mod\test_script_here.lua] loaded successfully
+<33.3s><100ms> ****************************
+<33.3s><100ms> 
+<33.3s><100ms> Saved profiles table is table: 0000000161D26CF0
+<33.3s><100ms> Saved profiles string is {
+}
+<33.3s><100ms> 
+<33.3s><100ms> * No battle script defined - default script loaded *
+<33.3s><100ms> 
+<33.3s><100ms> 	Not loading advice
+<33.3s><100ms> ********************************************************************
+<33.3s><100ms> *** loaded collapse composite scene script
+<33.3s><100ms> ********************************************************************
+<33.3s><100ms> 
+<33.3s><100ms> wh2_intro_battle.lua loaded
+[ui] <33.3s>    Panel opened finish_deployment
+[ui] <33.3s>    Panel closed winds_of_magic_gambler
+<33.3s><200ms> 	Battle is now entering phase: Startup
+<33.5s><300ms> 	Battle is now entering phase: PrebattleWeather
+<33.6s><500ms> 	Battle is now entering phase: PrebattleCinematic
+<33.7s><700ms> 	Battle is now entering phase: Deployment
+[ui] <70.2s>    
+[ui] <70.2s>    uicomponent 1001
+[ui] <70.2s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1001
+[ui] <70.2s>    	position on screen: [809, 875], size: [60, 130], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <70.2s>    
+[ui] <70.4s>    
+[ui] <70.4s>    uicomponent 1001
+[ui] <70.4s>    	path from root:	root > hud_battle > battle_orders > battle_orders_pane > card_panel_docker > cards_panel > review_DY > 1001
+[ui] <70.4s>    	position on screen: [809, 875], size: [60, 132], state: [selected_hover], visible: [true], priority: [0], interactive: [true]
+[ui] <70.4s>    
+[ui] <148.6s>   
+[ui] <148.6s>   uicomponent back
+[ui] <148.6s>   	path from root:	root > hud_battle > porthole_parent > model_parent > back
+[ui] <148.6s>   	position on screen: [29, 845], size: [193, 193], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <148.6s>   
+[ui] <148.8s>   
+[ui] <148.8s>   uicomponent back
+[ui] <148.8s>   	path from root:	root > hud_battle > porthole_parent > model_parent > back
+[ui] <148.8s>   	position on screen: [29, 845], size: [193, 193], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <148.8s>   
+[ui] <378.6s>   
+[ui] <378.6s>   uicomponent button_battle_start
+[ui] <378.6s>   	path from root:	root > finish_deployment > deployment_end_sp > button_battle_start
+[ui] <378.6s>   	position on screen: [825, 131], size: [271, 87], state: [inactive], visible: [true], priority: [60], interactive: [true]
+[ui] <378.6s>   
+<378.9s><345900ms> 	Battle is now entering phase: Deployed
+[ui] <379.0s>   Panel closed finish_deployment
+[ui] <541.0s>   
+[ui] <541.0s>   uicomponent button_cheat_sheet
+[ui] <541.0s>   	path from root:	root > esc_menu > main > menu_left > menu_buttons > frame_options > button_cheat_sheet
+[ui] <541.0s>   	position on screen: [178, 459], size: [100, 96], state: [selected], visible: [true], priority: [100], interactive: [true]
+[ui] <541.0s>   
+[ui] <541.0s>   Panel opened esc_menu
+[ui] <541.0s>   
+[ui] <541.0s>   uicomponent button_menu
+[ui] <541.0s>   	path from root:	root > menu_bar > buttongroup > button_menu
+[ui] <541.0s>   	position on screen: [18, 2], size: [38, 38], state: [down], visible: [true], priority: [60], interactive: [true]
+[ui] <541.0s>   
+[ui] <566.2s>   
+[ui] <566.2s>   uicomponent button_windows
+[ui] <566.2s>   	path from root:	root > esc_menu > main > menu_left > menu_buttons > frame_quit > button_windows
+[ui] <566.2s>   	position on screen: [18, 720], size: [186, 100], state: [hover], visible: [false], priority: [100], interactive: [true]
+[ui] <566.2s>   
+[ui] <612.4s>   Panel closed esc_menu
+[ui] <612.4s>   
+[ui] <612.4s>   uicomponent button_tick
+[ui] <612.4s>   	path from root:	dialogue_box > both_group > button_tick
+[ui] <612.4s>   	position on screen: [904, 607], size: [56, 56], state: [down_off], visible: [false], priority: [250], interactive: [true]
+[ui] <612.4s>   
+<612.4s><508200ms> 
+<612.4s><508200ms> ********************************************************************************
+<612.4s><508200ms> event has occurred:: UIDestroyed
+<612.4s><508200ms> ********************************************************************************
+<612.4s><508200ms> ********************************************************************************
+<612.4s><508200ms> 
+
+*** clear_battle_event_callbacks() called, 23 callbacks cleared ***
