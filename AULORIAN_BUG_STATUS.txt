@@ -269,3 +269,120 @@ nguyên trong commit, chỉ thêm ghi chú watcher ở đầu.
 Xem git log để lấy commit bàn giao và kết quả push; không nhúng commit hash
 của chính file này vào nội dung để tránh vòng lặp hash.
 === END GIT HANDOFF ===
+
+=== AUTO TEST REPORT | 2026-12-01T19:36:03.9038647+07:00 ===
+AUTO-ID: 20261201-193454-a8a5b7f3-7f4cb2630fdb
+Loai: MANUAL_SNAPSHOT
+Phien test: NO_MATCHING_GAME_SESSION
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Nguoi dung bam Ghi moc test; day khong phai bao cao crash.
+Ghi chu thao tac (nguoi test): 
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-7f4cb2630fdb/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T19:38:10.9066272+07:00 ===
+AUTO-ID: 20261201-193454-a8a5b7f3-f9aed8594be7
+Loai: SESSION_STARTED
+Phien test: 876716145078
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): test bug chọn và điều khiển lord bị crash
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-f9aed8594be7/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T19:38:11.0933246+07:00 ===
+AUTO-ID: 20261201-193454-a8a5b7f3-d545bf9ab069
+Loai: MANUAL_SNAPSHOT
+Phien test: 876716145078
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Nguoi dung bam Ghi moc test; day khong phai bao cao crash.
+Ghi chu thao tac (nguoi test): test bug chọn và điều khiển lord bị crash
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-d545bf9ab069/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T19:43:42.9100141+07:00 ===
+AUTO-ID: 20261201-193454-a8a5b7f3-9c41b2dcfb7d
+Loai: LUA_ERROR
+Phien test: 876716145078
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: SCRIPT ERROR, timestamp <110.6s>
+Ghi chu thao tac (nguoi test): test bug chọn và điều khiển lord bị crash
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-9c41b2dcfb7d/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T19:43:42.9100141+07:00 ===
+AUTO-ID: 20261201-193454-a8a5b7f3-3daaca921f08
+Loai: LUA_ERROR
+Phien test: 876716145078
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: stack traceback:
+Ghi chu thao tac (nguoi test): test bug chọn và điều khiển lord bị crash
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-3daaca921f08/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T19:43:48.9028822+07:00 ===
+AUTO-ID: 20261201-193454-a8a5b7f3-028453840936
+Loai: LUA_ERROR
+Phien test: 876716145078
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: [out] <117.7s>   	[MC_QA_STATE_ERROR] [string "script\campaign\mod\zzzzzzzzzzzzzzzzzzzzzz_mc_qa_runtime_state.lua"]:7: bad argument #1 to 'getinfo' (function or level expected)
+Ghi chu thao tac (nguoi test): test bug chọn và điều khiển lord bị crash
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-028453840936/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T19:46:32.9049070+07:00 ===
+AUTO-ID: 20261201-193454-a8a5b7f3-731d5ba8d18c
+Loai: CONFIRMED_CRASH
+Phien test: 876716145078
+Trang thai: NEW - crash co bang chung Windows/dump; chua phan tich
+Ghi nhan: Phat hien file minidump moi (MDMP); chua phan tich nguyen nhan.
+Ghi chu thao tac (nguoi test): test bug chọn và điều khiển lord bị crash
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-731d5ba8d18c/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T19:47:11.2737571+07:00 ===
+AUTO-ID: 20261201-193454-a8a5b7f3-b50873edaf4c
+Loai: MANUAL_SNAPSHOT
+Phien test: 876716145078
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Nguoi dung bam Ghi moc test; day khong phai bao cao crash.
+Ghi chu thao tac (nguoi test): test bug chọn và điều khiển lord bị crash
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-b50873edaf4c/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-01T19:47:12.5097192+07:00 ===
+AUTO-ID: 20261201-193454-a8a5b7f3-866be90f4868
+Loai: WATCHER_STOPPED
+Phien test: 876716145078
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
+Ghi chu thao tac (nguoi test): test bug chọn và điều khiển lord bị crash
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-866be90f4868/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
