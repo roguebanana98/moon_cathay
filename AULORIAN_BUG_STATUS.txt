@@ -1,3 +1,107 @@
+[STEAM RELEASE + MISSION LORE SYNCHRONIZED — 03/12/2026]
+User requested upload to Steam, integrate quest lore into goal and push Git. Published existing Workshop item3848934392, verified FriendsOnly=1, packSHA5be8b43a545d8848f31a22f97386b1b385eead6136e8839d50f79cc4b6d848e5, size3042910679bytes. Required items2859968660/3007996493/2927955021 verified. Includes all current stories, GreatHousesCompactname/ThieuUytitle, latebattleloader/logic repairs and all-mission integrity fixes. QA menu pack stays local/unchanged; not part of uploadedcontent. No game/save/launcher changes. Static/fixture checks passed; full engine progression and latest battle fixes remain player-test pending.
+Release metadata src/workshop/v74-all-mission-integrity.json; reports build/workshop-update-5be8b43a/upload-report.json and build/workshop-friends-only/upload-report.json. Workshop https://steamcommunity.com/sharedfiles/filedetails/?id=3848934392 . Older Workshop59100233 notices below are historical and superseded.
+Current mission lore docs/AULORIAN-QUEST-LORE-CURRENT.md is reproduced in PROJECT_GOALS.txt: both12chapterstories, all6encounters, preparationchoices and outcomes, commonfaith/council/intelligence boundaries. Quest outcomes are possible campaign events, not simultaneous established history; ancientbarrier cause and a mandatory Moon/Compactcivilwar remain unset. Preserve currentstorycontent over old6chapter/design-only notes. Git scope this request: goal/status/lore and related release/audit documentation only; other existing source/assets/log work remains untouched in workingtree.
+
+[ALL MISSIONS RECHECKED + FIXES INSTALLED LOCAL — 03/12/2026]
+User requested another audit of ALL missions, fix missing/broken logic. InstalledSHA 5be8b43a545d8848f31a22f97386b1b385eead6136e8839d50f79cc4b6d848e5, base e32830b9. Scope24storychapters (12Moon+12GreatHousesCompact),12Compactordinary,41missionDBrecordsincludingvariants,12dilemmas. Eight campaignLua/Loc payloads changed,4500unchanged; NO battle/DB/army/map/IDs/rewardbudgetchanges. Prior battle fixes retained, not engine-reverified.
+Fixes: reset per-chapter prompt_turn and immediate chapter reevaluation; explicit handoff Moon6->late7 / Compact7->late8. Compact2/7 evidence now requires eligible independentHero entering returnmarker6/7 beside ownedDaiLoa after surveys, not ANYidleHeroanywhereincapitalregion; existing delivered/paid saves preserved. Late military objectives accept installed Jade/gunners/artillery/cavalry/Celestial chains incl Aulorianvariants, wording clarified; ordinary Jade-onlyquest staysspecific. Ordinary rewards add one copy to sharedinventory even if sameitemowned, persist item_awarded and migrate already-paid without regrant, no forcedequip. Compact10 paid supply effect now ownedcapitalPROVINCEregions instead ofonecapitalregion. Unique storyitems/branches/costs unchanged.
+PASS Lua syntax,4Compactfull/ordinaryscenarios,7latebranchesincludingnonJadebuilding+provincecoverage+wounded/reload,59Moonchainchecks,10Moonrewardservicecases;41mission+12dilemma Loc/datareferences; nativebuildings/tech and deepconfigpreservation. game_runtime_verified=false. Native shared narrative registers playable faction before missing culture mapping and caller continues common-data setup; no custom Moon12ordinarypool exists, no duplicate CathayCompass/landcaravanquestsadded. Shared/native UI and battlepathing/victory still need user engine test.
+Guardeddeployment gameclosed,backupverified,installed8payloads bytecompared. QA c34a3732 kept unchanged ABOVE main;launcher/saves/Steam/Git untouched. Workshopstill59100233. Report/backup build/v74-live-qa/all-mission-integrity;tools Prepare-/Check-/Deploy-/Record-V74-All-Mission-Integrity.py,mission_integrity_config.py;docs/V74-ALL-MISSION-INTEGRITY.md. Canonicalsource+fullbuilders updated; preserve installed Moon diagnosticwrapper, crashguards, GreatHousesname/ThieuUytitle. User retains manualgamecontrol. Older historical status below superseded by this entry.
+
+[ALL QUEST BATTLE LOGIC AUDITED + CORRECTIONS INSTALLED — 03/12/2026]
+User requested checking ALL other QB logic and fixing defects. Audited6encounters/11variants (Moonrescue1,Preenn2,late8),installednativeDBlabels/reserves/variantparity andactualcampaignrewardmodules (includinginstalledQAloggingwrapper,notstalesource). InstalledSHA e32830b9dac59f874d93860f46005a81dcd657c2eb38b8c0a6e5da4192f3ebe8,baseb4b11a13.10battle-scriptpayloads changed/4498unchanged. NoDB/army/map/enemybudget/missionkey/reward/campaignscriptchanges;names/rapidselectionguards retained.
+Confirmedcorrections: directgenerated_army.attack_force nowreceivesplayer.sunits (theon_messagehelperalreadyconverts);positioncapture/commandchecksincludeonlyunit:is_deployed;partiallydeployedreservescontestpositionsbeforewholecolumnisready;is_routing_or_dead calledfalse,true so rampagingfriendlies/enemiesremainactive;livewavebudgetcountsactualdeployedunitswhilevictorychecksallsurvivors;Gunsfreeinfantryreleaseoneshot;Gunsfreebranchlosescleanlyifallcontrollabletroopsdead/shattered/orroutedofffield beforebothgunpostsopen,removingcapture-lockedoffmapsupport beforeforceddefeat. Recoverablerouting/rampagingNOTautomaticdefeat. Preenn25%nowweightedcombinedHP,notmeanregimentpercent:initialmen*(landbonusHP+entityHP),69Jade/56peasant,installedrosterverified;both4/6escortvariantscovered. LateprogresslogMC_LATE_STATEevery60s aidsrealstallaudit. Inlineentrypointfixretained.
+PASSactualCAgeneratedbattle+CAis_routing_or_dead/has_deployed semanticswithfakeengine:8normalvariants,8edges,8negativecontrols(revertdefectsandrequirefailure),5Preennscenarios,Moonrescuealive/exactdeath,58Moonfullchainchecks/10reward-servicecases,4latecampaignrewardbranches. NativeDBproofall11entries,labelbindings,hiddenreserveflags,enemiesidenticalacrosssupportvariants,HPweights verified. Moonrescuenonewdefectfound,source/payloadunchanged. TheseareSTATIC/FIXTUREchecks,NOTin-gamepass. Needuserplaytestnativegeometry/reinforcemententry/victoryphase/campaignretry.
+QA c34a3732unchangedandkeptabovebase,launcher/savefiles/Steam/Gitunchanged;gameclosedbyprocessguard;noCUA/gamelaunch. Workshopstill59100233. Reports/backups build/v74-live-qa/quest-battle-logic-audit/;tools Prepare-/Check-/Deploy-V74-Quest-Battle-Logic-Audit.py;docs/V74-QUEST-BATTLE-LOGIC-AUDIT.md. Olderhistoricalfixturevalidationsmaynotpassstrictercurrenttests;usecurrentauditwithitsownpayloadroot. PreservebothStandard/Veteranandallstorychoices.
+
+[LATE QB LOADER REPAIR INSTALLED — 03/12/2026; ENGINE RETEST PENDING]
+User reports killing all visible opponents in A Night Without Moonlight without victory; user says continue. Runtime script_log_031226_0308 points to correct mc_moon_night_without_moonlight.lua and reachesDeployed, constructs55units including25mainenemy+8r1, but no generatedbattle/controller/objective startup output. Entry wrapper used bm:load_script(shared), absent from CA's battle_manager library; old fixture inventedthatmethod andhidtheloadproblem. Strongdiagnosis: objective/wavecontrollerneverstarted,leavingoffmapreserveunreleased. Exactenginecause/remedy remains subjecttoretest,notprovenPASS.
+InstalledSHA b4b11a136851ff3edcf03b9f7a42a638ab41101cd9838ed90be4f01a12bed7bd,basef026b1c1. All8lateQBentrypoints now load_script_libraries FIRST,assignscenario configAFTER,theninlineactualcontrollercode. No bm:load_script forwarding;mastersharedsourcekept. AddsMC_LATE_BOOT marker forruntimeverification.9scriptpayloads changed/4499otherspreserved;noDB/army/map/enemycount/objective/rewardchanges. KeepsGreatHousesCompactname/ThieuUytitle/rapidselectioncrashguards/allquests. QA c34a3732unchanged. Gameclosedbyprocesscheck beforeguardeddeployment;userretainsmanualtestcontrol.
+PASS Lua53syntax,oldentrynegativecontrolwithoutinventedbmloader,8exactinlineentrypoints againstCAgeneratedlibrary withfakeengineunits,configurationafterlibraryinit,unchangedscenario config,objectivecapture/allwaves/resultproof/defeatroutes. These areNOTengineplaythroughs. Nextuserretestmustseeobjectivepanel/pings/reservearrival andMC_LATE_BOOT/MC_LATE_BATTLE innewlog,thencompletebothouterposts+centre+allcolumns. Do notmarkbugruntimefixeduntilverified. NoCUA/gamelaunch/save/Steam/Git changes. Reports/backups build/v74-live-qa/late-battle-loader-fix/;Prepare-/Check-/Deploy-V74-Late-Battle-Loader-Fix.py;docs/V74-LATE-QUEST-BATTLE-LOADER-FIX.md. Fullstorybuilderupdatedtoinline,andfixturebm:load_scriptmockremoved.
+
+[MOON QUEST MENU MERGE INSTALLED LOCAL - 03/12/2026]
+User confirmed WH3 closed. Installed menu-only QA SHA c34a37323e2b6c5ce9d92c528ecb70a2b51499a6ebc286035d535ab823cdcfa8. Removed added mc_moon_warden group and moved four Moon variant links to existing mc_moon_warden_human. Combined base+QA definitions now two lord groups: one Huyen Ve and one Thieu Uy. All ten QA links and labels retained; base Moon rescue still in original group. Three DB/Loc roundtrips and installed/candidate payload equality PASS. Actual UI rendering pending user restart. Main gameplay pack unchanged851c079e; launcher/save/Steam/Git untouched. QA remains enabled above Aulorians. Backup/report build/v74-live-qa/moon-menu-merge/. Supersedes prepared/not-deployed notice below.
+
+[MOON QUEST MENU DUPLICATE - FIX PREPARED, GAME STILL RUNNING]
+User screenshot shows two Huyen Ve portraits. Root cause: original group mc_moon_warden_human; added QA incorrectly created subtype group mc_moon_warden. Prepared menu-only fix moves four new variant links to original group and removes added group; keeps all ten QA links/labels and all gameplay. Two combined lord groups verified; three DB/Loc roundtrips PASS. Fix-V74-Moon-Quest-Menu.py --deploy requires WH3 closed. Currently Warhammer3 PID24256; NOT DEPLOYED, QA remains046720f4, main851c079e unchanged. Sources corrected to prevent recurrence. Report build/v74-live-qa/moon-menu-merge/report.json. No game control/launcher/save/Steam/Git changes.
+
+FULL STORY TEST BUILD 03/12/2026: all 12 chapters per faction and six encounters installed local; runtime unverified. QA retains old Preenn variants and adds eight new support variants. See docs/V74-ALL-STORY-TEST.md. Main SHA 851c079e0203e016863e4e0f186571ea54150ae9aed3e4e97803f1a0c64adce6
+
+[USER REQUEST: KEEP QUEST BATTLE QA ENABLED — 03/12/2026]
+User could not see Thieu Uy because previous temporaryQA was removed; user explicitly requests QA remain for convenient tests. DO NOT AUTO-REMOVE QA after testing or mod updates. Supersedes earlier cleanup instructions. Re-enabled local zzz_mc_compact_quest_battle_qa.pack SHA849d11b822ef46056159c67abf5b2b7a1e153590844225b405cbf84d7cd06de2 at order5 ABOVE Aulorians6. Base0f92b2f6 unchanged. Twofrontendtables+twoLoclabels ONLY; no stale battle/army/character/campaign overrides. Both battles use current redesigned release data. Early-sorting Loc labels Standard Escort/Veteran Escort distinguish variants; visualrender pending.
+3DBLocroundtrip/currentreleaseFK checks PASS; gameclosed peruser+processguard, noCUA/gamelaunch/save/Steam/Git. Source src/qa/compact-quest-battle-menu.json;tool Enable-Compact-Quest-Battle-QA.py;report build/v74-live-qa/compact-battle-qa-kept/report.json;docs/COMPACT-QUEST-BATTLE-QA.md. Keep QA local; do not upload it to Workshop without explicit request. User retains manual test control.
+
+[QUEST BATTLE VARIETY + STORY DIFFICULTY INSTALLED LOCAL — 03/12/2026]
+User requested different Moon/Compact encounters and later quests with more/higher-tier/higher-XP enemies. Installed0f92b2f63ca0f2d2cf04d5953012fd7c2b8950750b127654be8183ca6ecfd309,base00cf4225.14payloads changed/4461unchanged; guarded atomic deploy with game closed. Payload matches verified. No save/launcher/CUA/game launch/Git/Steam changes. Workshop remains59100233. Manual test control remains with user.
+Moon chapter2/minlord8: existing jungle relief map and DaLien-only survival;8lightChaos regiments XP0-1,commander3,no new waves/artillery. Compact chapter5/minlord10: DIFFERENT native rural mapqb_dlc04_altdorf_outskirt,player+escort zone0;12openingregiments+commander10,2EmpireKnightsXP5 at35s/approach270 targetSupplyMaster;3GreatswordsXP5+2HalberdiersXP4 at80s/approach180 targetplayer.19enemyregiments+lord total,XP3-5. Opening mortars+handgunners targetescort. Native message_on_deployed gates attacks until columns are fully on field. Arrival timers never grant victory. Masterdeath/<25%escortHP loses; native combat victory. Reinforcement spawning, pathfinding, engine victory counting and balance still UNVERIFIED.
+BothCompactescortvariants identicalenemies;free4/paid6 escort unchanged,paid2rank3halberds retained. Frontend fixedpreview army15privateAulorian regiments+Thieu; actualcampaignarmy unchanged. Mission IDs/gates/rewards/state unchanged; only updatedbriefings anddisplaydata. No addedquest count orQAfrontends; surnamecrashfix preserved. Old successfulenhancedQBtest was OLD map/roster, not evidencefornewsetup.
+Source src/battle/quest-battle-profiles.json +tools/quest_battle_profiles.py; sharedCompactfullbuilder hooks updated. Scoped Prepare-/Check-V74-Quest-Battle-Variety.py;3D/nativefilesuntouched. NativeDBmap/unit/faction audit,DBLocroundtrip,progression count/averageXP/averagecostincrease,escortchoice equality/advantage,namefixpreservation andrealCA-libraryfixtures PASS:timers35/80s,noattackbeforedeployment,separatetargets,exact25%boundary/masterdeath,noautomaticvictory. Fakeengineboundaries ONLY. Docs/V74-QUEST-BATTLE-VARIETY.md;report/validation underbuild/v74-live-qa/quest-battle-variety authoritative. Need manualbothescortvariants/failurepaths/campaignreward andMooncheck before runtimePASS.
+
+[COMPACT-QB-001 — NAME CRASH FIX INTEGRATED LOCAL, 03/12/2026]
+User confirms selecting Thieu Uy opens two QA entries and upper quest battle is playable/completable. Actual script_log_031226_0021 proves upper entry is ENHANCED escort (1SupplyMaster+6escort; NOT standard as previously assumed). Battle script loads, both objectives added, blockers receive attack order, VictoryCountdown472.2s/Complete482.4s. No ERROR lines. Normal4-regiment escort, supply-master death/25%loss failure triggers, and campaign rewards remain UNVERIFIED.
+Installed local SHA00cf42258dc6d3dcace26872c960cf60c1f4ed29692b1e2aaeb06b5f74e9f851,base59100233. Two SupplyMaster surname fields now private1986530101, adds valid zero-frequency family_name and splits English Supply/Master;3payloads changed/4472unchanged. Generator+checker now require valid name records. QA-test evidence supports targeted null-surname crash fix; integrated release not separately launched. Source scope/3DBLoc roundtrip/6names checks PASS; payloads in installed release exactly match successful QA.
+After user confirmed game closed: guarded atomic deploy succeeded, temporary QA archived out of data, launcher byte-exact original restored. No duplicate QA frontend quests bundled in release; actual campaign still chooses one escort variant. No save/CUA/game-launch/Git/Steam updates this integration. Workshop remains59100233 until explicitly requested. Authoritative report build/v74-live-qa/compact-qb-name-repair/report.json; doc docs/V74-COMPACT-QB-FRONTEND-NAME-CRASH.md. Earlier activeQA/pending-probe/standard-upper assumptions below are HISTORY. User retains manual game control.
+
+[COMPACT-QB-001 — NULL SURNAME PROBE INSTALLED, 03/12/2026]
+Watcher confirmed native crash00:12:33, incident20261203-000850-51f58cff-5040a57ba3aa; no new Lua errors. User confirms Moon/Empire QB work. Map-only QAe03912ae failed. Dump0xc0000005 at0x141597bbb reads0x18 from NULL member+0x20 during character construction/name-formatting path. Both Supply Master characters have surname empty, unlike Moon donor. Strong diagnosis supported by dump+DB, runtime proof still pending.
+Current QA7a815aee above Aulorians fixes ONLY two surnames to private1986530101, adds zero-frequency family_name and splits display-name Supply/Master. All6 character names resolve correctly;3DB/Loc roundtrip and exact field-scope checks PASS. Release59100233/Workshop UNCHANGED; no combat/rewards tested. Source generator+checker corrected; prepared release delta in build/v74-live-qa/compact-qb-name-repair/manifest.json, NOT deployed. User must restart/select Thieu Uy, then Standard Escort if menu opens. User controls game; NO CUA or game launch. Active QA intentionally retained for manual retest; cleanup via tools/Compact-Battle-QA-Session.py close once game closed. Session.json SHA updated. Doc docs/V74-COMPACT-QB-FRONTEND-NAME-CRASH.md. No Git/Workshop/save changes.
+
+[COMPACT QUEST QA — USER MANUAL TEST, 03/12/2026]
+User reports Moon and Empire quest battles work. User now takes over testing; STOP agent CUA/game inputs until explicitly requested again. Temporary frontend QA e03912ae is ACTIVE above Aulorians at order5/6; only frontend group campaign_map changed old RoC328425926 -> current IE1589270586 versus original QA. Not a proven fix. Release59100233 unchanged. Next user test select Thieu Uy, then Standard Escort, report menu/loading/deployment/battle failure stage. No save opened. Pending-session file build/v74-live-qa/compact-battle-runtime-dec03/session.json. After tests and game closed run tools/Compact-Battle-QA-Session.py close; do not upload temporary QA. Previous QA restored note below applies to Dec02 session only.
+
+[COMPACT-QB-001 — LIVE TEST FAILED AT FRONTEND ENTRY, 02/12/2026]
+User requested in-game Compact quest battle test. Stable release 59100233 reaches main menu. A temporary frontend-only QA pack exposes two Road to Preenn variants; selecting Thieu Uy reproducibly crashes before battle loading. Native dumps 20:41:19,20:49:40,20:54:04,20:58:33; no battle script log/execution observed. User requested QA above Aulorians: launcher5/6 and used_mods order verified; identical original QA content still fails above release. Single-variant+player-skillset and separate-allied-faction probes also fail; neither is a proven fix. This does NOT establish that campaign entry or battle Lua is the cause; temporary frontend harness remains suspect. Combat/25%escort loss/master death/victory/campaign reward acceptance remain UNVERIFIED. Do not mark quest passed or publish probe changes.
+QA pack archived out of data; temporary launcher entry removed, task order shift restored, unrelated launcher values preserved. Release SHA591002330eecee8d8be7d5f637b531983c4eee60670392ca3ceb945e35f9c159 verified unchanged. No user campaign/save opened, no Workshop/Git update. Report build/v74-live-qa/compact-battle-runtime/runtime-report.json; next investigate frontend army/group rendering with a known-working native control before further battle hypotheses. User authorized CUA for this test only; earlier manual-test preferences otherwise remain.
+
+[STEAM ĐÃ ĐỒNG BỘ CHARACTER REVIEW — 02/12/2026]
+User yêu cầu đẩySteam. Đã update đúngitem3848934392, SHA591002330eecee8d8be7d5f637b531983c4eee60670392ca3ceb945e35f9c159,3042659512bytes,FriendsOnly1,3dependenciesxácnhận. Bao gồmQAgearcleanup/6regimentnewstart/Sariwa33Englishskills/LL-LHlabels/Thieu+1000baseHP/refugereturnfix vàgiữstartupscopehotfix+quests+maritime. Report build/workshop-update-59100233/upload-report.json vàbuild/workshop-friends-only/upload-report.json. Changelogphânbiệtcampaignmớichođộihình;characterpatchold-savecompatible,chưaengineverify. Releasefile src/workshop/v74-compact-character-review.json. KhôngGitpush/pack/save/launcherchangestronglượtupload. https://steamcommunity.com/sharedfiles/filedetails/?id=3848934392
+
+[ĐÃ CÀI RÀ NHÂN VẬT/QUÂN COMPACT + DỌN AI TEST GEAR — 02/12/2026]
+User xácnhận ThiệuUy giữLegendaryLord/leader, Sariwa LegendaryHero; duyệtđội6regiments1Jade/3spears/2peasantarchers+hai nhânvật. Localinstalled591002330eecee8d8be7d5f637b531983c4eee60670392ca3ceb945e35f9c159,basee747.9payloadđổi/7thêm/4459giữbyte-identical. Report build/v74-live-qa/compact-character-review/report.json. KHÔNGrollbackscopehotfix/Compactquests/HảiThương.
+NguyênnhânHuyenVeAIgearfullturn1: mc_huyen_ve_campaign_test_items chưa retired,cờquestenabledchỉMoonhuman nênAIvẫnautogrant5items. Đãbỏhoàntoàngrant; cleanupchỉprivateitems cóQAmarkerchưaearned,giữcompleted/reward_pending/lastreward/untaggedgear,idempotent. Startpos13MBkhôngchứareferencesprivatequestitems,nênkhôngphảigearbaked. KhôngxóaCBloadout. Ảnhuserđãvàocampaignsauhotfixstartup;patchnhânvậtmớivẫnchưaruntimetest.
+Sariwa21->33visibleskills:6survival3ranks+6legendary1rank,mở6/8/10/12/16/20. GiữID/skillspurchased/vàpayload6Heavensspells,cấpthêmpoints=0.10namesVIđổiEnglishtrongDB/mọilococcurrence;195reachableheroSkillsCompactkháccóEnglishsẵn. Giữpropernames/portraits/modelXiaonguyên. LL/LHonscreencaptionriêng+scriptunique/immortalchỉoriginalfmởCompact/Moon. ThieuUybonusHP5992->6992(+1000base,displayphụthuộcunitsize/modifiers),cácstatkháckhôngđổi.
+Startscript5grants+1nativespear=6troops,frontendtypeskhớp;CHỈcampaignmới,khôngtướcbớtquâncủasavehiệncó. Cơchế2originalssangMoonkhiCompactchết(Mooncònsống)vẫnactive,quayvềnếuCompacthồisinh. Sửaexistinginvalidreplacementsubtypewh3_main_cth_lord_magistrate->mc_assault_generalhợplệchochiềuquayvề,giữjournal/fm/XP/skills/items/hostarmy.
+11DB/Locroundtrip+scope/effect/HPsinglefield+33nodesnocollision/oldmembership/EnglishauditPASS;Lua5.3fixturescleanup/retinue/newgameguard/LL-LHidentity+39refugeassertionsPASS. ĐâylàfixturesKHÔNGenginepass. Docs/V74-COMPACT-CHARACTER-REVIEW.md;Prepare-/Check-V74-Compact-Character-Review.py vàtests. Noguicam/CUA/gamelaunch/savefile/launcher/Git/Workshop;Steamvẫne7478eb5chưacópatchnày. Tấtcảtoolsoldbasephảireaudittrướckhibuild,khôngcàiđèoldcandidate.
+
+[HOTFIX SPLASH DB + WORKSHOP ĐÃ CÀI — 02/12/2026]
+Logengine19:20 bad_mods_report chỉđíchdanh mc_compact_ordinary_factor +wh_main_effect_economy_trade_tariff_mod trong ancillary_to_effects. Lỗi do mình dùng scope KHÔNGTỒNTẠI character_to_faction_own. Đãđổi đúngscope native character_to_faction. 1trường/1payloadđổi,4467payloadkhácgiữbyte-identical. KHÔNGCÀILẠI cb2b8511 (badstartup). Localhotfixe7478eb5142041f9319f69100c2cfa1497b827eb92e67a7ae58d600c7d25430e đãatomicinstallkhigameđóng;Steamitem3848934392đãcậpnhậtcùnghash/size3042643542,FriendsOnly1/dependenciesđủ. Reports build/v74-live-qa/splash-scope-hotfix vàbuild/workshop-update-e7478eb5.
+Rà1702trườngscopePASS;factorialEFS_ONLY_OTHERS phải dùngregistryriêng (Engineer/SWC hợp lệ,giữnguyên). Prepare-/Check-V74-Compact-Missions đãbổsungbắtbuộcscope-registrycheck; trướckiểmtraeffectkey/roundtrip/fixturechưabắtlỗinativeDBscope. Doc docs/V74-SPLASH-FACTOR-SCOPE-HOTFIX.md. Evidencebad_mods/loggiữriêngkhôngxóabảngốc,so timestamp khiuserthửlại. FixedDBrecordtheoengineevidence; MAIN MENU/RUNTIME RETEST VẪN PENDING,khônggáncrash_fix_proven=true. KhôngCUA/game-launch/save/launcher/othermods/Git. TấtcảCompactquests/iconpatch/giá4/7/9/attritiongiữnguyên.
+
+[STEAM WORKSHOP ĐÃ ĐỒNG BỘ BẢN COMPACT QUESTS — 02/12/2026]
+Đã update đúng item3848934392 bằng local V74 cb2b8511cbeadfdb7d62556eea902481f5e08f32cc940961602f23bd8aa97c2a (3,042,643,546bytes). Bao gồm6chươngCompact/1encounterQB/12ordinarymissions vàicon/sốliệudilemmaHảiThương; giữgiá600cargo2400/4200/5400. SubmitItemUpdate thànhcông; queryowner/app/size/FriendsOnly=1 đúng,3requireditems2859968660/3007996493/2927955021 đã xácnhận. Đãcậpnhậtchangelog/descriptiongiữnguyêncredits/dependencies. Reports build/workshop-update-cb2b8511/upload-report.json và build/workshop-friends-only/upload-report.json; previousreportgiữriêng. NativegameRuntimevẫnPENDING;uploadkhôngchứngminhbug/questmapđãđượctest. KhôngGitpush/save/launcher/packmutationtronglượtupload. CLIUpdate-Aulorians-Workshop.py naynhận --expected-sha và --release-file; releasefile src/workshop/v74-compact-missions-update.json.
+https://steamcommunity.com/sharedfiles/filedetails/?id=3848934392
+
+[ĐÃ CÀI HỆ THỐNG NHIỆM VỤ COMPACT — 02/12/2026]
+User xác nhận THEO GOAL: có1quest battle vàitem (thay hướng no-battle/no-item vớiCompact). Installed local V74 SHA cb2b8511cbeadfdb7d62556eea902481f5e08f32cc940961602f23bd8aa97c2a, basec21c0944.28payload mới;4440payload cũ byte-identical.6chương ĐấtGiữLờiThề mở cấp2/4/6/8/10/12;1encounter cứu tiếp tế với2cấu hình hộ tống loại trừ nhau, không2trận;12nhiệm vụ thường độc lập, tối đa2đang làm, mở từturn2.4item/follower truyện GiaAn/LedgerKeeper/KhienHoDan/DaoDinhUoc +2followerthường;đồnativephổthông từpoolall. Không đụng Moon/Short/Long/Domination, giá HảiThương4/7/9, previewicons hayattrition.
+Truyện: tớiPreenn->survey2marker/hero vềDaiLoa->quyếtđịnh/côngtrìnhgrowthPreenn->surveyđường/quyếtđịnhescort->QBThiêuUygiữquảnđoànvà25%escortHP->vềDaiLoakết2nhánh.4dilemma córecheckvịtrí/ownership/tiền; phí1200/1000/1000/2000theonhánh. Khôngtựtuyênchiến/chuyểnđất. QuânđịchhiredhumanEmpireQBattle, khôngcampaignwar; mapnativeAmberBow, chưaenginevalidate. Item3Dkhôngđổi.
+State mc_compact_missions_v1 chỉscalar/table, oldCompactsave cóthểkhởitạo khi load; chờThiêuUyhồiphục đểkhôngmấtrewardXP; retrykhôngthuphíescortlại;UIQuestSucceededkhôngđủnếukhôngcóThiêuUythắngđúngtrận. Khôngsavefileedit. NativeAPI fixtures:3fullcontroller variants, cả12ordinaryquests, max2, savedload/thiếutiền/replay/wounded/heroXP/battlefails/wrong-commanderUI-success, defender-side; nativegenerated_battle contracts và25%HP threshold PASS;24DB/Locroundtrip vàreferenceaudit PASS. RUNTIME/LOAD/MAP/UI/BALANCE vẫnCHƯATESTENGINE. User tựtest, noCUA/gamelaunch. LỗiScriptghi [MC_COMPACT_MISSIONS] ERROR.
+Doc docs/V74-COMPACT-MISSIONS.md;source src/campaign/compact-missions.json,src/script/campaign/mod/mc_compact_* vàsrc/script/battle/quest_battles/mc_compact/preenn. ToolsPrepare-/Check-V74-Compact-Missions.py. Reportinstalled build/v74-live-qa/compact-missions-final/report.json. Candidate285f2842ởcompact-missions/candidate.pack làbảntrướcguardwounded, KHÔNGCÀI. NoGitupload/Workshop;Steamvẫn a3659626 (chưaiconpatch/Compactquests). Cácghi chép thiết kế/chưatriểnkhai bên dưới làLỊCHSỬ.
+
+[LOCAL V74 — ICON/SỐ LIỆU CHO LỰA CHỌN HẢI THƯƠNG, 02/12/2026]
+Đã cài local SHA c21c09448ddc219b576346ed9b17e3ea23d9db15d1314628136cf69c0af0dbdb. Base a3659626 qua c92f2d0d (giai đoạn đầu), final bổ sung giới hạn danh tiếng0..20. Dùng native zero-duration DUMMY effect_bundle_to_force:10private effects không bonus mappings,14bundle/14choice descriptions. Preview7dilemmas x2choices; cargo/money/remaining/reputation/delay/risk/patrol movement tính từ thực tế khi dựng sự kiện.600cargo shortage FIRST=-120cargo,+240treasury,480kept. Outcome code choice() trở đi giữ nguyên; không trả thưởng lần2, không đổi sea rates4/7/9, không thêm attrition immunity.4DB/Loc roundtrip và152Lua5.3case PASS inclcargo0/lẻ/840/9000/protected/technology/reputationbounds. UI render/layout chưa engine verify; user manual test. Game đóng khi atomic install; hash verified. Không save/launcher/CUA/Git/Workshop. Workshop hiện vẫn a3659626, chưa có patch preview này. Report build/v74-live-qa/maritime-choice-preview-final/report.json; docs/V74-MARITIME-CHOICE-PREVIEWS.md. Sự kiện đã mở sẵn trước update không tự rebuild; test sự kiện mới.
+
+[STEAM WORKSHOP ĐÃ CẬP NHẬT — 01/12/2026]
+User yêu cầu update Steam. Đã update đúng item3848934392 (không tạo item mới), FriendsOnly=1, latest local V74 SHA a3659626d1bfeee3415794a50adf670390b34835a418ef749f9cd9597021f4b7. SubmitItemUpdate success, server filesize3042527247 khớp file local; query xác nhận owner/app/visibility và3dependencies2859968660/3007996493/2927955021. Report build/workshop-friends-only/upload-report.json và build/workshop-update-a3659626/upload-report.json; previous report preserved. Includes campaign QA changes and approved sea rates4/7/9. Engine bugs remain runtime pending; upload success does not prove bug resolution. Không Git push, không sửa save/launcher/game data trong lượt upload. URL https://steamcommunity.com/sharedfiles/filedetails/?id=3848934392
+
+[ĐÃ ÁP DỤNG CÂN BẰNG HẢI THƯƠNG — 01/12/2026]
+User yêu cầu update mức nghiên cứu vào mod. Đã cài local V74 SHA a3659626d1bfeee3415794a50adf670390b34835a418ef749f9cd9597021f4b7, base41888d41. Chỉ1payload caravan_contracts đổi3hệ số bán thành4/7/9;4435payload khác byte-identical.600hàng/vốn600 => Haichai2400gross/1800lãi hàng; Lashiek4200/3600; Lothern5400/4800, chưa buff/tổn thất/chi phí khác. Giữ tuyến đi mục tiêu5/9/11 và native return default5; runtime vẫn chưa đo. Các số5/9/12 về giá trong công cụ/báo cáo cũ là lịch sử, không được rebuild/deploy lại đè bản mới. DB roundtrip PASS; guarded atomic install khi game đóng, hash verified. Không thêm immunity, không đổi save/launcher/Git/Workshop. Report build/v74-live-qa/maritime-balance-applied/report.json; tools/Prepare-V74-Maritime-Balance.py. Các bug UI/model/crash trước đó vẫn giữ trạng thái cần user test.
+
+[NGHIÊN CỨU CÂN BẰNG HẢI THƯƠNG — CHƯA ÁP DỤNG, 01/12/2026]
+Đã đối chiếu native mua1/bán2/max1000, nhu cầu25..75 hoặc60..150%, mạng đường đi và caravan_return_time5. Đề xuất600cargo: Haichai5turns/2400gross/1800margin; Lashiek9/4200/3600; Lothern11/5400/4800. Lãi hàng/vòng gồm5turnvề:180/257/300mỗi turn. Chưa trừ phí tuyển/upkeep/escort/events; chưa runtime ETA/slot-return. Native Cathay cũng có nhiều slots và thưởng item/unit, không giả định Cathay chỉ1đoàn. Bảng deal_duration_mods áp choCHD, không phải Cathay. Chi tiết docs/V74-MARITIME-BALANCE-RESEARCH.md; tools/Audit-V74-Maritime-Balance.py. CHỈ đề xuất, pack41888d41 vẫn5/9/12; không sửa save/game/Git/Workshop. Không gọi lợi nhuận hàng là lãi ròng toàn bộ.
+
+[ĐÍNH CHÍNH CÂN BẰNG HẢI THƯƠNG — 01/12/2026]
+User hỏi đã đối chiếu lượt/vốn với Ivory Road chưa. Chưa đủ: sửa Haichai5x trước đó chỉ dựa hợp đồng cơ bản, không phải benchmark đầy đủ. Đọc native data hiện có: default mua1/bán2/max1000; sea mua1/bán5,9,12/max600. IvoryRoad shortest directed graph ShangYang: Myrmidens/BarakVarr/Karaz4chặng, FrozenLanding/Drakenhof5, Erengrad/Altdorf/Marienburg/Nuln7,Gisoreux8. Không đồng nhất số chặng với số lượt đã test. Native demand khởi tạo25..75 hoặc60..150, +2/lượt và giảm theo cargo khi đến; vì vậy không dùng bán2x thuần để gọi là so sánh cân bằng thực tế. Haichai5lượt/3000gross/2400net là dự kiến chưa buff, không phải kết quả thử campaign. Chưa đối chiếu thời gian quay về, event modifiers, recruitment/upkeep và giá UI thực tế. Không đổi pack trong lượt đối chiếu này. Cần benchmark trước khi chốt balance.
+
+[MỚI NHẤT — BẢN VÁ 10 MỤC QA ĐÃ CÀI LOCAL, 01/12/2026]
+- Installed 41888d41f8a5170839e75de3820a65a5ee6aab53ac2474f2aa71968bfca6d6e5, base fb05ade3. Report build/v74-live-qa/roster-trade-repair/report.json. 13 payload changed,18 added,4405 unchanged. Game closed during atomic deployment; saves/launcher/Workshop/Git untouched.
+- Haichai target5turns,600cargo=>3000gross/2400baseprofit; new voyage required to check path. Native convoy initial-force wrapper Aulorian-only; existing private convoy upgrades preserve HP%/rank and log MC_CONVOY_UNIT failures.
+- Four hero tab names/associated units repaired; private lord tabs Aulorian General and Mooncourt Magister. Admiral pools target3 with distinct Vietnamese name pairs for both factions; existing Tran Hai retained. Six native occupation image aliases supplied.
+- Seven private recruitment chains/17levels omit Crowmen/GateMaster grants; native Cathay remains. Valid migration upgrade edges supplied, archived artillery not revived. Previous empty camp scene FAILED screenshot; original camp member now culture-filtered to native Cathay, retaining private Aulorian empty scene. Da Anh campaign-porthole uniform routed to working campaign appearance.
+- Check-V74-Review-Repair PASS:21DB/Loc roundtrip, scoped Lua fixtures incl native-call failure restoration, health/rank and3candidate refills. Lua5.3 fixture ONLY, not engine verification. New visual fixes and route time still RUNTIME PENDING. Do not mark island/browser/Details fixed until user confirms.
+- Preserve natural attrition; NO immunity. No5second wait requirement; immediate lord selection after Admiral recruitment remains crash acceptance test, CAM-001 still not fully proven. Prior horde browser patch remains pending live confirmation. User manual test only, NO CUA/game launch.
+- Details docs/V74-RECRUITMENT-TRADE-DETAIL-REPAIR.md. Tools Prepare-V74-Review-*.py, Encode-V74-Review-Repair.py, Check-V74-Review-Repair.py; final encoding encoded-v3.pack. Do not rebuild over new user updates.
+
 AULORIAN — NHẬT KÝ BUG, TEST, FIX VÀ BÀN GIAO
 Cập nhật: 01/12/2026 — sau test không crash và báo cáo horde/Hải Thương/sự kiện
 
@@ -465,9 +569,9 @@ Loai: MANUAL_SNAPSHOT
 Phien test: NO_MATCHING_GAME_SESSION
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Nguoi dung bam Ghi moc test; day khong phai bao cao crash.
-Ghi chu thao tac (nguoi test): 
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Ghi chu thao tac (nguoi test):
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-7f4cb2630fdb/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -479,8 +583,8 @@ Phien test: 876716145078
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
 Ghi chu thao tac (nguoi test): test bug chọn và điều khiển lord bị crash
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-f9aed8594be7/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -492,8 +596,8 @@ Phien test: 876716145078
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Nguoi dung bam Ghi moc test; day khong phai bao cao crash.
 Ghi chu thao tac (nguoi test): test bug chọn và điều khiển lord bị crash
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-d545bf9ab069/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -505,8 +609,8 @@ Phien test: 876716145078
 Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
 Ghi nhan: SCRIPT ERROR, timestamp <110.6s>
 Ghi chu thao tac (nguoi test): test bug chọn và điều khiển lord bị crash
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-9c41b2dcfb7d/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -518,8 +622,8 @@ Phien test: 876716145078
 Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
 Ghi nhan: stack traceback:
 Ghi chu thao tac (nguoi test): test bug chọn và điều khiển lord bị crash
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-3daaca921f08/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -531,8 +635,8 @@ Phien test: 876716145078
 Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
 Ghi nhan: [out] <117.7s>   	[MC_QA_STATE_ERROR] [string "script\campaign\mod\zzzzzzzzzzzzzzzzzzzzzz_mc_qa_runtime_state.lua"]:7: bad argument #1 to 'getinfo' (function or level expected)
 Ghi chu thao tac (nguoi test): test bug chọn và điều khiển lord bị crash
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-028453840936/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -544,8 +648,8 @@ Phien test: 876716145078
 Trang thai: NEW - crash co bang chung Windows/dump; chua phan tich
 Ghi nhan: Phat hien file minidump moi (MDMP); chua phan tich nguyen nhan.
 Ghi chu thao tac (nguoi test): test bug chọn và điều khiển lord bị crash
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-731d5ba8d18c/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -557,8 +661,8 @@ Phien test: 876716145078
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Nguoi dung bam Ghi moc test; day khong phai bao cao crash.
 Ghi chu thao tac (nguoi test): test bug chọn và điều khiển lord bị crash
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-b50873edaf4c/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -570,8 +674,8 @@ Phien test: 876716145078
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
 Ghi chu thao tac (nguoi test): test bug chọn và điều khiển lord bị crash
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-866be90f4868/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -582,9 +686,9 @@ Loai: SESSION_STARTED
 Phien test: 2a44ed24231b
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
-Ghi chu thao tac (nguoi test): 
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Ghi chu thao tac (nguoi test):
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-203327-fbefe137/20261201-203327-fbefe137-e690e4211dd4/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -596,8 +700,8 @@ Phien test: 2a44ed24231b
 Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
 Ghi nhan: SCRIPT ERROR, timestamp <46.3s>
 Ghi chu thao tac (nguoi test): test tiếp lỗi crash khi ấn vào lord - fleet admiral
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-203327-fbefe137/20261201-203327-fbefe137-96eb643b1ea9/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -609,8 +713,8 @@ Phien test: 2a44ed24231b
 Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
 Ghi nhan: stack traceback:
 Ghi chu thao tac (nguoi test): test tiếp lỗi crash khi ấn vào lord - fleet admiral
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-203327-fbefe137/20261201-203327-fbefe137-80eccf056e96/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -622,8 +726,8 @@ Phien test: 2a44ed24231b
 Trang thai: NEW - crash co bang chung Windows/dump; chua phan tich
 Ghi nhan: Phat hien file minidump moi (MDMP); chua phan tich nguyen nhan.
 Ghi chu thao tac (nguoi test): test tiếp lỗi crash khi ấn vào lord - fleet admiral
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-203327-fbefe137/20261201-203327-fbefe137-8ddd6b6ab0ce/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -635,8 +739,8 @@ Phien test: 2a44ed24231b
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
 Ghi chu thao tac (nguoi test): test tiếp lỗi crash khi ấn vào lord - fleet admiral
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-203327-fbefe137/20261201-203327-fbefe137-d077a04002ce/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -647,9 +751,9 @@ Loai: SESSION_STARTED
 Phien test: 2bc4377b2806
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
-Ghi chu thao tac (nguoi test): 
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Ghi chu thao tac (nguoi test):
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-211302-3dfa32cb/20261201-211302-3dfa32cb-ed7d8fddb468/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -661,8 +765,8 @@ Phien test: 2bc4377b2806
 Trang thai: NEW - crash co bang chung Windows/dump; chua phan tich
 Ghi nhan: Phat hien file minidump moi (MDMP); chua phan tich nguyen nhan.
 Ghi chu thao tac (nguoi test): test tiếp crash khi ấn vào lord
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-211302-3dfa32cb/20261201-211302-3dfa32cb-3f1c097b9d70/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -674,8 +778,8 @@ Phien test: 2bc4377b2806
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Nguoi dung bam Ghi moc test; day khong phai bao cao crash.
 Ghi chu thao tac (nguoi test): test tiếp crash khi ấn vào lord
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-211302-3dfa32cb/20261201-211302-3dfa32cb-c7e1ed42a3f0/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -687,8 +791,8 @@ Phien test: 2bc4377b2806
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
 Ghi chu thao tac (nguoi test): test tiếp crash khi ấn vào lord
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-211302-3dfa32cb/20261201-211302-3dfa32cb-4b559fa19819/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -700,8 +804,8 @@ Phien test: NO_MATCHING_GAME_SESSION
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Nguoi dung bam Ghi moc test; day khong phai bao cao crash.
 Ghi chu thao tac (nguoi test): test crash khi ấn vào lord. đợi 5s sau khi tuyển admiral
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-212538-741744dd/20261201-212538-741744dd-9d461142e0cf/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -713,8 +817,8 @@ Phien test: 30fc6d93b644
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
 Ghi chu thao tac (nguoi test): test crash khi ấn vào lord. đợi 5s sau khi tuyển admiral
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-212538-741744dd/20261201-212538-741744dd-479e74a8717e/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -726,8 +830,8 @@ Phien test: 30fc6d93b644
 Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
 Ghi nhan: SCRIPT ERROR, timestamp <47.5s>
 Ghi chu thao tac (nguoi test): test crash khi ấn vào lord. đợi 5s sau khi tuyển admiral
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-212538-741744dd/20261201-212538-741744dd-e78bafeae1d8/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -739,8 +843,8 @@ Phien test: 30fc6d93b644
 Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
 Ghi nhan: stack traceback:
 Ghi chu thao tac (nguoi test): test crash khi ấn vào lord. đợi 5s sau khi tuyển admiral
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-212538-741744dd/20261201-212538-741744dd-daa1af5395da/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -752,8 +856,8 @@ Phien test: 30fc6d93b644
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
 Ghi chu thao tac (nguoi test): test crash khi ấn vào lord. đợi 5s sau khi tuyển admiral
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-212538-741744dd/20261201-212538-741744dd-0f6ec7e22faf/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -765,8 +869,8 @@ Phien test: NO_MATCHING_GAME_SESSION
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Nguoi dung bam Ghi moc test; day khong phai bao cao crash.
 Ghi chu thao tac (nguoi test): test ấn lord crash sau khi tuyển admiral
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-220449-311ba9db/20261201-220449-311ba9db-0144e5ab0f61/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -778,8 +882,8 @@ Phien test: ac80da76e397
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
 Ghi chu thao tac (nguoi test): test ấn lord crash sau khi tuyển admiral
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-220449-311ba9db/20261201-220449-311ba9db-b396c1adfbf6/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -791,8 +895,8 @@ Phien test: ac80da76e397
 Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
 Ghi nhan: SCRIPT ERROR, timestamp <51.2s>
 Ghi chu thao tac (nguoi test): test ấn lord crash sau khi tuyển admiral
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-220449-311ba9db/20261201-220449-311ba9db-2ec50e893da2/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -804,8 +908,8 @@ Phien test: ac80da76e397
 Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
 Ghi nhan: stack traceback:
 Ghi chu thao tac (nguoi test): test ấn lord crash sau khi tuyển admiral
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-220449-311ba9db/20261201-220449-311ba9db-c5090cac41f7/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -817,8 +921,8 @@ Phien test: ac80da76e397
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
 Ghi chu thao tac (nguoi test): test ấn lord crash sau khi tuyển admiral
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-220449-311ba9db/20261201-220449-311ba9db-aeb851d7b7dd/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -829,9 +933,9 @@ Loai: SESSION_STARTED
 Phien test: 0e53834cba49
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
-Ghi chu thao tac (nguoi test): 
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Ghi chu thao tac (nguoi test):
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-223514-dd76430e/20261201-223514-dd76430e-da23522e85b4/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -843,8 +947,8 @@ Phien test: 0e53834cba49
 Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
 Ghi nhan: SCRIPT ERROR, timestamp <49.2s>
 Ghi chu thao tac (nguoi test): xxzz
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-223514-dd76430e/20261201-223514-dd76430e-1da39fb7280a/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -856,8 +960,8 @@ Phien test: 0e53834cba49
 Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
 Ghi nhan: stack traceback:
 Ghi chu thao tac (nguoi test): xxzz
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-223514-dd76430e/20261201-223514-dd76430e-124738c25375/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
@@ -869,8 +973,60 @@ Phien test: 0e53834cba49
 Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
 Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
 Ghi chu thao tac (nguoi test): xxzz
-Pack: 
-SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-223514-dd76430e/20261201-223514-dd76430e-a6bc68e0fd59/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-03T00:09:01.5111125+07:00 ===
+AUTO-ID: 20261203-000850-51f58cff-90812b59d7e8
+Loai: MANUAL_SNAPSHOT
+Phien test: NO_MATCHING_GAME_SESSION
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Nguoi dung bam Ghi moc test; day khong phai bao cao crash.
+Ghi chu thao tac (nguoi test): test
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
+Bang chung: reports/auto-bugs/20261203-000850-51f58cff/20261203-000850-51f58cff-90812b59d7e8/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-03T00:10:53.5272937+07:00 ===
+AUTO-ID: 20261203-000850-51f58cff-43bccd342bde
+Loai: SESSION_STARTED
+Phien test: 3b6af5bd0272
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): test
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
+Bang chung: reports/auto-bugs/20261203-000850-51f58cff/20261203-000850-51f58cff-43bccd342bde/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-03T00:12:37.5381893+07:00 ===
+AUTO-ID: 20261203-000850-51f58cff-5040a57ba3aa
+Loai: CONFIRMED_CRASH
+Phien test: 3b6af5bd0272
+Trang thai: NEW - crash co bang chung Windows/dump; chua phan tich
+Ghi nhan: Phat hien file minidump moi (MDMP); chua phan tich nguyen nhan.
+Ghi chu thao tac (nguoi test): test
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
+Bang chung: reports/auto-bugs/20261203-000850-51f58cff/20261203-000850-51f58cff-5040a57ba3aa/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-03T00:13:16.3741894+07:00 ===
+AUTO-ID: 20261203-000850-51f58cff-fb108cb66381
+Loai: WATCHER_STOPPED
+Phien test: 3b6af5bd0272
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
+Ghi chu thao tac (nguoi test): test
+Pack:
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
+Bang chung: reports/auto-bugs/20261203-000850-51f58cff/20261203-000850-51f58cff-fb108cb66381/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
