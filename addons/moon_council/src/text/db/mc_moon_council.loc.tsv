@@ -1,0 +1,29 @@
+key	text	tooltip
+#Loc;1;text/db/mc_moon_council.loc		
+effect_bundles_localised_description_mc_moon_council_policy_1	Moon Council — applies only to the selected owned province and expires on the recorded Council turn.	true
+effect_bundles_localised_description_mc_moon_council_policy_2	Moon Council — applies only to the selected owned province and expires on the recorded Council turn.	true
+effect_bundles_localised_description_mc_moon_council_policy_3	Moon Council — applies only to the selected owned province and expires on the recorded Council turn.	true
+effect_bundles_localised_description_mc_moon_council_policy_4	Moon Council — applies only to the selected owned province and expires on the recorded Council turn.	true
+effect_bundles_localised_description_mc_moon_council_policy_5	Moon Council — applies only to the selected owned province and expires on the recorded Council turn.	true
+effect_bundles_localised_description_mc_moon_council_policy_6	Moon Council — applies only to the selected owned province and expires on the recorded Council turn.	true
+effect_bundles_localised_description_mc_moon_council_replenishment	Moon Council — applies only to the selected owned province and expires on the recorded Council turn.	true
+effect_bundles_localised_description_mc_moon_council_tax	Moon Council — applies only to the selected owned province and expires on the recorded Council turn.	true
+effect_bundles_localised_title_mc_moon_council_policy_1	Moon Council: Cứu tế địa phương	true
+effect_bundles_localised_title_mc_moon_council_policy_2	Moon Council: Ưu tiên trị thủy	true
+effect_bundles_localised_title_mc_moon_council_policy_3	Moon Council: Kiểm soát thương cảng	true
+effect_bundles_localised_title_mc_moon_council_policy_4	Moon Council: Huy động quân dịch	true
+effect_bundles_localised_title_mc_moon_council_policy_5	Moon Council: Bố phòng địa phương	true
+effect_bundles_localised_title_mc_moon_council_policy_6	Moon Council: Chấn chỉnh nghi lễ chung	true
+effect_bundles_localised_title_mc_moon_council_replenishment	Moon Council: replenishment	true
+effect_bundles_localised_title_mc_moon_council_tax	Moon Council: tax	true
+effects_description_mc_moon_council_control	Control: %+n	true
+effects_description_mc_moon_council_enemy_hero	Enemy Hero action success chance: %+n% in owned regions of this province	true
+effects_description_mc_moon_council_farm_cost	Farm building construction cost: %+n%	true
+effects_description_mc_moon_council_farm_income	Farm building income: %+n%	true
+effects_description_mc_moon_council_growth	Growth: %+n	true
+effects_description_mc_moon_council_income	Income from buildings in the selected province: %+n%	true
+effects_description_mc_moon_council_port_income	Port building income: %+n%	true
+effects_description_mc_moon_council_recruit_capacity	Local recruitment capacity: %+n	true
+effects_description_mc_moon_council_recruit_cost	Recruitment cost for regular professional infantry and cavalry: %+n%	true
+effects_description_mc_moon_council_replenishment	Casualty replenishment rate: %+n% (own land armies in the selected province)	true
+effects_description_mc_moon_council_untainted	Untainted influence: +2 (native corruption reduction)	true

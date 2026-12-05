@@ -1,0 +1,9 @@
+{
+  "lua_runtime": "Lua 5.1",
+  "syntax_files": 5,
+  "model_assertions": 163,
+  "independent_oracle_checks": 792,
+  "engine_runtime_tested": false,
+  "campaign_ui_fixture_assertions": 210,
+  "no_ui_backend_fixture_assertions": 18
+}

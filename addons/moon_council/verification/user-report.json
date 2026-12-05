@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-06",
+  "reported": "Crash immediately after entering campaign map with Moon Council addon",
+  "tested_on_other_computer": true,
+  "logs_available": false,
+  "suspected_by_user": "UI load failure",
+  "confirmed_root_cause": false,
+  "r1_sha256": "edd4ee3dfefa243484ff9592dcdabaa37ee4944383edf9108c56c887964737db"
+}
