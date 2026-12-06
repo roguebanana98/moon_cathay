@@ -3421,3 +3421,24 @@ Bao cao tu dong trong chu ky nay: 6
   - GAME_EXIT_UNKNOWN | 20261206-221157-79342264-319b3ef744f8 | Game da dong. Lua errors captured=2; repeated/limited=0.
 Bang chung day len Git: 550 file trong reports/auto-bugs
 === END TEST CYCLE ===
+
+[ANALYSIS R8-b NATIVE CONTROL - 2026-12-06]
+BROWSER-CARD-001 OPEN. Source: test cycle 20261206-221156 (R8 pack), faction wh3_main_cth_the_northern_provinces.
+Result: probe cards=66, empty_unit_lists=0. Native military chains SHOW cards, unbuilt and built:
+jade_barracks_1..3, cavalry_1..3, gunners_1..3, celestial_1..2, magic_tower_1..3, settlement_major_1, terracotta_road.
+They list both native units and Aulorian units (mc_aul_* clones, mc_privy_falcons, mc_moon_elephants,
+mc_ironclad_lancers, mc_moon_grand_cannons, mc_moon_war_elephant...).
+Conclusion: the engine/UI shows military chains and Aulorian units fine. Only the PRIVATE chains (mc_arc_*/mc_agc_*)
+viewed by Moon are empty. Example: native wh3_main_cth_cavalry_1 (Cathay) shows mc_aul_..._peasant_horsemen_0,
+private mc_arb_609fc7bb79da16a9ac (Moon) with the same unit shows nothing.
+Static comparison native vs private (field by field, offline): building_levels identical except key/chain;
+building_chains identical (military/false/wh2_main_sch_military2_stables/sort2); same building_instance_key;
+same building_set (wh3_main_set_cth_military_recruitment); units_allowed rows same shape (blank faction);
+no duplicate units_allowed keys in the mod. No data difference found that explains it.
+Side note: the browser ignores faction exclusivity. Native Cathay buildings list Aulorian units because the mod's
+generic units_allowed rows hang on native levels, but all checked Aulorian units are exclusive to
+Moon+Compact (units_to_exclusive_faction_permissions), so Cathay should not be able to recruit them. Display only,
+recruitment by Cathay not tested.
+Not separable yet: faction (Moon vs Cathay) vs building (private vs native), because Moon cannot build native
+military chains and Cathay cannot build private ones. Next proposed A/B (R9, not built, needs user OK):
+let Moon build ONE native military chain (wh3_main_cth_jade_barracks) as a test.
