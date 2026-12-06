@@ -34,8 +34,10 @@ Chuẩn bị một lần:
 - **Không** để bản copy cùng tên `mc_agents_of_the_moon_v74_lore_flag.pack` trong thư mục `data` của game. Nếu có, chuyển nó ra chỗ khác (không cần xóa).
 - `git push` phải chạy được trên máy này (đăng nhập GitHub có quyền ghi repo).
 
+> **Không bấm UPDATE trong Mod Manager của CA Launcher trên Máy 2.** Máy 2 đăng nhập cùng tài khoản chủ mod, nên nút này (bảng "You are the creator of this mod") **upload pack của Máy 2 đè lên Workshop**, chứ không tải bản mới về. Đã xảy ra ngày 07/12: R11 bị ghi đè bằng R10. Muốn tải bản mới thì thoát hẳn Steam rồi mở lại, hoặc Unsubscribe rồi Subscribe, và chờ mục Downloads của Steam tải xong.
+
 Mỗi lần test:
-1. Chờ Steam tải xong bản mod mới.
+1. Chờ Steam tải xong bản mod mới (xem mục Downloads của Steam).
 2. Chạy **`May2-Bat-Dau-Test.cmd`**. Script sẽ:
    - `git pull` để lấy `handoff/RELEASE.json` mới nhất;
    - đo SHA256 của pack trong `steamapps/workshop/content/1142710/3848934392/`. Lần đầu mất 1–2 phút, sau đó có cache;

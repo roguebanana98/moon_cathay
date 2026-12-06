@@ -4238,3 +4238,10 @@ May 2 co the lay ban nay tu Workshop va test.
 Steam time_updated 2026-12-06T18:05:59.0000000Z; file_size 3458756124 (mong doi 3458756124 = pack + anh preview).
 Chi kiem kich thuoc qua API cong khai; SHA256 that duoc May 2 kiem khi bat dau test.
 May 2 co the lay ban nay tu Workshop va test.
+
+[WORKSHOP INCIDENT R11 - 2026-12-07]
+R11 uploaded 00:32 local, then at 00:41 the Workshop item was overwritten with the R10 pack (size 3458757501):
+the CA Launcher Mod Manager UPDATE button ("You are the creator of this mod") was pressed on Machine 2, which UPLOADS
+that machine's local pack. Machine 2 SHA check correctly stopped the test. Machine 1 re-uploaded R11 at 01:05
+(time_updated 2026-12-06T18:05:59Z, size 3458756124, CONFIRMED). Rule: Machine 2 must never press UPDATE in the
+launcher; to get a new version restart Steam or unsubscribe/subscribe and wait for Downloads to finish.
