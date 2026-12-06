@@ -57,18 +57,11 @@ line:
 
 ## Steps on the test machine
 
-1. Make sure the test machine has this pack. Check its SHA256 against
-   `src/campaign/active-project-pack.json`. The Workshop copy is the OLD pack
-   until it is uploaded again.
-2. Make sure it has the updated watcher. Pull the Git changes to
-   `tools/AulorianWatcher.Core.psm1`.
-3. Run `Start-Aulorian-Test.cmd` BEFORE starting the game.
-4. Load a Moon (Agents of the Moon) campaign. Select Long Vi and open the
-   Building Browser. Wait 2 seconds, close it, then open it once more.
-5. Optional: repeat as Compact.
-6. Exit the game normally. The watcher appends the `BROWSER_PROBE` records to
-   `AULORIAN_BUG_STATUS.txt`.
-7. Commit or push that file (plus `reports/auto-bugs` if needed) back.
+Follow the two-machine loop in `docs/TWO-MACHINE-WORKFLOW.md`: run
+`May2-Bat-Dau-Test.cmd`, which checks the Workshop pack SHA and starts the
+watcher. Then work through the R7 checklist: open the Long Vi Building
+Browser twice in a Moon campaign. Exit the game and run
+`May2-Ket-Thuc-Test.cmd`.
 
 ## How to read the result
 
