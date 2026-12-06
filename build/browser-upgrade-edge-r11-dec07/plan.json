@@ -1,0 +1,30 @@
+{
+  "revision": "browser-upgrade-edge-r11-dec07",
+  "pack": "H:/SteamLibrary/steamapps/common/Total War WARHAMMER III/data/mc_agents_of_the_moon_v74_lore_flag.pack",
+  "expected_pack_sha256": "76da1b751e86d4bd2c0a6111b11acc64bdcca7576b8c16111c20cedd9973a884",
+  "backup_prefix": "browser-upgrade-edge-r11",
+  "incoming_suffix": ".pack.r11-incoming",
+  "status": "BROWSER-CARD-001 R11_FIX_INSTALLED_RUNTIME_PENDING. Cause confirmed by R10. R11 removes the remaining native->private upgrade links of secondary unit-granting chains (12+3) and undoes the R9 Moon native Jade Barracks test. Primary settlement/ruin links kept on purpose. R7 probe and CAM guard unchanged.",
+  "payloads": [
+    {
+      "target": "db/building_upgrades_junction_tables/zzzzzzzzzzzzzzzzzzzzzzzzz_mc_campaign_review",
+      "file": "H:/moon_cathay/build/browser-upgrade-edge-r11-dec07/db__building_upgrades_junction_tables__zzzzzzzzzzzzzzzzzzzzzzzzz_mc_campaign_review.bin",
+      "prior_sha256": "5bcf326a7436a2e8b1b7488a28e3db9f1d25de4e264d78a3b7cccaca4c68ee18"
+    },
+    {
+      "target": "db/building_upgrades_junction_tables/zzzzzzzzzzzzzzzzzzz_mc_v74_migration",
+      "file": "H:/moon_cathay/build/browser-upgrade-edge-r11-dec07/db__building_upgrades_junction_tables__zzzzzzzzzzzzzzzzzzz_mc_v74_migration.bin",
+      "prior_sha256": "211d3ebe9aab8c41ef74e303614d3df1df8eba184ebe2399b14d18afed5be2be"
+    },
+    {
+      "target": "db/building_culture_variants_tables/zzzzzzzzzzzzzzzzzzzzzzzzz_mc_campaign_review",
+      "file": "H:/moon_cathay/build/browser-upgrade-edge-r11-dec07/db__building_culture_variants_tables__zzzzzzzzzzzzzzzzzzzzzzzzz_mc_campaign_review.bin",
+      "prior_sha256": "fb277350f1804a692d0d12fc5ea22a4f28b44f2c11e4fa82050c408242c9a7df"
+    },
+    {
+      "target": "db/building_chain_availability_sets_tables/zzzzzzzzzzzzzzzzzzz_mc_v74_campaign_repair",
+      "file": "H:/moon_cathay/build/browser-upgrade-edge-r11-dec07/db__building_chain_availability_sets_tables__zzzzzzzzzzzzzzzzzzz_mc_v74_campaign_repair.bin",
+      "prior_sha256": "04f31f263ff933f9500167dd9024d12bb8397ccd71460606cd036e62a8566221"
+    }
+  ]
+}
