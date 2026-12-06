@@ -2323,3 +2323,13 @@ Gia thuyet (CHUA chung minh): browser chi hien the cho cong trinh da xay / hoac 
 Buoc tiep: test tay R7-b tren May 2 (checklist BC-BUILT, BC-NATIVE, SMOKE trong handoff/RELEASE.json). Khong doi pack.
 Khac: loi cutscene intro Moon va narrative get_faction(nil) la canh bao goc da biet, khong gay crash. Watcher bao "Operational pack not found" tren May 2 la canh bao sai (pack o Workshop) - se sua o ban sau.
 === END ANALYSIS ===
+
+=== USER TEST + ANALYSIS R7-b | BROWSER-CARD-001 | 2026-12-06T13:24:35.8317860Z ===
+[FAIL] BC-BUILT - nguoi dung xay xong Training Camp va Corral (ban Aulorian): Building Browser van khong hien the unit nao moi. Gia thuyet "chi cong trinh da xay moi hien the" BI BAC BO.
+Doi chieu du lieu (pack hien tai + db.pack goc):
+- Chain/availability/set/set-junction cua mc_arc_eb702 (Jade Barracks rieng) giong het wh3_main_cth_jade_barracks goc; building_levels giong tung cot.
+- Khac biet duy nhat tim thay: building_culture_variants. 2 cong trinh HIEN the (mc_long_vi_cth_settlement_1, wh3_main_foreign_slot_discovery_cth_1) deu co variant culture wh3_main_cth_cathay + mc_aulorians.
+- 63 cong trinh rieng co unit chi co variant mc_aulorians; ca 21 cong trinh probe thay deu trong the. Chi chuoi Long Vi (5 cap) co variant Cathay.
+Gia thuyet moi (tuong quan, CHUA chung minh): Building Browser lay danh sach unit qua variant culture Cathay; cong trinh chi co variant mc_aulorians thi the unit bi bo.
+Ung vien sua R8: them 1 dong variant wh3_main_cth_cathay (sao chep ten/icon cua dong mc_aulorians) cho cac cong trinh rieng co unit, giong cach chuoi Long Vi dang lam. Phe Cathay goc dung bo availability wh3_main_bas_cth nen khong xay duoc cac chuoi nay. Chua build.
+=== END ===
