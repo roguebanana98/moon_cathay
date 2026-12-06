@@ -1,0 +1,38 @@
+{
+    "release":  "R9",
+    "created_utc":  "2026-12-06T15:39:15.3341710Z",
+    "pack":  "mc_agents_of_the_moon_v74_lore_flag.pack",
+    "bytes":  3458218598,
+    "sha256":  "f89c28e57c31bca008ef57a840c1d8d270367649c5d610afca2ac6b99b9432e1",
+    "workshop_item":  "3848934392",
+    "preview_bytes":  539056,
+    "workshop":  {
+                     "status":  "PENDING_UPLOAD",
+                     "expected_file_size":  3458757654,
+                     "checked_utc":  null,
+                     "time_updated_utc":  null,
+                     "file_size":  null
+                 },
+    "previous_release":  "R8",
+    "fixes":  [
+                  "BROWSER-CARD-001 TEST A/B (chua sua): cho rieng Moon xay chuoi Jade Barracks GOC cua Cathay, de tach loi do phe Moon hay do cong trinh ban sao rieng. Thay doi tam, se go sau."
+              ],
+    "checklist":  [
+                      {
+                          "id":  "BC-AB-LIST",
+                          "steps":  "Campaign Moon (Huyen Ve), co the dung save cu. Chon Long Vi (hoac thanh co o trong), mo Building Browser / danh sach xay. Tim chuoi Jade Barracks GOC (icon Jade Barracks Cathay, co the trung ten voi barracks Aulorian - se co 2 chuoi barracks).",
+                          "expect":  "PASS neu thay chuoi Jade Barracks goc trong danh sach. FAIL neu khong co (khi do test A/B khong ket luan duoc, ghi lai)."
+                      },
+                      {
+                          "id":  "BC-AB-CARDS",
+                          "steps":  "Trong Building Browser cua Moon, xem Jade Barracks goc I-III (chua xay), doi 2 giay. Dong, mo lai 1 lan. So voi chuoi barracks Aulorian ngay ben canh.",
+                          "expect":  "Ghi PASS neu Jade Barracks goc HIEN the unit (vd Jade Warriors ban Aulorian), FAIL neu trong giong cac chuoi Aulorian. Ca hai ket qua deu co ich; ghi ro chuoi nao hien, chuoi nao trong. Probe tu ghi BROWSER_PROBE."
+                      },
+                      {
+                          "id":  "BC-AB-BUILT",
+                          "steps":  "Neu co tien/o trong: xay Jade Barracks I goc, cho xay xong, mo lai Building Browser va bang tuyen quan cua lord trong vung.",
+                          "expect":  "Ghi the co hien khong khi da xay; tuyen duoc unit Jade Warriors ban Aulorian (khong phai ban Cathay goc). SKIP neu khong xay duoc."
+                      }
+                  ],
+    "notes":  "handoff/FIXES.md#r9"
+}

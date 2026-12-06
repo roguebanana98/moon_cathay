@@ -59,3 +59,26 @@ Ngày: 2026-12-06. Pack `mc_agents_of_the_moon_v74_lore_flag.pack` (SHA256 ghi t
 **Chưa kiểm được**
 - Chưa chạy trong engine. Nếu thẻ vẫn không hiện, giả thuyết culture variant là sai.
 - Cần xem Building Browser có hiện đúng tên và icon Aulorian không, vì giờ mỗi công trình có hai variant.
+
+## R9
+
+Ngày: 2026-12-06. Pack `mc_agents_of_the_moon_v74_lore_flag.pack` (SHA256 ghi trong `handoff/RELEASE.json`).
+
+**Sửa gì**
+- BROWSER-CARD-001: **chưa sửa**. R9 là bản **test A/B**: cho riêng phe Moon xây được chuỗi **Jade Barracks gốc của Cathay**. Mục đích là tách xem lỗi nằm ở phe Moon hay ở các công trình bản sao riêng (`mc_arb_*`/`mc_agb_*`).
+- Test đối chứng R8-b cho thấy Jade Barracks gốc hiện thẻ đầy đủ khi chơi Cathay, kể cả unit Aulorian. Bản sao riêng thì trống khi chơi Moon, dù dữ liệu khớp từng trường.
+
+**Ở đâu**
+- Đổi 2 payload, chỉ thêm dòng, không sửa hay xóa dòng nào:
+  - `db/building_culture_variants_tables/zzzzzzzzzzzzzzzzzzzzzzzzz_mc_campaign_review`: thêm 3 dòng `wh3_main_cth_jade_barracks_1..3`, culture `mc_aulorians`, faction `cr_cth_agents_of_the_moon`, `disables=false` (tên/icon/mô tả chép từ dòng culture cũ). Dòng culture cũ vẫn `disables=true`, nên phe Compact vẫn không xây được.
+  - `db/building_chain_availability_sets_tables/zzzzzzzzzzzzzzzzzzz_mc_v74_campaign_repair`: thêm 1 dòng `wh3_main_cth_jade_barracks` → `mc_v74_complete_buildings`.
+- Các payload còn lại giữ nguyên từng byte, kể cả variant R8, probe R7 và guard CAM-001.
+- Mã build: `build/browser-native-jade-r9-dec06/build_r9.py`.
+
+**Như thế nào**
+- Mã hóa lại bảng cũ bằng RPFM cho ra đúng dữ liệu đang có (chỉ khác GUID). Payload mới giữ GUID cũ, RPFM roundtrip khớp số dòng. Installer đọc lại SHA từng payload.
+
+**Chưa kiểm được / lưu ý**
+- Chưa chạy trong engine. Chưa chắc dòng variant theo faction có thắng dòng theo culture không; nếu Jade Barracks gốc không hiện ra trong danh sách xây thì test này không cho kết quả.
+- Đây là thay đổi tạm để test, làm Moon có thêm một chuỗi công trình. Sẽ gỡ ở bản sau.
+- Unit gốc Jade Warriors vẫn bị cấm với Moon; công trình gốc chỉ nên hiện bản Aulorian (`mc_aul_wh3_main_cth_inf_jade_warriors_0`...).

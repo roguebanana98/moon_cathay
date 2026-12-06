@@ -3442,3 +3442,25 @@ recruitment by Cathay not tested.
 Not separable yet: faction (Moon vs Cathay) vs building (private vs native), because Moon cannot build native
 military chains and Cathay cannot build private ones. Next proposed A/B (R9, not built, needs user OK):
 let Moon build ONE native military chain (wh3_main_cth_jade_barracks) as a test.
+
+[R9 A/B TEST INSTALLED LOCAL - 2026-12-06]
+BROWSER-CARD-001 OPEN / R9_AB_TEST_INSTALLED_RUNTIME_PENDING. Not a fix. Moon only may build native Cathay
+wh3_main_cth_jade_barracks chain: +3 Moon faction culture-variant rows (disables=false; mc_aulorians culture rows stay
+disables=true so Compact unaffected) +1 availability row into mc_v74_complete_buildings. 2 payloads changed (rows
+appended only), 5541 byte-identical. Pack 3458218598 bytes SHA256 f89c28e57c31bca008ef57a840c1d8d270367649c5d610afca2ac6b99b9432e1;
+prior 9d8e4314...; backup C:\Users\Admin\AppData\Local\AulorianModBackups\browser-native-jade-r9-20261206-223457.
+RPFM re-encode fidelity + roundtrip + full payload readback PASS; engine not verified. Whether a faction-specific variant
+overrides the culture row is unproven. Temporary: remove the chain after the test.
+Reading: native Jade Barracks shows cards under Moon -> fault in the private building records; empty -> faction-side for Moon.
+
+=== RELEASE R9 | 2026-12-06T15:39:15.3341710Z ===
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack | 3458218598 bytes | SHA256 f89c28e57c31bca008ef57a840c1d8d270367649c5d610afca2ac6b99b9432e1
+Da sua / thay doi:
+  - BROWSER-CARD-001 TEST A/B (chua sua): cho rieng Moon xay chuoi Jade Barracks GOC cua Cathay, de tach loi do phe Moon hay do cong trinh ban sao rieng. Thay doi tam, se go sau.
+Can test:
+  - [BC-AB-LIST] Campaign Moon (Huyen Ve), co the dung save cu. Chon Long Vi (hoac thanh co o trong), mo Building Browser / danh sach xay. Tim chuoi Jade Barracks GOC (icon Jade Barracks Cathay, co the trung ten voi barracks Aulorian - se co 2 chuoi barracks). | Mong doi: PASS neu thay chuoi Jade Barracks goc trong danh sach. FAIL neu khong co (khi do test A/B khong ket luan duoc, ghi lai).
+  - [BC-AB-CARDS] Trong Building Browser cua Moon, xem Jade Barracks goc I-III (chua xay), doi 2 giay. Dong, mo lai 1 lan. So voi chuoi barracks Aulorian ngay ben canh. | Mong doi: Ghi PASS neu Jade Barracks goc HIEN the unit (vd Jade Warriors ban Aulorian), FAIL neu trong giong cac chuoi Aulorian. Ca hai ket qua deu co ich; ghi ro chuoi nao hien, chuoi nao trong. Probe tu ghi BROWSER_PROBE.
+  - [BC-AB-BUILT] Neu co tien/o trong: xay Jade Barracks I goc, cho xay xong, mo lai Building Browser va bang tuyen quan cua lord trong vung. | Mong doi: Ghi the co hien khong khi da xay; tuyen duoc unit Jade Warriors ban Aulorian (khong phai ban Cathay goc). SKIP neu khong xay duoc.
+Chi tiet sua o dau, nhu the nao: handoff/FIXES.md muc "## R9"
+Workshop: CHO UPLOAD item 3848934392 (kich thuoc mong doi 3458757654). May 2 chua test duoc cho toi khi Steam co ban nay.
+=== END RELEASE ===
