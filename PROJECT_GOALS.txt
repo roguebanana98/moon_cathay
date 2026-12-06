@@ -1,3 +1,14 @@
+[06/12/2026 — KẾ HOẠCH TỐI ƯU DUNG LƯỢNG PACK / CHƯA DUYỆT XÓA ASSET]
+Đã rà bản mod tổng vừa upload Workshop item 3848934392: 3.458.204.574 byte, 5.543 payload, SHA256 ebd4661721f7a23b4d5bb14abdc80e6d8e71e60e52e84fbdfeeb5f92d389e917.
+- Texture DDS: 2.892.242.732 byte (~84% pack); mesh RMV2: 400.502.132 byte.
+- 716 file / 891.288.771 byte (~891 MB) chưa tìm thấy đường tham chiếu từ các root hiện hành sau kiểm DB/Lua/VMD/WSModel/material/model và các liên kết engine đã biết. CHỈ LÀ ỨNG VIÊN RÀ DỌN, chưa chứng minh xóa an toàn trong game.
+- 315 nhóm trùng byte; dung lượng lặp 500.050.757 byte (~500 MB). Có giao với nhóm 891 MB; không cộng hai số, không xóa bản sao đang được tham chiếu nếu chưa chuyển đường dẫn.
+- Ưu tiên xác minh bộ cũ: mc_da_lien 236,8 MB; edh 104,4 MB; mc_mooncourt_lord 97,6 MB; mc_da_anh_v39 81,8 MB; mc_da_anh 47,6 MB; một phần mc_moonveil_adept khoảng 81,0 MB. Không coi cả folder là thừa chỉ vì tên giống model cũ.
+- Đã đối chiếu: Dạ Liên hiện dùng mc_four_models/da_lien; Dạ Anh dùng mc_da_lien_soboro. Bộ mc_da_lien_v40 vẫn có asset có tham chiếu, không tự xóa cả bộ.
+KẾ HOẠCH TIẾP: kiểm từng nhóm candidate với model/material/texture chia sẻ và các dạng campaign/battle/mount/portrait/LOD; chỉ sau khi xác minh mới đề xuất dọn/build/test. Có thể nghiên cứu gom texture/material trùng mà giữ nguyên chất lượng và xử lý đủ đường dẫn bắt buộc của engine.
+PHẠM VI ĐÃ CHỐT LÚC NÀY: lưu kết quả và kế hoạch vào Git. CHƯA thực hiện hoặc tự cho phép xóa asset, giảm độ phân giải/LOD, build lại/cài lại hay upload bản tinh gọn. Giữ nguyên yêu cầu tạo hình/LOD đã chốt và pack hiện hành.
+Tài liệu: docs/PACK-ASSET-USAGE-AUDIT-DEC06.md. Bản chụp bằng chứng trên Git: reports/pack-asset-audit-dec06/{summary.json,candidates.csv,exact-duplicates.json,dds-inventory.json}. Công cụ: tools/Audit-Pack-Asset-Usage-Dec06.py + Finalize-Pack-Asset-Audit-Dec06.py. Runtime chưa kiểm chứng.
+
 [STEAM RELEASE + MISSION LORE SYNCHRONIZED — 03/12/2026]
 User requested upload to Steam, integrate quest lore into goal and push Git. Published existing Workshop item3848934392, verified FriendsOnly=1, packSHA5be8b43a545d8848f31a22f97386b1b385eead6136e8839d50f79cc4b6d848e5, size3042910679bytes. Required items2859968660/3007996493/2927955021 verified. Includes all current stories, GreatHousesCompactname/ThieuUytitle, latebattleloader/logic repairs and all-mission integrity fixes. QA menu pack stays local/unchanged; not part of uploadedcontent. No game/save/launcher changes. Static/fixture checks passed; full engine progression and latest battle fixes remain player-test pending.
 Release metadata src/workshop/v74-all-mission-integrity.json; reports build/workshop-update-5be8b43a/upload-report.json and build/workshop-friends-only/upload-report.json. Workshop https://steamcommunity.com/sharedfiles/filedetails/?id=3848934392 . Older Workshop59100233 notices below are historical and superseded.
