@@ -106,3 +106,31 @@ Ngày: 2026-12-06. Pack `mc_agents_of_the_moon_v74_lore_flag.pack` (SHA256 ghi t
 - Chưa chạy trong engine.
 - Nếu Corral hiện thẻ, nguyên nhân được xác nhận; khi đó sẽ sửa toàn bộ 54 đường nâng cấp, kèm script đổi các công trình gốc còn sót.
 - Trong lúc test: một Cavalry gốc còn sót trong vùng của Moon (ở save cũ) sẽ không nâng cấp sang Corral riêng được nữa.
+
+## R11
+
+Ngày: 2026-12-07. Pack `mc_agents_of_the_moon_v74_lore_flag.pack` (SHA256 ghi trong `handoff/RELEASE.json`).
+
+**Sửa gì**
+- BROWSER-CARD-001: **sửa** cho các chuỗi quân sự riêng. Nguyên nhân đã được R10 xác nhận: Building Browser chỉ hiện unit mà một cấp công trình mở thêm so với các công trình nâng cấp lên nó, và đường nâng cấp từ công trình Cathay gốc làm mọi công trình riêng "không mở thêm gì".
+- Gỡ phần test R9: Moon không xây được Jade Barracks gốc nữa.
+
+**Ở đâu** (chỉ xóa dòng)
+- `db/building_upgrades_junction_tables/zzzzzzzzzzzzzzzzzzzzzzzzz_mc_campaign_review`: xóa 12 đường nâng cấp gốc → riêng (Barracks/Jade Barracks, Gunners, Artillery, Celestial, Terracotta Road). Còn 13 dòng.
+- `db/building_upgrades_junction_tables/zzzzzzzzzzzzzzzzzzz_mc_v74_migration`: xóa 3 đường nâng cấp Magic Tower gốc → tháp riêng. Còn 33 dòng.
+- `db/building_culture_variants_tables/zzzzzzzzzzzzzzzzzzzzzzzzz_mc_campaign_review`: bỏ 3 dòng R9. Payload trở lại đúng từng byte như R8.
+- `db/building_chain_availability_sets_tables/zzzzzzzzzzzzzzzzzzz_mc_v74_campaign_repair`: bỏ 1 dòng R9. Trở lại đúng bản trước R9.
+- Corral đã sửa từ R10. Các payload khác giữ nguyên từng byte. Mã build: `build/browser-upgrade-edge-r11-dec07/build_r11.py`.
+
+**Cố ý giữ lại**
+- Đường nâng cấp từ công trình **chính** của thành (settlement major/minor, bastion, Wei-Jin) và từ **ruin**. Công trình chính không phá được, và chuỗi gốc bị khóa với Aulorian. Bỏ đường này có thể làm thành của Moon kẹt cấp, hoặc không xây lại được ruin.
+  Hệ quả: cấp công trình chính riêng vẫn có thể không hiện thẻ. Long Vi cấp 1 vẫn hiện như cũ.
+- Đường nâng cấp vào các công trình không cho unit (phòng thủ, tường, mỏ đá quý, allied outpost): bỏ đi cũng không giúp hiện thẻ.
+
+**Như thế nào**
+- Mã hóa lại từng bảng cũ bằng RPFM khớp dữ liệu đang có (chỉ khác GUID). Payload mới giữ GUID cũ; RPFM roundtrip khớp số dòng; installer đọc lại SHA từng payload.
+
+**Chưa kiểm được / lưu ý**
+- Chưa chạy trong engine.
+- Công trình gốc còn sót ở vùng Moon (Barracks, Gunners, Artillery, Celestial, Magic Tower...) vẫn hoạt động và tuyển quân được, nhưng không nâng cấp sang bản riêng được nữa; muốn có bản riêng thì phá rồi xây lại.
+- Nếu save cũ đang có Jade Barracks gốc xây từ lúc test R9, công trình đó vẫn còn trong save.

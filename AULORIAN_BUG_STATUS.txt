@@ -4202,3 +4202,29 @@ Exactly as predicted: the Building Browser lists only the units a level ADDS ove
 (building_upgrades_junction). Native->private migration edges hid all private cards. Removing the 3 Corral edges fixed
 that chain only. Remaining: the other native->private edges (54 total before R10, 51 left) need the same treatment,
 plus a decision on leftover native buildings in Moon regions, which lose their upgrade path into private chains.
+
+[R11 FIX INSTALLED LOCAL - 2026-12-07]
+BROWSER-CARD-001 R11_FIX_INSTALLED_RUNTIME_PENDING. Removed the remaining native->private upgrade links of secondary
+unit-granting chains: 12 in building_upgrades_junction .../zzzzzzzzzzzzzzzzzzzzzzzzz_mc_campaign_review (25->13) and
+3 magic-tower links in .../zzzzzzzzzzzzzzzzzzz_mc_v74_migration (36->33). Undid R9: culture variants payload is
+byte-identical to R8 (a7fd5ff1...), availability set payload byte-identical to pre-R9 (ab04bf3c...).
+Kept on purpose: links from primary settlement/bastion/Wei-Jin chains and ruins (cannot demolish main building;
+native chains disabled for Aulorians), and links into private levels that grant no units.
+Pack 3458217068 bytes SHA256 cf7b4e43cd369bd0f7b9ecd856caec9d2848ebdc8e58890756dd56e4ee97f7d3; prior 76da1b75...;
+backup C:\Users\Admin\AppData\Local\AulorianModBackups\browser-upgrade-edge-r11-20261207-002434.
+RPFM fidelity/roundtrip/full payload readback PASS; engine not verified. Leftover native secondary buildings in Moon
+regions keep working but can no longer upgrade into private chains (demolish and rebuild).
+
+=== RELEASE R11 | 2026-12-06T17:29:09.7345567Z ===
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack | 3458217068 bytes | SHA256 cf7b4e43cd369bd0f7b9ecd856caec9d2848ebdc8e58890756dd56e4ee97f7d3
+Da sua / thay doi:
+  - BROWSER-CARD-001 SUA: bo 15 duong nang cap tu cong trinh Cathay goc sang cong trinh quan su rieng (Barracks, Gunners, Artillery, Celestial, Magic Tower, Terracotta Road). Corral da sua tu R10. Giu duong nang cap cua cong trinh chinh/ruin.
+  - Go test R9: Moon khong xay duoc Jade Barracks goc nua.
+Can test:
+  - [BC-ALL] Campaign Moon (Huyen Ve), dung save cu duoc. Mo Building Browser o Long Vi, xem lan luot cac chuoi quan su rieng: Barracks/Training Camp, Corral, Gunners, Artillery, Celestial, cac thap phep (Celestial Tower/Observatory/Beacon), ca chua xay va da xay. Mo 2 lan. | Mong doi: PASS neu moi chuoi quan su rieng hien the unit (moi cap hien unit MOI mo them o cap do). FAIL neu chuoi nao van trong - ghi ro chuoi nao. Probe tu ghi BROWSER_PROBE.
+  - [BC-NO-NATIVE-JADE] Trong danh sach xay cua Moon, tim Jade Barracks GOC (chuoi them o R9). | Mong doi: PASS neu KHONG con Jade Barracks goc de xay moi (chi con barracks Aulorian). Neu save cu da xay san thi no van con, ghi ro.
+  - [RECRUIT] Tuyen quan o 1 thanh co cong trinh quan su rieng da xay. | Mong doi: Tuyen duoc nhu truoc, khong mat unit.
+  - [UPGRADE-MAIN] Nang cap cong trinh chinh cua 1 thanh Moon (neu du tien), hoac xem nut nang cap. | Mong doi: Nang cap binh thuong, khong bi khoa. SKIP neu khong thu duoc.
+Chi tiet sua o dau, nhu the nao: handoff/FIXES.md muc "## R11"
+Workshop: CHO UPLOAD item 3848934392 (kich thuoc mong doi 3458756124). May 2 chua test duoc cho toi khi Steam co ban nay.
+=== END RELEASE ===

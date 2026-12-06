@@ -1,0 +1,44 @@
+{
+    "release":  "R11",
+    "created_utc":  "2026-12-06T17:29:09.7345567Z",
+    "pack":  "mc_agents_of_the_moon_v74_lore_flag.pack",
+    "bytes":  3458217068,
+    "sha256":  "cf7b4e43cd369bd0f7b9ecd856caec9d2848ebdc8e58890756dd56e4ee97f7d3",
+    "workshop_item":  "3848934392",
+    "preview_bytes":  539056,
+    "workshop":  {
+                     "status":  "PENDING_UPLOAD",
+                     "expected_file_size":  3458756124,
+                     "checked_utc":  null,
+                     "time_updated_utc":  null,
+                     "file_size":  null
+                 },
+    "previous_release":  "R10",
+    "fixes":  [
+                  "BROWSER-CARD-001 SUA: bo 15 duong nang cap tu cong trinh Cathay goc sang cong trinh quan su rieng (Barracks, Gunners, Artillery, Celestial, Magic Tower, Terracotta Road). Corral da sua tu R10. Giu duong nang cap cua cong trinh chinh/ruin.",
+                  "Go test R9: Moon khong xay duoc Jade Barracks goc nua."
+              ],
+    "checklist":  [
+                      {
+                          "id":  "BC-ALL",
+                          "steps":  "Campaign Moon (Huyen Ve), dung save cu duoc. Mo Building Browser o Long Vi, xem lan luot cac chuoi quan su rieng: Barracks/Training Camp, Corral, Gunners, Artillery, Celestial, cac thap phep (Celestial Tower/Observatory/Beacon), ca chua xay va da xay. Mo 2 lan.",
+                          "expect":  "PASS neu moi chuoi quan su rieng hien the unit (moi cap hien unit MOI mo them o cap do). FAIL neu chuoi nao van trong - ghi ro chuoi nao. Probe tu ghi BROWSER_PROBE."
+                      },
+                      {
+                          "id":  "BC-NO-NATIVE-JADE",
+                          "steps":  "Trong danh sach xay cua Moon, tim Jade Barracks GOC (chuoi them o R9).",
+                          "expect":  "PASS neu KHONG con Jade Barracks goc de xay moi (chi con barracks Aulorian). Neu save cu da xay san thi no van con, ghi ro."
+                      },
+                      {
+                          "id":  "RECRUIT",
+                          "steps":  "Tuyen quan o 1 thanh co cong trinh quan su rieng da xay.",
+                          "expect":  "Tuyen duoc nhu truoc, khong mat unit."
+                      },
+                      {
+                          "id":  "UPGRADE-MAIN",
+                          "steps":  "Nang cap cong trinh chinh cua 1 thanh Moon (neu du tien), hoac xem nut nang cap.",
+                          "expect":  "Nang cap binh thuong, khong bi khoa. SKIP neu khong thu duoc."
+                      }
+                  ],
+    "notes":  "handoff/FIXES.md#r11"
+}
