@@ -2845,3 +2845,8 @@ Nguoi dung: Building Browser cua Fleet Admiral (dragonship, horde) HIEN DAY DU t
   TRONG: mc_arc_* va mc_agc_* quan su trong thanh pho: military/false, superchain goc wh2_main_sch_military1..4 (dung chung voi chuoi Cathay goc).
 - Chuoi goc wh3_main_cth_jade_barracks cung la military/false/wh2_main_sch_military1_barracks. Chua biet ban goc co hien the hay khong -> test doi chung BC-NATIVE la buoc quyet dinh.
 === END ===
+
+=== TEST REQUEST R8-b | 2026-12-06T15:11:03.1956590Z ===
+Cung pack R8 (khong doi). May 2 chay May2-Bat-Dau-Test.cmd roi test doi chung Cathay goc theo checklist BC-NATIVE, BC-NATIVE-BUILT trong handoff/RELEASE.json.
+Muc dich: biet Jade Barracks goc co hien the unit trong Building Browser cua thanh pho hay khong, de phan biet loi mod voi hanh vi cua game.
+=== END ===

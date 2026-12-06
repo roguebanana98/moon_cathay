@@ -20,30 +20,16 @@
               ],
     "checklist":  [
                       {
-                          "id":  "BROWSER-CARD-001",
-                          "steps":  "Campaign Moon (Huyen Ve). Chon Long Vi, mo Building Browser. Xem cac chuoi quan su rieng (Barracks, Training Camp, Corral, Gunners...) ca da xay va chua xay. Mo 2 lan.",
-                          "expect":  "PASS neu cac cong trinh quan su hien the unit (vd Barracks I -\u003e Sacred Wing Loyalists). FAIL neu van trong. Trong AULORIAN_BUG_STATUS.txt phai co ban ghi BROWSER_PROBE."
+                          "id":  "BC-NATIVE",
+                          "steps":  "Giu nguyen mod nhu binh thuong. Bat dau campaign MOI voi faction Cathay goc Miao Ying (khong phai Aulorian). Turn 1: chon thu do (Shang-Yang/Wei-Jin), mo Building Browser, doi 2 giay, xem chuoi Jade Barracks (va Gunners/Longma neu co). Dong, mo lai 1 lan. Chup anh neu duoc.",
+                          "expect":  "Ghi PASS neu Jade Barracks I goc CO hien the unit (Jade Warriors), FAIL neu trong giong cong trinh Aulorian. Probe tu ghi BROWSER_PROBE cho faction Cathay."
                       },
                       {
-                          "id":  "BROWSER-NAMES",
-                          "steps":  "Trong Building Browser va khi xay: xem ten, icon, mo ta cua cac cong trinh rieng.",
-                          "expect":  "Van la ten/icon Aulorian nhu truoc (khong bi doi sang ten Cathay goc, khong trong, khong ma key)."
-                      },
-                      {
-                          "id":  "RECRUIT",
-                          "steps":  "Xay/co san 1 cong trinh quan su rieng, mo bang tuyen quan cua 1 lord trong vung.",
-                          "expect":  "Tuyen duoc unit nhu truoc; khong them unit la, khong mat unit."
-                      },
-                      {
-                          "id":  "CAM-001",
-                          "steps":  "Chon vai lord/hero, tuyen 1 lord moi.",
-                          "expect":  "Khong crash."
-                      },
-                      {
-                          "id":  "SMOKE",
-                          "steps":  "Ket thuc 2 luot, save roi load lai.",
-                          "expect":  "Khong crash; save/load binh thuong. Watcher KHONG con ghi \"Operational pack not found\"."
+                          "id":  "BC-NATIVE-BUILT",
+                          "steps":  "Van trong campaign Miao Ying: neu thu do da co 1 cong trinh quan su (Jade Barracks hoac tuong tu) thi xem no trong Building Browser.",
+                          "expect":  "Ghi PASS neu cong trinh quan su da xay cua Cathay goc hien the, FAIL neu trong, SKIP neu chua co."
                       }
                   ],
-    "notes":  "handoff/FIXES.md#r8"
+    "notes":  "handoff/FIXES.md#r8",
+    "checklist_revision":  "R8-b doi chung Cathay goc (cung pack R8)"
 }
