@@ -3469,3 +3469,341 @@ Workshop: CHO UPLOAD item 3848934392 (kich thuoc mong doi 3458757654). May 2 chu
 Steam time_updated 2026-12-06T15:42:53.0000000Z; file_size 3458757654 (mong doi 3458757654 = pack + anh preview).
 Chi kiem kich thuoc qua API cong khai; SHA256 that duoc May 2 kiem khi bat dau test.
 May 2 co the lay ban nay tu Workshop va test.
+
+=== TEST CYCLE START | 20261206-225128 | release R9 ===
+Thoi gian: 2026-12-06T22:51:28.3359436+07:00
+Ban phat hanh: R9 | pack mc_agents_of_the_moon_v74_lore_flag.pack | SHA can co f89c28e57c31bca008ef57a840c1d8d270367649c5d610afca2ac6b99b9432e1
+Pack Workshop tren may test: F:\SteamLibrary\steamapps\workshop\content\1142710\3848934392\mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 do thuc te: f89c28e57c31bca008ef57a840c1d8d270367649c5d610afca2ac6b99b9432e1 | bytes 3458218598
+Kiem tra pack: KHOP - san sang test
+
+=== AUTO TEST REPORT | 2026-12-06T22:52:20.3082409+07:00 ===
+AUTO-ID: 20261206-225129-daadeb91-c9e8dfbbc70c
+Loai: SESSION_STARTED
+Phien test: 0b46e3006d24
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): f89c28e57c31bca008ef57a840c1d8d270367649c5d610afca2ac6b99b9432e1
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-225129-daadeb91/20261206-225129-daadeb91-c9e8dfbbc70c/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T22:56:12.3117183+07:00 ===
+AUTO-ID: 20261206-225129-daadeb91-9bfbf8eda227
+Loai: LUA_ERROR
+Phien test: 0b46e3006d24
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: SCRIPT ERROR, timestamp <135.1s>
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): f89c28e57c31bca008ef57a840c1d8d270367649c5d610afca2ac6b99b9432e1
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-225129-daadeb91/20261206-225129-daadeb91-9bfbf8eda227/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+Log/call stack:
+| SCRIPT ERROR, timestamp <135.1s>
+| Campaign_Cutscene_cr_cth_agents_of_the_moon_intro ERROR: cannot start, another cutscene is running!
+| 
+| 
+| stack traceback:
+| 	[string "script\_lib\lib_campaign_cutscene.lua"]:934: in function 'start'
+| 	[string "script\_lib\lib_campaign_manager.lua"]:2615: in function 'campaign_intro_cutscene_play'
+| 	[string "script\_lib\lib_campaign_manager.lua"]:2634: in function 'attempt_campaign_intro_cutscene_play'
+| 	[string "script\_lib\lib_campaign_manager.lua"]:2788: in function 'callback'
+| 	[string "script\_lib\lib_campaign_manager.lua"]:14557: in function 'pre_cindyscene_delay_callback'
+| 	[string "script\_lib\lib_campaign_manager.lua"]:2785: in function 'non_benchmark_callback'
+| 	[string "script\_lib\lib_campaign_manager.lua"]:18406: in function 'pre_cindyscene_delay_callback'
+| 	[string "script\_lib\lib_campaign_manager.lua"]:2782: in function 'callback'
+| 	[string "script\_lib\lib_campaign_manager.lua"]:14240: in function 'callback'
+| 	[string "script\_lib\lib_core.lua"]:2687: in function 'callback'
+| 	[string "script\_lib\lib_core.lua"]:2721: in function 'progress_on_uicomponent_animation_finished'
+| 	[string "script\_lib\lib_core.lua"]:2713: in function 'callback'
+| 	[string "script\_lib\lib_timer_manager.lua"]:126: in function 'check_timers'
+| 	[string "script\_lib\lib_timer_manager.lua"]:143: in function <[string "script\_lib\lib_timer_manager.lua"]:140>
+| 	(tail call): ?
+| 	[string "script\_lib\lib_core.lua"]:2007: in function <[string "script\_lib\lib_core.lua"]:1967>
+| 	(tail call): ?
+| 	[string "script\_lib\lib_core.lua"]:2067: in function <[string "script\_lib\lib_core.lua"]:2067>
+| ********************
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T22:56:12.3117183+07:00 ===
+AUTO-ID: 20261206-225129-daadeb91-ceb172e67120
+Loai: LUA_ERROR
+Phien test: 0b46e3006d24
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: ERROR: get_faction() called but supplied faction name [nil] is not a string
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): f89c28e57c31bca008ef57a840c1d8d270367649c5d610afca2ac6b99b9432e1
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-225129-daadeb91/20261206-225129-daadeb91-ceb172e67120/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+Log/call stack:
+| SCRIPT ERROR, timestamp <136.1s>
+| ERROR: get_faction() called but supplied faction name [nil] is not a string
+| 
+| 
+| stack traceback:
+| 	[string "script\_lib\lib_campaign_manager.lua"]:8211: in function 'get_faction'
+| 	[string "script\_lib\lib_campaign_manager.lua"]:5038: in function <[string "script\_lib\lib_campaign_manager.lua"]:5037>
+| 	(tail call): ?
+| 	[string "script\campaign\_narrative\wh3_narrative_query_templates.lua"]:455: in function 'query'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:1801: in function 'trigger_message_received'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:1755: in function '?'
+| 	[string "script\_lib\lib_script_messager.lua"]:222: in function 'trigger_message'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:16: in function 'trigger_narrative_script_message_single'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:28: in function 'trigger_narrative_script_message'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:1295: in function 'issue_completed_callback'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:1315: in function 'allow_issue_completed_callback'
+| 	[string "script\campaign\_narrative\wh3_narrative_event_templates.lua"]:442: in function 'callback'
+| 	[string "script\_lib\lib_timer_manager.lua"]:126: in function 'check_timers'
+| 	[string "script\_lib\lib_timer_manager.lua"]:143: in function <[string "script\_lib\lib_timer_manager.lua"]:140>
+| 	(tail call): ?
+| 	[string "script\_lib\lib_core.lua"]:2007: in function <[string "script\_lib\lib_core.lua"]:1967>
+| 	(tail call): ?
+| 	[string "script\_lib\lib_core.lua"]:2067: in function <[string "script\_lib\lib_core.lua"]:2067>
+| ********************
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T22:56:12.3117183+07:00 ===
+AUTO-ID: 20261206-225129-daadeb91-0d93b38cb58c
+Loai: LUA_ERROR
+Phien test: 0b46e3006d24
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: ERROR: get_closest_character_to_position_from_faction() called but supplied faction [nil] is not a valid faction, or a string name of a faction
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): f89c28e57c31bca008ef57a840c1d8d270367649c5d610afca2ac6b99b9432e1
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-225129-daadeb91/20261206-225129-daadeb91-0d93b38cb58c/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+Log/call stack:
+| SCRIPT ERROR, timestamp <136.1s>
+| ERROR: get_closest_character_to_position_from_faction() called but supplied faction [nil] is not a valid faction, or a string name of a faction
+| 
+| 
+| stack traceback:
+| 	[string "script\_lib\lib_campaign_manager.lua"]:5040: in function <[string "script\_lib\lib_campaign_manager.lua"]:5037>
+| 	(tail call): ?
+| 	[string "script\campaign\_narrative\wh3_narrative_query_templates.lua"]:455: in function 'query'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:1801: in function 'trigger_message_received'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:1755: in function '?'
+| 	[string "script\_lib\lib_script_messager.lua"]:222: in function 'trigger_message'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:16: in function 'trigger_narrative_script_message_single'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:28: in function 'trigger_narrative_script_message'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:1295: in function 'issue_completed_callback'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:1315: in function 'allow_issue_completed_callback'
+| 	[string "script\campaign\_narrative\wh3_narrative_event_templates.lua"]:442: in function 'callback'
+| 	[string "script\_lib\lib_timer_manager.lua"]:126: in function 'check_timers'
+| 	[string "script\_lib\lib_timer_manager.lua"]:143: in function <[string "script\_lib\lib_timer_manager.lua"]:140>
+| 	(tail call): ?
+| 	[string "script\_lib\lib_core.lua"]:2007: in function <[string "script\_lib\lib_core.lua"]:1967>
+| 	(tail call): ?
+| 	[string "script\_lib\lib_core.lua"]:2067: in function <[string "script\_lib\lib_core.lua"]:2067>
+| ********************
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T22:57:12.3117661+07:00 ===
+AUTO-ID: 20261206-225129-daadeb91-193d4aa29cbe
+Loai: BROWSER_PROBE
+Phien test: 0b46e3006d24
+Trang thai: RESULT - so lieu runtime cua probe BROWSER-CARD-001; chua phai ket luan nguyen nhan, khong tu danh dau fix
+Ghi nhan: Building Browser probe ket thuc: END run=1 nodes=4434 capped=false buildings=52 unit_lists=64 empty_unit_lists=0 cards=11
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): f89c28e57c31bca008ef57a840c1d8d270367649c5d610afca2ac6b99b9432e1
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-225129-daadeb91/20261206-225129-daadeb91-193d4aa29cbe/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+Ket qua probe Building Browser (doc tu script_log, chi doc, khong doi gameplay):
+| BEGIN run=1 faction=cr_cth_agents_of_the_moon campaign=main_warhammer
+| SCOPE Buildings.StoredSettlementOrCharacter=nil
+| SCOPE PlayersFaction.Key=nil
+| RECORD building=mc_arb_054a83c301fb8f9f61 key=mc_arb_054a83c301fb8f9f61 units=0
+| RECORD building=wh3_main_cth_jade_barracks_1 key=wh3_main_cth_jade_barracks_1 units=0
+| RECORD building=mc_arb_ad3b912d8221fa8cf8 key=mc_arb_ad3b912d8221fa8cf8 units=0
+| RECORD building=wh3_main_cth_gunners_1 key=wh3_main_cth_gunners_1 units=0
+| RECORD building=mc_long_vi_cth_settlement_1 key=mc_long_vi_cth_settlement_1 units=0
+| RECORD building=wh3_main_cth_settlement_major_1 key=wh3_main_cth_settlement_major_1 units=0
+| UNITREC unit=mc_aul_wh3_main_cth_inf_jade_warriors_0 name=Sacred Wing Loyalists (Sword & Shield) category=Sword Infantry
+| UNITREC unit=wh3_main_cth_inf_jade_warriors_0 name=Jade Warriors category=Sword Infantry
+| UNITREC unit=mc_aul_wh3_main_cth_inf_iron_hail_gunners_0 name=Divine Thunder Gunners (Blunderbusses) category=Close-Quarters Missile Infantry
+| UNITREC unit=mc_crane_handgunners name=Crane Gunners (Handguns) category=Missile Infantry
+| UNITREC unit=mc_aul_wh3_main_cth_inf_peasant_spearmen_1 name=Levy Spearmen category=Spear Infantry
+| UNITREC unit=mc_levy_handgunners name=Levy Handgunners category=Missile Infantry
+| UNITLIST building=nil children=1 visible=true units=
+| UNITLIST building=nil children=1 visible=true units=
+| UNITLIST building=nil children=1 visible=true units=
+| BUILDING key=mc_long_vi_cth_settlement_1 unitlist_size=0 slot=region_slot_2249
+| UNITLIST building=mc_long_vi_cth_settlement_1 children=5 visible=true units=mc_aul_wh3_main_cth_inf_peasant_spearmen_1,mc_levy_swordsmen,mc_aul_wh3_main_cth_inf_peasant_archers_0,mc_levy_handgunners
+| CARD component=CcoMainUnitRecordmc_aul_wh3_main_cth_inf_peasant_spearmen_1 unit=mc_aul_wh3_main_cth_inf_peasant_spearmen_1 building=mc_long_vi_cth_settlement_1 visible=true
+| CARD component=unit_context unit=mc_aul_wh3_main_cth_inf_peasant_spearmen_1 building=mc_long_vi_cth_settlement_1 visible=true
+| CARD component=CcoMainUnitRecordmc_levy_swordsmen unit=mc_levy_swordsmen building=mc_long_vi_cth_settlement_1 visible=true
+| CARD component=unit_context unit=mc_levy_swordsmen building=mc_long_vi_cth_settlement_1 visible=true
+| CARD component=CcoMainUnitRecordmc_aul_wh3_main_cth_inf_peasant_archers_0 unit=mc_aul_wh3_main_cth_inf_peasant_archers_0 building=mc_long_vi_cth_settlement_1 visible=true
+| CARD component=unit_context unit=mc_aul_wh3_main_cth_inf_peasant_archers_0 building=mc_long_vi_cth_settlement_1 visible=true
+| CARD component=CcoMainUnitRecordmc_levy_handgunners unit=mc_levy_handgunners building=mc_long_vi_cth_settlement_1 visible=true
+| CARD component=unit_context unit=mc_levy_handgunners building=mc_long_vi_cth_settlement_1 visible=true
+| BUILDING key=mc_long_vi_cth_settlement_2 unitlist_size=0 slot=region_slot_2249
+| UNITLIST building=mc_long_vi_cth_settlement_2 children=1 visible=true units=
+| BUILDING key=mc_long_vi_cth_settlement_3 unitlist_size=0 slot=region_slot_2249
+| UNITLIST building=mc_long_vi_cth_settlement_3 children=1 visible=true units=
+| BUILDING key=mc_long_vi_cth_settlement_4 unitlist_size=0 slot=region_slot_2249
+| UNITLIST building=mc_long_vi_cth_settlement_4 children=1 visible=true units=
+| BUILDING key=mc_long_vi_cth_settlement_5 unitlist_size=0 slot=region_slot_2249
+| UNITLIST building=mc_long_vi_cth_settlement_5 children=1 visible=true units=
+| UNITLIST building=nil children=1 visible=true units=
+| UNITLIST building=nil children=1 visible=true units=
+| BUILDING key=wh3_main_cth_port_1 unitlist_size=0 slot=region_slot_2250
+| UNITLIST building=wh3_main_cth_port_1 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_port_2 unitlist_size=0 slot=region_slot_2250
+| UNITLIST building=wh3_main_cth_port_2 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_port_3 unitlist_size=0 slot=region_slot_2250
+| UNITLIST building=wh3_main_cth_port_3 children=1 visible=true units=
+| UNITLIST building=nil children=1 visible=true units=
+| UNITLIST building=nil children=1 visible=true units=
+| BUILDING key=wh3_main_cth_jade_barracks_1 unitlist_size=0 slot=region_slot_2251
+| UNITLIST building=wh3_main_cth_jade_barracks_1 children=2 visible=true units=mc_aul_wh3_main_cth_inf_jade_warriors_0
+| CARD component=CcoMainUnitRecordmc_aul_wh3_main_cth_inf_jade_warriors_0 unit=mc_aul_wh3_main_cth_inf_jade_warriors_0 building=wh3_main_cth_jade_barracks_1 visible=true
+| CARD component=unit_context unit=mc_aul_wh3_main_cth_inf_jade_warriors_0 building=wh3_main_cth_jade_barracks_1 visible=true
+| BUILDING key=wh3_main_cth_jade_barracks_2 unitlist_size=0 slot=region_slot_2251
+| UNITLIST building=wh3_main_cth_jade_barracks_2 children=4 visible=true units=mc_privy_falcons,mc_aul_wh3_main_cth_inf_jade_warrior_crossbowmen_0,wh3_dlc24_cth_inf_onyx_crowmen
+| CARD component=CcoMainUnitRecordmc_privy_falcons unit=mc_privy_falcons building=wh3_main_cth_jade_barracks_2 visible=true
+| CARD component=unit_context unit=mc_privy_falcons building=wh3_main_cth_jade_barracks_2 visible=true
+| CARD component=CcoMainUnitRecordmc_aul_wh3_main_cth_inf_jade_warrior_crossbowmen_0 unit=mc_aul_wh3_main_cth_inf_jade_warrior_crossbowmen_0 building=wh3_main_cth_jade_barracks_2 visible=true
+| CARD component=unit_context unit=mc_aul_wh3_main_cth_inf_jade_warrior_crossbowmen_0 building=wh3_main_cth_jade_barracks_2 visible=true
+| CARD component=CcoMainUnitRecordwh3_dlc24_cth_inf_onyx_crowmen unit=wh3_dlc24_cth_inf_onyx_crowmen building=wh3_main_cth_jade_barracks_2 visible=true
+| CARD component=unit_context unit=wh3_dlc24_cth_inf_onyx_crowmen building=wh3_main_cth_jade_barracks_2 visible=true
+| BUILDING key=wh3_main_cth_jade_barracks_3 unitlist_size=0 slot=region_slot_2251
+| UNITLIST building=wh3_main_cth_jade_barracks_3 children=3 visible=true units=mc_aul_wh3_main_cth_inf_jade_warriors_1,mc_aul_wh3_main_cth_inf_jade_warrior_crossbowmen_1
+| CARD component=CcoMainUnitRecordmc_aul_wh3_main_cth_inf_jade_warriors_1 unit=mc_aul_wh3_main_cth_inf_jade_warriors_1 building=wh3_main_cth_jade_barracks_3 visible=true
+| CARD component=unit_context unit=mc_aul_wh3_main_cth_inf_jade_warriors_1 building=wh3_main_cth_jade_barracks_3 visible=true
+| CARD component=CcoMainUnitRecordmc_aul_wh3_main_cth_inf_jade_warrior_crossbowmen_1 unit=mc_aul_wh3_main_cth_inf_jade_warrior_crossbowmen_1 building=wh3_main_cth_jade_barracks_3 visible=true
+| CARD component=unit_context unit=mc_aul_wh3_main_cth_inf_jade_warrior_crossbowmen_1 building=wh3_main_cth_jade_barracks_3 visible=true
+| BUILDING key=mc_arb_054a83c301fb8f9f61 unitlist_size=0 slot=nil
+| UNITLIST building=mc_arb_054a83c301fb8f9f61 children=1 visible=true units=
+| BUILDING key=mc_arb_5dbd6a8ee12f0910ee unitlist_size=0 slot=nil
+| UNITLIST building=mc_arb_5dbd6a8ee12f0910ee children=1 visible=true units=
+| BUILDING key=mc_arb_5b8953ec1186a7ee7e unitlist_size=0 slot=nil
+| UNITLIST building=mc_arb_5b8953ec1186a7ee7e children=1 visible=true units=
+| BUILDING key=mc_arb_609fc7bb79da16a9ac unitlist_size=0 slot=nil
+| UNITLIST building=mc_arb_609fc7bb79da16a9ac children=1 visible=true units=
+| BUILDING key=mc_arb_5ec5141f9a47ab6ad7 unitlist_size=0 slot=nil
+| UNITLIST building=mc_arb_5ec5141f9a47ab6ad7 children=1 visible=true units=
+| BUILDING key=mc_arb_e3285d3c354a36fb98 unitlist_size=0 slot=nil
+| UNITLIST building=mc_arb_e3285d3c354a36fb98 children=1 visible=true units=
+| BUILDING key=mc_arb_ad3b912d8221fa8cf8 unitlist_size=0 slot=nil
+| UNITLIST building=mc_arb_ad3b912d8221fa8cf8 children=1 visible=true units=
+| BUILDING key=mc_arb_121d5868683f573f31 unitlist_size=0 slot=nil
+| UNITLIST building=mc_arb_121d5868683f573f31 children=1 visible=true units=
+| BUILDING key=mc_arb_249802c6f851ac66ed unitlist_size=0 slot=nil
+| UNITLIST building=mc_arb_249802c6f851ac66ed children=1 visible=true units=
+| UNITLIST building=nil children=1 visible=true units=
+| UNITLIST building=nil children=1 visible=true units=
+| BUILDING key=mc_arb_f3f0318e30efbd7243 unitlist_size=0 slot=nil
+| UNITLIST building=mc_arb_f3f0318e30efbd7243 children=1 visible=true units=
+| BUILDING key=mc_arb_22599a9afebfd4bc19 unitlist_size=0 slot=nil
+| UNITLIST building=mc_arb_22599a9afebfd4bc19 children=1 visible=true units=
+| BUILDING key=mc_agb_a354db62dfe16502a9 unitlist_size=0 slot=nil
+| UNITLIST building=mc_agb_a354db62dfe16502a9 children=1 visible=true units=
+| BUILDING key=mc_agb_9bf06acebb5a5b3bde unitlist_size=0 slot=nil
+| UNITLIST building=mc_agb_9bf06acebb5a5b3bde children=1 visible=true units=
+| BUILDING key=mc_agb_7aa05ed2cc9e232cd4 unitlist_size=0 slot=nil
+| UNITLIST building=mc_agb_7aa05ed2cc9e232cd4 children=1 visible=true units=
+| BUILDING key=mc_arb_8a07e7b7e1f40cfc8d unitlist_size=0 slot=nil
+| UNITLIST building=mc_arb_8a07e7b7e1f40cfc8d children=1 visible=true units=
+| BUILDING key=mc_arb_5d7bf173f8300e1f38 unitlist_size=0 slot=nil
+| UNITLIST building=mc_arb_5d7bf173f8300e1f38 children=1 visible=true units=
+| UNITLIST building=nil children=1 visible=true units=
+| UNITLIST building=nil children=1 visible=true units=
+| BUILDING key=mc_agb_ab65b11170a46f01c9 unitlist_size=0 slot=nil
+| UNITLIST building=mc_agb_ab65b11170a46f01c9 children=1 visible=true units=
+| BUILDING key=mc_agb_dade80753d4679a7c7 unitlist_size=0 slot=nil
+| UNITLIST building=mc_agb_dade80753d4679a7c7 children=1 visible=true units=
+| BUILDING key=wh3_main_foreign_slot_discovery_cth_1 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_foreign_slot_discovery_cth_1 children=2 visible=true units=wh3_dlc24_cth_inf_onyx_crowmen
+| CARD component=CcoMainUnitRecordwh3_dlc24_cth_inf_onyx_crowmen unit=wh3_dlc24_cth_inf_onyx_crowmen building=wh3_main_foreign_slot_discovery_cth_1 visible=true
+| CARD component=unit_context unit=wh3_dlc24_cth_inf_onyx_crowmen building=wh3_main_foreign_slot_discovery_cth_1 visible=true
+| BUILDING key=wh3_main_foreign_slot_discovery_cth_2 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_foreign_slot_discovery_cth_2 children=1 visible=true units=
+| BUILDING key=wh3_main_foreign_slot_discovery_cth_3 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_foreign_slot_discovery_cth_3 children=1 visible=true units=
+| UNITLIST building=nil children=1 visible=true units=
+| UNITLIST building=nil children=1 visible=true units=
+| BUILDING key=wh3_main_cth_growth_yang_1 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_growth_yang_1 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_growth_yang_2 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_growth_yang_2 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_growth_yang_3 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_growth_yang_3 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_growth_yin_1 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_growth_yin_1 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_growth_yin_2 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_growth_yin_2 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_growth_yin_3 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_growth_yin_3 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_income_yang_1 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_income_yang_1 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_income_yang_2 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_income_yang_2 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_income_yang_3 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_income_yang_3 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_income_yin_1 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_income_yin_1 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_income_yin_2 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_income_yin_2 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_income_yin_3 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_income_yin_3 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_order_yang_1 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_order_yang_1 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_order_yang_2 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_order_yang_2 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_order_yang_3 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_order_yang_3 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_order_yin_1 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_order_yin_1 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_order_yin_2 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_order_yin_2 children=1 visible=true units=
+| BUILDING key=wh3_main_cth_order_yin_3 unitlist_size=0 slot=nil
+| UNITLIST building=wh3_main_cth_order_yin_3 children=1 visible=true units=
+| UNITLIST building=nil children=1 visible=true units=
+| BUILDING key=mc_agb_6f5372a9cfa7df1099 unitlist_size=0 slot=region_slot_6159
+| BUILDING key=wh3_main_cth_resource_wood_1 unitlist_size=0 slot=region_slot_6161
+| END run=1 nodes=4434 capped=false buildings=52 unit_lists=64 empty_unit_lists=0 cards=11
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T23:06:56.3682982+07:00 ===
+AUTO-ID: 20261206-225129-daadeb91-17a3ae2e0dcc
+Loai: GAME_EXIT_UNKNOWN
+Phien test: 0b46e3006d24
+Trang thai: OBSERVED - game da dong; chua ro nguyen nhan, khong tu ket luan crash
+Ghi nhan: Game da dong. Lua errors captured=3; repeated/limited=0.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): f89c28e57c31bca008ef57a840c1d8d270367649c5d610afca2ac6b99b9432e1
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-225129-daadeb91/20261206-225129-daadeb91-17a3ae2e0dcc/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== TEST CYCLE END | 20261206-225128 | release R9 ===
+Thoi gian: 2026-12-06T23:09:22.8738716+07:00
+Pack dung ban phat hanh: CO (SHA f89c28e57c31bca008ef57a840c1d8d270367649c5d610afca2ac6b99b9432e1)
+Ket qua theo checklist:
+[PASS] BC-AB-LIST - có jade barrack gốc
+[PASS] BC-AB-CARDS - hiện đầy đủ các unit của Aulorian ở Jade Barrack dạng cathay
+[PASS] BC-AB-BUILT - đã xây xong, tuyển quân bình thường
+Ghi chu nguoi test: (khong)
+Bao cao tu dong trong chu ky nay: 6
+  - SESSION_STARTED | 20261206-225129-daadeb91-c9e8dfbbc70c | Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+  - LUA_ERROR | 20261206-225129-daadeb91-9bfbf8eda227 | SCRIPT ERROR, timestamp <135.1s>
+  - LUA_ERROR | 20261206-225129-daadeb91-ceb172e67120 | ERROR: get_faction() called but supplied faction name [nil] is not a string
+  - LUA_ERROR | 20261206-225129-daadeb91-0d93b38cb58c | ERROR: get_closest_character_to_position_from_faction() called but supplied faction [nil] is not a valid faction, or a string name of a faction
+  - BROWSER_PROBE | 20261206-225129-daadeb91-193d4aa29cbe | Building Browser probe ket thuc: END run=1 nodes=4434 capped=false buildings=52 unit_lists=64 empty_unit_lists=0 cards=11
+  - GAME_EXIT_UNKNOWN | 20261206-225129-daadeb91-17a3ae2e0dcc | Game da dong. Lua errors captured=3; repeated/limited=0.
+Bang chung day len Git: 548 file trong reports/auto-bugs
+=== END TEST CYCLE ===

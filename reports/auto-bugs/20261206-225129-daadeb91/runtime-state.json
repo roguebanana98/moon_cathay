@@ -1,0 +1,11 @@
+{
+    "Processes":  [
+
+                  ],
+    "LastMessage":  "GAME_EXIT_UNKNOWN: Game da dong. Lua errors captured=3; repeated/limited=0.",
+    "PendingStatus":  0,
+    "LastError":  "",
+    "Incidents":  6,
+    "LastTick":  "2026-12-06T23:09:22.3680596+07:00",
+    "Stopped":  false
+}
