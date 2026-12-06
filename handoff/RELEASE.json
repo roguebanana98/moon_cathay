@@ -20,25 +20,21 @@
               ],
     "checklist":  [
                       {
-                          "id":  "BC-ALL",
-                          "steps":  "Campaign Moon (Huyen Ve), dung save cu duoc. Mo Building Browser o Long Vi, xem lan luot cac chuoi quan su rieng: Barracks/Training Camp, Corral, Gunners, Artillery, Celestial, cac thap phep (Celestial Tower/Observatory/Beacon), ca chua xay va da xay. Mo 2 lan.",
-                          "expect":  "PASS neu moi chuoi quan su rieng hien the unit (moi cap hien unit MOI mo them o cap do). FAIL neu chuoi nao van trong - ghi ro chuoi nao. Probe tu ghi BROWSER_PROBE."
+                          "id":  "BC-COMPACT",
+                          "steps":  "Cung pack R11. Bat dau campaign MOI voi phe Compact (Thieu Uy, Minh Uoc Dai Toc). Turn 1: chon thu do, mo Building Browser, doi 2 giay, xem cac chuoi quan su rieng Aulorian (Barracks/Training Camp, Corral, Gunners, Artillery, Celestial, thap phep). Dong, mo lai 1 lan.",
+                          "expect":  "PASS neu cac chuoi quan su rieng hien the unit giong Moon. FAIL neu trong - ghi ro chuoi nao. Probe tu ghi BROWSER_PROBE cho phe Compact."
                       },
                       {
-                          "id":  "BC-NO-NATIVE-JADE",
-                          "steps":  "Trong danh sach xay cua Moon, tim Jade Barracks GOC (chuoi them o R9).",
-                          "expect":  "PASS neu KHONG con Jade Barracks goc de xay moi (chi con barracks Aulorian). Neu save cu da xay san thi no van con, ghi ro."
+                          "id":  "BC-COMPACT-RECRUIT",
+                          "steps":  "Van trong campaign Compact: mo bang tuyen quan cua Thieu Uy tai thu do.",
+                          "expect":  "PASS neu tuyen duoc unit Aulorian nhu binh thuong."
                       },
                       {
-                          "id":  "RECRUIT",
-                          "steps":  "Tuyen quan o 1 thanh co cong trinh quan su rieng da xay.",
-                          "expect":  "Tuyen duoc nhu truoc, khong mat unit."
-                      },
-                      {
-                          "id":  "UPGRADE-MAIN",
-                          "steps":  "Nang cap cong trinh chinh cua 1 thanh Moon (neu du tien), hoac xem nut nang cap.",
-                          "expect":  "Nang cap binh thuong, khong bi khoa. SKIP neu khong thu duoc."
+                          "id":  "CTH-NO-AUL",
+                          "steps":  "Bat dau campaign MOI voi phe Cathay goc (vd Miao Ying). Turn 1: mo bang tuyen quan (Recruit) cua lord tai thu do. Neu co the, xem them 1 thanh co Jade Barracks / Cavalry / Gunners.",
+                          "expect":  "PASS neu bang tuyen quan KHONG co unit Aulorian nao (ten Aulorian, Privy Falcons, Elephants, Ironclad, Levy Swordsmen/Handgunners...), chi co unit Cathay goc. FAIL neu tuyen duoc bat ky unit Aulorian nao - ghi ro ten. Luu y: Building Browser cua Cathay van co the LIET KE unit Aulorian, dieu do chi la hien thi; muc nay chi xet bang tuyen quan."
                       }
                   ],
-    "notes":  "handoff/FIXES.md#r11"
+    "notes":  "handoff/FIXES.md#r11",
+    "checklist_revision":  "R11-b Compact + Cathay khong tuyen unit Aulorian (cung pack R11)"
 }

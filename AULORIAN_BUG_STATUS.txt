@@ -5169,3 +5169,11 @@ which grant no units (expected). Cathay control run: cards=66, unchanged.
 Remaining known limits: private primary-settlement levels may still show no cards (links kept on purpose); leftover
 native secondary buildings in Moon regions cannot upgrade into private chains. R7 diagnostic probe is still in the
 pack and can be removed in a later release. Same 3 known non-fatal Lua errors (get_faction nil) as previous cycles.
+
+[TEST REQUEST R11-b - 2026-12-07] same pack R11, new checklist in handoff/RELEASE.json
+User requirement: native Cathay must NOT be able to recruit Aulorian units. Static check: 34 of 35 Aulorian units
+that hang on buildings through generic units_allowed rows are exclusive to Moon + Compact
+(units_to_exclusive_faction_permissions allowed=true); the 35th, mc_fleet_deckhands, only exists on private fleet
+cabin buildings that Cathay cannot build. Cathay's Building Browser still LISTS Aulorian units (display ignores
+exclusivity); recruitment block is not yet runtime-tested.
+Checklist: BC-COMPACT (cards for Compact), BC-COMPACT-RECRUIT, CTH-NO-AUL (Cathay recruit panel has no Aulorian units).
