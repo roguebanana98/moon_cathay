@@ -1,0 +1,49 @@
+{
+    "release":  "R8",
+    "created_utc":  "2026-12-06T13:38:14.0940086Z",
+    "pack":  "mc_agents_of_the_moon_v74_lore_flag.pack",
+    "bytes":  3458218039,
+    "sha256":  "9d8e431443f0654f2126c4fcc81b8a6048de8eeb9c975170f9cc25b0750976f7",
+    "workshop_item":  "3848934392",
+    "preview_bytes":  539056,
+    "workshop":  {
+                     "status":  "PENDING_UPLOAD",
+                     "expected_file_size":  3458757095,
+                     "checked_utc":  null,
+                     "time_updated_utc":  null,
+                     "file_size":  null
+                 },
+    "previous_release":  "R7",
+    "fixes":  [
+                  "BROWSER-CARD-001: them variant culture wh3_main_cth_cathay cho 55 cong trinh rieng co unit (giong chuoi Long Vi dang hien the). Thu sua, chua chung minh nguyen nhan.",
+                  "Watcher: tim pack trong Steam Workshop, het canh bao sai \"Operational pack not found\" tren May 2."
+              ],
+    "checklist":  [
+                      {
+                          "id":  "BROWSER-CARD-001",
+                          "steps":  "Campaign Moon (Huyen Ve). Chon Long Vi, mo Building Browser. Xem cac chuoi quan su rieng (Barracks, Training Camp, Corral, Gunners...) ca da xay va chua xay. Mo 2 lan.",
+                          "expect":  "PASS neu cac cong trinh quan su hien the unit (vd Barracks I -\u003e Sacred Wing Loyalists). FAIL neu van trong. Trong AULORIAN_BUG_STATUS.txt phai co ban ghi BROWSER_PROBE."
+                      },
+                      {
+                          "id":  "BROWSER-NAMES",
+                          "steps":  "Trong Building Browser va khi xay: xem ten, icon, mo ta cua cac cong trinh rieng.",
+                          "expect":  "Van la ten/icon Aulorian nhu truoc (khong bi doi sang ten Cathay goc, khong trong, khong ma key)."
+                      },
+                      {
+                          "id":  "RECRUIT",
+                          "steps":  "Xay/co san 1 cong trinh quan su rieng, mo bang tuyen quan cua 1 lord trong vung.",
+                          "expect":  "Tuyen duoc unit nhu truoc; khong them unit la, khong mat unit."
+                      },
+                      {
+                          "id":  "CAM-001",
+                          "steps":  "Chon vai lord/hero, tuyen 1 lord moi.",
+                          "expect":  "Khong crash."
+                      },
+                      {
+                          "id":  "SMOKE",
+                          "steps":  "Ket thuc 2 luot, save roi load lai.",
+                          "expect":  "Khong crash; save/load binh thuong. Watcher KHONG con ghi \"Operational pack not found\"."
+                      }
+                  ],
+    "notes":  "handoff/FIXES.md#r8"
+}

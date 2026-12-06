@@ -2333,3 +2333,18 @@ Doi chieu du lieu (pack hien tai + db.pack goc):
 Gia thuyet moi (tuong quan, CHUA chung minh): Building Browser lay danh sach unit qua variant culture Cathay; cong trinh chi co variant mc_aulorians thi the unit bi bo.
 Ung vien sua R8: them 1 dong variant wh3_main_cth_cathay (sao chep ten/icon cua dong mc_aulorians) cho cac cong trinh rieng co unit, giong cach chuoi Long Vi dang lam. Phe Cathay goc dung bo availability wh3_main_bas_cth nen khong xay duoc cac chuoi nay. Chua build.
 === END ===
+
+=== RELEASE R8 | 2026-12-06T13:38:14.0940086Z ===
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack | 3458218039 bytes | SHA256 9d8e431443f0654f2126c4fcc81b8a6048de8eeb9c975170f9cc25b0750976f7
+Da sua / thay doi:
+  - BROWSER-CARD-001: them variant culture wh3_main_cth_cathay cho 55 cong trinh rieng co unit (giong chuoi Long Vi dang hien the). Thu sua, chua chung minh nguyen nhan.
+  - Watcher: tim pack trong Steam Workshop, het canh bao sai "Operational pack not found" tren May 2.
+Can test:
+  - [BROWSER-CARD-001] Campaign Moon (Huyen Ve). Chon Long Vi, mo Building Browser. Xem cac chuoi quan su rieng (Barracks, Training Camp, Corral, Gunners...) ca da xay va chua xay. Mo 2 lan. | Mong doi: PASS neu cac cong trinh quan su hien the unit (vd Barracks I -> Sacred Wing Loyalists). FAIL neu van trong. Trong AULORIAN_BUG_STATUS.txt phai co ban ghi BROWSER_PROBE.
+  - [BROWSER-NAMES] Trong Building Browser va khi xay: xem ten, icon, mo ta cua cac cong trinh rieng. | Mong doi: Van la ten/icon Aulorian nhu truoc (khong bi doi sang ten Cathay goc, khong trong, khong ma key).
+  - [RECRUIT] Xay/co san 1 cong trinh quan su rieng, mo bang tuyen quan cua 1 lord trong vung. | Mong doi: Tuyen duoc unit nhu truoc; khong them unit la, khong mat unit.
+  - [CAM-001] Chon vai lord/hero, tuyen 1 lord moi. | Mong doi: Khong crash.
+  - [SMOKE] Ket thuc 2 luot, save roi load lai. | Mong doi: Khong crash; save/load binh thuong. Watcher KHONG con ghi "Operational pack not found".
+Chi tiet sua o dau, nhu the nao: handoff/FIXES.md muc "## R8"
+Workshop: CHO UPLOAD item 3848934392 (kich thuoc mong doi 3458757095). May 2 chua test duoc cho toi khi Steam co ban nay.
+=== END RELEASE ===

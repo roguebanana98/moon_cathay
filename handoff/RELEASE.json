@@ -1,40 +1,49 @@
 {
-    "release":  "R7",
-    "created_utc":  "2026-12-06T11:07:56.1145690Z",
+    "release":  "R8",
+    "created_utc":  "2026-12-06T13:38:14.0940086Z",
     "pack":  "mc_agents_of_the_moon_v74_lore_flag.pack",
-    "bytes":  3458210296,
-    "sha256":  "cea1bb1cb00268a10ceae7843c45b14df731e6f8b3898b8375b24e1a71f3b943",
+    "bytes":  3458218039,
+    "sha256":  "9d8e431443f0654f2126c4fcc81b8a6048de8eeb9c975170f9cc25b0750976f7",
     "workshop_item":  "3848934392",
     "preview_bytes":  539056,
     "workshop":  {
-                     "status":  "CONFIRMED",
-                     "expected_file_size":  3458749352,
-                     "checked_utc":  "2026-12-06T11:55:03.3993839Z",
-                     "time_updated_utc":  "2026-12-06T11:53:39.0000000Z",
-                     "file_size":  3458749352
+                     "status":  "PENDING_UPLOAD",
+                     "expected_file_size":  3458757095,
+                     "checked_utc":  null,
+                     "time_updated_utc":  null,
+                     "file_size":  null
                  },
-    "previous_release":  null,
+    "previous_release":  "R7",
     "fixes":  [
-                  "BROWSER-CARD-001: them probe chi doc [MC_BROWSER_PROBE] de do UnitList cua Building Browser (CHUA sua loi thieu the unit)",
-                  "Go chan doan D5/D6 cu; giu nguyen guard CAM-001"
+                  "BROWSER-CARD-001: them variant culture wh3_main_cth_cathay cho 55 cong trinh rieng co unit (giong chuoi Long Vi dang hien the). Thu sua, chua chung minh nguyen nhan.",
+                  "Watcher: tim pack trong Steam Workshop, het canh bao sai \"Operational pack not found\" tren May 2."
               ],
     "checklist":  [
                       {
-                          "id":  "BC-BUILT",
-                          "steps":  "Campaign Moon (Huyen Ve). O Long Vi, xay \"Jade Barracks I\" ban Aulorian (cong trinh tuyen Sacred Wing Loyalists) o 1 o trong. Doi xay xong (End Turn neu can). Mo Building Browser cua Long Vi, chup anh khu vuc chuoi barracks.",
-                          "expect":  "Ghi PASS neu cong trinh DA XAY hien the unit (Sacred Wing Loyalists...), FAIL neu van trong. Ghi chu: cap tiep theo (Barracks II, chua xay) co the hay khong."
+                          "id":  "BROWSER-CARD-001",
+                          "steps":  "Campaign Moon (Huyen Ve). Chon Long Vi, mo Building Browser. Xem cac chuoi quan su rieng (Barracks, Training Camp, Corral, Gunners...) ca da xay va chua xay. Mo 2 lan.",
+                          "expect":  "PASS neu cac cong trinh quan su hien the unit (vd Barracks I -\u003e Sacred Wing Loyalists). FAIL neu van trong. Trong AULORIAN_BUG_STATUS.txt phai co ban ghi BROWSER_PROBE."
                       },
                       {
-                          "id":  "BC-NATIVE",
-                          "steps":  "Campaign moi voi 1 faction Cathay goc (vd Miao Ying), turn 1. Mo Building Browser cua thu do, xem Jade Barracks I CHUA XAY.",
-                          "expect":  "Ghi PASS neu cong trinh goc chua xay CO hien the unit (Jade Warriors), FAIL neu cung trong. Day la doi chung, khong phai loi cua mod."
+                          "id":  "BROWSER-NAMES",
+                          "steps":  "Trong Building Browser va khi xay: xem ten, icon, mo ta cua cac cong trinh rieng.",
+                          "expect":  "Van la ten/icon Aulorian nhu truoc (khong bi doi sang ten Cathay goc, khong trong, khong ma key)."
+                      },
+                      {
+                          "id":  "RECRUIT",
+                          "steps":  "Xay/co san 1 cong trinh quan su rieng, mo bang tuyen quan cua 1 lord trong vung.",
+                          "expect":  "Tuyen duoc unit nhu truoc; khong them unit la, khong mat unit."
+                      },
+                      {
+                          "id":  "CAM-001",
+                          "steps":  "Chon vai lord/hero, tuyen 1 lord moi.",
+                          "expect":  "Khong crash."
                       },
                       {
                           "id":  "SMOKE",
-                          "steps":  "Trong campaign Moon: ket thuc 2 luot, save roi load lai.",
-                          "expect":  "Khong crash; save/load binh thuong."
+                          "steps":  "Ket thuc 2 luot, save roi load lai.",
+                          "expect":  "Khong crash; save/load binh thuong. Watcher KHONG con ghi \"Operational pack not found\"."
                       }
                   ],
-    "notes":  "handoff/FIXES.md#r7",
-    "checklist_revision":  "R7-b manual test (cung pack R7): da xay vs chua xay, doi chung Cathay goc"
+    "notes":  "handoff/FIXES.md#r8"
 }
