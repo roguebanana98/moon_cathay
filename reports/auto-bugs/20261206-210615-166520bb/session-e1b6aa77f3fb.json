@@ -1,0 +1,21 @@
+{
+    "Started":  "\/Date(1796565991352)\/",
+    "Id":  "e1b6aa77f3fb",
+    "LuaCount":  3,
+    "Closed":  false,
+    "ExitObserved":  "\/Date(1796567008527)\/",
+    "LuaSuppressed":  3,
+    "Signature":  "18860@2026-12-06T14:06:31.3521575Z",
+    "CrashReport":  "",
+    "Observed":  "\/Date(1796565992504)\/",
+    "LuaSeen":  {
+                    "ace70479b6beb5a57f51f1d981303038f87c391055f0382e6953d490bcb0e543":  true,
+                    "bb24ac9c083f1079219e1a9f02ba3152d66930c61a0c65283ac1b98d79ef2143":  true,
+                    "16423f8783c102ed03a7c0e271ca0593123488719e7aa7c452dad2367f80e87d":  true
+                },
+    "Crash":  false,
+    "Hang":  false,
+    "Events":  [
+
+               ]
+}

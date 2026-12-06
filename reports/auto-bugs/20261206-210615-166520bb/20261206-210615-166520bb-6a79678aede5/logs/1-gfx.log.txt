@@ -1,0 +1,4 @@
+Downgrading, Over budget by 560 MB
+Downgraded Shadows to 0
+Downgraded Texture Quality to 1
+Downgraded Sky Options to 0
