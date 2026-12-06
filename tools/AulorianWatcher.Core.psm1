@@ -29,6 +29,7 @@ function New-AWState {
         Pending=[Collections.ArrayList]::new(); Incidents=0; LastMessage='Waiting for Warhammer3'; LastError=''
         ExitGraceSeconds=$ExitGraceSeconds; MaxLuaIncidents=10; MaxDumpBytes=128MB; MaxSnapshotBytes=160MB
         Stopped=$false; TestNote=''; LauncherPath=''
+        ProbeLines=[Collections.ArrayList]::new(); ProbeRecords=0; MaxProbeRecords=6; MaxProbeLines=400
     }
 }
 function Get-AWLogs($State) {
@@ -60,6 +61,14 @@ function Get-AWPackInfo($State) {
             } else { $result.Warning='Operational pack not found at detected game path' }
         } catch { $result.Warning=$_.Exception.Message }
     } else { $result.Warning='Project pack metadata is missing' }
+    if (-not $result.ContainsKey('ObservedPath') -and $State.GameRoot) {
+        $candidate=Join-Path $State.GameRoot 'data/mc_agents_of_the_moon_v74_lore_flag.pack'
+        if (Test-Path -LiteralPath $candidate) {
+            $f=Get-Item -LiteralPath $candidate
+            $result.ObservedPack=$f.Name;$result.ObservedPath=$f.FullName
+            $result.ObservedBytes=$f.Length;$result.ObservedModifiedUtc=$f.LastWriteTimeUtc.ToString('o')
+        }
+    }
     return $result
 }
 function Add-AWStatus($State,$Record) {
@@ -67,15 +76,29 @@ function Add-AWStatus($State,$Record) {
     $relative=$Record.Report.Substring($State.ProjectRoot.Length).TrimStart('\','/').Replace('\','/')
     $pack=Get-AWProperty $Record 'Pack';$meta=Get-AWProperty $pack 'Metadata'
     $hash=Get-AWProperty $meta 'sha256';$name=Get-AWProperty $meta 'pack'
+    if (-not $name) {$name=Get-AWProperty $pack 'ObservedPack'}
+    if (-not $name) {$name='UNKNOWN - pack file/metadata unavailable'}
+    if (-not $hash) {$hash='UNKNOWN - metadata unavailable; file not hashed'}
     $testNote=Get-AWProperty $Record 'TestNote'
     $lines=@('',('=== AUTO TEST REPORT | '+$Record.Time+' ==='),$marker,
         ('Loai: '+$Record.Kind),('Phien test: '+$Record.SessionId),
         ('Trang thai: '+$Record.Status),('Ghi nhan: '+$Record.Message),
         ('Ghi chu thao tac (nguoi test): '+$testNote),
         ('Pack: '+$name),('SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): '+$hash),
+        ('Pack warning: '+(Get-AWProperty $pack 'Warning')),
         ('Bang chung: '+$relative),
         'Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.',
         '=== END AUTO TEST REPORT ===','')
+    $probe=@(Get-AWProperty (Get-AWProperty $Record 'Evidence') 'ProbeLines')
+    if ($probe.Count -gt 0 -and $null -ne $probe[0]) {
+        $excerpt=@('Ket qua probe Building Browser (doc tu script_log, chi doc, khong doi gameplay):')+@($probe | ForEach-Object {'| '+[string]$_})
+        $lines=$lines[0..($lines.Count-3)]+$excerpt+@('=== END AUTO TEST REPORT ===','')
+    }
+    $block=Get-AWProperty (Get-AWProperty $Record 'Evidence') 'ErrorBlock'
+    if ($block) {
+        $excerpt=@('Log/call stack:')+@($block | Select-Object -First 32 | ForEach-Object {'| '+[string]$_})
+        $lines=$lines[0..($lines.Count-3)]+$excerpt+@('=== END AUTO TEST REPORT ===','')
+    }
     $text=$lines -join [Environment]::NewLine
     $mutex=[Threading.Mutex]::new($false,('Local\AulorianStatus-'+(Get-AWHash $State.StatusFile).Substring(0,24)))
     $held=$false
@@ -172,12 +195,13 @@ function Write-AWIncident($State,$Session,[string]$Kind,[string]$Message,$Eviden
         'LUA_ERROR' { 'NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash' }
         'GAME_HANG' { 'NEW - Windows ghi nhan game khong phan hoi; chua phan tich' }
         'GAME_EXIT_UNKNOWN' { 'OBSERVED - game da dong; chua ro nguyen nhan, khong tu ket luan crash' }
+        'BROWSER_PROBE' { 'RESULT - so lieu runtime cua probe BROWSER-CARD-001; chua phai ket luan nguyen nhan, khong tu danh dau fix' }
         default { 'OBSERVED - thong tin phien test, khong phai ket luan bug' }
     }
     $record=@{Id=$id;Time=$Now.ToString('o');Kind=$Kind;SessionId=$sid;Status=$status;
         Message=$Message;TestNote=$State.TestNote;Evidence=$Evidence;Pack=(Get-AWPackInfo $State);Report=(Join-Path $folder 'report.json')}
     Write-AWJson $record.Report $record
-    if ($Kind -in 'CONFIRMED_CRASH','LUA_ERROR','GAME_HANG','GAME_EXIT_UNKNOWN','MANUAL_SNAPSHOT') {
+    if ($Kind -in 'CONFIRMED_CRASH','LUA_ERROR','GAME_HANG','GAME_EXIT_UNKNOWN','MANUAL_SNAPSHOT','BROWSER_PROBE') {
         Save-AWSnapshot $State $folder ($Kind -eq 'CONFIRMED_CRASH')
     }
     [void]$State.Pending.Add($record);$State.Incidents++;$State.LastMessage=$Kind+': '+$Message
@@ -212,7 +236,9 @@ function Close-AWSession($State,$Session,[datetime]$Now) {
     foreach ($path in @($State.Readers.Keys)) {
         $reader=$State.Readers[$path]
         if ($reader.Pending) {Add-AWLogLine $State $path $reader.Pending $reader $Now;$reader.Pending=''}
+        Flush-AWErrorBlock $State $path $reader $Now
     }
+    Write-AWProbe $State 'Game dong truoc khi probe ghi dong END; ket qua co the thieu.' $Now
     $Session.Closed=$true
     $kind=if ($Session.Crash) { 'GAME_EXIT_AFTER_CRASH' } elseif ($Session.Hang) { 'GAME_EXIT_AFTER_HANG' } else { 'GAME_EXIT_UNKNOWN' }
     [void](Write-AWIncident $State $Session $kind ('Game da dong. Lua errors captured='+$Session.LuaCount+'; repeated/limited='+$Session.LuaSuppressed+'.') @{} $Now)
@@ -255,7 +281,7 @@ function New-AWReader($File,[bool]$AtEnd) {
         $tailText=[Convert]::ToBase64String($tail,0,$tailCount)
     } finally { $f.Dispose() }
     return @{Offset=$(if ($AtEnd) { $File.Length } else { 0L });Creation=$File.CreationTimeUtc.Ticks;
-        Modified=$File.LastWriteTimeUtc.Ticks;First=$first;Tail=$tailText;Decoder=$encoding.GetDecoder();Pending='';Context=[Collections.ArrayList]::new()}
+        Modified=$File.LastWriteTimeUtc.Ticks;First=$first;Tail=$tailText;Decoder=$encoding.GetDecoder();Pending='';Context=[Collections.ArrayList]::new();ErrorBlock=[Collections.ArrayList]::new();BlockTime=$null}
 }
 function Initialize-AWReaders($State) {
     foreach ($file in @(Get-AWLogs $State)) {
@@ -263,16 +289,51 @@ function Initialize-AWReaders($State) {
     }
     foreach ($file in @(Get-AWDumpFiles $State)) { $State.SeenDumps[$file.FullName]=[string]$file.Length+'@'+$file.LastWriteTimeUtc.Ticks }
 }
+function Write-AWProbe($State,[string]$Message,[datetime]$Now) {
+    if (-not $State.ContainsKey('ProbeLines') -or $State.ProbeLines.Count -eq 0) {return}
+    $lines=@($State.ProbeLines.ToArray());$State.ProbeLines.Clear()
+    if ($State.ProbeRecords -ge $State.MaxProbeRecords) {return}
+    $State.ProbeRecords++
+    $session=if ($State.Current -and -not $State.Current.Closed) {$State.Current} else {$null}
+    [void](Write-AWIncident $State $session 'BROWSER_PROBE' $Message @{ProbeLines=$lines} $Now)
+}
+function Add-AWProbeLine($State,[string]$Text,[datetime]$Now) {
+    if (-not $State.ContainsKey('ProbeLines')) {return}
+    if ($State.ProbeLines.Count -lt $State.MaxProbeLines) {[void]$State.ProbeLines.Add($Text)}
+    if ($Text -match '^END\b') {
+        Write-AWProbe $State ('Building Browser probe ket thuc: '+$Text.Substring(0,[Math]::Min(300,$Text.Length))) $Now
+    }
+}
 function Add-AWLogLine($State,[string]$Path,[string]$Line,$Reader,[datetime]$Now) {
+    if ($Line -match '\[MC_BROWSER_PROBE\]\s?(.*)$') {Add-AWProbeLine $State $Matches[1].TrimEnd() $Now;return}
     [void]$Reader.Context.Add($Line);while ($Reader.Context.Count -gt 30) { $Reader.Context.RemoveAt(0) }
-    if ($Line -notmatch '(?i)(SCRIPT[ _]ERROR|LUA ERROR|stack traceback:|attempt to (call|index|perform|compare)|\.lua:\d+:.*(error|nil value)|\[MC_QA_STATE_ERROR\])') { return }
+    if ($Line -match '^\s*SCRIPT ERROR,\s*timestamp') {
+        Flush-AWErrorBlock $State $Path $Reader $Now
+        [void]$Reader.ErrorBlock.Add($Line);$Reader.BlockTime=$Now;return
+    }
+    if ($Reader.ErrorBlock.Count -gt 0) {
+        [void]$Reader.ErrorBlock.Add($Line);$Reader.BlockTime=$Now
+        if ($Line -match '^\*{5,}\s*$' -or $Reader.ErrorBlock.Count -ge 64) {Flush-AWErrorBlock $State $Path $Reader $Now}
+        return
+    }
+    if ($Line -notmatch '(?i)(SCRIPT[ _]ERROR|LUA ERROR|attempt to (call|index|perform|compare)|\.lua:\d+:.*(error|nil value)|\[MC_QA_STATE_ERROR\])') { return }
+    Write-AWLuaError $State $Path $Line @($Reader.Context.ToArray()) $Now
+}
+function Flush-AWErrorBlock($State,[string]$Path,$Reader,[datetime]$Now) {
+    if ($Reader.ErrorBlock.Count -eq 0) {return}
+    $block=@($Reader.ErrorBlock.ToArray());$Reader.ErrorBlock.Clear();$Reader.BlockTime=$null
+    $summary=@($block | Where-Object {$_ -match '^\s*ERROR:'} | Select-Object -First 1)
+    $line=if ($summary.Count) {[string]$summary[0]} else {[string]$block[0]}
+    Write-AWLuaError $State $Path $line $block $Now
+}
+function Write-AWLuaError($State,[string]$Path,[string]$Line,[object[]]$Block,[datetime]$Now) {
     $session=$State.Current
     if (-not $session -or $session.Closed) { return }
-    $normalized=($Line -replace '0x[0-9A-Fa-f]+','0xADDR' -replace '<[\d.]+s>','<TIME>' -replace '^\s*\[?\d{1,2}:\d{2}:\d{2}[^ ]*\]?\s*','')
+    $normalized=($Line -replace '0x[0-9A-Fa-f]+','0xADDR' -replace '\([0-9A-Fa-f]{8,}\)','(ADDR)' -replace '<[\d.]+s>','<TIME>' -replace '^\s*\[?\d{1,2}:\d{2}:\d{2}[^ ]*\]?\s*','')
     $key=Get-AWHash ($Path+'|'+$normalized)
     if ($session.LuaSeen.ContainsKey($key) -or $session.LuaCount -ge $State.MaxLuaIncidents) { $session.LuaSuppressed++;return }
+    [void](Write-AWIncident $State $session 'LUA_ERROR' ($Line.Substring(0,[Math]::Min(800,$Line.Length))) @{Path=$Path;Line=$Line;ErrorBlock=$Block;Fingerprint=$key} $Now)
     $session.LuaSeen[$key]=$true;$session.LuaCount++
-    [void](Write-AWIncident $State $session 'LUA_ERROR' ($Line.Substring(0,[Math]::Min(800,$Line.Length))) @{Path=$Path;Line=$Line;PriorContext=@($Reader.Context.ToArray());Fingerprint=$key} $Now)
     Save-AWSession $State $session
 }
 function Read-AWLogs($State,[datetime]$Now) {
@@ -294,7 +355,10 @@ function Read-AWLogs($State,[datetime]$Now) {
                 $f.Seek($r.Offset,[IO.SeekOrigin]::Begin) | Out-Null
                 $buffer=New-Object byte[] 262144;$n=$f.Read($buffer,0,$buffer.Length)
                 $r.Offset+=$n;$r.Modified=$file.LastWriteTimeUtc.Ticks
-                if ($n -eq 0) { continue }
+                if ($n -eq 0) {
+                    if ($r.BlockTime -and ($Now-$r.BlockTime).TotalSeconds -ge 2) {Flush-AWErrorBlock $State $key $r $Now}
+                    continue
+                }
                 $previous=[Convert]::FromBase64String($r.Tail)
                 $combined=New-Object byte[] ($previous.Length+$n)
                 [Array]::Copy($previous,0,$combined,0,$previous.Length);[Array]::Copy($buffer,0,$combined,$previous.Length,$n)
@@ -352,6 +416,8 @@ function Read-AWDumps($State,[datetime]$Now) {
 }
 function Stop-AWState($State,[datetime]$Now=[datetime]::Now) {
     if ($State.Stopped) { return };$State.Stopped=$true
+    foreach ($path in @($State.Readers.Keys)) {Flush-AWErrorBlock $State $path $State.Readers[$path] $Now}
+    Write-AWProbe $State 'Watcher dung truoc khi probe ghi dong END; ket qua co the thieu.' $Now
     if ($State.Current -and -not $State.Current.Closed) {
         [void](Write-AWIncident $State $State.Current 'WATCHER_STOPPED' 'Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.' @{} $Now)
         Save-AWSession $State $State.Current

@@ -103,6 +103,46 @@ Check (@(Records $s5 'LUA_ERROR').Count -eq 1) 'unterminated final error line is
 $s5.LauncherPath=Join-Path $s5.ProjectRoot 'fake-launcher.dat';[IO.File]::WriteAllText($s5.LauncherPath,'fake mod list')
 $snap=Write-AWIncident $s5 $null 'MANUAL_SNAPSHOT' 'snapshot launcher test' @{} $now
 Check ((Test-Path -LiteralPath (Join-Path (Split-Path -Parent $snap.Report) 'launcher-moddata.dat'))) 'evidence includes configured launcher list without changing it'
-foreach ($q in @($s,$s2,$s3,$s4,$s5,$restarted)) {Stop-AWState $q ([datetime]::Now)}
+$s6=New-Fixture 'native-block';Initialize-AWReaders $s6;Update-AWProcesses $s6 @([pscustomobject]@{Id=706;StartTime=$now}) $now
+$nativeLog=Join-Path $s6.GameRoot 'script_log_native.txt'
+Append-Text $nativeLog "SCRIPT ERROR, timestamp <110.6s>`n"
+Read-AWLogs $s6 $now.AddSeconds(1)
+Check (@(Records $s6 'LUA_ERROR').Count -eq 0) 'native generic error header waits for real error and stack'
+Append-Text $nativeLog "ERROR: get_faction() supplied nil`n`nstack traceback:`n  script/_lib/lib_campaign_manager.lua:8211`n********************`n"
+Read-AWLogs $s6 $now.AddSeconds(2)
+Check (@(Records $s6 'LUA_ERROR').Count -eq 1 -and [IO.File]::ReadAllText($s6.StatusFile).Contains('lib_campaign_manager.lua:8211')) 'native block becomes one incident with actual message and stack in TXT'
+Append-Text $nativeLog "SCRIPT ERROR, timestamp <273.8s>`nERROR: UIComponent invalid`nstack traceback:`n  lib_common.lua:387`n********************`n"
+Read-AWLogs $s6 $now.AddSeconds(3)
+Check (@(Records $s6 'LUA_ERROR').Count -eq 2) 'different errors sharing generic SCRIPT ERROR header are retained'
+Append-Text $nativeLog "SCRIPT ERROR, timestamp <274s>`nERROR: unfinished block`n"
+Read-AWLogs $s6 $now.AddSeconds(4);Read-AWLogs $s6 $now.AddSeconds(7)
+Check (@(Records $s6 'LUA_ERROR').Count -eq 3) 'quiet native block flushes without terminator'
+Remove-Item -LiteralPath (Join-Path $s6.ProjectRoot 'src/campaign/active-project-pack.json')
+[IO.Directory]::CreateDirectory((Join-Path $s6.GameRoot 'data')) | Out-Null
+[IO.File]::WriteAllText((Join-Path $s6.GameRoot 'data/mc_agents_of_the_moon_v74_lore_flag.pack'),'fixture only')
+$missing=Write-AWIncident $s6 $null 'MANUAL_SNAPSHOT' 'missing metadata test' @{} $now
+Check ($missing.Pack.ObservedPack -eq 'mc_agents_of_the_moon_v74_lore_flag.pack') 'missing metadata still reports observed operational filename'
+$txt=[IO.File]::ReadAllText($s6.StatusFile)
+Check ($txt.Contains('UNKNOWN - metadata unavailable; file not hashed') -and $txt.Contains('Project pack metadata is missing')) 'missing hash has explicit UNKNOWN and warning instead of blank fields'
+$s7=New-Fixture 'probe';$plog=Join-Path $s7.GameRoot 'script_log_probe.txt'
+[IO.File]::WriteAllText($plog,"",[Text.UTF8Encoding]::new($false))
+Initialize-AWReaders $s7
+Update-AWProcesses $s7 @([pscustomobject]@{Id=707;StartTime=$now}) $now
+Append-Text $plog "[out] <10.0s>  [MC_BROWSER_PROBE] BEGIN run=1 faction=cr_cth_agents_of_the_moon`n[out] <10.1s>  [MC_BROWSER_PROBE] RECORD building=mc_arb_x key=mc_arb_x units=ERR:[string] attempt to index a nil value`n"
+Read-AWLogs $s7 $now.AddSeconds(1)
+Check (@(Records $s7 'BROWSER_PROBE').Count -eq 0 -and @(Records $s7 'LUA_ERROR').Count -eq 0) 'probe lines wait for END and never count as Lua errors'
+Append-Text $plog "[out] <11.0s>  [MC_BROWSER_PROBE] UNITLIST building=mc_arb_x children=0 visible=true units=`n[out] <11.1s>  [MC_BROWSER_PROBE] END run=1 nodes=7 buildings=2`n"
+Read-AWLogs $s7 $now.AddSeconds(2)
+$probeText=[IO.File]::ReadAllText($s7.StatusFile)
+Check (@(Records $s7 'BROWSER_PROBE').Count -eq 1 -and $probeText.Contains('| UNITLIST building=mc_arb_x children=0') -and $probeText.Contains('| END run=1 nodes=7') -and $probeText.Contains('| BEGIN run=1')) 'probe run becomes one TXT record with every result line'
+Check ($probeText.Contains('RESULT - so lieu runtime cua probe') -and -not $probeText.Contains('RESOLVED')) 'probe record is labelled runtime data, never auto-resolved'
+Append-Text $plog "[out] <12.0s>  [MC_BROWSER_PROBE] BEGIN run=2 faction=x`n"
+Read-AWLogs $s7 $now.AddSeconds(3)
+Update-AWProcesses $s7 @() $now.AddSeconds(4);Update-AWProcesses $s7 @() $now.AddSeconds(10)
+Check (@(Records $s7 'BROWSER_PROBE').Count -eq 2 -and [IO.File]::ReadAllText($s7.StatusFile).Contains('ket qua co the thieu')) 'incomplete probe run is still written when the game closes'
+$s7.MaxProbeRecords=2
+Append-Text $plog "[MC_BROWSER_PROBE] END run=3`n";Read-AWLogs $s7 $now.AddSeconds(11)
+Check (@(Records $s7 'BROWSER_PROBE').Count -eq 2) 'probe records are capped per watcher run'
+foreach ($q in @($s,$s2,$s3,$s4,$s5,$s6,$s7,$restarted)) {Stop-AWState $q ([datetime]::Now)}
 Write-AWJson (Join-Path $testRoot 'test-results.json') @{Passed=@($passed.ToArray());Count=$passed.Count;ActualGameLaunched=$false;ProjectBugStatusModified=$false}
 Write-Output "ALL PASSED: $($passed.Count). Isolated evidence: $testRoot"

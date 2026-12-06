@@ -29,6 +29,8 @@ Báo cáo không tự phân tích nguyên nhân hoặc đánh dấu bug đã s�
 
 Các mục tự động có AUTO-ID duy nhất, thời gian ISO kèm múi giờ máy test, loại sự cố, phiên, ghi chú người test, hash tham chiếu từ metadata và đường dẫn bằng chứng. Không ghi đè ghi chú/fix có sẵn. TXT bị khóa thì giữ report và hàng đợi trên đĩa, thử nối lại khi mở khóa, hoặc phục hồi ở lượt watcher sau. Nên giữ dòng AUTO-ID khi sửa nhật ký để retry không tạo bản trùng.
 
+Sau lần review dump 01/12, watcher gom các block `SCRIPT ERROR, timestamp ...` cùng dòng `ERROR:` và call stack thành một mục; TXT giữ tối đa 32 dòng trích, JSON giữ block tối đa 64 dòng. Không báo `stack traceback:` thành bug riêng. Hai lỗi khác nhau có cùng header vẫn được ghi riêng. Block thiếu delimiter được flush sau khoảng lặng hai giây. Thiếu metadata/hash sẽ hiện `UNKNOWN` và cảnh báo, đồng thời ghi tên file pack quan sát được nếu tìm thấy. Khởi động lại watcher sau khi cập nhật code để nạp sửa này. Hiện có 31 kiểm tra qua test.
+
 ## Bằng chứng và giới hạn
 
 Mỗi lượt watcher nằm ở `reports/auto-bugs/<thời gian-id>/`. Các file `report.json`, session JSON, `runtime-state.json`, log tails, launcher mod list và dump phù hợp được lưu tại đây. `runtime-state.json` có thời gian tick cuối, lỗi công cụ nếu có và trạng thái Stopped; watcher không tự giấu lỗi thu thập dữ liệu.

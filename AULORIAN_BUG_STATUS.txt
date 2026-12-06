@@ -1,5 +1,51 @@
+[ASSET AUDIT — READ ONLY]
+READ-ONLY TOTAL PACK ASSET AUDIT (2026-12-06): user asks whether unused material bloats >3GB mod. Audited current uploaded pack3458204574bytes/5543payloads SHAebd4661721f7a23b4d5bb14abdc80e6d8e71e60e52e84fbdfeeb5f92d389e917; full source hash/read-only stability PASS. DDS2892242732bytes, RMV2400502132bytes; graphics dominate. Refined conservative graph (full compound .xml.material paths, VMD aliases, RMV→WSModel, native/dependency overrides, implicit UI/animation/VFX/maps retained) identifies716files/891288771bytes as CANDIDATES ONLY, NOTsafe deletion list. Exact hash315groups/500050757redundant bytes; overlaps candidates, do not add or remove without redirecting refs. Large old mc_da_lien/edh/mc_mooncourt_lord/mc_da_anh_v39/mc_da_anh groups need manual/runtime verification. Actual DaLien VMD uses mc_four_models/da_lien, DaAnh uses mc_da_lien_soboro; folder names alone unreliable, mc_da_lien_v40 retains reachable assets. No asset deletion/source gameplay/pack build/install/launcher/save/Steam/Git/LFS mutation authorized/performed. No runtime test. Docs PACK-ASSET-USAGE-AUDIT-DEC06.md; tools/Audit-Pack-Asset-Usage-Dec06.py and Finalize-Pack-Asset-Audit-Dec06.py; build/pack-asset-audit-dec06 reports. Keep current total pack/base/hash unchanged; do not auto-prune or reduce textures/LOD.
+
+[STEAM WORKSHOP — UPLOADED]
+STEAM WORKSHOP TOTAL PACK UPLOADED (2026-12-06): user renewed upload request, superseding earlier pause. Existing item3848934392 Aulorians(v74) updated through official CA Launcher native UPDATE action; observed explicit successful-upload notice. Source current total pack 3458204574bytes SHA256 ebd4661721f7a23b4d5bb14abdc80e6d8e71e60e52e84fbdfeeb5f92d389e917, full source SHA rechecked before upload. Includes Building Browser repair + Compact living attrition immunity + Lord Magistrate Yin/Yang permissions + locked Fleet Admiral UI tab; Council addon EXCLUDED. Public Steam GetPublishedFileDetails API confirms item/app/title, update 2026-12-06T07:23:34+07:00, public visibility0, file_size 3458743630 exactly pack+existingpreview539056bytes. Remote full SHA NOTverified, no claim of game/runtime test. No title/description/visibility edits, no game/save/mod-order changes made; launcher opened successfully without old remote-session disconnect warning. src/campaign current base/hash retained, publication metadata appended; pinned parent manifest remains historical, no new download/pin in this task. Evidence build/workshop-upload-fleet-tab-dec06/upload-request.json and workshop-api-verification.json. All multiplayer participants must finish Steam download and use matching pack/dependencies before test. No Git/LFS push.
+
+[FLEET-UI-001 — RUNTIME PENDING]
+FLEET ADMIRAL LOCKED TAB DIRECT TOTAL PACK (2026-12-06): user explicitly requests tab visible even before recruitment eligibility. Added one private UI-only Lua to current same-name operational pack, 3458204574bytes SHA256 ebd4661721f7a23b4d5bb14abdc80e6d8e71e60e52e84fbdfeeb5f92d389e917; parent86a32060... preserves Compact attrition immunity/Magistrate two-byte permission fix and Building Browser repair. Shows disabled native-template Fleet Admiral placeholder only if real visible native Fleet category absent, Moon+Compact local players, lord panel only; no duplicate when native category exists, explanatory port/candidate tooltip, no click/recruit handler. NO spawn/pool/restriction/port gate/DB/stat/skill edits; all5542oldpayloads byteexact via full reverse-SHA reconstruction. No custom XML/native template override. Cached local faction initialized first tick only; UI readiness checks and epoch cancel on close/destroy, no persistent UIC handles or CharacterSelected listener.31Lua51 fixture assertions PASS incl lifecycle/duplicates/foreign/hero exclusions, NOTengine proof. Full backup C:\Users\Admin\AppData\Local\AulorianModBackups\fleet-locked-tab-20261206-063341\mc_agents_of_the_moon_v74_lore_flag.pack; candidate SSD SHA and incoming full SHA readback PASS, atomic rename + installed new-payload readback; no full post-rename SHA reread claimed. FLEET-UI-001 INSTALLED_UI_RUNTIME_PENDING. Extend current data pack, not older checkpoint. docs/FLEET-LOCKED-RECRUITMENT-TAB-DEC06.md; tools/Install-Fleet-Locked-Tab-Dec06.py. No game/launcher/save/Workshop/Council/Git/LFS changes; Steam upload stays paused.
+
+[COMPACT FIXES — RUNTIME PENDING]
+COMPACT MULTIPLAYER DIRECT PACK REPAIR (2026-12-06): User reports character-only attrition and missing lord tabs. COMPACT-ATTRITION-001 DATA_PATCH_INSTALLED_RUNTIME_PENDING: native/IEE living-faction immunity non_vampire_territory exists for Moon but absent for Compact; added exactly one faction-immunity row for Compact, no ordinary attrition/HP/undead battle kit changes. Original 5541 payloads verified exact through full output reverse-SHA reconstruction. COMPACT-RECRUITMENT-001 DATA_PATCH_INSTALLED_RUNTIME_PENDING: user clarified intended lord is native Lord Magistrate (same model as Caravan Master, Cathay first tab), NOT actual caravan leader. Moon IEE allows Yin/Yang; Compact had mod_disabled=true. Restored two general permission booleans to false, exactly2bytes; full installed reverse-SHA proves all other bytes unchanged. Bastion/Assault grouping Aulorian General retained. Fleet Admiral permission/category enabled and both factions use identical province-capital-port candidate gate; no runtime save confirms whether gate satisfied, fleet tab remains AUDIT_ONLY, no port rule/pool/script edits. No Caravan recruitability changes. Current same-name data pack 3458200440bytes SHA256 86a32060b9397d9d2474bfe5ce83e0ec2c0b5bf34b10a103502928a9f710b526; backups C:\Users\Admin\AppData\Local\AulorianModBackups\compact-living-20261206-055453\mc_agents_of_the_moon_v74_lore_flag.pack and C:\Users\Admin\AppData\Local\AulorianModBackups\compact-magistrate-20261206-060103\mc_agents_of_the_moon_v74_lore_flag.pack. Native DB roundtrip passed, full backup/output SHA verified; no game/runtime test, do NOT claim multiplayer resolved. See docs/COMPACT-MULTIPLAYER-DEC06.md; tools/Fix-Compact-Attrition-Dec06.py and Fix-Compact-Magistrate-Dec06.py; reports build/compact-multiplayer-dec06. Future base is updated data pack, old browser candidate is checkpoint only. No launcher/save/Workshop/Council/Git/LFS change; Steam upload paused. All multiplayer participants must use identical repaired pack/dependencies.
+
+[COUNCIL-CRASH-001 — OPEN]
+MOON COUNCIL CRASH R2 (2026-12-06): COUNCIL-CRASH-001 OPEN / R2_BUILT_REMOTE_TEST_PENDING. User reports crash immediately entering campaign map on another PC, no local logs; UI cause remains a hypothesis. Separate addon H:\moon_council\dist\mc_moon_council_dev.pack rebuilt: 917675 bytes, SHA256 c3c8a2e4b70938d52311871b95c9a508d625f6207ac4baddae2f8e16889bcaec, 19 payloads, zero custom UI XML. Uses native panel_frame/square_medium_text_button; waits for campaign UI plus a 2-second callback, launcher only on startup, panel created on click, stale UI handles/callbacks invalidated on destruction. R1 backup authenticated; 101 DB/loc rows semantically unchanged, data/effects/model Lua byte-identical. Lua51 163 model +792 independent vote +210 UI lifecycle fixture +18 no-UI backend checks PASS; these do not prove native safety or crash resolution. Optional diagnostic dist/diagnostics/mc_moon_council_diag_no_ui.pack removes only UI Lua; never enable alongside playable Council. GDD V1.3 numbers unchanged. No integration/base/data/launcher/save/Steam/Git/LFS changes; Workshop upload stays paused. See H:\moon_council\docs\CRASH_R2.md.
+
+[WORKSHOP UPLOAD PAUSED BY USER / 06-12-2026]
+User selected option3 (tam dung upload). No upload started or completed; existing Steam session retained. Local installed Building Browser patch remains unchanged. Resume only on user request.
+
+[WORKSHOP UPLOAD REQUESTED / 06-12-2026 — NOT YET UPLOADED]
+User authorizes updating existing Workshop item3848934392 with current complete pack SHA 7cfecbd560a74fc2f31ce890511e75f18803e51e20761f1f8636ce3ff6fc241e (3458200203 bytes); Moon Council excluded. Steam session warning: other computer is playing Teamfight Manager2; continuing local launcher disconnects it. Cancelled Remote Play/session-disconnect warnings. Await user decision; no upload started/completed, no title/description/visibility changes. Prepared build/workshop-upload-building-browser-dec06/upload-request.json.
+
+[BROWSER-CARD-001 — PATCH_INSTALLED_RUNTIME_PENDING / 06-12-2026]
+BUILDING BROWSER RECRUITMENT DATA PATCH INSTALLED (2026-12-06): user clarified missing entire recruitable-unit list, not missing card art. Installed same-name data total pack from latest pinned Workshop manifest3015280085252489297 plus normalization of1008positive faction rows to504generic building-unit definitions; preserve explicit denials and original unit/building/XP/conditions. Added4whitelist entries for2new source units, Moon+Compact only;6faction roster-graph equivalence and all references/DB roundtrips pass. 14existingBUApayloads changed +1private whitelist payload; all other5540base payloads except changed14 byteexact. Current 3458200203bytes SHA256 7cfecbd560a74fc2f31ce890511e75f18803e51e20761f1f8636ce3ff6fc241e; prior installed 3042910679bytes 5be8b43a545d8848f31a22f97386b1b385eead6136e8839d50f79cc4b6d848e5; full independent backup C:\Users\Admin\AppData\Local\AulorianModBackups\building-browser-20261206-045759\mc_agents_of_the_moon_v74_lore_flag.pack. Base authenticated during write, full candidate checksum after index-name correction, installed stream checksum+changed-payload readback verified; full installed SHA reread and installer idempotence verified; runtime still unverified. RPFM standalone records:1210missing dependency references all verified against actual native/complete base;0unexpected, not zero diagnostics. Installed newer Workshop content as base; did not reapply old local patches. Launcher/order unchanged, no game/save/Workshop/Git/LFS; Moon Council addon remains separate and untouched. BROWSER-CARD-001 PATCH_INSTALLED_RUNTIME_PENDING, NOTresolved. See docs/BUILDING-BROWSER-RECRUITMENT-DEC06.md and build/building-browser-recruitment-dec06/installation.json. Future development-base.json now points to patched complete candidate.
+
+[BROWSER-CARD-001 — OPEN / 06-12-2026]
+User reports unit cards still absent in Building Browser. Read-only audit only; no fix/runtime resolution claimed. Installed data 3042910679 bytes / 4508 payloads is older than pinned Workshop base 3458267991 / 5540. 14 icon paths added in Workshop are absent from installed pack, mostly characters plus Sacred Valor/Thunder; Jade Warrior direct aliases already exist in BOTH, so version difference alone does NOT establish root cause. Latest base still lacks direct main-unit icon aliases for mc_moon_elephants, mc_moon_war_elephant, mc_moon_loyalist_lancers (variant-card source images may exist); native Building Browser uses CcoMainUnitRecord.IconPath and UnitList(...PlayersFaction). Dec05 browser patch is loc/name text, not UI override. Awaiting user distinction: blank image in existing cards vs no recruitment-card list, affected buildings. Evidence build/building-browser-audit-dec06/audit.json and native XML. No pack/game/launcher/save/Workshop/Git modifications; Moon Council addon untouched.
+
+[ADDON TEST / NOT RUNTIME VERIFIED]
+MOON COUNCIL ADDON IMPLEMENTED / BUILT FOR TEST (2026-12-06): user authorizes implementation in separate addon ONLY, no integration into original. H:\moon_council\dist\mc_moon_council_dev.pack; 928699 bytes; SHA256 edd4ee3dfefa243484ff9592dcdabaa37ee4944383edf9108c56c887964737db. 22 private payloads / 13 DB tables / 101 DB+loc rows roundtripped. GDD V1.3: 11 seats, 19 core bindings, 6 policies, 5 pledges, 5 Prestige/province, voting/lobby/save/AI/UI. Actual Lua51: 163 model assertions + 792 independent vote checks + 118 adapter/UI fixture assertions; 52 semantic reference checks. RPFM diagnostics: 8 schema/cache reference-column warnings + 2 newer unit references verified in current Workshop base, 0 unexpected; NOT zero diagnostics. Original/base/Workshop/game data/launcher/save untouched; no install/Git/LFS/push. Existing same-name data base 3042910679 bytes differs from pinned Workshop 3458267991 bytes: choose correct base before testing; see H:\moon_council\docs\TEST_GUIDE.md. Native UI/font/effects/new-old-save/MP/campaign testing pending; not a CAM-001 or FLEET-002 fix. Supersedes Council scaffold-only status; integrate later only on request.
+
+[PROGRESS / NOT A RUNTIME FIX — MOON COUNCIL SEPARATE ADDON (2026-12-06): user explicitly limits the separate mod to Moon Council only. Scaffold H:\moon_council, dependency on original Aulorians; GDD V1.3 numerical design preserved, 5 Prestige per province. This narrow scope supersedes direct-total-pack defaults for Council only. No gameplay DB/Lua/UI implementation, no built pack or install; original Workshop/base/data unchanged. Integrate later only when requested; avoid duplicate addon/merged listeners and state. See H:\moon_council\README.md and BUILD_STATUS.json. No Git/LFS/push.]
+
 AULORIAN — NHẬT KÝ BUG, TEST, FIX VÀ BÀN GIAO
-Cập nhật: 01/12/2026 19:12 (Asia/Saigon)
+
+[06/12/2026 — ĐÃ CHỐT FILE BASE WORKSHOP THỰC TẾ]
+Steam đã tải hoàn chỉnh; installed manifest = latest manifest = 3015280085252489297, item3848934392.
+File base độc lập trong project: H:\moon_cathay\build\workshop-base\3848934392\3015280085252489297\mc_agents_of_the_moon_v74_lore_flag.pack
+Dung lượng: 3458267991 byte. SHA256 toàn file nguồn và bản sao trùng khớp: d5b8372be8f3a4973d8052e85917060eaf4a10b1d0d556e42990eeb39dcc9757.
+Đã kiểm lại chỉ mục PFH5 (5540 payload), kích thước, manifest và file identity; bản sao không phải hardlink tới Steam. Thời điểm kiểm SHA: 2026-12-06T03:23:11.716308+07:00.
+Nguồn chuẩn phát triển từ nay: src/campaign/development-base.json và file base trên. latest-built-project-pack.json đã trỏ tới base; active-project-pack.json giữ thông tin pack game data riêng và tham chiếu base mới. Mọi thông báo pending/chưa tải phía dưới là lịch sử đã được thay thế bởi mục này.
+Không rebuild/thay đổi nội dung pack, không chép vào data, không sửa launcher/save hoặc tự ghép các bản vá cũ. Hội đồng GDD V1.3 và model preview chưa duyệt chưa tích hợp. Đây là xác thực file, không phải game test hoặc sửa lỗi runtime.
+
+
+[06/12/2026 — WORKSHOP LÀ NỀN PHÁT TRIỂN CHUẨN]
+Theo yêu cầu người dùng, phát triển tiếp từ bản mới nhất của Workshop item3848934392. Đọc src/campaign/development-base.json trước khi sửa mod. Chỉ pin khi Steam tải hoàn chỉnh đúng latest manifest, kiểm toàn bộ SHA256 và snapshot độc lập; không dùng build/dist/data cũ hoặc tự ghép lại các bản vá lịch sử. Công cụ tools/Pin-Workshop-Development-Base.py, tài liệu docs/WORKSHOP-DEVELOPMENT-BASE.md.
+Lúc kiểm tra latest3015280085252489297 chưa installed; Workshop content5409158307999235641, data/metadata cũ1331226251587729844. Đã Retry Disk Write Error; Steam đang xác minh trước tải tiếp. Chưa xác nhận latest đã tải/pin. Không sửa data/game/save/launcher; không xác nhận lỗi gameplay nào resolved. Hội đồng GDD và model chưa duyệt vẫn chưa triển khai. Xem metadata để biết trạng thái cập nhật sau đó.
+
+Cập nhật: 01/12/2026 20:51 (Asia/Saigon)
 
 MỤC ĐÍCH
 Đây là file tiến độ để đưa lên Git và đọc ở máy khác. Cập nhật file này sau
@@ -386,3 +432,945 @@ SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261201-193454-a8a5b7f3/20261201-193454-a8a5b7f3-866be90f4868/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
+
+
+=== REVIEW LOG GIT 382a00d | 01/12/2026 19:49 Asia/Saigon ===
+Đã fetch và fast-forward local tới commit382a00d (Update log bug).
+Phiên876716145078, run20261201-193454-a8a5b7f3:
+- 19:38:10: watcher nhận phiên Warhammer3; ghi chú test chọn/điều khiển lord.
+- 19:43:42: SCRIPT ERROR timestamp110.6s và stack traceback được ghi thành
+  hai mục; summary chưa có nội dung lỗi gốc/call stack để kết luận hai bug.
+- 19:43:48: QA runtime_state.lua:7 báo debug.getinfo nhận argument không đúng
+  kiểu function/level. Code snapshot local gọi debug.getinfo(_G[name],'S')
+  mà chưa kiểm tra kiểu. Chưa biết tên global nào ở máy test không hợp lệ.
+  Đoạn này nằm trong pcall và ghi MC_QA_STATE_ERROR; đây là lỗi chẩn đoán rõ,
+  CHƯA phải bằng chứng gây native crash khi chọn lord.
+- 19:46:32: CONFIRMED_CRASH từ minidump MDMP mới. Xác nhận đã có crash trong
+  phiên test; chưa có exception/module/stack để xác định nguyên nhân gốc.
+- 19:47:12: người dùng dừng watcher. Không có GAME_EXIT record trong summary,
+  nên không suy ra thời điểm process chết chỉ từ thời điểm phát hiện dump.
+
+THIẾU BẰNG CHỨNG CHO PHÂN TÍCH SÂU
+Commit382a00d chỉ đổi TXT (+117 dòng); reports/auto-bugs không có trong tree Git
+và thư mục run này cũng không có ở máy H đang review. Các đường dẫn report.json
+trong TXT hiện là tham chiếu tới bằng chứng ở máy đã test, chưa được chuyển.
+Pack/SHA trong mọi mục tự động đang trống; chưa xác định chính xác bản pack
+của lần crash, không giả định là d389... hoặc369f... từ các ghi chú cũ.
+
+ĐIỂM CẦN CẢI THIỆN WATCHER (MỚI GHI NHẬN, CHƯA SỬA)
+- Summary chỉ ghi header SCRIPT ERROR / stack traceback thành các mục riêng,
+  chưa đưa lỗi gốc và phần stack theo sau vào TXT đủ để phân tích qua Git.
+- Thiếu metadata pack cần hiện cảnh báo rõ thay vì để tên/hash trống.
+- Raw evidence đang gitignored theo thiết kế; muốn review ở máy khác cần
+  chuyển riêng log/JSON hoặc một bản export text đầy đủ; dump chuyển riêng.
+
+BƯỚC TIẾP THEO
+Lấy report.json + log tails của các incident9c41b2dcfb7d,3daaca921f08,
+028453840936,731d5ba8d18c trong run trên; lấy session JSON/runtime-state và
+inventory/dump của crash từ máy test. Đọc dòng lỗi gốc cùng call stack và
+xác định pack trước khi quyết định vá gameplay. CAM-001 vẫn OPEN.
+Phiên review này không sửa pack/code watcher, không chạy game, không push Git.
+=== END REVIEW LOG GIT 382a00d ===
+
+
+=== RAW REPORT ĐÃ LẤY VỀ TỪ GIT e96c7af | 01/12/2026 19:55 Asia/Saigon ===
+Đã fetch và fast-forward local tới e96c7af (Update report auto bug).
+Đã nhận đủ thư mục reports/auto-bugs/20261201-193454-a8a5b7f3:
+607file, tổng185936850byte; dumpdfe2e620-D2026-12-01_T19-46-25.mdmp, 96541663byte,
+đã kiểm tra signatureMDMP. Nhận định trước rằng raw report chưa có trên Git
+đã được cập nhật bởi lần tải này; hiện đã có bằng chứng ở máy H để phân tích.
+Report xác nhận nguồn là project D:/Warhammer3_Modding/moon_cathay của máy test.
+MetadataPath của report ghi Project pack metadata is missing: giải thích
+vì sao Pack/SHA trống trong TXT; chưa biết chắc hash pack gây crash.
+Đọc sơ bộ log cuối 39-script_log_011226_1941.txt: có 24 dòng ERROR, gồm get_faction(nil)
+và kiểm tra kiểu UIComponent thất bại trong native lib_common/campaign setup,
+ngoài lỗi QA debug.getinfo đã thấy. Chưa phân tích dump hoặc kết luận nguyên
+nhân gốc/native exception từ những dòng Lua này. CAM-001 vẫn OPEN.
+Phiên tải report này không sửa pack, không chạy game, không push Git.
+=== END RAW REPORT RECEIVED e96c7af ===
+
+
+=== CAM-001 PHÂN TÍCH DUMP + VÁ CONTEXT | 01/12/2026 20:19 Asia/Saigon ===
+Trạng thái: FIX_INSTALLED_LOCAL_H / OPEN_RUNTIME_VERIFICATION_PENDING.
+Không đánh dấu RESOLVED hoặc khẳng định đã test hết crash.
+
+ĐƯỜNG CRASH ĐÃ XÁC ĐỊNH
+- Dump D2026-12-01_T19-46-25.mdmp từ Git e96c7af, SHA256
+  7b1caf4cdbcaa7368444dbaba7c9ade2f0d4f89b384a3c00e5f783a20103dfa1.
+- Exception0xc0000005, đọc địa chỉ0 tại Warhammer3.exe+0x2452d27; RCX=0.
+  Code dump khớp6byte 488b01ff5048: mov rax,[rcx]; virtual call tiếp theo.
+- Binding C tại0x142452cf8 được đăng ký tên character trong executable.
+- 128instruction/512byte Lua đang chạy khớp duy nhất callback native
+  script/_lib/lib_campaign_ui.lua:422-461 giữa32.107function/938file;
+  dòng423 gọi context:character(). Đây là xác định crash path, không đoán
+  chỉ từ dòng log cuối. Dữ liệu gần getter có widget rc_vfx_engine.
+- Suy luận context UI lọt vào getter được hỗ trợ bởi dump, nhưng metatable/
+  đầy đủ CallInfo không capture; chưa chứng minh toàn bộ nguồn gây context sai.
+- Lord cuối được chọn trong log: Hai Tran, mc_aulorian_fleet_admiral,
+  CQI1817 tại271,2s. Không kết luận chỉ lord này có thể crash.
+
+FIX ĐÃ CÀI TRÊN MÁY H
+- Chỉ đổi payload QA tạm thời thành guard CharacterSelected; cùng2004byte
+  bằng padding. Chặn nil/UIComponent/Pointer<Component> trước condition và
+  callback cho Moon+Compact; bọc cả listener đã có và đăng ký sau đó.
+- Giữ callback hợp lệ, name/persistence/return values. Foreign factions và
+  event khác giữ hành vi cũ. Giới hạn8log MC_CAM_GUARD.
+- Validator is_uicomponent giữ kết quả gốc; fallback chỉ cho userdata đúng
+  dạng UIComponent(<hex>) ở2faction Aulorian. Không nhận table giả. Cập nhật
+  environment campaign qua core:get_env(), không dùng _G làm env giả định.
+- Bỏ probe QA debug.getinfo(_G[name]) gây lỗi đã quan sát; giữ log installed.
+- Chưa xác định nguồn validator cũ bị từ chối UI hợp lệ; không thay thư viện
+  native trên đĩa và không dùng pcall để giả vờ bắt native access violation.
+- Nếu event vẫn mang loại hợp lệ nhưng nội bộ stale/null, guard này có thể
+  chưa đủ; cần dump sau vá nếu vẫn lỗi. Không tắt toàn bộ selection gameplay.
+- Pack H hiện tại: 3,042,032,299byte, cùng filename/load order.
+  SHA256 sau vá: 40a2ed409a2582dd4c17abc93013e4932d1e78587a699e88cf055f6c40999859
+  SHA256 trước vá: d38982190c74eab86e7fedd8baffddf9b263c03710e3ce9f78c52e3d236c2678
+- 1Lua đổi, 4406payload khác/header/index/offset byte-identical.
+  Đã xác thực full backup trước ghi; full installed readback với SHA tái dựng
+  bản cũ đạt. Launcher không đổi; không model/stats/skills/save/native-file edit.
+- Backup đầy đủ:
+  C:\Users\Admin\AppData\Local\AulorianModBackups\character-context-20261201-201105\mc_agents_of_the_moon_v74_lore_flag.pack
+- Năm selection-mitigation trước, Aislinn và mọi nội dung khác trên H giữ nguyên.
+
+MÁY F VỪA TEST CẦN ÁP DỤNG TRÊN PACK CỦA NÓ
+Không chép pack H lên F, vì F có thể có sửa riêng và thiếu hash metadata.
+Script tools/Fix-Aulorian-Character-Context-Dec01.py có PFH5 reader riêng,
+nhận --pack đường dẫn operational V74 của máy đó. Cần Python3.11+ và lupa.lua51.
+Script backup/auth/full readback, chỉ vá1payload đã biết và giữ các sửa khác;
+metadata thiếu sẽ tạo sau khi xác thực. Guard đúng đã có thì không ghi lại.
+Bản sửa trên F CHƯA được cài bởi phiên này; không giả định test F đã dùng fix.
+
+TEST ĐÃ CHẠY — PASS
+- Fixture guard Lua5.1 với template, sau đó với đúng padded payload cài thật:
+  bad UI/nil không gọi getter; valid callbacks; late listeners; context đổi
+  sau condition; foreign/event boundaries; validator cũ; userdata/table;
+  persistence; idempotence; bounded logs; first tick không debug.getinfo lỗi.
+- Cú pháp toàn36Lua trong pack; full installed file/hash/index như trên.
+- Installer chạy lại trả ALREADY_INSTALLED, không ghi pack thêm.
+- Dump fingerprint128instruction duy nhất; code fault6byte so trực tiếp dump.
+- Khi phân tích ban đầu bytepattern nhập tay sai thứ tự byte làm match ngắn;
+  đã sửa struct.pack và đọc trực tiếp512byte từ dump, khớp128instruction.
+  Đây là lỗi công cụ phân tích đã sửa, không phải regression game.
+- KHÔNG chạy game sau vá. Chưa có postpatch engine confirmation.
+
+WATCHER-002 — SỬA MẤT CHI TIẾT LỖI / THIẾU METADATA
+Đã sửa module và test: gom block lỗi native gồm ERROR thật + stack thay vì
+chỉ ghi header SCRIPT ERROR và một mục stack traceback rời; dedup theo lỗi
+thật. TXT có tối đa32dòng excerpt, JSON tối đa64dòng block; quiet flush2giây.
+Thiếu metadata: ghi UNKNOWN +warning; vẫn ghi tên pack quan sát được nếu có.
+Không tự hash pack hoặc giả định hash cũ. Cần restart watcher để nạp code mới.
+31kiểmtra PowerShell5.1 PASS (25cũ+6case mới); GUI/timer/tray smoke PASS.
+Tests dùng project TEMP riêng, không crash game hoặc ghi lỗi giả vào TXT này.
+
+CÒN OPEN / VIỆC TIẾP
+- CAM-001: trên đúng máy/pack đã vá, test lại chọn/điều khiển/chọn lại lord;
+  theo dõi MC_CAM_GUARD và report mới. Nếu còn crash phân tích dump mới.
+- NARRATIVE-003: get_faction(nil), get_closest_character...nil ở native query
+  target_faction_key chưa rõ. Chưa sửa, không tự gán enemy/đổi mission.
+- FLEET-002 và CB-HP-001 chưa thay đổi.
+- Docs: docs/AULORIAN-CHARACTER-CONTEXT-FIX.md.
+- Source fix/template/test/metadata và docs đã lưu ở project; chưa push Git
+  trong yêu cầu phân tích/sửa này. Không cài tự động lên máy F.
+=== END CAM-001 CONTEXT FIX ===
+
+
+=== AUTO TEST REPORT | 2026-12-01T20:33:34.6391388+07:00 ===
+AUTO-ID: 20261201-203327-fbefe137-e690e4211dd4
+Loai: SESSION_STARTED
+Phien test: 2a44ed24231b
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-203327-fbefe137/20261201-203327-fbefe137-e690e4211dd4/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+
+=== AUTO TEST REPORT | 2026-12-01T20:36:00.6431443+07:00 ===
+AUTO-ID: 20261201-203327-fbefe137-96eb643b1ea9
+Loai: LUA_ERROR
+Phien test: 2a44ed24231b
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: SCRIPT ERROR, timestamp <46.3s>
+Ghi chu thao tac (nguoi test): test tiếp lỗi crash khi ấn vào lord - fleet admiral
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-203327-fbefe137/20261201-203327-fbefe137-96eb643b1ea9/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+
+=== AUTO TEST REPORT | 2026-12-01T20:36:00.6431443+07:00 ===
+AUTO-ID: 20261201-203327-fbefe137-80eccf056e96
+Loai: LUA_ERROR
+Phien test: 2a44ed24231b
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: stack traceback:
+Ghi chu thao tac (nguoi test): test tiếp lỗi crash khi ấn vào lord - fleet admiral
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-203327-fbefe137/20261201-203327-fbefe137-80eccf056e96/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+
+=== AUTO TEST REPORT | 2026-12-01T20:38:58.6634377+07:00 ===
+AUTO-ID: 20261201-203327-fbefe137-8ddd6b6ab0ce
+Loai: CONFIRMED_CRASH
+Phien test: 2a44ed24231b
+Trang thai: NEW - crash co bang chung Windows/dump; chua phan tich
+Ghi nhan: Phat hien file minidump moi (MDMP); chua phan tich nguyen nhan.
+Ghi chu thao tac (nguoi test): test tiếp lỗi crash khi ấn vào lord - fleet admiral
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-203327-fbefe137/20261201-203327-fbefe137-8ddd6b6ab0ce/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+
+=== AUTO TEST REPORT | 2026-12-01T20:39:32.8298403+07:00 ===
+AUTO-ID: 20261201-203327-fbefe137-d077a04002ce
+Loai: WATCHER_STOPPED
+Phien test: 2a44ed24231b
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
+Ghi chu thao tac (nguoi test): test tiếp lỗi crash khi ấn vào lord - fleet admiral
+Pack: 
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 
+Bang chung: reports/auto-bugs/20261201-203327-fbefe137/20261201-203327-fbefe137-d077a04002ce/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+
+=== CAM-001 V2 — LOG GIT MỚI / SỬA REGRESSION BOOTSTRAP | 01/12/2026 20:51 Asia/Saigon ===
+Trạng thái: V2_INSTALLED_LOCAL_H / OPEN_RUNTIME_VERIFICATION_PENDING.
+Nguồn mới: origin/main ab04769 (Update bug log), run20261201-203327-fbefe137,
+session2a44ed24231b. Đã lấy270file/134879411byte và ghép5AUTO-ID mới vào TXT
+bằng ID, giữ các note phân tích local. Chưa merge toàn branch vì TXT có các
+phân tích local đang dở; raw report đã lấy đúng commit, không mất note.
+
+REGRESSION V1 ĐÃ XÁC NHẬN — LỖI BẢN VÁ TRƯỚC
+20:36:00 log có get_local_faction_name() called before game has been created.
+Stack: QA/scoped dòng5 -> QA/is_uicomponent dòng42 -> lib_common.find_uicomponent
+-> MCT campaign UI context:15 -> UICreated. V1 gọi API model quá sớm trong
+validator UI. Đây là lỗi guard V1, không đổ cho MCT.
+Native get_local_faction_name khi cm.game_is_running=false ghi script error
+rồi trả false. V1 dựa vào kết quả này để scope nên có thể fail-open: faction
+chưa xác định, guard không chặn, callback vẫn gọi getter native nguy hiểm.
+Stack mới chứng minh F có code V1 ở lần test này; các note F chưa có V1 trước
+đó là lịch sử. Full hash pack F vẫn thiếu metadata, không giả định SHA cụ thể.
+
+DUMP MỚI
+D2026-12-01_T20-38-54.mdmp,96560075byte, SHA256
+e9d94ec571a5648e535ef0455f60e2e8bd7244c336d464e838b557946832391c
+Vẫn0xc0000005 đọc0 tại Warhammer3.exe+0x2452d27. Dùng savedpc từ Lua state của
+chính dump mới;128instruction khớp duy nhất lib_campaign_ui:422-461,
+getter context:character tại423, giữa32107function/938file đã đối chiếu.
+Log không có marker first-tick installed trước crash. Điều này hỗ trợ lỗi
+bootstrap/fail-open, chưa chứng minh mọi chi tiết cm nội bộ hoặc mọi crash.
+
+FIX V2 ĐÃ LÀM
+- Guard/type-check KHÔNG gọi get_local_faction_name hoặc API model nữa.
+- Khi cm.game_is_running chưa true: chặn CharacterSelected trước mọi
+  condition/callback native, không cần faction và không đọc getter/context.
+- Sau model ready: scope Aulorian đọc cm.local_faction_name đã được cache;
+  giữ chốt nil/UI/PointerComponent, giữ valid callbacks và foreign/event flow.
+- Validator UI là phép kiểm tra kiểu thuần: giữ kết quả gốc, nhận userdata
+  canonical UIComponent(<hex>) không phụ thuộc faction/model. Fallback này
+  áp dụng cho UI mọi faction vì UICreated chưa thể biết faction; không đổi
+  gameplay/culture, không nhận table giả. Khác chính sách V1 gắn scope quá sớm.
+- Marker MC_CAM_GUARD_V2; ghi rõ nếu bỏ CharacterSelected trước model.
+- V1 chỉ giữ trong tools/templates/aulorian-character-context-guard-v1.lua
+  để test tái hiện, không dùng cài. Không hot-reload giữa game đang chạy.
+
+TEST — PASS
+- Fixture lifecycle chạy V1 tái hiện đúng bootstrap error + unsafe getter
+  fallthrough bằng sentinel. V2 cùng input có0model lookup/0bootstrap error/
+  0native getter call, MCT UI hợp lệ vẫn được nhận.
+- Fixture guard V2 trước/sau model, stub API throw nếu bị gọi; UI/nil/context
+  sai bị chặn; valid callbacks, late registration/invalidation, faction/event
+  boundaries, userdata/table, old validator, persistence/idempotence/log cap.
+- Cả2fixture chạy lại với đúng padded payload2004byte đã cài đều PASS.
+- 36Lua syntax; full installed readback, SHA tái dựng bản cũ/index/header PASS.
+- Installer chạy lại: ALREADY_INSTALLED, không ghi thêm.
+- Không chạy game sau vá; test trên máy/pack F với V2 chưa thực hiện.
+
+CÀI ĐẶT THỰC TẾ — CHỈ MÁY H
+H:\SteamLibrary\steamapps\common\Total War WARHAMMER III\data\mc_agents_of_the_moon_v74_lore_flag.pack
+3,042,032,299byte, giữfilename/loadorder/launcher. Chỉ1Lua đổi;
+4406payload khác +header/index/offset byte-identical.
+SHA V2: dffdb9e276c5b9193e38ad554da8aabad7bbab77ee10a0e09fc6be6faaecc470
+SHA trước V2: 40a2ed409a2582dd4c17abc93013e4932d1e78587a699e88cf055f6c40999859
+Full backup đã xác thực:
+C:\Users\Admin\AppData\Local\AulorianModBackups\character-context-v2-20261201-204459\mc_agents_of_the_moon_v74_lore_flag.pack
+Report: build/campaign-character-context-fix-v2-dec01/installation.json.
+Các sửa V74/models/stats/skills/Aislinn/ảnh/gameplay khác giữ nguyên byte.
+
+ÁP DỤNG Ở MÁY F / BÀN GIAO
+tools/Fix-Aulorian-Character-Context-Dec01.py hiện cài V2, nhận QA cũ hoặcV1
+đã biết; V2 đúng đã có thì không ghi lại. Python3.11+ và lupa.lua51 như dự án.
+Dùng --pack đường dẫn operationalV74 của máy F, đóng game/launcher trước.
+Script tựfullbackup/authenticate/patch1payload/verify và cập nhật metadata
+cho chính pack đó; không copy pack H sang F và không mất các sửa riêng của F.
+Phiên này KHÔNG cài tự động lên F, KHÔNG push Git. Source V2/hướng dẫn đã có
+local: docs/AULORIAN-CHARACTER-CONTEXT-FIX-V2.md. Khi chuyển source sang máy
+khác, cần cả2template(v1/v2), installer và2fixture; không chỉ chép TXT.
+
+VIỆC TIẾP THEO
+Test chính tình huống trên F sau khi installer V2 hoàn tất, dùng watcher
+parser mới nếu có. Report cần marker V2 và metadata hash mà installer tạo.
+Nếu còn crash, dùng dump mới để phân tích; không dùng report V1 để kết luận
+V2 đã thất bại. CAM-001 vẫn OPEN; narrative nil target/FLEET002/CBHP chưa sửa.
+=== END CAM-001 V2 ===
+
+
+=== DATA H ĐÃ THAY BẰNG WORKSHOP MỚI NHẤT | 03/12/2026 12:25 Asia/Saigon ===
+Người dùng xác nhận bản Workshop là bản mod mới nhất và yêu cầu thay bản dataH.
+ĐÃ THAY TRỰC TIẾP cùng filename:
+H:\SteamLibrary\steamapps\common\Total War WARHAMMER III\data\mc_agents_of_the_moon_v74_lore_flag.pack
+Bản3Dec full mission integrity/lore, Workshop item3848934392,
+manifest1331226251587729844, 3,042,910,679byte,4508payload.
+SHA256 toàn file:
+5be8b43a545d8848f31a22f97386b1b385eead6136e8839d50f79cc4b6d848e5
+Đây là BASE HIỆN HÀNH ở dataH, thay thế bản dffdb9e... và các bản guard local
+cũ. Dùng chính bản Workshop này cho công việc tiếp theo; không tự chồng lại
+patch cũ/QA menu lên bản mới hoặc quay về pack build/dist lịch sử.
+
+Nguồn do Steam tải cho manifest mới. Bản cache content ngày02Dec còn cũ khi
+bắt đầu, nên không lấy nhầm nó. Đã đọc snapshot staging đầy đủ vào SSD và
+xác thực SHA trùng CHÍNH XÁC bản phát hành đã xác nhận trong goal (5be8...).
+Steam được phép tiếp tục cập nhật các mod khác. File staging chỉ được chấp
+nhận sau khi hash toàn file đạt, không dựa vào kích thước preallocate.
+Đã chép vào incoming tại dataH, flush và đọc lại TOÀN FILE trên H đạtSHA;
+kiểm traPFH5/index/dependencies hợp lệ; atomic replace cùng volume giữ inode
+của file vừa đọc kiểm chứng. Không rebuild/modding/reapply localpatch.
+
+Backup nguyên bản trước thay:
+H:\moon_cathay\build\workshop-data-replace\20261203-120737\backup\mc_agents_of_the_moon_v74_lore_flag.pack
+Backup là hardlink NTFS tới đúng file cũ trước replace; sau replace đã kiểm
+tra inode backup khác file mới, file cũ3042032299byte vẫn được giữ nguyên.
+Hash bản cũ tham chiếu từ lần cài đã full-verify trước đó: dffdb9e276c5b9193e38ad554da8aabad7bbab77ee10a0e09fc6be6faaecc470.
+Không tính hash bản cũ lại trong lượt này; size/mtime ban đầu còn khớp metadata.
+Launcher không đổi byte; pack đang active/order63, đường dẫn dataH giữ nguyên.
+Game/launcher đã kiểm tra đóng trước thay; không tự chạy/đóng game/sửa save.
+
+Metadata active-project-pack và latest-built-project-pack đã chuyển sang
+bản Workshop hiện hành; built_by_agent=false, origin=steam_workshop_download.
+Audit: build\workshop-data-replace\20261203-120737\installation.json
+Không push Git trong yêu cầu thay file này. Việc cài đúng file đã xác thực
+không đồng nghĩa xác nhận mọi bug/nhiệm vụ đã qua kiểm thử trong engine.
+=== END WORKSHOP DATA SYNC ===
+
+[06/12/2026 — WORKSHOP DOWNLOAD HANDOFF]
+Steam nhận yêu cầu tải riêng item3848934392 nhưng vẫn yêu cầu full Workshop validation, làm tiến độ bắt đầu lại. Không tiếp tục retry/restart. Steam còn tải/xác minh; chưa xác nhận latest đã installed hoặc pinned. Trình Python chờ tạm đã dừng, không có auto-pin ẩn. Metadata development-base.json vẫn pending, pack cũ không được dùng làm base mới nhất. Sau khi Steam tải xong, chạy Pin-Workshop-Development-Base.py --pin trước phát triển. Không thay pack game data/save/launcher hoặc kết luận sửa lỗi runtime.
+
+=== AUTO TEST REPORT | 2026-12-06T08:10:42.2131654+07:00 ===
+AUTO-ID: 20261206-080855-40a16762-a7411c01c9b0
+Loai: SESSION_STARTED
+Phien test: f892e903279a
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): ebd4661721f7a23b4d5bb14abdc80e6d8e71e60e52e84fbdfeeb5f92d389e917
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-080855-40a16762/20261206-080855-40a16762-a7411c01c9b0/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T08:25:06.4871208+07:00 ===
+AUTO-ID: 20261206-080855-40a16762-d398e4b983f3
+Loai: LUA_ERROR
+Phien test: f892e903279a
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: SCRIPT ERROR, timestamp <466.2s>
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): ebd4661721f7a23b4d5bb14abdc80e6d8e71e60e52e84fbdfeeb5f92d389e917
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-080855-40a16762/20261206-080855-40a16762-d398e4b983f3/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+Log/call stack:
+| SCRIPT ERROR, timestamp <466.2s>
+| main_warhammer ERROR: get_local_faction_name() called before game has been created
+| 
+| 
+| stack traceback:
+| 	[string "script\_lib\lib_campaign_manager.lua"]:3784: in function 'get_local_faction_name'
+| 	[string "script\campaign\mod\zzzzzzzzzzzzzzzzzzzzzz_mc_qa_runtime_state.lua"]:5: in function 'scoped'
+| 	[string "script\campaign\mod\zzzzzzzzzzzzzzzzzzzzzz_mc_qa_runtime_state.lua"]:42: in function 'is_uicomponent'
+| 	[string "script\_lib\lib_common.lua"]:416: in function 'find_uicomponent'
+| 	[string "script\groovy\modules\mct\systems\ui\contexts\campaign.lua"]:15: in function 'ui_created'
+| 	[string "script\groovy\modules\mct\systems\ui\contexts\campaign.lua"]:10: in function '?'
+| 	[string "script\_lib\lib_core.lua"]:319: in function 'ui_created'
+| 	[string "script\_lib\lib_core.lua"]:179: in function <[string "script\_lib\lib_core.lua"]:178>
+| 	(tail call): ?
+| 	[string "script\_lib\lib_core.lua"]:2007: in function 'event_callback'
+| 	[string "script\_lib\lib_core.lua"]:2067: in function <[string "script\_lib\lib_core.lua"]:2067>
+| ********************
+=== END AUTO TEST REPORT ===
+
+[06/12/2026 — LIVE TEST IN PROGRESS / NOT RESOLVED]
+User explicitly authorizes launching game, using current total mod, dedicated test campaigns and repeated runtime repair tests until Recruit works for both Moon and Compact; also Building Browser hover descriptions and unit lists. Game launched on this PC with current ebd46617... total pack + Mixer/MCT/IEE, Council excluded. New Compact IEE campaign started. During campaign load real script_log_061226_0817.txt at466.2s records get_local_faction_name() called before game has been created: QA guard scoped():5 / is_uicomponent():42 -> MCT campaign UI UICreated. Same V1-style bootstrap regression documented Dec01 is present in latest pinned Workshop baseline; 56 old Lua payloads are unchanged by latest Dec06 repairs, only locked-tab Lua was added. This confirms a bootstrap error, NOT yet the Recruit crash cause. Loading continues; no Recruit attempt or runtime fix claim yet. Evidence build/recruit-crash-game-test-dec06/compact-baseline-bootstrap-log.txt and baseline-comparison.json. No pack mutation while game runs. Goal remains OPEN for both objectives; do not publish speculative fixes.
+
+=== AUTO TEST REPORT | 2026-12-06T08:35:17.2848775+07:00 ===
+AUTO-ID: 20261206-080855-40a16762-a01412f7111c
+Loai: GAME_EXIT_UNKNOWN
+Phien test: f892e903279a
+Trang thai: OBSERVED - game da dong; chua ro nguyen nhan, khong tu ket luan crash
+Ghi nhan: Game da dong. Lua errors captured=1; repeated/limited=0.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): ebd4661721f7a23b4d5bb14abdc80e6d8e71e60e52e84fbdfeeb5f92d389e917
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-080855-40a16762/20261206-080855-40a16762-a01412f7111c/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+[06/12/2026 — BOOTSTRAP GUARD RESTORED / RUNTIME RETEST STARTING]
+First direct Compact campaign attempt did not finish map load: real UICreated bootstrap error noted above; two local live dumps sampled 54/55 identical instruction pointers, raw stack candidates are not symbolized unwind. Exited normally via Alt+F4, not a spontaneous crash; no Recruit attempt/save/Building Browser observation yet. Restored only known V2 QA guard in same-name operational total pack. SHA256 42d6e4d0abda82b062c8bd871bfc7fe89ccb674ca6a0106ff7869e0a49477c20,3458204574bytes;5542otherpayloads/header/index exact by full readback and reverse-patch SHA reconstructing ebd46617... Backup C:\Users\Admin\AppData\Local\AulorianModBackups\character-context-v2-20261206-083503\mc_agents_of_the_moon_v74_lore_flag.pack. Two Lua51 fixtures +57syntax pass; NOT a runtime Recruit fix claim. Portable installer recognizes exact authenticated Workshop V1 payload only and has separate output/expected-SHA options. Current metadata all3 reconciled; no DB/models/skills/locked-tab/launcher/save/Steam changes. Starting postpatch game test now. Recruit both factions and Building Browser objectives remain OPEN. docs/AULORIAN-RECRUITMENT-RUNTIME-DEC06.md; build/recruit-crash-game-test-dec06/bootstrap-fix/installation.json.
+
+=== AUTO TEST REPORT | 2026-12-06T08:44:59.3191452+07:00 ===
+AUTO-ID: 20261206-080855-40a16762-cb2a957d67d3
+Loai: SESSION_STARTED
+Phien test: e4f9eaab5b42
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 42d6e4d0abda82b062c8bd871bfc7fe89ccb674ca6a0106ff7869e0a49477c20
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-080855-40a16762/20261206-080855-40a16762-cb2a957d67d3/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T09:20:16.0985984+07:00 ===
+AUTO-ID: 20261206-080855-40a16762-9c6958ca2202
+Loai: GAME_EXIT_UNKNOWN
+Phien test: e4f9eaab5b42
+Trang thai: OBSERVED - game da dong; chua ro nguyen nhan, khong tu ket luan crash
+Ghi nhan: Game da dong. Lua errors captured=0; repeated/limited=0.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 42d6e4d0abda82b062c8bd871bfc7fe89ccb674ca6a0106ff7869e0a49477c20
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-080855-40a16762/20261206-080855-40a16762-9c6958ca2202/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+[06/12/2026 — REAL V2 LOAD TEST / BOTH GOALS STILL OPEN]
+Second real Compact IEE run PID17388 on SHA42d6e4d0... reached UICreated at478.6s and its closing native callback-chain marker at478.9s without the old premature faction-lookup error. Native lib_core logs that footer after UI-created callbacks return; no first-tick start marker appeared. After26minutes map still not reached, exited normally Alt+F4 at09:19; no Recruit or Browser test possible in this run, NOT a spontaneous CTD. Existing bootstrap fix has narrow real error-recurrence evidence, NOT an overall runtime-resolution claim. Two independent read-only committee reviews agree first-tick Fleet placeholder cannot yet refresh, while coastal-plunder force hooks did run earlier via other events. Historical province UINT16-array defects absent (both corrected0x57 patterns present, no0x47) and prior Compact ordinary-factor character_to_faction scope repair retained; expanded startpos SHA b4c6416b72f5ac686cc2864def0b909c1efd55a75c194177953d0e5cd7e99b14 matches old local/Workshop/current. Native building-description names are loc-only: no schema/native DB marker tables; do not fabricate them. Jade Barracks I key mc_arb_054a83c301fb8f9f61 has matching loc/variant/positive unit row, actual stored settlement context still needs engine observation. Machine16GB/UHD730, high hard-fault/disk reads observed; not proven hardware root cause. Identical instruction pointers alone insufficient: page-stride native loop registers differ in two baseline samples. WPR DiskIO failed AccessDenied; status confirms no recording, no privilege/settings changes attempted. Preparing controlled fresh stock Cathay IEE run with only total temporarily disabled and same Mixer/MCT/IEE; launcher backup build/recruit-crash-game-test-dec06/launcher-before-control.json. Must restore total before final mod tests. Current full pack preserved, no additional patch/publish/Git changes.
+
+=== AUTO TEST REPORT | 2026-12-06T09:23:41.2368441+07:00 ===
+AUTO-ID: 20261206-080855-40a16762-70d31dde2e2e
+Loai: SESSION_STARTED
+Phien test: b5852c006e84
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 42d6e4d0abda82b062c8bd871bfc7fe89ccb674ca6a0106ff7869e0a49477c20
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-080855-40a16762/20261206-080855-40a16762-70d31dde2e2e/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+[06/12/2026 09:52 — IEE CONTROL STILL LOADING / NO RUNTIME PASS]
+Control PID25372 verifies only Mixer/MCT/IEE active, total temporarily off; new Miao Ying IEE load09:30:03, bar advanced near-full09:51 but map not reached yet. Continue observing; no Recruit/Browser test. Restore same local total before final tests. Focused Lua baseline diff: oldlocal->Workshop changes11quest battle scripts+guard, adds3migration+1intro;40otherLua unchanged. Current guardV2 restoration only relevant campaign old-script difference confirmed, not proven Recruit cure. Installed Dec4IEE snapshot9.0.5/896factions versus preserved total9.0.4/884 is concrete version drift, NOT causal proof; no speculative ESF rebase. docs/AULORIAN-RECRUITMENT-RUNTIME-DEC06.md updated. Both objectives OPEN.
+[06/12/2026 09:58 — IEE CONTROL CLOSED NORMALLY] Total-disabled MiaoYing IEE did not reach map after28minutes; bar advanced near-full around21minutes. Private game memory rose7.1->9.7GB, available RAM~0.6GB, sustained H HDD paging. Alt+F4 requested graceful close09:58, no spontaneous CTD and no Recruit attempt. These observations do not prove a mod-total cause. Proceeding with native campaign/no-mod control, preserving launcher backup and pack. Restore original4active mods after diagnostics. Both goals OPEN.
+
+=== AUTO TEST REPORT | 2026-12-06T09:58:56.6339780+07:00 ===
+AUTO-ID: 20261206-080855-40a16762-58a552f2326e
+Loai: GAME_EXIT_UNKNOWN
+Phien test: b5852c006e84
+Trang thai: OBSERVED - game da dong; chua ro nguyen nhan, khong tu ket luan crash
+Ghi nhan: Game da dong. Lua errors captured=0; repeated/limited=0.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 42d6e4d0abda82b062c8bd871bfc7fe89ccb674ca6a0106ff7869e0a49477c20
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-080855-40a16762/20261206-080855-40a16762-58a552f2326e/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T10:00:41.7456543+07:00 ===
+AUTO-ID: 20261206-080855-40a16762-ac2c2452c846
+Loai: SESSION_STARTED
+Phien test: 37a097d1c6e4
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 42d6e4d0abda82b062c8bd871bfc7fe89ccb674ca6a0106ff7869e0a49477c20
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-080855-40a16762/20261206-080855-40a16762-ac2c2452c846/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T10:08:56.7440774+07:00 ===
+AUTO-ID: 20261206-080855-40a16762-31272fcb3d8a
+Loai: WATCHER_STOPPED
+Phien test: 37a097d1c6e4
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 42d6e4d0abda82b062c8bd871bfc7fe89ccb674ca6a0106ff7869e0a49477c20
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-080855-40a16762/20261206-080855-40a16762-31272fcb3d8a/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+[06/12/2026 10:09 — NATIVE CONTROL IN PROGRESS] Game28644 has0active mods (launcher count0, modified.log no Mod lines), fresh native MiaoYing IE campaign started10:06:53. Around3minutes bar~50%, no map yet. Original watcher stopped normally at7200seconds10:08:56; started next hidden headless7200second watcher to retain evidence. Original4mod configuration still needs restoration after diagnostics; no additional pack or native/preferences mutation. Recruit and Browser OPEN.
+
+=== AUTO TEST REPORT | 2026-12-06T10:09:57.1866932+07:00 ===
+AUTO-ID: 20261206-100956-56dc6802-9437554b282e
+Loai: SESSION_STARTED
+Phien test: 8ae73cf2fd19
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 42d6e4d0abda82b062c8bd871bfc7fe89ccb674ca6a0106ff7869e0a49477c20
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-100956-56dc6802/20261206-100956-56dc6802-9437554b282e/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+[06/12/2026 10:28 — NATIVE CONTROL LOAD STILL OPEN] Native IE/no-mod PID28644 started campaign10:06:53; bar85% around10:14, near-full10:22:55, no map yet. Control live dump native-control-loading.dmp/thread report captured main native IP+0x17a3e8c same as earlier mod/IEE samples; live RDI mapped to native data/data.pack, supports file-page loading interpretation, not Recruit-root proof or symbolized unwind. Read-only sequential cache trial read429548964bytes data.pack in174.91sec amid existing game I/O; native file not modified, no wider prefetch or native binary edits. No immediate map completion claimed. Native game private memory8.55GB, availableRAM~1.1GB. No new spontaneous crash; no Recruit/Browser test. Watcher2 PID5640 at reports/auto-bugs/20261206-100956-56dc6802. Both goals OPEN; original4mod configuration still must be restored after native control.
+
+=== AUTO TEST REPORT | 2026-12-06T10:55:13.5999712+07:00 ===
+AUTO-ID: 20261206-100956-56dc6802-48da823fd28a
+Loai: GAME_EXIT_UNKNOWN
+Phien test: 8ae73cf2fd19
+Trang thai: OBSERVED - game da dong; chua ro nguyen nhan, khong tu ket luan crash
+Ghi nhan: Game da dong. Lua errors captured=0; repeated/limited=0.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 42d6e4d0abda82b062c8bd871bfc7fe89ccb674ca6a0106ff7869e0a49477c20
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-100956-56dc6802/20261206-100956-56dc6802-48da823fd28a/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+[06/12/2026 10:55 — NATIVE CONTROL RUNTIME PASS / MOD GOALS STILL OPEN] No-mod IE MiaoYing campaign eventually finished loading at~10:41 (Continue button), map intro then playable UI;~34min load means earlier26-28min runs were interrupted before comparable native completion, not proven hangs. Native JadeBarracksI TrainingCamp hover shows lore description + UnlocksRecruitment JadeWarriors + unitcard. Native Recruit pressed ONCE at10:49:49: HuoMou LordMagistrateYin appeared onmap/selected army1/20, ArmyFounded event, treasury6000->5450, no CTD. This verifies native controls ONLY, not Aulorian fixes. Native dedicated test campaign saved locally10:53:14 as new The Northern Provinces.14066297024.save (10133650bytes); initial save list/files empty, cloud unchecked; attempted text rename inUI had no effect, defer filesystem rename to Codex_NATIVE_CONTROL_Dec06.save after process closes. Alt+F4 normal-close requested10:53:41, window gone but PID28644 still cleanup active10:54:44; no force termination. Restore original4active mods for Moon/Compact runtime retest; total pack remainsSHA42d6..., unchanged since guardV2 restoration. Browser and Recruit mod objectives OPEN.
+[06/12/2026 10:56 — NATIVE CONTROL SAVED / ORIGINAL MOD CONFIG RESTORED] PID28644 finished graceful shutdown by10:55:57 (no kill). Dedicated new local save renamed after game exit to Codex_NATIVE_CONTROL_Dec06.save,10133650bytes SHA1042f72838f2f2bad8382d353533a0b1fa65433bc66401ab5f1a32b6798d825c; original freshly-created test file only, content unchanged, no user save overwritten. Restored original launcher JSON byteexact from launcher-before-control.json after checking4active; total63/Mixer64/MCT65/IEE66. Native0config preserved launcher-native-control.json. Native Browser+Recruit verified, Aulorian objectives remain OPEN. Continue real Moon/Compact tests, allow >34minute load on this machine; prior26-28minute exits were not proof of hanging. No graphics/native/pack change in native control apart from read-only cache trial. docs and native-control-progress/save reports current.
+
+=== AUTO TEST REPORT | 2026-12-06T10:59:10.7455062+07:00 ===
+AUTO-ID: 20261206-100956-56dc6802-0d1adfcae0e2
+Loai: SESSION_STARTED
+Phien test: d1ca0374edb0
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 42d6e4d0abda82b062c8bd871bfc7fe89ccb674ca6a0106ff7869e0a49477c20
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-100956-56dc6802/20261206-100956-56dc6802-0d1adfcae0e2/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+[06/12/2026 11:06 — MOON REAL RETEST STARTED] Fifth game run PID27296 started10:59:08 with original4mods; launcher warning and used_mods/modified.log verify total+Mixer+MCT+IEE. Guard2KB exact payload SHA014560eb... rechecked, total size3458204574/5543payloads, known wholeSHA42d6... not redundantly rehashed during game startup. Selected Aulorians -> second portrait HuyenVe, explicitly observed Agents of the Moon, IEE; StartCampaign clicked~11:06:30, loading begun. Not continuing native save. Allow full load, native control took34minutes. No additional pack change. Both Aulorian objectives OPEN; actual Recruit/Browser tests still required. Evidence moon-retest-progress.json / moon-retest-used-mods.txt / moon-retest-modified.log.
+[06/12/2026 11:29 — MOON LOAD ADVANCING / NOT HUNG CLAIM] Current Moon run reached UICreated447.5s and callback-chain footer447.8s without old premature-local-faction error. Bar~85% at11:18:31, near-full11:28:29; not Continue/map yet. PID27296 still loading; guard V2 has narrow recurrence evidence in Moon and prior Compact UI bootstrap, not Recruit proof. Do not close solely at26-28min again; native control required~34min. No additional pack change. Plan save fresh Moon checkpoint before first Recruit, then test actual creation/types and Browser, repeat Compact. Both goals remain OPEN.
+[06/12/2026 11:40 — PRIOR INITIALIZATION REPAIR CROSS-CHECK] Read publication-clone Git af235b4 goals/status history (no workingtree checkout/pull/pack mutation). Prior native-horde-init dc8fbac0 removed fleet Lua horde slot traversal/Cabin seeding; later evidence only partial/manual, immediate selection still acceptance case. Current operational pack two zzzz_mc_*_fleet_admiral.lua retain that repair: no horde_details/add_building calls in these two, initialize_ship retains once-only cm:add_development_points_to_horde(force,2), deferred recruited callback1sec. Do NOT claim all horde_details removed: coastal-plunder separately still has getter under its own eligibility/balance path. This narrows user initialization-history hint; does not prove current Recruit issue resolved. Moon game still loading near-full, no Recruit attempt yet.
+
+=== AUTO TEST REPORT | 2026-12-06T11:48:24.1687498+07:00 ===
+AUTO-ID: 20261206-100956-56dc6802-6f4435bce70c
+Loai: LUA_ERROR
+Phien test: d1ca0374edb0
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: ERROR: get_faction() called but supplied faction name [nil] is not a string
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 42d6e4d0abda82b062c8bd871bfc7fe89ccb674ca6a0106ff7869e0a49477c20
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-100956-56dc6802/20261206-100956-56dc6802-6f4435bce70c/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+Log/call stack:
+| SCRIPT ERROR, timestamp <2511.3s>
+| ERROR: get_faction() called but supplied faction name [nil] is not a string
+| 
+| 
+| stack traceback:
+| 	[string "script\_lib\lib_campaign_manager.lua"]:8211: in function 'get_faction'
+| 	[string "script\_lib\lib_campaign_manager.lua"]:5038: in function <[string "script\_lib\lib_campaign_manager.lua"]:5037>
+| 	(tail call): ?
+| 	[string "script\campaign\_narrative\wh3_narrative_query_templates.lua"]:455: in function 'query'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:1801: in function 'trigger_message_received'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:1755: in function '?'
+| 	[string "script\_lib\lib_script_messager.lua"]:222: in function 'trigger_message'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:16: in function 'trigger_narrative_script_message_single'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:28: in function 'trigger_narrative_script_message'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:1295: in function 'issue_completed_callback'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:1315: in function 'allow_issue_completed_callback'
+| 	[string "script\campaign\_narrative\wh3_narrative_event_templates.lua"]:442: in function 'callback'
+| 	[string "script\_lib\lib_timer_manager.lua"]:126: in function 'check_timers'
+| 	[string "script\_lib\lib_timer_manager.lua"]:143: in function <[string "script\_lib\lib_timer_manager.lua"]:140>
+| 	(tail call): ?
+| 	[string "script\_lib\lib_core.lua"]:2007: in function 'event_callback'
+| 	[string "script\_lib\lib_core.lua"]:2067: in function <[string "script\_lib\lib_core.lua"]:2067>
+| ********************
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T11:48:24.1687498+07:00 ===
+AUTO-ID: 20261206-100956-56dc6802-8e334f32ef35
+Loai: LUA_ERROR
+Phien test: d1ca0374edb0
+Trang thai: NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash
+Ghi nhan: ERROR: get_closest_character_to_position_from_faction() called but supplied faction [nil] is not a valid faction, or a string name of a faction
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 42d6e4d0abda82b062c8bd871bfc7fe89ccb674ca6a0106ff7869e0a49477c20
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-100956-56dc6802/20261206-100956-56dc6802-8e334f32ef35/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+Log/call stack:
+| SCRIPT ERROR, timestamp <2511.3s>
+| ERROR: get_closest_character_to_position_from_faction() called but supplied faction [nil] is not a valid faction, or a string name of a faction
+| 
+| 
+| stack traceback:
+| 	[string "script\_lib\lib_campaign_manager.lua"]:5040: in function <[string "script\_lib\lib_campaign_manager.lua"]:5037>
+| 	(tail call): ?
+| 	[string "script\campaign\_narrative\wh3_narrative_query_templates.lua"]:455: in function 'query'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:1801: in function 'trigger_message_received'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:1755: in function '?'
+| 	[string "script\_lib\lib_script_messager.lua"]:222: in function 'trigger_message'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:16: in function 'trigger_narrative_script_message_single'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:28: in function 'trigger_narrative_script_message'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:1295: in function 'issue_completed_callback'
+| 	[string "script\_lib\lib_campaign_narrative_events.lua"]:1315: in function 'allow_issue_completed_callback'
+| 	[string "script\campaign\_narrative\wh3_narrative_event_templates.lua"]:442: in function 'callback'
+| 	[string "script\_lib\lib_timer_manager.lua"]:126: in function 'check_timers'
+| 	[string "script\_lib\lib_timer_manager.lua"]:143: in function <[string "script\_lib\lib_timer_manager.lua"]:140>
+| 	(tail call): ?
+| 	[string "script\_lib\lib_core.lua"]:2007: in function 'event_callback'
+| 	[string "script\_lib\lib_core.lua"]:2067: in function <[string "script\_lib\lib_core.lua"]:2067>
+| ********************
+=== END AUTO TEST REPORT ===
+
+[2026-12-06 11:53 local] Moon current total+Mixer+MCT+IEE reached playable map (Huyen Ve/Long Vi). Created fresh local pre-Recruit checkpoint Agents of the Moon.1798935524.save (12,295,309 bytes), copy retained build/recruit-crash-game-test-dec06/Codex_MOON_PRE_RECRUIT_Dec06.save. No Recruit attempt yet; CAM-001/Browser still OPEN. Native control pass is separate.
+[2026-12-06 11:55 local] Actual Moon Recruit panel shows all FOUR categories: Lord Magistrate / Aulorian General / Mooncourt Magister / Fleet Admiral. Bastion+Assault intentionally merged. Selected Dang Nam, Bastion General, 1000 recruit; treasury6000. About to single-click Recruit.
+
+=== AUTO TEST REPORT | 2026-12-06T11:54:08.0002757+07:00 ===
+AUTO-ID: 20261206-100956-56dc6802-47dbe2b1f951
+Loai: CONFIRMED_CRASH
+Phien test: d1ca0374edb0
+Trang thai: NEW - crash co bang chung Windows/dump; chua phan tich
+Ghi nhan: Phat hien file minidump moi (MDMP); chua phan tich nguyen nhan.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 42d6e4d0abda82b062c8bd871bfc7fe89ccb674ca6a0106ff7869e0a49477c20
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-100956-56dc6802/20261206-100956-56dc6802-47dbe2b1f951/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T11:55:06.5346609+07:00 ===
+AUTO-ID: 20261206-100956-56dc6802-8b05707acafd
+Loai: GAME_EXIT_AFTER_CRASH
+Phien test: d1ca0374edb0
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Game da dong. Lua errors captured=2; repeated/limited=0.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 42d6e4d0abda82b062c8bd871bfc7fe89ccb674ca6a0106ff7869e0a49477c20
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-100956-56dc6802/20261206-100956-56dc6802-8b05707acafd/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+[2026-12-06 11:57 local] Actual single-click Recruit Bastion General Dang Nam in Moon reproducibly crashed. MDMP D2026-12-06_T11-54-02.mdmp: 0xc0000005 read0, Warhammer3.exe+0x24537c3 (different getter from prior+0x2452d27); RCX0, Lua-state RSI0x600ee550. Engine exited on its own; no kill. Prior manual11:55 label was approximate ahead of actual time; use dump11:54. Four tabs observed; mod Browser NOT tested; CAM-001 OPEN.
+[2026-12-06 12:03 local] New dump native getter identified as unit: registration RVA44c9e8 string unit -> function2453794 -> fault24537c3. SavedPC condition bytecode matches unit/faction conditions, insufficient captured constants to identify ONE of three. All three current private UnitCreated registrations blindly read context:unit(): no-tigers +Moon/Compact unit identities. Patch planned: UnitCreated conditions true/no context access, queued reacquisition/coalescing; UnitTrained behavior unchanged. Three poison-context/queue reset fixtures and57Lua51 syntax passed. Game exited itself; full recoverable backup in progress before patch. No runtime-resolution claim.
+[2026-12-06 12:06 local] Installed same-size three-payload UnitCreated fix; SHA21e789681938bd8740ea4fe31f0c565a88b7e720a7ee693bd015911852ff6256,3458204574bytes. Full backup C:\Users\Admin\AppData\Local\AulorianModBackups\unit-created-recruit-20261206-120217. Full installed reversed SHA recreates42d6e4d0...; all5540otherpayloads/header/index exact. Game/launcher absent during mutation; configuration unchanged. Postpatch engine test starts now, CAM-001/Browser OPEN.
+
+=== AUTO TEST REPORT | 2026-12-06T12:07:03.6700217+07:00 ===
+AUTO-ID: 20261206-100956-56dc6802-7dd7ce3bedad
+Loai: SESSION_STARTED
+Phien test: 24315e52bc13
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 21e789681938bd8740ea4fe31f0c565a88b7e720a7ee693bd015911852ff6256
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-100956-56dc6802/20261206-100956-56dc6802-7dd7ce3bedad/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T12:09:57.9141129+07:00 ===
+AUTO-ID: 20261206-100956-56dc6802-11897013261f
+Loai: WATCHER_STOPPED
+Phien test: 24315e52bc13
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 21e789681938bd8740ea4fe31f0c565a88b7e720a7ee693bd015911852ff6256
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-100956-56dc6802/20261206-100956-56dc6802-11897013261f/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T12:10:54.2008159+07:00 ===
+AUTO-ID: 20261206-121051-13ccc88f-27129ca36918
+Loai: SESSION_STARTED
+Phien test: 341656361793
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 21e789681938bd8740ea4fe31f0c565a88b7e720a7ee693bd015911852ff6256
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-121051-13ccc88f/20261206-121051-13ccc88f-27129ca36918/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+[2026-12-06 12:36 local] Postpatch PID26056 began12:07:02; actual launcher confirmed total/Mixer/MCT/IEE only; opened same Moon pre-Recruit save via verified tooltip12:13. Clean UICreated482s, loadbar nearfull12:34. Watcher3 PID11992 run20261206-121051-13ccc88f active. Loading still underway; no postpatch Recruit/Browser attempt yet. Current metadata distinguishes prior-map crash from current unverified patch; CAM-001 OPEN.
+[2026-12-06 12:50 local] Current21e789 postpatch Moon checkpoint reached map; FirstTick2062.6s/V2marker2082.5s, no script error. Actual Building Browser from owned LongVi: TrainingCamp/JadeBarracksI shows private SacredWingLoyalists lore description, but NO recruitment list/card or UnlocksRecruitment line after extended hover; native control had both. ProvinceCapital shows levy cards. Browser objective still OPEN; no runtime PASS claim for earlier BUA normalization.
+
+=== AUTO TEST REPORT | 2026-12-06T12:51:38.8226882+07:00 ===
+AUTO-ID: 20261206-121051-13ccc88f-19adf15e9b8a
+Loai: CONFIRMED_CRASH
+Phien test: 341656361793
+Trang thai: NEW - crash co bang chung Windows/dump; chua phan tich
+Ghi nhan: Phat hien file minidump moi (MDMP); chua phan tich nguyen nhan.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 21e789681938bd8740ea4fe31f0c565a88b7e720a7ee693bd015911852ff6256
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-121051-13ccc88f/20261206-121051-13ccc88f-19adf15e9b8a/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T12:52:42.4999478+07:00 ===
+AUTO-ID: 20261206-121051-13ccc88f-62433e6bb20a
+Loai: GAME_EXIT_AFTER_CRASH
+Phien test: 341656361793
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Game da dong. Lua errors captured=0; repeated/limited=0.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 21e789681938bd8740ea4fe31f0c565a88b7e720a7ee693bd015911852ff6256
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-121051-13ccc88f/20261206-121051-13ccc88f-62433e6bb20a/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+[2026-12-06 13:04 local] UnitCreated three-listener trial21e789 did NOT resolve: same saved Moon/DangNam Recruit produced D2026-12-06_T12-51-36.mdmp native+24537c3 read0. New savedPC has different10instruction condition; native UnitCreated_experience unit/recruitment_source_key is matching unit candidate (not unique among all unrelated constants). Captured input-adjacent memory contains UI rc_lighting; supports UI-context mismatch, not full metatable proof. V3 pure context guard now wraps existing/future CharacterSelected AND UnitCreated incl native; valid model context retained, no model APIs in UI validation. Fixtures+57Lua syntax+full reverseSHA passed, installed f596263cc854da9a3c6b238b25d5fa7f35cd7a46694e5022065b8672738d1ba7. No engine test yet. Separately preparing ONE BOOL TrainingCamp display_tooltip true->false trial: native false versus private true, lore already visible but missing all recruit UI; speculative UI trial ONLY, no claim root cause. One byte1721 changed, RPFM decoded every other row/field exact, original DB GUID header preserved. Other buildings untouched. Both objectives OPEN.
+
+=== AUTO TEST REPORT | 2026-12-06T13:06:12.3430700+07:00 ===
+AUTO-ID: 20261206-121051-13ccc88f-5e3d3c635861
+Loai: SESSION_STARTED
+Phien test: 207e5900234d
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): b2dd542cb6fdeebb48bc7a0b4c03b6c3b124f2892fe4b2f05a77993a755c5650
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-121051-13ccc88f/20261206-121051-13ccc88f-5e3d3c635861/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+[2026-12-06 13:19 local] Independent read-only review correction: second dump actual getter arg at Lua stackoffset0/tag7 is userdata0x1fcff76c8 with body absent. rc_lighting is distinct pointer0x241717b0 in offset+32/tag0(nil/stale union), NOT positive evidence actual context is UI. Prior UI-context hypothesis is weakened; do not claim provenUIcause. V3 remains experimental pending engine; observe blocked markers AND actual Recruit success, not just syntax. Browser equivalence model only tested modTSVs/assumedprecedence, not native/IEE merge orCCOfilters; not runtimeproof. Next discrimination iftrialfails: actual LocalRecruit at completed TrainingCamp vs browserUnitList.
+
+=== AUTO TEST REPORT | 2026-12-06T13:22:41.1842527+07:00 ===
+AUTO-ID: 20261206-121051-13ccc88f-dfe54aced89c
+Loai: GAME_EXIT_UNKNOWN
+Phien test: 207e5900234d
+Trang thai: OBSERVED - game da dong; chua ro nguyen nhan, khong tu ket luan crash
+Ghi nhan: Game da dong. Lua errors captured=0; repeated/limited=0.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): b2dd542cb6fdeebb48bc7a0b4c03b6c3b124f2892fe4b2f05a77993a755c5650
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-121051-13ccc88f/20261206-121051-13ccc88f-dfe54aced89c/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+[2026-12-06 13:28 local] V3+tooltip trial PID4356 was CLOSED NORMALLY byAltF4 duringload~13:22; process exited, no map/Recruit/Browser test, NOT a crash/failure/PASS. Independentreview exposed incorrect tooltip premise. Fresh live data/db.pack extraction to live-native-compare:6901BUA rows exactly6867blankfaction+enabledfalse,34explicitfaction+enabledtrue; nativeJade key129325317 enabledfalse, nativeTrainingCamp culturevariant display_tooltipTRUE. Tooltipfalse trial rationale RETRACTED and restoring exact original byte. Preparing V4 diagnostic: canonical native Pointer<EVENT> userdata/type+lifecycle gate SAME for all factions/MP peers (no localfactiondecision), bounded before/after UnitCreated listener/phase logs, budgetresetfirsttick +4CharacterSelectedrejectlogs, nativeinvalidaddparamsunchanged, no modelAPIchecks. Contextlabel alone not payloadproof; failure should name exactlastgettercaller. OneBUArowtrial only:1987900015/privateTrainingCamp/privateJade blankfaction enabledtrue->false, onebyte1200, whitelist/XP/conditions/allotherrows unchanged; sameJade inDormitory/III remainsblanktrue ascontrol. Fixtures+RPFMrowroundtrip passed, installation backup inprogress; bothobjectives OPEN.
+[2026-12-06 13:32 local] Installed V4+tooltiprestoration+oneBUAtrial SAMEfilename. SHA2788eeed4550c5afa4c30aff5b92688b065af4437c5cee5626ffad63567865fd,3458204574bytes. Backup recruit-diagnostic-v4-dec06-20261206-132807. FullreverseSHA reconstructsb2dd...,all5540otherpayloads/header/indexexact;57Lua51syntax+V4fixtures+DBsinglefieldroundtripPASS. Native/gamefiles/launcher unchanged; game+launcher absent duringpatch. PostpatchruntimePENDING; notresolved; startingnextenginepass.
+
+=== AUTO TEST REPORT | 2026-12-06T13:34:00.2869355+07:00 ===
+AUTO-ID: 20261206-121051-13ccc88f-48ca43e1317b
+Loai: SESSION_STARTED
+Phien test: 09a6ca140788
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 2788eeed4550c5afa4c30aff5b92688b065af4437c5cee5626ffad63567865fd
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-121051-13ccc88f/20261206-121051-13ccc88f-48ca43e1317b/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+[2026-12-06 14:00 local] V4 runtime IN PROGRESS: gamePID27832, four mods, Continue own Moon turn1 checkpoint13:39:53. Pack2788eeed4550c5afa4c30aff5b92688b065af4437c5cee5626ffad63567865fd. No map/Browser/Recruit result yet. One-shot read-only private-RW dump watcherPID20924 targets this PID only on new nativeMDMP; local C cache, no raw-heap upload/Git. Supplemental Lua reader synthetic Memory64 fixture resolves known source @fixture.lua/line73/primary savedpc; does NOT establish crash cause or engine resolution. CAM-001 and Browser OPEN.
+
+=== AUTO TEST REPORT | 2026-12-06T14:10:53.2407154+07:00 ===
+AUTO-ID: 20261206-121051-13ccc88f-880e1c1764f3
+Loai: WATCHER_STOPPED
+Phien test: 09a6ca140788
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 2788eeed4550c5afa4c30aff5b92688b065af4437c5cee5626ffad63567865fd
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-121051-13ccc88f/20261206-121051-13ccc88f-880e1c1764f3/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T14:11:06.6551696+07:00 ===
+AUTO-ID: 20261206-141105-15e9b1a0-9f79658fb997
+Loai: SESSION_STARTED
+Phien test: 50dc7badb337
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 2788eeed4550c5afa4c30aff5b92688b065af4437c5cee5626ffad63567865fd
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-141105-15e9b1a0/20261206-141105-15e9b1a0-9f79658fb997/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T14:23:19.6811991+07:00 ===
+AUTO-ID: 20261206-141105-15e9b1a0-bf757bcaf333
+Loai: CONFIRMED_CRASH
+Phien test: 50dc7badb337
+Trang thai: NEW - crash co bang chung Windows/dump; chua phan tich
+Ghi nhan: Phat hien file minidump moi (MDMP); chua phan tich nguyen nhan.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 2788eeed4550c5afa4c30aff5b92688b065af4437c5cee5626ffad63567865fd
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-141105-15e9b1a0/20261206-141105-15e9b1a0-bf757bcaf333/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T14:24:41.3196358+07:00 ===
+AUTO-ID: 20261206-141105-15e9b1a0-534faa41c5d6
+Loai: GAME_EXIT_AFTER_CRASH
+Phien test: 50dc7badb337
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Game da dong. Lua errors captured=0; repeated/limited=0.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): 2788eeed4550c5afa4c30aff5b92688b065af4437c5cee5626ffad63567865fd
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-141105-15e9b1a0/20261206-141105-15e9b1a0-534faa41c5d6/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+[2026-12-06 14:29] V4 ENGINE FAIL: own Moon checkpoint FirstTick2281.9s, map14:19. TrainingCamp oneBUAfalse trial still no unit list/card; Dormitory control also missing; Capital confirmed LevySpearmen and LevyHandgunners cards. Recruit DangNam/Bastion ONEclick6000 causes CTD14:23:11, native2453647/read0x28 (new boolgetter). No UnitCreated MC_EVT before fault. Full14-op function matches two native conditions; binding registration is_first_time favors SettlementSeenEventCorpses507 over RitualCompletedEventWebOfPower691/succeeded, not full source proof. Supplemental heap capture FAILED(initial invalidparameter; retry processalreadyexiting78KBprivate/partialcopy), no valid heap. Default captureflags now0x1200, previous0x21240 failed. Game self-exited, no kill. Evidence build/recruit-crash-game-test-dec06/recruit-crash-3. CAM001/Browser OPEN.
+
+[2026-12-06 14:42:36] V5 DIAGNOSTIC INSTALLED same operationalfilename: SHA256d88a1dbcfb8ced32d06cff4ae66ae2571d211764a9c5d6aa7ddd69fdc48bfff8, 3458208013bytes. QA5447bytes global event/error trace +Browseractualkeyobserver; unsuccessful BUAtrial revertedtrue. Exactly2payloadschanged/5541others fullpayloadhashreadback exact,57Lua51syntax and2meaningfulfixturesPASS. Full authenticated backup C:\Users\Admin\AppData\Local\AulorianModBackups\diagnostic-v5-20261206-143538\mc_agents_of_the_moon_v74_lore_flag.pack. Launcherunchanged, no game/save/nativefile/Steam/Gitpublication edits. V5runtimePENDING, bothgoalsOPEN. ReopenedSteam for nexttest.
+
+=== AUTO TEST REPORT | 2026-12-06T14:44:35.9350163+07:00 ===
+AUTO-ID: 20261206-141105-15e9b1a0-4ded1858f787
+Loai: SESSION_STARTED
+Phien test: 647d994e4c28
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): d88a1dbcfb8ced32d06cff4ae66ae2571d211764a9c5d6aa7ddd69fdc48bfff8
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-141105-15e9b1a0/20261206-141105-15e9b1a0-4ded1858f787/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+[2026-12-06 14:48] V5test PID24516 boot14:44:34, exactfourmods used_mods.txt verified. Normalwatch29372, boundedLuaPageswatch25996, readonlybindingflagwatch15060 active. Flagreader actualprocessfixture1->0->1 PASS; boundedpagesfixture knownLua source/linePASS. No V5map or Recruit result yet. BothOPEN.
+
+[2026-12-06 15:00] V5 Continue14:50:14, loadlog script_log_061226_1450.txt; CampaignUICreated535.1s, no MC_D5_ERROR/Trying-to-retrieve yet, mapPENDING. Static bounded effectiveDBreview of total+3deps+native finds sole Camp/privateJade BUArow/no collision or factionoverride; workingcapitalprivatelevies soleblanktrue row each (not sameunitblankfalse fallback). Mainunit caps/requirements/militarygroup/permissions/cards no static Jade-specific blocker. Names uniquelymatchprivateunits in effectiveEnglishLOC, but actualruntimeMainUnitIDs pendingV5. Do not massflipBUA/whitelists. BothOPEN.
+
+=== AUTO TEST REPORT | 2026-12-06T15:48:17.1274751+07:00 ===
+AUTO-ID: 20261206-141105-15e9b1a0-a60426c31260
+Loai: GAME_EXIT_UNKNOWN
+Phien test: 647d994e4c28
+Trang thai: OBSERVED - game da dong; chua ro nguyen nhan, khong tu ket luan crash
+Ghi nhan: Game da dong. Lua errors captured=0; repeated/limited=0.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): d88a1dbcfb8ced32d06cff4ae66ae2571d211764a9c5d6aa7ddd69fdc48bfff8
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-141105-15e9b1a0/20261206-141105-15e9b1a0-a60426c31260/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+[2026-12-06 V5 runtime / V6 preparation]
+V5 actual Moon checkpoint map reached. Building Browser FAIL: private Training Camp mc_arb_054a83c301fb8f9f61 no recruitment cards. Open Recruit caused main native wrapper flag 1->0 at15:28:27 BEFORE any Recruit. Retained historical Lua frames show Fleet helper line20 key:function and recursive CM out errors; retained frames are not active native fault stack. V5 no Recruit attempted, no crash, closed normally; process absent15:48:22. V6 uses typed UI return checks, native-style two-argument string.find, complete text setters and safe error storage with no logger in error handler. 38 strict Fleet fixture checks and dispatcher fixture PASS. Root cause not yet proven; both objectives OPEN.
+
+[2026-12-06 16:02 V6 INSTALLED] Same total-pack filename, SHA256 e9c1a6f22eea6615ebee50e62c106bd7cbecbc746f407bbdc4940e832afceca5,3458209652bytes. QA+Fleet helper2payloads only,5541others full hash readback exact;57Lua51syntax PASS,launcher exact. Backup C:\Users\Admin\AppData\Local\AulorianModBackups\diagnostic-v5-20261206-155538. Engine test pending; no resolution claim. Starting clean test via Steam with same4mods; no browser before Recruit.
+
+=== AUTO TEST REPORT | 2026-12-06T16:03:51.2942609+07:00 ===
+AUTO-ID: 20261206-141105-15e9b1a0-070ffae093dd
+Loai: SESSION_STARTED
+Phien test: cd04576a2bbe
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): e9c1a6f22eea6615ebee50e62c106bd7cbecbc746f407bbdc4940e832afceca5
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-141105-15e9b1a0/20261206-141105-15e9b1a0-070ffae093dd/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+[2026-12-06 16:08 V6 engine run]
+PID11396 started16:03:49. Same4mods verified in launcher. Continue own Moon checkpoint Agents of the Moon.1798935524 clicked16:08:39. Campaign loading, Recruit not attempted, no Browser opened. Passive bounded flags/dump monitors started; no process-memory writes. Both bugs OPEN.
+
+=== AUTO TEST REPORT | 2026-12-06T16:11:07.3754850+07:00 ===
+AUTO-ID: 20261206-141105-15e9b1a0-5d0baf039681
+Loai: WATCHER_STOPPED
+Phien test: cd04576a2bbe
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): e9c1a6f22eea6615ebee50e62c106bd7cbecbc746f407bbdc4940e832afceca5
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-141105-15e9b1a0/20261206-141105-15e9b1a0-5d0baf039681/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+=== AUTO TEST REPORT | 2026-12-06T16:11:41.0417179+07:00 ===
+AUTO-ID: 20261206-161139-d0991801-c2e8677d1be2
+Loai: SESSION_STARTED
+Phien test: 577393a3dcef
+Trang thai: OBSERVED - thong tin phien test, khong phai ket luan bug
+Ghi nhan: Da nhan phien Warhammer3; theo doi tu thoi diem nay.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): e9c1a6f22eea6615ebee50e62c106bd7cbecbc746f407bbdc4940e832afceca5
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-161139-d0991801/20261206-161139-d0991801-c2e8677d1be2/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+[2026-12-06 16:16 RCA qualification] Official Lua5.0/5.1 manuals support string.find(s,pattern,init,plain). Four-argument form is NOT inherently invalid and not established root cause. V6 two-argument form is an experimental conservative variant, not proof of API correction. Strict mock forbids fourth only to enforce selected variant; not an engine compatibility test. UI native return/signature checks and per-call trace require actual runtime comparison. Source https://www.lua.org/manual/5.1/manual.html#pdf-string.find
+
+[2026-12-06 V6 ACTUAL partial PASS]
+FirstTick16:49:37 after41min load. Moon Recruit opened BEFORE Browser. All4native tabs visible, V6 Fleet helper completed native-fleet-tab-present, all3wrapper flags remain1. Recruited Cao Hung native Magistrate Yin550: treasury6000->5450, Army Founded notification, selected1/20army on map, noCTD. Bastion DangNam currently blocked by native oneLord/province/turn tooltip; not a bug, test requires nextturn. Both-objective goal remains OPEN: Bastion/Compact/Browser not yetverified.
+
+=== AUTO TEST REPORT | 2026-12-06T17:00:19.3808944+07:00 ===
+AUTO-ID: 20261206-161139-d0991801-6a771f2e20f0
+Loai: GAME_EXIT_UNKNOWN
+Phien test: 577393a3dcef
+Trang thai: OBSERVED - game da dong; chua ro nguyen nhan, khong tu ket luan crash
+Ghi nhan: Game da dong. Lua errors captured=0; repeated/limited=0.
+Ghi chu thao tac (nguoi test): 
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack
+SHA256 tham chieu tu metadata (watcher khong tu hash lai pack): e9c1a6f22eea6615ebee50e62c106bd7cbecbc746f407bbdc4940e832afceca5
+Pack warning: 
+Bang chung: reports/auto-bugs/20261206-161139-d0991801/20261206-161139-d0991801-6a771f2e20f0/report.json
+Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
+=== END AUTO TEST REPORT ===
+
+[2026-12-06 USER STOP / UPLOAD REQUEST] Stop further game tests as requested. User explicitly requires retaining ALL diagnostic scripts and logs for later checks; no cleanup/removal applied. V6 currentpack unchanged e9c1a6f22eea6615ebee50e62c106bd7cbecbc746f407bbdc4940e832afceca5. Actual Moon CaoHung Recruit PASS; Bastion blocked1lord/province/turn and not yet retested. Browser TrainingCamp description present but recruitmentcards still FAIL with healthyflags. Camp queued1turn975onlyownsave; turn2 not reached. Game exited16:59:51; no new native dump observed. Dedicated watcher stopped, diagnostic files preserved. Upload existingitem3848934392 authorized; do not claim allbugs resolved.
+
+[STEAM UPLOADED 2026-12-06 17:09:35 +07]
+User stopped testing and explicitly required retaining ALL logs/diagnostic scripts. Uploaded CURRENT total V6 as-is via official launcher UPDATE to existing item3848934392 Aulorians(v74). Source SHA256 e9c1a6f22eea6615ebee50e62c106bd7cbecbc746f407bbdc4940e832afceca5 fullrechecked;3458209652bytes. SteamAPI result1,newtime1796551775,size3458748708=pack+539056preview. Spinner finished observed; success toast not captured; remote full SHA NOTverified. No log removal, no further game testing, no addon/title/description/visibility edit. Moon CaoHung Recruit actualPASS only; Bastion/Compact notconfirmed and BuildingBrowser cards remain unresolved. Goal paused byuser. Evidence build/workshop-upload-v6-dec06/upload-request.json. No Git/LFS push.
+
+[BROWSER-CARD-001 — STATIC RESEARCH ONLY / 06-12-2026 17:30]
+Read-only research on installed pack e9c1a6f2... (no pack/game/save/launcher/Workshop/Git change). Compared Aulorian-only buildings (mc_arb_* barracks/gunners/stables/celestial/artillery/gems/terracotta, mc_agb_* settlement/walls/defence/magic-tower copies) with the base-game Cathay buildings, plus IEE/MIXER tables. For every private building level: building_units_allowed rows present and match the design (native unit -> mc_aul_ clone plus approved extra units); culture variant name/description/icon present for mc_aulorians; effects mirror the base-game buildings; units have military group wh3_main_cth plus a Moon/Compact whitelist; every unit has a no-faction default unit_variants row and its card PNG exists in the pack. No duplicate building_units_allowed keys across mod+native+IEE. So NO missing DB row found that explains empty cards; the earlier flag/whitelist hypotheses stay rejected.
+Real data observations (not proven causes): (1) the Aulorian building set contains BOTH base-game chains and private copies in the same superchain for magic tower, settlement major/minor, walls minor and defence; (2) the private artillery chain has 2 levels, so Sky Junk unlocks one tier earlier than in the base game; (3) the private magic-tower copy still enables base-game Astromancer recruitment, which v26 disabled for Moon; (4) faction=Moon + enabled=false denial rows have no base-game precedent (the base game only uses faction+true grants), so whether they actually deny anything is unverified.
+Runtime evidence so far: the browser binds private mc_arb_* buildings correctly; Training Camp/Dormitory show their description, but no unit cards appear for them even though they were UNBUILT when hovered; the built Long Vi capital shows cards. Untested differentiator: built vs unbuilt level. The diagnostic D5/D6 Lua (overrides core:event_callback and calls AddScriptEventReporter on browser building nodes) is still in the installed + Workshop pack and could interfere with native hover tooltips; it has not been ruled out.
+Next decisive tests: hover a BUILT private Training Camp; then repeat with D5/D6 diagnostic removed. Evidence: scratch analysis scripts, game script_log_061226_1608.txt MC_BROWSER_D5 lines.
+[BROWSER-CARD-001 — USER SCREENSHOT 06-12-2026] Moon at Long Vi, building browser: unbuilt private Training Camp tooltip shows name/chain/description only; NO unit card appears beside ANY building node (barracks, stables, gunners), while the hero icon from AgentList (Jade Barracks III) does appear. So UnitList(Buildings.StoredSettlementOrCharacter, PlayersFaction) returns empty for every private chain, not just Training Camp. The base-game Training Camp only has a hidden effect (IsJadeDragonFortressCity), so an empty effects section is normal; the missing part is the unit list. Re-checked offline: table versions match the base game (BUA v4, levels v3, culture variants v5, chains v10); no factionwide exclusion for Moon (only Compact has MIXER's exclusion_set_bretonnia). Root cause still unproven; next step is an in-game probe evaluating UnitList for a private vs base-game building and a clone vs base-game unit.
