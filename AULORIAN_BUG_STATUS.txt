@@ -5160,3 +5160,12 @@ the CA Launcher Mod Manager UPDATE button ("You are the creator of this mod") wa
 that machine's local pack. Machine 2 SHA check correctly stopped the test. Machine 1 re-uploaded R11 at 01:05
 (time_updated 2026-12-06T18:05:59Z, size 3458756124, CONFIRMED). Rule: Machine 2 must never press UPDATE in the
 launcher; to get a new version restart Steam or unsubscribe/subscribe and wait for Downloads to finish.
+
+[R11 TEST RESULT - 2026-12-07] BROWSER-CARD-001 RUNTIME PASS (Machine 2, release R11 SHA cf7b4e43...)
+Finished cycle 20261207-011657 (two earlier unfinished cycles had the same verdicts): BC-ALL PASS, BC-NO-NATIVE-JADE
+PASS, RECRUIT PASS, UPGRADE-MAIN PASS. Probe (Moon, 2 runs): cards=35, every private military building has cards
+(all 13 mc_arb_* levels seen plus mc_agb magic towers). Only mc_agb_ab65.../dade... are empty: private minor walls,
+which grant no units (expected). Cathay control run: cards=66, unchanged.
+Remaining known limits: private primary-settlement levels may still show no cards (links kept on purpose); leftover
+native secondary buildings in Moon regions cannot upgrade into private chains. R7 diagnostic probe is still in the
+pack and can be removed in a later release. Same 3 known non-fatal Lua errors (get_faction nil) as previous cycles.
