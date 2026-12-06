@@ -45,6 +45,19 @@ function Get-AWLogs($State) {
     }
     return @($result | Sort-Object FullName -Unique)
 }
+function Get-AWWorkshopPack($State,[string]$Name) {
+    # <library>/steamapps/common/<game> -> <library>/steamapps/workshop/content/1142710/<item>/<pack>
+    if (-not $State.GameRoot -or -not $Name) { return $null }
+    $item='3848934392'
+    $rel=Join-Path $State.ProjectRoot 'handoff/RELEASE.json'
+    if (Test-Path -LiteralPath $rel) {
+        try { $r=[IO.File]::ReadAllText($rel) | ConvertFrom-Json; if ($r.workshop_item) { $item=[string]$r.workshop_item } } catch {}
+    }
+    $steamapps=Split-Path -Parent (Split-Path -Parent $State.GameRoot)
+    $candidate=Join-Path $steamapps ('workshop/content/1142710/'+$item+'/'+$Name)
+    if (Test-Path -LiteralPath $candidate) { return $candidate }
+    return $null
+}
 function Get-AWPackInfo($State) {
     $p=Join-Path $State.ProjectRoot 'src/campaign/active-project-pack.json'
     $result=@{ HashSource='project metadata; full pack hash NOT recomputed by watcher'; MetadataPath=$p }
@@ -53,12 +66,18 @@ function Get-AWPackInfo($State) {
             $m=[IO.File]::ReadAllText($p) | ConvertFrom-Json
             $result.Metadata=$m
             $pack=Join-Path (Join-Path $State.GameRoot 'data') $m.pack
+            if (-not (Test-Path -LiteralPath $pack)) {
+                # Test machine: the pack comes from Steam Workshop, not the data folder.
+                $ws=Get-AWWorkshopPack $State $m.pack
+                if ($ws) { $pack=$ws }
+            }
             if (Test-Path -LiteralPath $pack) {
                 $f=Get-Item -LiteralPath $pack
+                $result.PackSource=$(if ($f.FullName -like '*\workshop\content\*') {'workshop'} else {'data'})
                 $result.ObservedPath=$f.FullName; $result.ObservedBytes=$f.Length
                 $result.ObservedModifiedUtc=$f.LastWriteTimeUtc.ToString('o')
                 $result.SizeMatchesMetadata=($f.Length -eq $m.bytes)
-            } else { $result.Warning='Operational pack not found at detected game path' }
+            } else { $result.Warning='Operational pack not found in game data or Steam Workshop content' }
         } catch { $result.Warning=$_.Exception.Message }
     } else { $result.Warning='Project pack metadata is missing' }
     if (-not $result.ContainsKey('ObservedPath') -and $State.GameRoot) {

@@ -143,6 +143,16 @@ Check (@(Records $s7 'BROWSER_PROBE').Count -eq 2 -and [IO.File]::ReadAllText($s
 $s7.MaxProbeRecords=2
 Append-Text $plog "[MC_BROWSER_PROBE] END run=3`n";Read-AWLogs $s7 $now.AddSeconds(11)
 Check (@(Records $s7 'BROWSER_PROBE').Count -eq 2) 'probe records are capped per watcher run'
-foreach ($q in @($s,$s2,$s3,$s4,$s5,$s6,$s7,$restarted)) {Stop-AWState $q ([datetime]::Now)}
+$wroot=Join-Path $testRoot 'workshop';$wgame=Join-Path $wroot 'lib/steamapps/common/Total War WARHAMMER III'
+foreach ($folder in @($wgame,(Join-Path $wroot 'src/campaign'),(Join-Path $wroot 'profile'),(Join-Path $wroot 'dumps'),(Join-Path $wroot 'lib/steamapps/workshop/content/1142710/3848934392'))) {[IO.Directory]::CreateDirectory($folder) | Out-Null}
+[IO.File]::WriteAllText((Join-Path $wroot 'AULORIAN_BUG_STATUS.txt'),"",[Text.UTF8Encoding]::new($false))
+Write-AWJson (Join-Path $wroot 'src/campaign/active-project-pack.json') @{pack='test.pack';bytes=12;sha256='DECLARED_TEST_HASH'}
+$s8=New-AWState -ProjectRoot $wroot -GameRoot $wgame -ProfileRoot (Join-Path $wroot 'profile') -DumpRoot (Join-Path $wroot 'dumps') -ExitGraceSeconds 5
+$noPack=Get-AWPackInfo $s8
+Check ($noPack.Warning -like 'Operational pack not found*' -and -not $noPack.ContainsKey('ObservedPath')) 'missing pack in both data and Workshop still warns'
+[IO.File]::WriteAllText((Join-Path $wroot 'lib/steamapps/workshop/content/1142710/3848934392/test.pack'),'fixture pack')
+$wsPack=Get-AWPackInfo $s8
+Check (-not $wsPack.ContainsKey('Warning') -and $wsPack.PackSource -eq 'workshop' -and $wsPack.SizeMatchesMetadata) 'Workshop pack on the test machine is found without a false warning'
+foreach ($q in @($s,$s2,$s3,$s4,$s5,$s6,$s7,$s8,$restarted)) {Stop-AWState $q ([datetime]::Now)}
 Write-AWJson (Join-Path $testRoot 'test-results.json') @{Passed=@($passed.ToArray());Count=$passed.Count;ActualGameLaunched=$false;ProjectBugStatusModified=$false}
 Write-Output "ALL PASSED: $($passed.Count). Isolated evidence: $testRoot"
