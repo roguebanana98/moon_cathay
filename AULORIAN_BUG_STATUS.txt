@@ -1967,3 +1967,10 @@ SHA256 tham chieu tu metadata (watcher khong tu hash lai pack):
 Bang chung: reports/auto-bugs/20261203-000850-51f58cff/20261203-000850-51f58cff-fb108cb66381/report.json
 Nguon tu dong: Aulorian Test Watcher. Chua phan tich nguyen nhan; khong tu danh dau bug da fix.
 === END AUTO TEST REPORT ===
+
+[BROWSER-CARD-001 — R7 PROBE INSTALLED / RUNTIME PENDING / 06-12-2026]
+Operational pack mc_agents_of_the_moon_v74_lore_flag.pack updated in place: 3458210296 bytes, SHA256 cea1bb1cb00268a10ceae7843c45b14df731e6f8b3898b8375b24e1a71f3b943 (prior e9c1a6f22eea6615ebee50e62c106bd7cbecbc746f407bbdc4940e832afceca5). Only script/campaign/mod/zzzzzzzzzzzzzzzzzzzzzz_mc_qa_runtime_state.lua changed; other 5542 payloads full readback exact; launcher unchanged. Full backup C:\Users\Admin\AppData\Local\AulorianModBackups\browser-probe-r7-20261206-174355\mc_agents_of_the_moon_v74_lore_flag.pack.
+Change: D5/D6 diagnostic tracing REMOVED (copy kept build/browser-unitlist-probe-dec06/removed-d5-d6-runtime-v6.lua); CAM-001 CharacterSelected/UnitCreated guard rule and is_uicomponent fix kept; Fleet tab trace now off. Added READ-ONLY [MC_BROWSER_PROBE]: on Building Browser open (max 3 per session) logs UnitList size for each bound building, private vs native records, clone vs native unit records, and the real unit_list/card components.
+Watcher: each probe run is appended here automatically as an AUTO TEST REPORT of kind BROWSER_PROBE with every result line.
+Verified offline only: Lua51 fixture tools/tests/aulorian-qa-runtime-r7-browser-probe.lua PASS, 36 PS5.1 watcher checks PASS, 57 Lua51 syntax checks on pack scripts. NOT engine-verified; BROWSER-CARD-001 remains OPEN.
+TEST MACHINE: the Workshop copy is still the OLD pack (e9c1a6f2...). Get the new pack onto the test machine (copy or Workshop re-upload), pull Git, run Start-Aulorian-Test.cmd BEFORE the game, open Long Vi Building Browser twice in a Moon campaign, exit normally, push this file. Steps: docs/BUILDING-BROWSER-UNITLIST-PROBE-DEC06.md.
