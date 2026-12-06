@@ -46,8 +46,8 @@
     "existing_turn_one_save_movement_repair": true,
     "custom_battle": {
       "enabled": true,
-      "faction": "cr_cth_agents_of_the_moon",
-      "menu": "Aulorians > Heroes",
+      "faction": "wh3_main_cth_cathay_mp",
+      "menu": "Grand Cathay > Heroes",
       "signature_skill_preset": [
         "Moonshadow Veil",
         "Moonlit Prey",

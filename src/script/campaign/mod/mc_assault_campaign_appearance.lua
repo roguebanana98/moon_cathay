@@ -1,7 +1,3 @@
-local function mc_qa_character(ctx,label)
-    out("[MC_QA_CHARACTER] "..label)
-    return ctx:character()
-end
 -- Bind only this subtype to the approved appearance, including existing saves.
 local SUBTYPE = "mc_assault_general"
 local FACTION = "cr_cth_agents_of_the_moon"
@@ -39,11 +35,11 @@ end)
 core:add_listener("mc_assault_appearance_turn", "FactionTurnStart", true,
     function(context) scan(context:faction()) end, true)
 for _, event in ipairs({"CharacterCreated", "CharacterFactionChangeEvent",
-                       "CharacterConvalescedOrKilled"                     }) do
+                       "CharacterConvalescedOrKilled", "CharacterSelected"}) do
     core:add_listener("mc_assault_appearance_" .. event, event,
-        function(context) return wanted(mc_qa_character(context,"mc_assault_campaign_appearance.lua:40")) end,
+        function(context) return wanted(context:character()) end,
         function(context)
-            local cqi = mc_qa_character(context,"mc_assault_campaign_appearance.lua:42"):command_queue_index()
+            local cqi = context:character():command_queue_index()
             applied[cqi] = nil
             cm:callback(function() bind(cm:get_character_by_cqi(cqi), true) end, 0.2)
         end, true)

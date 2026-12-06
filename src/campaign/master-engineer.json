@@ -33,8 +33,8 @@
   "runtime_verified": false,
   "custom_battle": {
     "enabled": true,
-    "faction": "cr_cth_agents_of_the_moon",
-    "menu": "Aulorians > Heroes",
+    "faction": "wh3_main_cth_cathay_mp",
+    "menu": "Grand Cathay > Heroes",
     "character": "mc_ordnance_master_cb_character",
     "variants": 5,
     "mounts": 4,

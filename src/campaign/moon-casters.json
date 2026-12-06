@@ -52,8 +52,8 @@
   "documentation": "docs/MOON-CASTER-SUPPORT-V23.md",
   "custom_battle": {
     "enabled": true,
-    "faction": "cr_cth_agents_of_the_moon",
-    "menu": "Aulorians > Heroes",
+    "faction": "wh3_main_cth_cathay_mp",
+    "menu": "Grand Cathay > Heroes",
     "spell_lists_pending": false,
     "spell_presets_enabled": true,
     "tidecaller_display_group": "mc_tidecaller_lore_combined",
@@ -124,29 +124,6 @@
     "skill_points_per_level_unchanged": true,
     "existing_tree_unchanged": true
   },
-  "combined_pack": "mc_agents_of_the_moon_v50_caster_buildings.pack",
-  "runtime_verified": false,
-  "building_recruitment_links": {
-    "status": "native_agent_and_subtype_availability_links_validated",
-    "buildings": [
-      {
-        "key": "wh3_main_cth_magic_tower_1",
-        "name": "Celestial Tower",
-        "settlement_tier": 3
-      },
-      {
-        "key": "wh3_main_cth_magic_tower_2",
-        "name": "Celestial Observatory",
-        "settlement_tier": 4
-      },
-      {
-        "key": "wh3_main_cth_magic_tower_3",
-        "name": "Celestial Beacon",
-        "settlement_tier": 5
-      }
-    ],
-    "faction_context": "Owner.RecordKeyIsOneOf(\"cr_cth_agents_of_the_moon\")",
-    "shared_wizard_capacity_unchanged": true,
-    "runtime_building_browser_verified": false
-  }
+  "combined_pack": "mc_moonshadow_heroes_v23_caster_support.pack",
+  "runtime_verified": false
 }
