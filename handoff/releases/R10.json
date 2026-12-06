@@ -1,0 +1,38 @@
+{
+    "release":  "R10",
+    "created_utc":  "2026-12-06T16:23:23.8980463Z",
+    "pack":  "mc_agents_of_the_moon_v74_lore_flag.pack",
+    "bytes":  3458218445,
+    "sha256":  "76da1b751e86d4bd2c0a6111b11acc64bdcca7576b8c16111c20cedd9973a884",
+    "workshop_item":  "3848934392",
+    "preview_bytes":  539056,
+    "workshop":  {
+                     "status":  "PENDING_UPLOAD",
+                     "expected_file_size":  3458757501,
+                     "checked_utc":  null,
+                     "time_updated_utc":  null,
+                     "file_size":  null
+                 },
+    "previous_release":  "R9",
+    "fixes":  [
+                  "BROWSER-CARD-001 TEST A/B (chua sua het): bo 3 duong nang cap tu Cavalry goc sang Corral rieng, de xac nhan nguyen nhan trong thẻ. Chi chuoi Corral."
+              ],
+    "checklist":  [
+                      {
+                          "id":  "BC-CORRAL",
+                          "steps":  "Campaign Moon (Huyen Ve), dung save cu duoc. Chon Long Vi (hoac thanh co o trong), mo Building Browser, xem chuoi Corral (chuong ngua Aulorian) cap I-III, doi 2 giay. Dong, mo lai 1 lan.",
+                          "expect":  "PASS neu Corral hien the unit: I = Peasant Horsemen, II = Loyalist Lancers, III = Ironclad / Elephants / Longma (ban Aulorian). FAIL neu van trong. Probe tu ghi BROWSER_PROBE."
+                      },
+                      {
+                          "id":  "BC-CONTROL",
+                          "steps":  "Cung luc do, xem 1 chuoi quan su rieng khac (vd Barracks / Training Camp / Gunners rieng).",
+                          "expect":  "Ghi lai: chuoi khac van TRONG la dung du kien (chua sua). Neu chuoi khac cung hien the thi ghi ro."
+                      },
+                      {
+                          "id":  "BC-CORRAL-RECRUIT",
+                          "steps":  "Neu co Corral rieng da xay (hoac xay Corral I): mo bang tuyen quan cua lord trong vung.",
+                          "expect":  "Tuyen duoc unit nhu truoc. SKIP neu khong co Corral."
+                      }
+                  ],
+    "notes":  "handoff/FIXES.md#r10"
+}

@@ -3821,3 +3821,23 @@ already grants the same mc_aul units through the generic units_allowed rows. 35/
 Native jade barracks under Moon has no such edge, so it shows. Recruitment is unaffected (display only).
 Fix options (not built): remove the native->private edges (breaks upgrading leftover native buildings in old saves /
 startpos regions unless replaced by a script conversion), or a one-chain A/B first.
+
+[R10 A/B TEST INSTALLED LOCAL - 2026-12-06]
+BROWSER-CARD-001 OPEN / R10_AB_TEST_INSTALLED_RUNTIME_PENDING. Removed only 3 native->private upgrade edges of the
+cavalry (Corral) chain from building_upgrades_junction .../zzzzzzzzzzzzzzzzzzzzzzzzz_mc_campaign_review (28->25 rows).
+5542 other payloads byte-identical. Pack 3458218445 bytes SHA256 76da1b751e86d4bd2c0a6111b11acc64bdcca7576b8c16111c20cedd9973a884;
+prior f89c28e5...; backup C:\Users\Admin\AppData\Local\AulorianModBackups\browser-upgrade-edge-r10-20261206-231905.
+RPFM fidelity/roundtrip/full payload readback PASS; engine not verified. Expected: Corral I-III show cards, other
+private chains stay empty. Side effect: leftover native Cavalry in Moon regions can no longer upgrade into Corral.
+
+=== RELEASE R10 | 2026-12-06T16:23:23.8980463Z ===
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack | 3458218445 bytes | SHA256 76da1b751e86d4bd2c0a6111b11acc64bdcca7576b8c16111c20cedd9973a884
+Da sua / thay doi:
+  - BROWSER-CARD-001 TEST A/B (chua sua het): bo 3 duong nang cap tu Cavalry goc sang Corral rieng, de xac nhan nguyen nhan trong thẻ. Chi chuoi Corral.
+Can test:
+  - [BC-CORRAL] Campaign Moon (Huyen Ve), dung save cu duoc. Chon Long Vi (hoac thanh co o trong), mo Building Browser, xem chuoi Corral (chuong ngua Aulorian) cap I-III, doi 2 giay. Dong, mo lai 1 lan. | Mong doi: PASS neu Corral hien the unit: I = Peasant Horsemen, II = Loyalist Lancers, III = Ironclad / Elephants / Longma (ban Aulorian). FAIL neu van trong. Probe tu ghi BROWSER_PROBE.
+  - [BC-CONTROL] Cung luc do, xem 1 chuoi quan su rieng khac (vd Barracks / Training Camp / Gunners rieng). | Mong doi: Ghi lai: chuoi khac van TRONG la dung du kien (chua sua). Neu chuoi khac cung hien the thi ghi ro.
+  - [BC-CORRAL-RECRUIT] Neu co Corral rieng da xay (hoac xay Corral I): mo bang tuyen quan cua lord trong vung. | Mong doi: Tuyen duoc unit nhu truoc. SKIP neu khong co Corral.
+Chi tiet sua o dau, nhu the nao: handoff/FIXES.md muc "## R10"
+Workshop: CHO UPLOAD item 3848934392 (kich thuoc mong doi 3458757501). May 2 chua test duoc cho toi khi Steam co ban nay.
+=== END RELEASE ===

@@ -82,3 +82,27 @@ Ngày: 2026-12-06. Pack `mc_agents_of_the_moon_v74_lore_flag.pack` (SHA256 ghi t
 - Chưa chạy trong engine. Chưa chắc dòng variant theo faction có thắng dòng theo culture không; nếu Jade Barracks gốc không hiện ra trong danh sách xây thì test này không cho kết quả.
 - Đây là thay đổi tạm để test, làm Moon có thêm một chuỗi công trình. Sẽ gỡ ở bản sau.
 - Unit gốc Jade Warriors vẫn bị cấm với Moon; công trình gốc chỉ nên hiện bản Aulorian (`mc_aul_wh3_main_cth_inf_jade_warriors_0`...).
+
+## R10
+
+Ngày: 2026-12-06. Pack `mc_agents_of_the_moon_v74_lore_flag.pack` (SHA256 ghi trong `handoff/RELEASE.json`).
+
+**Sửa gì**
+- BROWSER-CARD-001: **test A/B cho nguyên nhân tìm được ở R9**, chỉ áp cho 1 chuỗi là Corral (cavalry).
+- Giả thuyết: Building Browser chỉ hiện unit mà một cấp công trình **mở thêm** so với các công trình nâng cấp lên nó. Mỗi công trình riêng có đường nâng cấp từ công trình Cathay gốc (ví dụ Cavalry I gốc → Corral I riêng). Công trình gốc đã cho tuyển đúng các unit Aulorian đó, nên công trình riêng "không thêm gì" và bị trống thẻ. Cả 35 cấp công trình riêng có unit đều rơi vào trường hợp này.
+
+**Ở đâu**
+- Đổi 1 payload: `db/building_upgrades_junction_tables/zzzzzzzzzzzzzzzzzzzzzzzzz_mc_campaign_review`. Xóa 3 dòng, từ 28 còn 25:
+  - `wh3_main_cth_cavalry_1 → mc_arb_609fc7bb79da16a9ac`
+  - `wh3_main_cth_cavalry_2 → mc_arb_5ec5141f9a47ab6ad7`
+  - `wh3_main_cth_cavalry_3 → mc_arb_e3285d3c354a36fb98`
+- Giữ nguyên đường nâng cấp trong chính chuỗi Corral riêng (I → II → III), cũng như mọi chuỗi khác. Jade Barracks gốc của R9 vẫn còn.
+- Mã build: `build/browser-upgrade-edge-r10-dec06/build_r10.py`.
+
+**Như thế nào**
+- Mã hóa lại bảng cũ bằng RPFM khớp dữ liệu đang có (chỉ khác GUID). Payload mới giữ GUID cũ; RPFM roundtrip đủ 25 dòng; installer đọc lại SHA từng payload.
+
+**Chưa kiểm được / lưu ý**
+- Chưa chạy trong engine.
+- Nếu Corral hiện thẻ, nguyên nhân được xác nhận; khi đó sẽ sửa toàn bộ 54 đường nâng cấp, kèm script đổi các công trình gốc còn sót.
+- Trong lúc test: một Cavalry gốc còn sót trong vùng của Moon (ở save cũ) sẽ không nâng cấp sang Corral riêng được nữa.
