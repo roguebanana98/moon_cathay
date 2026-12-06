@@ -1,0 +1,15 @@
+{
+  "revision": "browser-upgrade-edge-r10-dec06",
+  "pack": "H:/SteamLibrary/steamapps/common/Total War WARHAMMER III/data/mc_agents_of_the_moon_v74_lore_flag.pack",
+  "expected_pack_sha256": "f89c28e57c31bca008ef57a840c1d8d270367649c5d610afca2ac6b99b9432e1",
+  "backup_prefix": "browser-upgrade-edge-r10",
+  "incoming_suffix": ".pack.r10-incoming",
+  "status": "BROWSER-CARD-001 OPEN / R10_AB_TEST_INSTALLED_RUNTIME_PENDING. R10 removes only the 3 native->private upgrade edges of the cavalry (Corral) chain, to test whether those edges hide the private cards. R9 native Jade Barracks test, R8 culture variants, R7 probe and CAM guard unchanged.",
+  "payloads": [
+    {
+      "target": "db/building_upgrades_junction_tables/zzzzzzzzzzzzzzzzzzzzzzzzz_mc_campaign_review",
+      "file": "H:/moon_cathay/build/browser-upgrade-edge-r10-dec06/zzzzzzzzzzzzzzzzzzzzzzzzz_mc_campaign_review.bin",
+      "prior_sha256": "6b24efac1e9f364cdd5d12976734bc7d4ce11731493e4da32bff68c4f1eba926"
+    }
+  ]
+}
