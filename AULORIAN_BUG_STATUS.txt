@@ -4233,3 +4233,8 @@ Workshop: CHO UPLOAD item 3848934392 (kich thuoc mong doi 3458756124). May 2 chu
 Steam time_updated 2026-12-06T17:32:55.0000000Z; file_size 3458756124 (mong doi 3458756124 = pack + anh preview).
 Chi kiem kich thuoc qua API cong khai; SHA256 that duoc May 2 kiem khi bat dau test.
 May 2 co the lay ban nay tu Workshop va test.
+
+=== WORKSHOP R11 | CONFIRMED | 2026-12-06T18:06:52.4777833Z ===
+Steam time_updated 2026-12-06T18:05:59.0000000Z; file_size 3458756124 (mong doi 3458756124 = pack + anh preview).
+Chi kiem kich thuoc qua API cong khai; SHA256 that duoc May 2 kiem khi bat dau test.
+May 2 co the lay ban nay tu Workshop va test.
