@@ -1,0 +1,39 @@
+{
+    "release":  "R7",
+    "created_utc":  "2026-12-06T11:07:56.1145690Z",
+    "pack":  "mc_agents_of_the_moon_v74_lore_flag.pack",
+    "bytes":  3458210296,
+    "sha256":  "cea1bb1cb00268a10ceae7843c45b14df731e6f8b3898b8375b24e1a71f3b943",
+    "workshop_item":  "3848934392",
+    "preview_bytes":  539056,
+    "workshop":  {
+                     "status":  "PENDING_UPLOAD",
+                     "expected_file_size":  3458749352,
+                     "checked_utc":  null,
+                     "time_updated_utc":  null,
+                     "file_size":  null
+                 },
+    "previous_release":  null,
+    "fixes":  [
+                  "BROWSER-CARD-001: them probe chi doc [MC_BROWSER_PROBE] de do UnitList cua Building Browser (CHUA sua loi thieu the unit)",
+                  "Go chan doan D5/D6 cu; giu nguyen guard CAM-001"
+              ],
+    "checklist":  [
+                      {
+                          "id":  "BROWSER-CARD-001",
+                          "steps":  "Vao campaign Moon, chon Long Vi, mo Building Browser, doi 2 giay, dong, mo lai lan nua",
+                          "expect":  "Trong AULORIAN_BUG_STATUS.txt co ban ghi BROWSER_PROBE (the unit van co the thieu - day la ban chan doan). Ghi FAIL neu tooltip/hover hong hon truoc"
+                      },
+                      {
+                          "id":  "CAM-001",
+                          "steps":  "Tren ban do campaign, chon vai lord/hero (ca Fleet Admiral neu co), mo bang nhan vat",
+                          "expect":  "Khong crash, khong loi Lua moi"
+                      },
+                      {
+                          "id":  "SMOKE",
+                          "steps":  "Ket thuc 2 luot, save roi load lai",
+                          "expect":  "Khong crash; save/load binh thuong"
+                      }
+                  ],
+    "notes":  "handoff/FIXES.md#r7"
+}

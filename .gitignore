@@ -28,3 +28,4 @@ Thumbs.db
 *.pak1
 *.pak2
 *.pak3
+/config/test-cycle.local.json
