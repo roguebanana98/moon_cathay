@@ -1,0 +1,4 @@
+key	icon	sort_order	show_in_ui	audio_switch	colour_hex
+#building_sets_tables;5;db/building_sets_tables/mc_moon_council_addon					
+mc_moon_council_farm	placeholder	0	false		FFFFFF
+mc_moon_council_port	placeholder	0	false		FFFFFF

@@ -1,0 +1,5 @@
+bonus_value_id	building_set	effect
+#effect_bonus_value_building_set_junctions_tables;0;db/effect_bonus_value_building_set_junctions_tables/mc_moon_council_addon		
+mod_gdp	mc_moon_council_farm	mc_moon_council_farm_income
+mod_cost	mc_moon_council_farm	mc_moon_council_farm_cost
+mod_gdp	mc_moon_council_port	mc_moon_council_port_income

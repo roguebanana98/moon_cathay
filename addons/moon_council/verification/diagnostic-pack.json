@@ -1,0 +1,12 @@
+{
+  "status": "diagnostic_only_not_the_playable_ui_release",
+  "pack": "H:\\moon_council\\dist\\diagnostics\\mc_moon_council_diag_no_ui.pack",
+  "sha256": "1a3f7e27ae4bc914133220a45ed6e8c9f7992940e2a329d9507fc3545e2561b3",
+  "bytes": 900745,
+  "payloads": 18,
+  "ui_script_present": false,
+  "ui_assets_present": false,
+  "controller_and_db_identical_to_r2": true,
+  "enable_alone_with_base_never_with_other_council_addon": true,
+  "runtime_tested": false
+}

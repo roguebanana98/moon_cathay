@@ -1,0 +1,17 @@
+{
+  "workshop_item_id": "3848934392",
+  "workshop_manifest": "3015280085252489297",
+  "pack": "mc_agents_of_the_moon_v74_lore_flag.pack",
+  "bytes": 3458267991,
+  "sha256": "d5b8372be8f3a4973d8052e85917060eaf4a10b1d0d556e42990eeb39dcc9757",
+  "index": {
+    "payloads": 5540,
+    "flags": 3,
+    "dependencies": [
+      "!b_mixer.pack",
+      "!cr_immortal_empires_expanded.pack"
+    ]
+  },
+  "verified_at_asia_saigon": "2026-12-06T03:23:11.716308+07:00",
+  "full_source_and_snapshot_sha_verified": true
+}

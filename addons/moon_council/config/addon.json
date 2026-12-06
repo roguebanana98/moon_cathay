@@ -1,0 +1,18 @@
+{
+  "name": "Moon Council",
+  "project_type": "addon",
+  "scope": "Moon Council mechanic only",
+  "proposed_pack": "mc_moon_council_dev.pack",
+  "pack_built": true,
+  "dependency": {
+    "pack": "mc_agents_of_the_moon_v74_lore_flag.pack",
+    "workshop_item_id": "3848934392",
+    "requires_original_mod": true
+  },
+  "faction_key": "cr_cth_agents_of_the_moon",
+  "culture_key": "mc_aulorians",
+  "namespace": "mc_moon_council_",
+  "proposed_save_key": "mc_moon_council_v1",
+  "integration_policy": "Develop and test separately, integrate into total mod only when requested; disable addon after merge.",
+  "automatic_install": false
+}

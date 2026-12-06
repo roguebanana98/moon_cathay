@@ -1,0 +1,12 @@
+{
+  "revision": "r2-native-ui",
+  "paths": [
+    "ui/templates/panel_frame.twui.xml",
+    "ui/templates/square_medium_text_button.twui.xml"
+  ],
+  "native_template_presence_checked": true,
+  "custom_xml_packaged": false,
+  "panel_created_only_on_click": true,
+  "launcher_delay_seconds": 2,
+  "native_engine_tested": false
+}
