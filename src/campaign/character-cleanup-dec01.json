@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-01",
+  "revision": "character-cleanup-dec01",
+  "pack": "H:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\data\\mc_agents_of_the_moon_v74_lore_flag.pack",
+  "sha256": "6d9cff7105c7d3b3bd2fcc47a8732439a1d1771221bfd8a35a2d55a5359e6904",
+  "prior_sha256": "c7020385185c03bb98755c0b69ab6fb63fcd3ec01173f136b54bc59c584f5cce",
+  "backup": "D:\\Test\\mod-backups\\character-cleanup-20261201\\live-mc_agents_of_the_moon_v74_lore_flag.pack",
+  "targets": {
+    "mc_aulorian_fleet_admiral": [
+      "mc_af_ability_admiral_broadside",
+      "mc_af_ability_admiral_sweep"
+    ],
+    "mc_bastion_general": [
+      "wh3_main_pro_character_abilities_heroic_killing_blow_2",
+      "wh_dlc07_character_abilities_heroic_killing_blow",
+      "wh_main_character_abilities_heroic_killing_blow"
+    ],
+    "mc_assault_general": [
+      "wh3_dlc24_lord_abilities_celestial_sweep"
+    ],
+    "mc_mooncourt_lord": [
+      "mc_mooncourt_lord_moon_ability_3",
+      "mc_mooncourt_lord_moon_ability_5",
+      "mc_mooncourt_lord_moon_ability_6",
+      "wh2_dlc09_spell_death_spirit_leech_bound",
+      "wh3_dlc25_spell_bound_spirit_leech",
+      "wh3_dlc25_spell_bound_spirit_leech_gunnery_school",
+      "wh3_dlc27_spell_bound_runecaller_flock_of_doom",
+      "wh3_dlc27_spell_death_spirit_leech_summoned",
+      "wh3_dlc29_passive_spell_death_spirit_leech",
+      "wh3_main_spell_bound_flock_of_doom",
+      "wh3_main_spell_bound_plague_of_rust",
+      "wh3_main_spell_bound_spirit_leech",
+      "wh3_twa08_spell_bound_spirit_leech_great_unclean_one_ror",
+      "wh_dlc03_spell_beasts_flock_of_doom",
+      "wh_dlc03_spell_beasts_flock_of_doom_upgraded",
+      "wh_dlc04_spell_death_spirit_leech_strigoi",
+      "wh_dlc08_spell_bound_flock_of_doom",
+      "wh_dlc08_spell_metal_plague_of_rust_kihar",
+      "wh_main_character_abilities_stand_your_ground",
+      "wh_main_spell_death_spirit_leech",
+      "wh_main_spell_death_spirit_leech_upgraded",
+      "wh_main_spell_metal_plague_of_rust",
+      "wh_main_spell_metal_plague_of_rust_upgraded"
+    ],
+    "mc_moon_warden": [
+      "mc_huyen_ve_moon_lantern",
+      "wh3_main_pro_character_abilities_heroic_killing_blow_2",
+      "wh_dlc07_character_abilities_heroic_killing_blow",
+      "wh_main_character_abilities_heroic_killing_blow"
+    ]
+  },
+  "removed_skill_nodes": {
+    "mc_aulorian_fleet_admiral": [
+      "mc_af_skill_node_admiral_unique_0"
+    ],
+    "mc_bastion_general": [
+      "mc_bastion_general_node_30"
+    ],
+    "mc_assault_general": [],
+    "mc_mooncourt_lord": [
+      "mc_zhao_v36_node_army_4",
+      "mc_zhao_v36_node_self_0",
+      "mc_zhao_v36_node_self_1",
+      "mc_zhao_v36_node_self_2"
+    ],
+    "mc_moon_warden": [
+      "wh3_dlc24_skill_node_cth_human_combat_4"
+    ]
+  },
+  "retained_mixed_skill_passives": [
+    {
+      "skill": "mc_af_skill_admiral_personal_1",
+      "name": "Sundering Strikes",
+      "effects": [
+        {
+          "character_skill_key": "mc_af_skill_admiral_personal_1",
+          "effect_key": "wh2_dlc10_effect_character_stat_enable_sundering_attacks",
+          "level": "1",
+          "effect_scope": "character_to_character_own",
+          "value": "1.0000"
+        }
+      ]
+    },
+    {
+      "skill": "mc_assault_general_native_skill_5",
+      "name": "Disrupting Blows",
+      "effects": [
+        {
+          "character_skill_key": "mc_assault_general_native_skill_5",
+          "effect_key": "wh_dlc15_effect_character_stat_enable_rattled_attacks",
+          "level": "1",
+          "effect_scope": "character_to_character_own",
+          "value": "1.0000"
+        }
+      ]
+    }
+  ],
+  "Thieu_Uy": {
+    "before": 4068,
+    "after": 6000,
+    "other_stats_unchanged": true
+  },
+  "Captain_CB": {
+    "common_uniform": "mc_swc_uniform_07",
+    "campaign_art_options": 2,
+    "forms": 2
+  },
+  "Da_Lien_pending": true,
+  "documentation": "docs/CHARACTER-CLEANUP-DEC01.md",
+  "art_manifest": "assets/authored/character-cards-dec01/art-manifest.json",
+  "full_design": "build/character-cleanup-dec01/design.json",
+  "validation": "build/character-cleanup-dec01/validation.json",
+  "installation": "build/character-cleanup-dec01/installation.json",
+  "runtime_verified": false
+}

@@ -1,0 +1,92 @@
+{
+  "validation": {
+    "version": 48,
+    "pack": "H:\\moon_cathay\\build\\moon-v48-zhao-campaign-model\\mc_agents_of_the_moon_v48_zhao_campaign_model.pack",
+    "sha256": "7ed64bc645c865989601f5c376c293a86858dca9bb5f528e69ec7d154a9f4991",
+    "bytes": 2172414977,
+    "payloads": 2358,
+    "base": "H:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\data\\mc_agents_of_the_moon_v47_zhao_roster.pack",
+    "base_sha256": "a4aefeddadbc6c71ddedc9ad1c32a5ad5f98fdc392b5daec817bcbec0350f5d3",
+    "added_payloads": [
+      "script/campaign/mod/mc_zhao_campaign_appearance.lua"
+    ],
+    "changed_existing_payloads": [],
+    "all_other_payloads_byte_identical": true,
+    "all_geometry_skin_weights_indices_materials_skeletons_unchanged": true,
+    "all_CB_registration_mount_links_skills_stats_scripts_other_than_new_binding_unchanged": true,
+    "full_East_Sea_preserved": true,
+    "script_sha256": "75f53db6bd3d3be709bfbe5633ee4c07e11c247bb11d4352e3196c65a1773a20",
+    "scope": {
+      "campaigns": [
+        "main_warhammer",
+        "cr_combi_expanded"
+      ],
+      "faction": "cr_cth_agents_of_the_moon",
+      "subtype": "mc_mooncourt_lord",
+      "art_set": "mc_mooncourt_lord_art",
+      "existing_save_and_new_characters": true
+    },
+    "diagnostics": {
+      "NoReferenceTableNorColumnFoundNoPak": 271,
+      "FileOverwrite": 3
+    },
+    "dependencies": [
+      "!b_mixer.pack",
+      "!cr_immortal_empires_expanded.pack"
+    ],
+    "runtime_verified": false,
+    "game_launched": false,
+    "reported_issue": "Wrong model on campaign map; cached/wrong art selection not runtime-proven as sole cause."
+  },
+  "installation": {
+    "pack": "mc_agents_of_the_moon_v48_zhao_campaign_model.pack",
+    "sha256": "7ed64bc645c865989601f5c376c293a86858dca9bb5f528e69ec7d154a9f4991",
+    "bytes": 2172414977,
+    "installed": "H:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\data\\mc_agents_of_the_moon_v48_zhao_campaign_model.pack",
+    "enabled": true,
+    "order": 63,
+    "retired_pack": "mc_agents_of_the_moon_v47_zhao_roster.pack",
+    "old_packs_retained": true,
+    "only_one_active_owned_project_pack": true,
+    "unrelated_launcher_entries_unchanged": true,
+    "launcher_backup": "H:\\moon_cathay\\build\\moon-v48-zhao-campaign-model\\launcher-before-20261127T172448Z.json",
+    "game_launched": false,
+    "runtime_visibility_unverified": true
+  },
+  "native_api_review": {
+    "source": "Installed native data_script.pack",
+    "examples": [
+      {
+        "path": "H:\\moon_cathay\\build\\zhao-campaign-model-audit\\native-reference\\script\\campaign\\wh3_main_prologue\\factions\\wh3_prologue_kislev_expedition\\wh3_prologue_kislev_expedition_stage_6.lua",
+        "sha256": "fd829a40d936df65b52af5e9b507fcfc0a002c41047347300b79661237c03434",
+        "calls": [
+          {
+            "line": 62,
+            "text": "cm:add_character_model_override(player, \"wh3_main_pro_art_set_ksl_yuri_3\");"
+          }
+        ]
+      },
+      {
+        "path": "H:\\moon_cathay\\build\\zhao-campaign-model-audit\\native-reference\\script\\campaign\\wh3_main_prologue\\factions\\wh3_prologue_kislev_expedition\\wh3_prologue_kislev_expedition_advice.lua",
+        "sha256": "f8eb59b3133b46a48990d8e78e243e5fae59f8783e5016123c2fbf574bbb6dc1",
+        "calls": [
+          {
+            "line": 711,
+            "text": "cm:add_character_model_override(player, \"wh3_main_pro_art_set_ksl_yuri_0_1\");"
+          },
+          {
+            "line": 1413,
+            "text": "cm:add_character_model_override(player, \"wh3_main_pro_art_set_ksl_yuri_0_2\");"
+          },
+          {
+            "line": 1771,
+            "text": "cm:add_character_model_override(player, \"wh3_main_pro_art_set_ksl_yuri_0_3\");"
+          }
+        ]
+      }
+    ],
+    "signature": "cm:add_character_model_override(character_interface, art_set_key)",
+    "native_runtime_test": false
+  },
+  "runtime_verified": false
+}

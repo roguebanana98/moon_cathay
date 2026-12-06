@@ -1,0 +1,20 @@
+{
+  "payload_path": "db/faction_agent_permitted_subtypes_tables/zzzzzzzzzzzzzz_mc_ancestral_compact",
+  "payload_before_sha256": "5495be243d2f411b54846d74972b9ecde1fcda3cf1919501fa1c2f8ac677afc2",
+  "payload_after_sha256": "56bd3153c7cbd68f48e01d8ebaeedde92358d95b7616d53b5c23e601101d4495",
+  "payload_relative_offsets": [
+    966,
+    1039
+  ],
+  "old_byte": 1,
+  "new_byte": 0,
+  "faction": "mixer_emp_vaults_gigasdongo",
+  "allowed_subtypes": [
+    "wh3_main_cth_lord_magistrate_yang",
+    "wh3_main_cth_lord_magistrate_yin"
+  ],
+  "all_other_rows_fields_preserved": true,
+  "db_roundtrip_verified": true,
+  "native_guid_preserved": true,
+  "runtime_verified": false
+}

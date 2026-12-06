@@ -1,0 +1,823 @@
+{
+  "network": "mc_sea_trade_iee",
+  "origin": "mc_sea_long_vi",
+  "nodes": {
+    "mc_sea_long_vi": {
+      "x": 1406,
+      "y": 281,
+      "region": "cr_combi_region_long_vi",
+      "name": "Long Vi",
+      "route": "origin"
+    },
+    "mc_sea_coastal_1": {
+      "x": 1410,
+      "y": 320,
+      "region": "cr_combi_region_long_vi",
+      "name": "Jade Coast - 1",
+      "route": "coastal",
+      "destination": false
+    },
+    "mc_sea_coastal_2": {
+      "x": 1400,
+      "y": 380,
+      "region": "cr_combi_region_long_vi",
+      "name": "Jade Coast - 2",
+      "route": "coastal",
+      "destination": false
+    },
+    "mc_sea_coastal_3": {
+      "x": 1390,
+      "y": 440,
+      "region": "cr_combi_region_long_vi",
+      "name": "Jade Coast - 3",
+      "route": "coastal",
+      "destination": false
+    },
+    "mc_sea_coastal_4": {
+      "x": 1390,
+      "y": 500,
+      "region": "wh3_main_combi_region_haichai",
+      "name": "Jade Coast - 4",
+      "route": "coastal",
+      "destination": false
+    },
+    "mc_sea_coastal_5": {
+      "x": 1380,
+      "y": 570,
+      "region": "wh3_main_combi_region_haichai",
+      "name": "Jade Coast - 5",
+      "route": "coastal",
+      "destination": false
+    },
+    "mc_sea_coastal_6": {
+      "x": 1375,
+      "y": 615,
+      "region": "wh3_main_combi_region_haichai",
+      "name": "Jade Coast - 6",
+      "route": "coastal",
+      "destination": false
+    },
+    "mc_sea_coastal_7": {
+      "x": 1352,
+      "y": 622,
+      "region": "wh3_main_combi_region_haichai",
+      "name": "Jade Coast",
+      "route": "coastal",
+      "destination": true
+    },
+    "mc_sea_southern_1": {
+      "x": 1440,
+      "y": 230,
+      "region": "cr_combi_region_long_vi",
+      "name": "Southern Sea - 1",
+      "route": "southern",
+      "destination": false
+    },
+    "mc_sea_southern_2": {
+      "x": 1445,
+      "y": 155,
+      "region": "cr_combi_region_long_vi",
+      "name": "Southern Sea - 2",
+      "route": "southern",
+      "destination": false
+    },
+    "mc_sea_southern_3": {
+      "x": 1400,
+      "y": 80,
+      "region": "cr_combi_region_long_vi",
+      "name": "Southern Sea - 3",
+      "route": "southern",
+      "destination": false
+    },
+    "mc_sea_southern_4": {
+      "x": 1330,
+      "y": 65,
+      "region": "cr_combi_region_long_vi",
+      "name": "Southern Sea - 4",
+      "route": "southern",
+      "destination": false
+    },
+    "mc_sea_southern_5": {
+      "x": 1265,
+      "y": 50,
+      "region": "cr_combi_region_long_vi",
+      "name": "Southern Sea - 5",
+      "route": "southern",
+      "destination": false
+    },
+    "mc_sea_southern_6": {
+      "x": 1200,
+      "y": 35,
+      "region": "cr_combi_region_long_vi",
+      "name": "Southern Sea - 6",
+      "route": "southern",
+      "destination": false
+    },
+    "mc_sea_southern_7": {
+      "x": 1100,
+      "y": 35,
+      "region": "wh3_main_combi_region_fu_hung",
+      "name": "Southern Sea - 7",
+      "route": "southern",
+      "destination": false
+    },
+    "mc_sea_southern_8": {
+      "x": 1000,
+      "y": 35,
+      "region": "wh3_main_combi_region_fu_hung",
+      "name": "Southern Sea - 8",
+      "route": "southern",
+      "destination": false
+    },
+    "mc_sea_southern_9": {
+      "x": 900,
+      "y": 35,
+      "region": "wh3_main_combi_region_fu_hung",
+      "name": "Southern Sea - 9",
+      "route": "southern",
+      "destination": false
+    },
+    "mc_sea_southern_10": {
+      "x": 800,
+      "y": 35,
+      "region": "wh3_main_combi_region_al_haikk",
+      "name": "Southern Sea - 10",
+      "route": "southern",
+      "destination": false
+    },
+    "mc_sea_southern_11": {
+      "x": 700,
+      "y": 40,
+      "region": "wh3_main_combi_region_al_haikk",
+      "name": "Southern Sea - 11",
+      "route": "southern",
+      "destination": false
+    },
+    "mc_sea_southern_12": {
+      "x": 600,
+      "y": 60,
+      "region": "wh3_main_combi_region_al_haikk",
+      "name": "Southern Sea - 12",
+      "route": "southern",
+      "destination": false
+    },
+    "mc_sea_southern_13": {
+      "x": 540,
+      "y": 125,
+      "region": "wh3_main_combi_region_al_haikk",
+      "name": "Southern Sea - 13",
+      "route": "southern",
+      "destination": false
+    },
+    "mc_sea_southern_14": {
+      "x": 480,
+      "y": 185,
+      "region": "wh3_main_combi_region_lashiek",
+      "name": "Southern Sea - 14",
+      "route": "southern",
+      "destination": false
+    },
+    "mc_sea_southern_15": {
+      "x": 420,
+      "y": 230,
+      "region": "wh3_main_combi_region_lashiek",
+      "name": "Southern Sea - 15",
+      "route": "southern",
+      "destination": false
+    },
+    "mc_sea_southern_16": {
+      "x": 448,
+      "y": 315,
+      "region": "wh3_main_combi_region_lashiek",
+      "name": "Southern Sea",
+      "route": "southern",
+      "destination": true
+    },
+    "mc_sea_overseas_1": {
+      "x": 1440,
+      "y": 230,
+      "region": "cr_combi_region_long_vi",
+      "name": "Ocean Passage - 1",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_2": {
+      "x": 1445,
+      "y": 155,
+      "region": "cr_combi_region_long_vi",
+      "name": "Ocean Passage - 2",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_3": {
+      "x": 1400,
+      "y": 80,
+      "region": "cr_combi_region_long_vi",
+      "name": "Ocean Passage - 3",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_4": {
+      "x": 1330,
+      "y": 65,
+      "region": "cr_combi_region_long_vi",
+      "name": "Ocean Passage - 4",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_5": {
+      "x": 1265,
+      "y": 50,
+      "region": "cr_combi_region_long_vi",
+      "name": "Ocean Passage - 5",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_6": {
+      "x": 1200,
+      "y": 35,
+      "region": "cr_combi_region_long_vi",
+      "name": "Ocean Passage - 6",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_7": {
+      "x": 1100,
+      "y": 35,
+      "region": "wh3_main_combi_region_fu_hung",
+      "name": "Ocean Passage - 7",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_8": {
+      "x": 1000,
+      "y": 35,
+      "region": "wh3_main_combi_region_fu_hung",
+      "name": "Ocean Passage - 8",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_9": {
+      "x": 900,
+      "y": 35,
+      "region": "wh3_main_combi_region_fu_hung",
+      "name": "Ocean Passage - 9",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_10": {
+      "x": 800,
+      "y": 35,
+      "region": "wh3_main_combi_region_al_haikk",
+      "name": "Ocean Passage - 10",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_11": {
+      "x": 700,
+      "y": 40,
+      "region": "wh3_main_combi_region_al_haikk",
+      "name": "Ocean Passage - 11",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_12": {
+      "x": 600,
+      "y": 60,
+      "region": "wh3_main_combi_region_al_haikk",
+      "name": "Ocean Passage - 12",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_13": {
+      "x": 540,
+      "y": 125,
+      "region": "wh3_main_combi_region_al_haikk",
+      "name": "Ocean Passage - 13",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_14": {
+      "x": 480,
+      "y": 185,
+      "region": "wh3_main_combi_region_lashiek",
+      "name": "Ocean Passage - 14",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_15": {
+      "x": 420,
+      "y": 230,
+      "region": "wh3_main_combi_region_lashiek",
+      "name": "Ocean Passage - 15",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_16": {
+      "x": 385,
+      "y": 300,
+      "region": "wh3_main_combi_region_lashiek",
+      "name": "Ocean Passage - 16",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_17": {
+      "x": 300,
+      "y": 330,
+      "region": "wh3_main_combi_region_lashiek",
+      "name": "Ocean Passage - 17",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_18": {
+      "x": 300,
+      "y": 390,
+      "region": "wh3_main_combi_region_lothern",
+      "name": "Ocean Passage - 18",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_19": {
+      "x": 280,
+      "y": 455,
+      "region": "wh3_main_combi_region_lothern",
+      "name": "Ocean Passage - 19",
+      "route": "overseas",
+      "destination": false
+    },
+    "mc_sea_overseas_20": {
+      "x": 254,
+      "y": 513,
+      "region": "wh3_main_combi_region_lothern",
+      "name": "Ocean Passage",
+      "route": "overseas",
+      "destination": true
+    }
+  },
+  "routes": [
+    {
+      "key": "coastal",
+      "name": "Jade Coast",
+      "region": "wh3_main_combi_region_haichai",
+      "rate": 1.8,
+      "destination": "mc_sea_coastal_7",
+      "contract": "mc_sea_coastal_contract"
+    },
+    {
+      "key": "southern",
+      "name": "Southern Sea",
+      "region": "wh3_main_combi_region_lashiek",
+      "rate": 2.5,
+      "destination": "mc_sea_southern_16",
+      "contract": "mc_sea_southern_contract"
+    },
+    {
+      "key": "overseas",
+      "name": "Ocean Passage",
+      "region": "wh3_main_combi_region_lothern",
+      "rate": 3.2,
+      "destination": "mc_sea_overseas_20",
+      "contract": "mc_sea_overseas_contract"
+    }
+  ],
+  "edges": [
+    {
+      "from_key": "mc_sea_long_vi",
+      "to_key": "mc_sea_coastal_1",
+      "region": "cr_combi_region_long_vi"
+    },
+    {
+      "from_key": "mc_sea_coastal_1",
+      "to_key": "mc_sea_coastal_2",
+      "region": "cr_combi_region_long_vi"
+    },
+    {
+      "from_key": "mc_sea_coastal_2",
+      "to_key": "mc_sea_coastal_3",
+      "region": "cr_combi_region_long_vi"
+    },
+    {
+      "from_key": "mc_sea_coastal_3",
+      "to_key": "mc_sea_coastal_4",
+      "region": "wh3_main_combi_region_haichai"
+    },
+    {
+      "from_key": "mc_sea_coastal_4",
+      "to_key": "mc_sea_coastal_5",
+      "region": "wh3_main_combi_region_haichai"
+    },
+    {
+      "from_key": "mc_sea_coastal_5",
+      "to_key": "mc_sea_coastal_6",
+      "region": "wh3_main_combi_region_haichai"
+    },
+    {
+      "from_key": "mc_sea_coastal_6",
+      "to_key": "mc_sea_coastal_7",
+      "region": "wh3_main_combi_region_haichai"
+    },
+    {
+      "from_key": "mc_sea_long_vi",
+      "to_key": "mc_sea_southern_1",
+      "region": "cr_combi_region_long_vi"
+    },
+    {
+      "from_key": "mc_sea_southern_1",
+      "to_key": "mc_sea_southern_2",
+      "region": "cr_combi_region_long_vi"
+    },
+    {
+      "from_key": "mc_sea_southern_2",
+      "to_key": "mc_sea_southern_3",
+      "region": "cr_combi_region_long_vi"
+    },
+    {
+      "from_key": "mc_sea_southern_3",
+      "to_key": "mc_sea_southern_4",
+      "region": "cr_combi_region_long_vi"
+    },
+    {
+      "from_key": "mc_sea_southern_4",
+      "to_key": "mc_sea_southern_5",
+      "region": "cr_combi_region_long_vi"
+    },
+    {
+      "from_key": "mc_sea_southern_5",
+      "to_key": "mc_sea_southern_6",
+      "region": "cr_combi_region_long_vi"
+    },
+    {
+      "from_key": "mc_sea_southern_6",
+      "to_key": "mc_sea_southern_7",
+      "region": "wh3_main_combi_region_fu_hung"
+    },
+    {
+      "from_key": "mc_sea_southern_7",
+      "to_key": "mc_sea_southern_8",
+      "region": "wh3_main_combi_region_fu_hung"
+    },
+    {
+      "from_key": "mc_sea_southern_8",
+      "to_key": "mc_sea_southern_9",
+      "region": "wh3_main_combi_region_fu_hung"
+    },
+    {
+      "from_key": "mc_sea_southern_9",
+      "to_key": "mc_sea_southern_10",
+      "region": "wh3_main_combi_region_al_haikk"
+    },
+    {
+      "from_key": "mc_sea_southern_10",
+      "to_key": "mc_sea_southern_11",
+      "region": "wh3_main_combi_region_al_haikk"
+    },
+    {
+      "from_key": "mc_sea_southern_11",
+      "to_key": "mc_sea_southern_12",
+      "region": "wh3_main_combi_region_al_haikk"
+    },
+    {
+      "from_key": "mc_sea_southern_12",
+      "to_key": "mc_sea_southern_13",
+      "region": "wh3_main_combi_region_al_haikk"
+    },
+    {
+      "from_key": "mc_sea_southern_13",
+      "to_key": "mc_sea_southern_14",
+      "region": "wh3_main_combi_region_lashiek"
+    },
+    {
+      "from_key": "mc_sea_southern_14",
+      "to_key": "mc_sea_southern_15",
+      "region": "wh3_main_combi_region_lashiek"
+    },
+    {
+      "from_key": "mc_sea_southern_15",
+      "to_key": "mc_sea_southern_16",
+      "region": "wh3_main_combi_region_lashiek"
+    },
+    {
+      "from_key": "mc_sea_long_vi",
+      "to_key": "mc_sea_overseas_1",
+      "region": "cr_combi_region_long_vi"
+    },
+    {
+      "from_key": "mc_sea_overseas_1",
+      "to_key": "mc_sea_overseas_2",
+      "region": "cr_combi_region_long_vi"
+    },
+    {
+      "from_key": "mc_sea_overseas_2",
+      "to_key": "mc_sea_overseas_3",
+      "region": "cr_combi_region_long_vi"
+    },
+    {
+      "from_key": "mc_sea_overseas_3",
+      "to_key": "mc_sea_overseas_4",
+      "region": "cr_combi_region_long_vi"
+    },
+    {
+      "from_key": "mc_sea_overseas_4",
+      "to_key": "mc_sea_overseas_5",
+      "region": "cr_combi_region_long_vi"
+    },
+    {
+      "from_key": "mc_sea_overseas_5",
+      "to_key": "mc_sea_overseas_6",
+      "region": "cr_combi_region_long_vi"
+    },
+    {
+      "from_key": "mc_sea_overseas_6",
+      "to_key": "mc_sea_overseas_7",
+      "region": "wh3_main_combi_region_fu_hung"
+    },
+    {
+      "from_key": "mc_sea_overseas_7",
+      "to_key": "mc_sea_overseas_8",
+      "region": "wh3_main_combi_region_fu_hung"
+    },
+    {
+      "from_key": "mc_sea_overseas_8",
+      "to_key": "mc_sea_overseas_9",
+      "region": "wh3_main_combi_region_fu_hung"
+    },
+    {
+      "from_key": "mc_sea_overseas_9",
+      "to_key": "mc_sea_overseas_10",
+      "region": "wh3_main_combi_region_al_haikk"
+    },
+    {
+      "from_key": "mc_sea_overseas_10",
+      "to_key": "mc_sea_overseas_11",
+      "region": "wh3_main_combi_region_al_haikk"
+    },
+    {
+      "from_key": "mc_sea_overseas_11",
+      "to_key": "mc_sea_overseas_12",
+      "region": "wh3_main_combi_region_al_haikk"
+    },
+    {
+      "from_key": "mc_sea_overseas_12",
+      "to_key": "mc_sea_overseas_13",
+      "region": "wh3_main_combi_region_al_haikk"
+    },
+    {
+      "from_key": "mc_sea_overseas_13",
+      "to_key": "mc_sea_overseas_14",
+      "region": "wh3_main_combi_region_lashiek"
+    },
+    {
+      "from_key": "mc_sea_overseas_14",
+      "to_key": "mc_sea_overseas_15",
+      "region": "wh3_main_combi_region_lashiek"
+    },
+    {
+      "from_key": "mc_sea_overseas_15",
+      "to_key": "mc_sea_overseas_16",
+      "region": "wh3_main_combi_region_lashiek"
+    },
+    {
+      "from_key": "mc_sea_overseas_16",
+      "to_key": "mc_sea_overseas_17",
+      "region": "wh3_main_combi_region_lashiek"
+    },
+    {
+      "from_key": "mc_sea_overseas_17",
+      "to_key": "mc_sea_overseas_18",
+      "region": "wh3_main_combi_region_lothern"
+    },
+    {
+      "from_key": "mc_sea_overseas_18",
+      "to_key": "mc_sea_overseas_19",
+      "region": "wh3_main_combi_region_lothern"
+    },
+    {
+      "from_key": "mc_sea_overseas_19",
+      "to_key": "mc_sea_overseas_20",
+      "region": "wh3_main_combi_region_lothern"
+    }
+  ],
+  "max_active": 3,
+  "max_cargo": 600,
+  "patrol_radius": 35,
+  "patrol_min_units": 8,
+  "patrol_min_strength": 0.6,
+  "patrol_min_movement": 50,
+  "active_pack": "mc_agents_of_the_moon_v66_shared_maritime.pack",
+  "implementation": {
+    "status": "shared culture implementation installed; runtime unverified",
+    "network": "mc_sea_trade_iee",
+    "routes": [
+      {
+        "key": "coastal",
+        "name": "Jade Coast",
+        "region": "wh3_main_combi_region_haichai",
+        "rate": 1.8,
+        "destination": "mc_sea_coastal_7",
+        "contract": "mc_sea_coastal_contract"
+      },
+      {
+        "key": "southern",
+        "name": "Southern Sea",
+        "region": "wh3_main_combi_region_lashiek",
+        "rate": 2.5,
+        "destination": "mc_sea_southern_16",
+        "contract": "mc_sea_southern_contract"
+      },
+      {
+        "key": "overseas",
+        "name": "Ocean Passage",
+        "region": "wh3_main_combi_region_lothern",
+        "rate": 3.2,
+        "destination": "mc_sea_overseas_20",
+        "contract": "mc_sea_overseas_contract"
+      }
+    ],
+    "active_limit": 3,
+    "cargo_limit": 600,
+    "merchant_commander": "native Caravan Master; autonomous CARAVAN force",
+    "events": [
+      "storm",
+      "pirates",
+      "blockade",
+      "shortage",
+      "rescue",
+      "contraband"
+    ],
+    "admiral_roles": [
+      "local patrol near the next waypoint",
+      "presence at reopened destination port"
+    ],
+    "patrol_radius": 35,
+    "min_units": 8,
+    "min_average_strength": 0.6,
+    "min_movement_percent": 50,
+    "patrol_cost": "all remaining movement",
+    "reward": "100 Admiral experience per serviced delivered voyage, once; maritime reputation 0-20",
+    "native_contract_payout": true,
+    "no_passive_gold_or_xp": true,
+    "not_implemented": [
+      "full-voyage escort",
+      "Fleet Admiral battle reinforcement",
+      "ship-exclusive troop selection"
+    ],
+    "all_v64_payloads_byte_identical": true,
+    "lua_tests": 38,
+    "runtime_verified": false,
+    "geography": "IEE sea-region bounding boxes; tile passability not verified",
+    "new_campaign_required": true,
+    "scope": "all factions whose culture is mc_aulorians",
+    "common_origin": "cr_combi_region_long_vi",
+    "origin_node": "mc_sea_long_vi",
+    "origin_ownership_required": false,
+    "origin_owner_or_siege_does_not_gate_dispatch": true,
+    "active_limit_scope": "per faction",
+    "separate_faction_state": [
+      "cargo",
+      "treasury",
+      "reputation",
+      "journeys",
+      "dilemma tokens",
+      "patrol assignments",
+      "slot modifier"
+    ],
+    "legacy_Moon_save_key_preserved": "mc_maritime_trade_v65",
+    "other_faction_save_key": "mc_maritime_trade_v65_<faction key>",
+    "owner_context_restored_after_nested_and_async_callbacks": true,
+    "other_cultures_native_caravans_unchanged": true,
+    "existing_routes_rates_troops_skills_models_unchanged": true,
+    "newly_enabled_factions_may_need_new_campaign": true,
+    "full_output_checksum_readback": false,
+    "active_limit_base": 1,
+    "active_limit_progression": "+1 per maritime charter technology, maximum3 per faction",
+    "active_pack": "mc_agents_of_the_moon_v70_maritime_technology.pack"
+  },
+  "validation_report": "build/moon-v70-maritime-technology/validation.json",
+  "ivory_road_removal": {
+    "version": 68,
+    "status": "built; not installed",
+    "scope": "all mc_aulorians factions",
+    "removed_land_registration_members": [
+      "mc_aul_198cedb5c19664cec6e8",
+      "mc_aul_2f3667833a9efa5bbe0a",
+      "mc_aul_cafcc258e8a003f68daf"
+    ],
+    "maritime_preserved": true,
+    "Cathay_unchanged": true,
+    "new_campaign_required_for_network_reinitialisation": true,
+    "old_save_forced_migration": false
+  },
+  "display_name": "The Maritime Silk Road",
+  "display_name_revision": {
+    "version": 69,
+    "status": "built; not installed",
+    "display_labels_only": true,
+    "network_and_save_keys_unchanged": true
+  },
+  "active_limit_progression": {
+    "base": 1,
+    "per_charter_technology": 1,
+    "maximum": 3,
+    "technologies": [
+      "mc_sea_merchant_convoy_charters",
+      "mc_sea_expanded_merchant_fleet"
+    ]
+  },
+  "maritime_technologies": [
+    {
+      "old": "wh3_main_tech_cth_19",
+      "key": "mc_sea_navigators_academy",
+      "name": "Navigators' Academy",
+      "legacy_effects": [
+        {
+          "effect": "wh3_main_effect_caravan_scouts",
+          "scope": "faction_to_character_own_unseen",
+          "value": 20.0
+        },
+        {
+          "effect": "wh3_main_faction_xp_increase_generals_cth_caravan_master",
+          "scope": "faction_to_faction_own_unseen",
+          "value": -3.0
+        }
+      ]
+    },
+    {
+      "old": "wh3_main_tech_cth_40",
+      "key": "mc_sea_merchant_convoy_charters",
+      "name": "Merchant Convoy Charters",
+      "legacy_effects": [
+        {
+          "effect": "wh3_cp1_effect_cth_caravan_additional_unit_reward_scripted",
+          "scope": "faction_to_faction_own_unseen",
+          "value": -1.0
+        },
+        {
+          "effect": "wh3_dlc24_effect_cth_caravan_mod_active_caravans",
+          "scope": "faction_to_faction_own_unseen",
+          "value": -1.0
+        }
+      ]
+    },
+    {
+      "old": "wh3_main_tech_cth_61",
+      "key": "mc_sea_overseas_trade_agreements",
+      "name": "Overseas Trade Agreements",
+      "legacy_effects": [
+        {
+          "effect": "wh3_main_effect_caravan_cargo_capacity",
+          "scope": "faction_to_character_own_unseen",
+          "value": -10.0
+        },
+        {
+          "effect": "wh3_main_effect_caravan_cargo_value",
+          "scope": "faction_to_character_own_unseen",
+          "value": -10.0
+        }
+      ]
+    },
+    {
+      "old": "wh3_main_tech_cth_70",
+      "key": "mc_sea_expanded_merchant_fleet",
+      "name": "Expanded Merchant Fleet",
+      "legacy_effects": [
+        {
+          "effect": "wh3_dlc24_effect_cth_caravan_mod_active_caravans",
+          "scope": "faction_to_faction_own_unseen",
+          "value": -1.0
+        },
+        {
+          "effect": "wh3_main_effect_caravan_cargo_capacity",
+          "scope": "faction_to_character_own_unseen",
+          "value": -20.0
+        }
+      ]
+    }
+  ],
+  "compass": {
+    "direction": "mc_compass_monsoon_winds",
+    "name": "Monsoon Winds",
+    "cargo_capacity_percent": 20,
+    "sale_value_percent": 20,
+    "caravan_master_recruit_rank": 1,
+    "Aulorians_only": true,
+    "native_Cathay_desert_retained": true
+  },
+  "technology_revision": {
+    "version": 70,
+    "status": "built; not installed",
+    "native_economic_effects_only_once": true,
+    "legacy_completed_research_conversion": true,
+    "legacy_partial_research_progress_not_transferred": true,
+    "old_compass_selection_may_require_manual_reselect": true,
+    "port_relief_and_reinforcement_deferred": true
+  },
+  "latest_built_pack": "mc_agents_of_the_moon_v73_fleet_upkeep.pack",
+  "latest_built_version": 73,
+  "latest_build_installed": false,
+  "patrol_raiding_exclusion": {
+    "land_raid": true,
+    "sea_raid": true,
+    "existing_patrol_readiness_requirements_unchanged": true,
+    "implementation": "tools/templates/aulorian-maritime-trade-v72.lua"
+  }
+}

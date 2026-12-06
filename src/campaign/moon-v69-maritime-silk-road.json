@@ -1,0 +1,94 @@
+{
+  "version": 69,
+  "pack": "mc_agents_of_the_moon_v69_maritime_silk_road.pack",
+  "bytes": 2614676790,
+  "sha256": "ac1d65c2844c3e91ea95a8c9376cb730276091134da0d2dd08b5277f9bf14707",
+  "build": "build/moon-v69-maritime-silk-road",
+  "distribution": "dist/moon-v69-maritime-silk-road",
+  "status": "built in project; not installed",
+  "base_for_future_updates": true,
+  "installed_version": 66,
+  "no_data_copy": true,
+  "no_launcher_changes": true,
+  "display_name": "The Maritime Silk Road",
+  "design": {
+    "version": 69,
+    "display_name": "The Maritime Silk Road",
+    "paths": [
+      "db/effect_bundles_tables/zzzzzzzzzz_mc_maritime_trade",
+      "text/db/zzzzzzzzzz_mc_maritime_trade.loc"
+    ],
+    "changes": [
+      {
+        "path": "db/effect_bundles_tables/zzzzzzzzzz_mc_maritime_trade",
+        "key": "mc_sea_active_limit",
+        "field": "localised_title",
+        "before": "Maritime Trade",
+        "after": "The Maritime Silk Road"
+      },
+      {
+        "path": "text/db/zzzzzzzzzz_mc_maritime_trade.loc",
+        "key": "effect_bundles_localised_title_mc_sea_active_limit",
+        "field": "text",
+        "before": "Maritime Trade",
+        "after": "The Maritime Silk Road"
+      },
+      {
+        "path": "text/db/zzzzzzzzzz_mc_maritime_trade.loc",
+        "key": "incidents_localised_title_mc_sea_introduction",
+        "field": "text",
+        "before": "Maritime Trade",
+        "after": "The Maritime Silk Road"
+      }
+    ],
+    "display_labels_only": true,
+    "DB_roundtrip_passed": true,
+    "all_record_keys_preserved": true,
+    "all_gameplay_values_preserved": true,
+    "Lua_unchanged": true,
+    "Cathay_localisation_unchanged": true,
+    "generic_Caravans_UI_retained": true,
+    "diagnostics": {
+      "NoReferenceTableNorColumnFoundNoPak": 401,
+      "FileOverwrite": 2
+    },
+    "issues": [],
+    "not_installed": true,
+    "runtime_UI_verified": false
+  },
+  "validation": {
+    "version": 69,
+    "pack": "H:\\moon_cathay\\build\\moon-v69-maritime-silk-road\\mc_agents_of_the_moon_v69_maritime_silk_road.pack",
+    "bytes": 2614676790,
+    "sha256": "ac1d65c2844c3e91ea95a8c9376cb730276091134da0d2dd08b5277f9bf14707",
+    "base_version": 68,
+    "base_sha256": "00eb7d0a7645dd501bf7de91331768dbfb77822e94d83351715c11af3a8204e3",
+    "base_fully_authenticated": true,
+    "full_write_stream_checksum_verified": true,
+    "index_and_all_changed_payload_readback_verified": true,
+    "full_output_reread": false,
+    "changed_existing_payloads": [
+      "db/effect_bundles_tables/zzzzzzzzzz_mc_maritime_trade",
+      "text/db/zzzzzzzzzz_mc_maritime_trade.loc"
+    ],
+    "added_payloads": [],
+    "all_other_payloads_byte_identical": true,
+    "monsters_and_maritime_preserved": true,
+    "dependencies": [
+      "!b_mixer.pack",
+      "!cr_immortal_empires_expanded.pack"
+    ],
+    "diagnostics": {
+      "NoReferenceTableNorColumnFoundNoPak": 401,
+      "FileOverwrite": 2
+    },
+    "not_installed": true,
+    "launcher_unchanged": true,
+    "game_launched": false,
+    "runtime_verified": false,
+    "new_campaign_required_for_network_reinitialisation": true,
+    "display_name": "The Maritime Silk Road",
+    "rename_requires_new_campaign": false,
+    "new_campaign_requirement_scope": "Inherited V68 land-network removal only; this rename does not change network IDs or saves"
+  }
+}

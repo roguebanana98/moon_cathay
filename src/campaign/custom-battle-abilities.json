@@ -1,0 +1,574 @@
+{
+  "version": 54,
+  "active_pack": "mc_agents_of_the_moon_v54_cb_abilities.pack",
+  "reviewed": [
+    {
+      "character": "edh_heinrich_cb",
+      "units": [
+        "edh_heinrich_cb"
+      ]
+    },
+    {
+      "character": "edh_sariwa",
+      "units": [
+        "edh_sariwa"
+      ]
+    },
+    {
+      "character": "mc_da_lien_human",
+      "units": [
+        "mc_da_lien_human"
+      ]
+    },
+    {
+      "character": "mc_pyromancer_human",
+      "units": [
+        "mc_pyromancer_human"
+      ]
+    },
+    {
+      "character": "mc_astral_weaver_human",
+      "units": [
+        "mc_astral_weaver_human"
+      ]
+    },
+    {
+      "character": "mc_tidecaller_human",
+      "units": [
+        "mc_tidecaller_human"
+      ]
+    },
+    {
+      "character": "mc_da_anh_human",
+      "units": [
+        "mc_da_anh_human"
+      ]
+    },
+    {
+      "character": "mc_moon_warden_human",
+      "units": [
+        "mc_moon_warden_human"
+      ]
+    },
+    {
+      "character": "mc_ordnance_master_cb_character",
+      "units": [
+        "Luke_cth_master_engineer",
+        "Luke_cth_master_engineer_02",
+        "Luke_cth_master_engineer_03",
+        "Luke_cth_master_engineer_04",
+        "Luke_cth_master_engineer_05"
+      ]
+    },
+    {
+      "character": "mc_mooncourt_lord_cb",
+      "units": [
+        "mc_mooncourt_lord_human",
+        "mc_mooncourt_lord_jade_longma",
+        "mc_mooncourt_lord_warhorse"
+      ]
+    },
+    {
+      "character": "mc_moonveil_adept_cb",
+      "units": [
+        "mc_moonveil_adept_human",
+        "mc_moonveil_adept_sky_lantern",
+        "mc_moonveil_adept_warhorse"
+      ]
+    },
+    {
+      "character": "mc_assault_general_cb",
+      "units": [
+        "mc_assault_general_great_stag",
+        "mc_assault_general_human",
+        "mc_assault_general_warhorse"
+      ]
+    },
+    {
+      "character": "mc_bastion_general_cb",
+      "units": [
+        "mc_bastion_general_celestial_lion",
+        "mc_bastion_general_human",
+        "mc_bastion_general_longma",
+        "mc_bastion_general_warhorse"
+      ]
+    }
+  ],
+  "additions": [
+    {
+      "ability": "wh_main_character_abilities_heroic_killing_blow",
+      "land_unit": "edh_heinrich_cb",
+      "culture": "*",
+      "character": "edh_heinrich_cb",
+      "campaign_skill": "edh_heinrich_skill_h12",
+      "enable_effect": "wh_main_effect_ability_enable_heroic_killing_blow",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_deadly_onslaught",
+      "land_unit": "edh_heinrich_cb",
+      "culture": "*",
+      "character": "edh_heinrich_cb",
+      "campaign_skill": "edh_heinrich_skill_h27",
+      "enable_effect": "wh_main_effect_ability_enable_deadly_onslaught",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_foe_seeker",
+      "land_unit": "edh_heinrich_cb",
+      "culture": "*",
+      "character": "edh_heinrich_cb",
+      "campaign_skill": "edh_heinrich_skill_h22",
+      "enable_effect": "wh_main_effect_ability_enable_foe-seeker",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_rally",
+      "land_unit": "edh_heinrich_cb",
+      "culture": "*",
+      "character": "edh_heinrich_cb",
+      "campaign_skill": "edh_heinrich_skill_h35",
+      "enable_effect": "wh_main_effect_ability_enable_rally",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_stand_your_ground",
+      "land_unit": "edh_heinrich_cb",
+      "culture": "*",
+      "character": "edh_heinrich_cb",
+      "campaign_skill": "edh_heinrich_skill_h40",
+      "enable_effect": "wh_main_effect_ability_enable_stand_your_ground",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_lord_passive_hold_the_line",
+      "land_unit": "edh_heinrich_cb",
+      "culture": "*",
+      "character": "edh_heinrich_cb",
+      "campaign_skill": "edh_heinrich_skill_h04",
+      "enable_effect": "wh_main_effect_ability_enable_hold_the_line",
+      "requires_effect_enabling": "true",
+      "source_type": "passive"
+    },
+    {
+      "ability": "wh_main_character_passive_evasion",
+      "land_unit": "edh_sariwa",
+      "culture": "*",
+      "character": "edh_sariwa",
+      "campaign_skill": "edh_sariwa_skill_s10",
+      "enable_effect": "wh_main_effect_ability_enable_evasion",
+      "requires_effect_enabling": "true",
+      "source_type": "passive"
+    },
+    {
+      "ability": "wh_main_character_abilities_heroic_killing_blow",
+      "land_unit": "mc_moon_warden_human",
+      "culture": "*",
+      "character": "mc_moon_warden_human",
+      "campaign_skill": "wh2_main_skill_hef_alastar_unique_heroic_killing_blow",
+      "enable_effect": "wh_main_effect_ability_enable_heroic_killing_blow",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_foe_seeker",
+      "land_unit": "mc_moon_warden_human",
+      "culture": "*",
+      "character": "mc_moon_warden_human",
+      "campaign_skill": "wh_main_skill_all_all_self_foe-seeker",
+      "enable_effect": "wh_main_effect_ability_enable_foe-seeker",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_rally",
+      "land_unit": "mc_moon_warden_human",
+      "culture": "*",
+      "character": "mc_moon_warden_human",
+      "campaign_skill": "wh_main_skill_all_lord_battle_rally",
+      "enable_effect": "wh_main_effect_ability_enable_rally",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_stand_your_ground",
+      "land_unit": "mc_moon_warden_human",
+      "culture": "*",
+      "character": "mc_moon_warden_human",
+      "campaign_skill": "wh_main_skill_all_lord_battle_stand_your_ground",
+      "enable_effect": "wh_main_effect_ability_enable_stand_your_ground",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_hero_passive_extra_powder",
+      "land_unit": "Luke_cth_master_engineer",
+      "culture": "*",
+      "character": "mc_ordnance_master_cb_character",
+      "campaign_skill": "wh_main_skill_dwf_engineer_self_extra_powder",
+      "enable_effect": "wh_main_effect_ability_enable_extra_powder",
+      "requires_effect_enabling": "true",
+      "source_type": "passive"
+    },
+    {
+      "ability": "wh_main_hero_passive_extra_powder",
+      "land_unit": "Luke_cth_master_engineer_02",
+      "culture": "*",
+      "character": "mc_ordnance_master_cb_character",
+      "campaign_skill": "wh_main_skill_dwf_engineer_self_extra_powder",
+      "enable_effect": "wh_main_effect_ability_enable_extra_powder",
+      "requires_effect_enabling": "true",
+      "source_type": "passive"
+    },
+    {
+      "ability": "wh_main_hero_passive_extra_powder",
+      "land_unit": "Luke_cth_master_engineer_03",
+      "culture": "*",
+      "character": "mc_ordnance_master_cb_character",
+      "campaign_skill": "wh_main_skill_dwf_engineer_self_extra_powder",
+      "enable_effect": "wh_main_effect_ability_enable_extra_powder",
+      "requires_effect_enabling": "true",
+      "source_type": "passive"
+    },
+    {
+      "ability": "wh_main_hero_passive_extra_powder",
+      "land_unit": "Luke_cth_master_engineer_04",
+      "culture": "*",
+      "character": "mc_ordnance_master_cb_character",
+      "campaign_skill": "wh_main_skill_dwf_engineer_self_extra_powder",
+      "enable_effect": "wh_main_effect_ability_enable_extra_powder",
+      "requires_effect_enabling": "true",
+      "source_type": "passive"
+    },
+    {
+      "ability": "wh_main_hero_passive_extra_powder",
+      "land_unit": "Luke_cth_master_engineer_05",
+      "culture": "*",
+      "character": "mc_ordnance_master_cb_character",
+      "campaign_skill": "wh_main_skill_dwf_engineer_self_extra_powder",
+      "enable_effect": "wh_main_effect_ability_enable_extra_powder",
+      "requires_effect_enabling": "true",
+      "source_type": "passive"
+    },
+    {
+      "ability": "wh_main_character_abilities_heroic_killing_blow",
+      "land_unit": "mc_assault_general_great_stag",
+      "culture": "*",
+      "character": "mc_assault_general_cb",
+      "campaign_skill": "wh2_main_skill_hef_alastar_unique_heroic_killing_blow",
+      "enable_effect": "wh_main_effect_ability_enable_heroic_killing_blow",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_heroic_killing_blow",
+      "land_unit": "mc_assault_general_human",
+      "culture": "*",
+      "character": "mc_assault_general_cb",
+      "campaign_skill": "wh2_main_skill_hef_alastar_unique_heroic_killing_blow",
+      "enable_effect": "wh_main_effect_ability_enable_heroic_killing_blow",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_heroic_killing_blow",
+      "land_unit": "mc_assault_general_warhorse",
+      "culture": "*",
+      "character": "mc_assault_general_cb",
+      "campaign_skill": "wh2_main_skill_hef_alastar_unique_heroic_killing_blow",
+      "enable_effect": "wh_main_effect_ability_enable_heroic_killing_blow",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_foe_seeker",
+      "land_unit": "mc_assault_general_great_stag",
+      "culture": "*",
+      "character": "mc_assault_general_cb",
+      "campaign_skill": "wh_main_skill_all_all_self_foe-seeker",
+      "enable_effect": "wh_main_effect_ability_enable_foe-seeker",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_foe_seeker",
+      "land_unit": "mc_assault_general_human",
+      "culture": "*",
+      "character": "mc_assault_general_cb",
+      "campaign_skill": "wh_main_skill_all_all_self_foe-seeker",
+      "enable_effect": "wh_main_effect_ability_enable_foe-seeker",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_foe_seeker",
+      "land_unit": "mc_assault_general_warhorse",
+      "culture": "*",
+      "character": "mc_assault_general_cb",
+      "campaign_skill": "wh_main_skill_all_all_self_foe-seeker",
+      "enable_effect": "wh_main_effect_ability_enable_foe-seeker",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_rally",
+      "land_unit": "mc_assault_general_great_stag",
+      "culture": "*",
+      "character": "mc_assault_general_cb",
+      "campaign_skill": "wh_main_skill_all_lord_battle_rally",
+      "enable_effect": "wh_main_effect_ability_enable_rally",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_rally",
+      "land_unit": "mc_assault_general_human",
+      "culture": "*",
+      "character": "mc_assault_general_cb",
+      "campaign_skill": "wh_main_skill_all_lord_battle_rally",
+      "enable_effect": "wh_main_effect_ability_enable_rally",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_rally",
+      "land_unit": "mc_assault_general_warhorse",
+      "culture": "*",
+      "character": "mc_assault_general_cb",
+      "campaign_skill": "wh_main_skill_all_lord_battle_rally",
+      "enable_effect": "wh_main_effect_ability_enable_rally",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_stand_your_ground",
+      "land_unit": "mc_assault_general_great_stag",
+      "culture": "*",
+      "character": "mc_assault_general_cb",
+      "campaign_skill": "wh_main_skill_all_lord_battle_stand_your_ground",
+      "enable_effect": "wh_main_effect_ability_enable_stand_your_ground",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_stand_your_ground",
+      "land_unit": "mc_assault_general_human",
+      "culture": "*",
+      "character": "mc_assault_general_cb",
+      "campaign_skill": "wh_main_skill_all_lord_battle_stand_your_ground",
+      "enable_effect": "wh_main_effect_ability_enable_stand_your_ground",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_stand_your_ground",
+      "land_unit": "mc_assault_general_warhorse",
+      "culture": "*",
+      "character": "mc_assault_general_cb",
+      "campaign_skill": "wh_main_skill_all_lord_battle_stand_your_ground",
+      "enable_effect": "wh_main_effect_ability_enable_stand_your_ground",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_heroic_killing_blow",
+      "land_unit": "mc_bastion_general_celestial_lion",
+      "culture": "*",
+      "character": "mc_bastion_general_cb",
+      "campaign_skill": "wh2_main_skill_hef_alastar_unique_heroic_killing_blow",
+      "enable_effect": "wh_main_effect_ability_enable_heroic_killing_blow",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_heroic_killing_blow",
+      "land_unit": "mc_bastion_general_human",
+      "culture": "*",
+      "character": "mc_bastion_general_cb",
+      "campaign_skill": "wh2_main_skill_hef_alastar_unique_heroic_killing_blow",
+      "enable_effect": "wh_main_effect_ability_enable_heroic_killing_blow",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_heroic_killing_blow",
+      "land_unit": "mc_bastion_general_longma",
+      "culture": "*",
+      "character": "mc_bastion_general_cb",
+      "campaign_skill": "wh2_main_skill_hef_alastar_unique_heroic_killing_blow",
+      "enable_effect": "wh_main_effect_ability_enable_heroic_killing_blow",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_heroic_killing_blow",
+      "land_unit": "mc_bastion_general_warhorse",
+      "culture": "*",
+      "character": "mc_bastion_general_cb",
+      "campaign_skill": "wh2_main_skill_hef_alastar_unique_heroic_killing_blow",
+      "enable_effect": "wh_main_effect_ability_enable_heroic_killing_blow",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_foe_seeker",
+      "land_unit": "mc_bastion_general_celestial_lion",
+      "culture": "*",
+      "character": "mc_bastion_general_cb",
+      "campaign_skill": "wh_main_skill_all_all_self_foe-seeker",
+      "enable_effect": "wh_main_effect_ability_enable_foe-seeker",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_foe_seeker",
+      "land_unit": "mc_bastion_general_human",
+      "culture": "*",
+      "character": "mc_bastion_general_cb",
+      "campaign_skill": "wh_main_skill_all_all_self_foe-seeker",
+      "enable_effect": "wh_main_effect_ability_enable_foe-seeker",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_foe_seeker",
+      "land_unit": "mc_bastion_general_longma",
+      "culture": "*",
+      "character": "mc_bastion_general_cb",
+      "campaign_skill": "wh_main_skill_all_all_self_foe-seeker",
+      "enable_effect": "wh_main_effect_ability_enable_foe-seeker",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_foe_seeker",
+      "land_unit": "mc_bastion_general_warhorse",
+      "culture": "*",
+      "character": "mc_bastion_general_cb",
+      "campaign_skill": "wh_main_skill_all_all_self_foe-seeker",
+      "enable_effect": "wh_main_effect_ability_enable_foe-seeker",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_rally",
+      "land_unit": "mc_bastion_general_celestial_lion",
+      "culture": "*",
+      "character": "mc_bastion_general_cb",
+      "campaign_skill": "wh_main_skill_all_lord_battle_rally",
+      "enable_effect": "wh_main_effect_ability_enable_rally",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_rally",
+      "land_unit": "mc_bastion_general_human",
+      "culture": "*",
+      "character": "mc_bastion_general_cb",
+      "campaign_skill": "wh_main_skill_all_lord_battle_rally",
+      "enable_effect": "wh_main_effect_ability_enable_rally",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_rally",
+      "land_unit": "mc_bastion_general_longma",
+      "culture": "*",
+      "character": "mc_bastion_general_cb",
+      "campaign_skill": "wh_main_skill_all_lord_battle_rally",
+      "enable_effect": "wh_main_effect_ability_enable_rally",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_rally",
+      "land_unit": "mc_bastion_general_warhorse",
+      "culture": "*",
+      "character": "mc_bastion_general_cb",
+      "campaign_skill": "wh_main_skill_all_lord_battle_rally",
+      "enable_effect": "wh_main_effect_ability_enable_rally",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_stand_your_ground",
+      "land_unit": "mc_bastion_general_celestial_lion",
+      "culture": "*",
+      "character": "mc_bastion_general_cb",
+      "campaign_skill": "wh_main_skill_all_lord_battle_stand_your_ground",
+      "enable_effect": "wh_main_effect_ability_enable_stand_your_ground",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_stand_your_ground",
+      "land_unit": "mc_bastion_general_human",
+      "culture": "*",
+      "character": "mc_bastion_general_cb",
+      "campaign_skill": "wh_main_skill_all_lord_battle_stand_your_ground",
+      "enable_effect": "wh_main_effect_ability_enable_stand_your_ground",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_stand_your_ground",
+      "land_unit": "mc_bastion_general_longma",
+      "culture": "*",
+      "character": "mc_bastion_general_cb",
+      "campaign_skill": "wh_main_skill_all_lord_battle_stand_your_ground",
+      "enable_effect": "wh_main_effect_ability_enable_stand_your_ground",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    },
+    {
+      "ability": "wh_main_character_abilities_stand_your_ground",
+      "land_unit": "mc_bastion_general_warhorse",
+      "culture": "*",
+      "character": "mc_bastion_general_cb",
+      "campaign_skill": "wh_main_skill_all_lord_battle_stand_your_ground",
+      "enable_effect": "wh_main_effect_ability_enable_stand_your_ground",
+      "requires_effect_enabling": "true",
+      "source_type": "active"
+    }
+  ],
+  "moonveil_exemptions": [
+    {
+      "unit": "mc_moonveil_adept_human",
+      "ability": "wh_main_character_passive_evasion",
+      "reason": "Approved V52: retain six Light spells/one Exorcism only; no free extras restored"
+    },
+    {
+      "unit": "mc_moonveil_adept_sky_lantern",
+      "ability": "wh_main_character_passive_evasion",
+      "reason": "Approved V52: retain six Light spells/one Exorcism only; no free extras restored"
+    },
+    {
+      "unit": "mc_moonveil_adept_warhorse",
+      "ability": "wh_main_character_passive_evasion",
+      "reason": "Approved V52: retain six Light spells/one Exorcism only; no free extras restored"
+    },
+    {
+      "unit": "mc_moonveil_adept_human",
+      "ability": "wh_main_character_abilities_arcane_conduit",
+      "reason": "Approved V52: retain six Light spells/one Exorcism only; no free extras restored"
+    },
+    {
+      "unit": "mc_moonveil_adept_sky_lantern",
+      "ability": "wh_main_character_abilities_arcane_conduit",
+      "reason": "Approved V52: retain six Light spells/one Exorcism only; no free extras restored"
+    },
+    {
+      "unit": "mc_moonveil_adept_warhorse",
+      "ability": "wh_main_character_abilities_arcane_conduit",
+      "reason": "Approved V52: retain six Light spells/one Exorcism only; no free extras restored"
+    }
+  ],
+  "new_abilities_created": false,
+  "native_costs_and_enable_conditions_preserved": true,
+  "runtime_verified": false
+}

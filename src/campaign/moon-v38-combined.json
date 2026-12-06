@@ -1,0 +1,58 @@
+{
+  "version": 38,
+  "pack": "mc_moonshadow_heroes_v38_combined.pack",
+  "sha256": "379eca24869800fd612bf473c753da6e77d6716734266c15d9d5cfc2a82b4b8f",
+  "bytes": 1379337765,
+  "enabled": true,
+  "order": 65,
+  "sources": [
+    {
+      "pack": "mc_moonshadow_heroes_v37_zhao_cb_fix.pack",
+      "sha256": "da1d0ffe06b5ea210b55e1941bc43ed609dcbfda2680bc84209e8a4b1d2df2c1",
+      "bytes": 1307123794,
+      "payloads": 1408,
+      "preserved_payloads": 1408
+    },
+    {
+      "pack": "mc_moon_hide_onyx_crowmen_v1.pack",
+      "sha256": "8683b190ce867b9c6daf40e519d448bfb14409ec3183777e6b2644a92211480b",
+      "bytes": 1155,
+      "payloads": 5,
+      "preserved_payloads": 2
+    },
+    {
+      "pack": "mc_privy_falcons_v2.pack",
+      "sha256": "94e2ebee6b27625f47410806eb8c42778156cb046413ef7974969eff4cb0cc28",
+      "bytes": 25396354,
+      "payloads": 126,
+      "preserved_payloads": 123
+    },
+    {
+      "pack": "mc_moon_celestial_reskin_v1.pack",
+      "sha256": "04c5f3c1eca1a1014fca385a2e3ce262301bca28dce497eec2e0baeff256aee6",
+      "bytes": 46818112,
+      "payloads": 49,
+      "preserved_payloads": 46
+    }
+  ],
+  "source_payloads_byte_identical": true,
+  "base_payloads_changed": 0,
+  "added_payloads": 171,
+  "dependencies": [
+    "!b_mixer.pack",
+    "!cr_immortal_empires_expanded.pack"
+  ],
+  "war_drum_changed": false,
+  "war_drum_scope_pending": true,
+  "retired_enabled_addons": [
+    "mc_moon_celestial_reskin_v1.pack",
+    "mc_moon_hide_onyx_crowmen_v1.pack",
+    "mc_moonshadow_heroes_v37_zhao_cb_fix.pack",
+    "mc_privy_falcons_v2.pack"
+  ],
+  "runtime_verified": false,
+  "game_launched": false,
+  "git_pushed": false,
+  "lfs_added": false,
+  "default_workflow": "Build future Moon updates into the combined mod; do not deploy a separate addon unless user requests it."
+}

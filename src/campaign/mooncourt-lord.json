@@ -1,7 +1,7 @@
 {
   "pack": "mc_moonshadow_heroes_v34_yuan_bo_lord.pack",
   "key": "mc_mooncourt_lord",
-  "display_name": "Zhao Yixuan",
+  "display_name": "Mooncourt Magister",
   "classification": "regular_repeatable_lord",
   "faction": "cr_cth_agents_of_the_moon",
   "recruitment_category": "wh3_dlc24_cth_celestial_general",
@@ -41,5 +41,9 @@
     "native_geometry_and_four_lods_unchanged": true
   },
   "skill_redesign": "Moon/water/fire proposal not yet applied; original WWD skills preserved",
-  "integration_documentation": "docs/ZHAO-YUAN-BO-INTEGRATION-V34.md"
+  "integration_documentation": "docs/ZHAO-YUAN-BO-INTEGRATION-V34.md",
+  "previous_display_name": "Zhao Yixuan",
+  "active_complete_pack": "mc_agents_of_the_moon_v55_mooncourt_magister.pack",
+  "name_update_version": 55,
+  "name_update_document": "docs/MOONCOURT-MAGISTER-NAME-V55.md"
 }

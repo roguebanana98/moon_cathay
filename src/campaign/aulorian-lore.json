@@ -1,0 +1,61 @@
+{
+  "canon_status": "approved user canon; expanded text implemented in V74 candidate, not installed",
+  "language": "English in game",
+  "creation": {
+    "people": "Born of the Moon Mother",
+    "gifts": [
+      "rice",
+      "lunar calendar",
+      "feng shui"
+    ],
+    "Water_God": "Brought forth by the Moon Mother during drought/famine to guide water management and irrigation",
+    "Fire_God": "Brought forth by the Moon Mother to protect the people from beasts"
+  },
+  "shared_faith": [
+    "Moon Mother",
+    "Water God",
+    "Fire God"
+  ],
+  "factions": {
+    "Agents_of_the_Moon": {
+      "capital": "Long Vi",
+      "role": "religious/cultural authorities at a major economic port",
+      "leader": "Huyen Ve"
+    },
+    "The_Ancestral_Compact": {
+      "capital": "Dai Loa",
+      "role": "alliance of old western noble houses; military centre",
+      "other_region": "Preenn",
+      "leader": "Thieu Uy",
+      "companion": "Sariwa"
+    }
+  },
+  "politics": "Rivalry for domestic influence; shared religion; no assumed civil war",
+  "barrier": {
+    "creator": "unknown",
+    "purpose": "unknown",
+    "creation_date": "not established",
+    "fall": "unexplained event at campaign opening",
+    "Moon_Mother_protection": "belief, not established fact",
+    "physical_mechanic_implemented": false
+  },
+  "implementation": {
+    "pack": "mc_agents_of_the_moon_v74_lore_flag.pack",
+    "installed": false,
+    "source_base_sha256": "7a3a763afe53fcba96b7b19a2427e5f2d5db86f95f8ced5f72348ed7b4f076b4",
+    "unit_forms": 77,
+    "building_variants": 224,
+    "CB_unique_forms": 72,
+    "private_description_routes": true,
+    "existing_leader_identity_model_stats_and_refuge_preserved": true,
+    "Compact_leader_internal_subtype": "edh_heinrich_cb",
+    "Compact_leader_display_name": "Thieu Uy",
+    "Compact_leader_identity": 515,
+    "flag_path": "ui/flags/mc_ancestral_compact",
+    "flag_assets": 6,
+    "uniform_colours_unchanged": true,
+    "static_portraits_and_silent_heraldic_media": true,
+    "runtime_verified": false,
+    "report": "src/campaign/moon-v74-lore-flag.json"
+  }
+}

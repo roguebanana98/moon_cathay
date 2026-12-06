@@ -1,0 +1,97 @@
+{
+  "name": "Moon Celestial Guard approved gold reskin",
+  "pack": "mc_moon_celestial_reskin_v1.pack",
+  "faction": "cr_cth_agents_of_the_moon",
+  "implemented_units": [
+    "wh3_main_cth_inf_dragon_guard_0",
+    "wh3_main_cth_inf_dragon_guard_crossbowmen_0",
+    "wh3_main_cth_cav_jade_longma_riders_0"
+  ],
+  "pending_unit": "wh3_dlc24_cth_veh_zhangu_war_drum",
+  "pending_reason": "Driver battle_personality references a global variants key. Need explicit scope choice before global driver change; no global override or clone unit introduced.",
+  "source": "D:\\Test\\moon_cathay\\build\\moon-celestial-reskin-v1\\approved-live-source.blend",
+  "source_sha256": "56760f251cd4caa38d6c6e7f163980b53e697d7649fa1a0f7ad01f2dc57df0ed",
+  "approved_model": "DEER24 Celestial Guard Reskin V2 body05 with its displayed head, exact live visible options",
+  "head_options": 1,
+  "body_options": 1,
+  "features": [
+    "gold armour with dark ground and red/white cloth",
+    "exact mirrored left eye and eyelids",
+    "eyepatch and strap removed; neckguard kept",
+    "front waist dragon removed",
+    "fitted belt"
+  ],
+  "excluded_hidden_objects": [
+    "cth_celestial_guard_head_01.004",
+    "cth_celestial_guard_head_02",
+    "cth_dragon_iron_human_head_01"
+  ],
+  "export_underbelt_fit": {
+    "object": "cth_celestial_guard_body_01.004",
+    "vertices": [
+      3527,
+      3536,
+      3545,
+      3557,
+      4275,
+      4284,
+      4294,
+      4305,
+      4321,
+      4322,
+      4324,
+      4325,
+      4335,
+      4337,
+      4339,
+      4340
+    ],
+    "reason": "upper skirt tucked beneath tighter belt after halberd idle inspection",
+    "source_file_unchanged": true,
+    "UV_weights_unchanged": true
+  },
+  "unchanged": [
+    "stats",
+    "abilities",
+    "recruitment",
+    "animations",
+    "native weapon/shield choices and pivots",
+    "Longma model",
+    "native cards",
+    "other factions",
+    "RoR",
+    "Ancestral Warriors",
+    "War Drum"
+  ],
+  "four_lods": true,
+  "head_triangles": [
+    6826,
+    3407,
+    1703,
+    850
+  ],
+  "body_triangles": [
+    11031,
+    5513,
+    2756,
+    1374
+  ],
+  "sha256": "04c5f3c1eca1a1014fca385a2e3ce262301bca28dce497eec2e0baeff256aee6",
+  "bytes": 46818112,
+  "enabled": false,
+  "review_frames": 57,
+  "native_equipment_slots_exact": true,
+  "runtime_verified": false,
+  "known_limits": [
+    "Minor waist/cloth intersection visible under some native poses; not a perfect clipping claim",
+    "Longma flight root-relative presentation/fit and all transitions require runtime inspection",
+    "Eye patch boundary skin seam may remain at close-up; no facial animation completeness claim"
+  ],
+  "game_launched": false,
+  "git_pushed": false,
+  "lfs_added": false,
+  "active_combined_pack": "mc_moonshadow_heroes_v38_combined.pack",
+  "active_combined_sha256": "379eca24869800fd612bf473c753da6e77d6716734266c15d9d5cfc2a82b4b8f",
+  "standalone_pack_enabled": false,
+  "status": "included_in_v38_combined_enabled_runtime_unverified"
+}

@@ -1,0 +1,89 @@
+{
+  "validation": {
+    "version": 57,
+    "pack": "H:\\moon_cathay\\build\\moon-v57-character-kits\\mc_agents_of_the_moon_v57_character_kits.pack",
+    "sha256": "553d5a0047496052396e5fa60e402b4be574150df10a4637c2caee3e873c22d3",
+    "bytes": 2314015614,
+    "base": "H:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\data\\mc_agents_of_the_moon_v56_elephants.pack",
+    "changed_existing_payloads": [
+      "db/units_custom_battle_permissions_tables/zzzz_mc_moon_building_previews"
+    ],
+    "added_payloads": [
+      "db/unit_abilities_tables/zzzzzzz_mc_v57_character_kits",
+      "db/unit_special_abilities_tables/zzzzzzz_mc_v57_character_kits",
+      "db/effects_tables/zzzzzzz_mc_v57_character_kits",
+      "db/effect_bonus_value_unit_ability_junctions_tables/zzzzzzz_mc_v57_character_kits",
+      "db/ancillaries_tables/zzzzzzz_mc_v57_character_kits",
+      "db/ancillary_info_tables/zzzzzzz_mc_v57_character_kits",
+      "db/ancillary_to_effects_tables/zzzzzzz_mc_v57_character_kits",
+      "db/ancillaries_included_agent_subtypes_tables/zzzzzzz_mc_v57_character_kits",
+      "db/ancillary_to_included_agents_tables/zzzzzzz_mc_v57_character_kits",
+      "db/battle_set_piece_armies_characters_tables/zzzzzzz_mc_v57_character_kits",
+      "db/battle_set_piece_armies_characters_items_tables/zzzzzzz_mc_v57_character_kits",
+      "db/names_tables/zzzzzzz_mc_v57_character_kits",
+      "db/land_units_to_unit_abilites_junctions_tables/zzzzzzz_mc_v57_character_kits",
+      "db/unit_ability_superseded_abilities_sets_tables/zzzzzzz_mc_v57_character_kits",
+      "db/unit_ability_superseded_abilities_set_elements_tables/zzzzzzz_mc_v57_character_kits",
+      "db/special_ability_to_auto_deactivate_flags_tables/zzzzzzz_mc_v57_character_kits",
+      "db/special_ability_to_invalid_usage_flags_tables/zzzzzzz_mc_v57_character_kits",
+      "db/special_ability_to_invalid_target_flags_tables/zzzzzzz_mc_v57_character_kits",
+      "db/special_ability_to_special_ability_phase_junctions_tables/zzzzzzz_mc_v57_character_kits",
+      "db/unit_abilities_to_additional_ui_effects_juncs_tables/zzzzzzz_mc_v57_character_kits",
+      "text/db/zzzzzzz_mc_v57_character_kits.loc"
+    ],
+    "all_other_existing_payloads_byte_identical": true,
+    "roundtrip_passed": true,
+    "diagnostics": {
+      "NoReferenceTableNorColumnFoundNoPak": 294,
+      "FileOverwrite": 3
+    },
+    "item_options": 28,
+    "private_abilities": 35,
+    "core_upgrades": 4,
+    "mount_repairs": 3,
+    "supersession_rules": 5,
+    "existing_character_forms": 27,
+    "character_types": 14,
+    "dependencies": [
+      "!b_mixer.pack",
+      "!cr_immortal_empires_expanded.pack"
+    ],
+    "no_game_launch": true,
+    "runtime_verified": false
+  },
+  "semantic_validation": {
+    "passed": true,
+    "private_abilities_mechanically_equal_to_native": 35,
+    "conditional_flags_preserved": true,
+    "native_phases_shared": true,
+    "no_duplicate_item_and_direct_routes": true,
+    "paid_CB_core_upgrades": 4,
+    "mount_links_exactly_scoped": 3,
+    "original_items_retained": true,
+    "no_new_units_or_extra_roster_permission": true,
+    "only_one_existing_permission_field_changed": true,
+    "private_native_supersession_rules": 5,
+    "checkbox_mutual_exclusion_not_runtime_verified": true,
+    "campaign_skill_trees_and_inventory_grants_unchanged": true,
+    "approved_Moonveil_lore_and_omissions_preserved": true,
+    "models_stats_scripts_recruitment_preserved": true,
+    "runtime_verified": false
+  },
+  "installation": {
+    "pack": "mc_agents_of_the_moon_v57_character_kits.pack",
+    "sha256": "553d5a0047496052396e5fa60e402b4be574150df10a4637c2caee3e873c22d3",
+    "bytes": 2314015614,
+    "installed": "H:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\data\\mc_agents_of_the_moon_v57_character_kits.pack",
+    "enabled": true,
+    "order": 63,
+    "retired_pack": "mc_agents_of_the_moon_v56_elephants.pack",
+    "old_packs_retained": true,
+    "one_active_owned_project_pack": true,
+    "unrelated_launcher_entries_unchanged": true,
+    "launcher_backup": "H:\\moon_cathay\\build\\moon-v57-character-kits\\launcher-before-20261128T045933Z.json",
+    "distribution_build_hardlinked": true,
+    "game_copy_independent": true,
+    "game_launched": false,
+    "runtime_verified": false
+  }
+}

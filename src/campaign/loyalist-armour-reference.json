@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-01",
+  "status": "reference analysis saved; second material preview made; not approved or installed",
+  "analysis": "H:\\moon_cathay\\docs\\LOYALIST-ARMOUR-NINE-VIEW-REFERENCE.md",
+  "references": [
+    {
+      "id": 1,
+      "name": "01-front",
+      "path": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\references-nine-views\\01-front.png",
+      "size": [
+        325,
+        627
+      ]
+    },
+    {
+      "id": 2,
+      "name": "02-side-sword-arm",
+      "path": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\references-nine-views\\02-side-sword-arm.png",
+      "size": [
+        353,
+        543
+      ]
+    },
+    {
+      "id": 3,
+      "name": "03-front-oblique",
+      "path": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\references-nine-views\\03-front-oblique.png",
+      "size": [
+        386,
+        640
+      ]
+    },
+    {
+      "id": 4,
+      "name": "04-low-front",
+      "path": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\references-nine-views\\04-low-front.png",
+      "size": [
+        309,
+        433
+      ]
+    },
+    {
+      "id": 5,
+      "name": "05-top",
+      "path": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\references-nine-views\\05-top.png",
+      "size": [
+        342,
+        371
+      ]
+    },
+    {
+      "id": 6,
+      "name": "06-high-oblique-a",
+      "path": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\references-nine-views\\06-high-oblique-a.png",
+      "size": [
+        302,
+        483
+      ]
+    },
+    {
+      "id": 7,
+      "name": "07-high-oblique-b",
+      "path": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\references-nine-views\\07-high-oblique-b.png",
+      "size": [
+        369,
+        435
+      ]
+    },
+    {
+      "id": 8,
+      "name": "08-back",
+      "path": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\references-nine-views\\08-back.png",
+      "size": [
+        237,
+        460
+      ]
+    },
+    {
+      "id": 9,
+      "name": "09-low-back",
+      "path": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\references-nine-views\\09-low-back.png",
+      "size": [
+        275,
+        454
+      ]
+    }
+  ],
+  "reference_contact_sheet": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\references-nine-views\\nine-views-contact-sheet.jpg",
+  "constraints": [
+    "standalone preview only",
+    "retain original Loyalist mesh, shapes, equipment, UV, normals, weights, rig and visibility",
+    "no new geometry inferred from the nine references",
+    "rejected geometry-study blends v1-v4 must not be reused"
+  ],
+  "critical_observations": [
+    "Upper shoulder caps are broad curved bronze-brown ornamental pieces above dark steel biceps lamellae; not all-black shoulders or large cylindrical bands.",
+    "Black steel retains grey lead highlights; bronze/gold is worn with brown recesses, not clean bright yellow.",
+    "Burgundy woven fabric at sleeves, waist, side cloth and rear cloak; softer highlights than metal.",
+    "Reference back cloak is one large flared sheet with sparse small gold motifs, not narrow red strips; not added to current mesh.",
+    "Small front lamellar flap overlays the larger dark decorated textile apron.",
+    "Gold is concentrated at upper shoulders, rims, clasps, buckle and selected lower-panel motifs, not across the abdomen.",
+    "Reference geometry and current Loyalist geometry differ; material preview does not claim to reproduce absent pieces.",
+    "Camera angles are qualitative; no exact physical dimensions or true 3D angles inferred from uncalibrated images."
+  ],
+  "latest_preview": {
+    "date": "2026-12-01",
+    "scene": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\loyalist-shoulders-reference-fit-preview.blend",
+    "source": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\loyalist-shoulder-floral-material-v1.blend",
+    "source_sha256": "48232892ba335be5fa80e46c376c6dcd890978c9c4b69ba5e7373613613f6fd7",
+    "source_unchanged": true,
+    "status": "shoulder shape preview revised and visually compared; not approved or installed",
+    "authorization": "User explicitly requested correcting shoulder shape, proportion, placement and curvature and rendering comparable reference views; supersedes materials-only restriction for these caps only",
+    "parameters": {
+      "measurement_frame": "posed anatomical shoulder frame, not raw rest coordinates",
+      "transverse_width": 0.125,
+      "longitudinal_length": 0.285,
+      "inner_edge_at_ends": 0.125,
+      "inner_edge_at_middle": 0.14,
+      "arch_apex_above_shoulder_joint": 0.125,
+      "front_arch_drop": 0.12,
+      "back_arch_drop": 0.13,
+      "outer_edge_drop": 0.035,
+      "thickness": 0.003
+    },
+    "support_fitted_vertices": 0,
+    "support_max_raise_m": 0,
+    "skin_inverse_max_error_m": 6.638758568603507e-07,
+    "posed_target_roundtrip_error_m": 5.630359884860982e-07,
+    "sides": [
+      {
+        "side": "right",
+        "measurement_frame": "posed anatomical shoulder frame",
+        "original_bounds": [
+          [
+            -0.29023878419305893,
+            -0.14335634998915348,
+            -0.042448997497558594
+          ],
+          [
+            -0.07138833808051492,
+            0.10697140113609294,
+            0.13666951656341553
+          ]
+        ],
+        "new_bounds": [
+          [
+            -0.26499006190738594,
+            -0.13500001358649233,
+            -0.023552224613565764
+          ],
+          [
+            -0.12714688220069553,
+            0.1500000150961025,
+            0.12497716060591357
+          ]
+        ],
+        "transverse_span_ratio": 0.6298510336862848,
+        "longitudinal_span_ratio": 1.1385075262390738
+      },
+      {
+        "side": "left",
+        "measurement_frame": "posed anatomical shoulder frame",
+        "original_bounds": [
+          [
+            0.06139112117744494,
+            -0.14199111703107903,
+            -0.039084672927856445
+          ],
+          [
+            0.2875035884247401,
+            0.11662692388572538,
+            0.13709330558776855
+          ]
+        ],
+        "new_bounds": [
+          [
+            0.12714688220069528,
+            -0.13500001358649238,
+            -0.023552224613565764
+          ],
+          [
+            0.26499006190738605,
+            0.15000001509610236,
+            0.12497716060591357
+          ]
+        ],
+        "transverse_span_ratio": 0.609622199893711,
+        "longitudinal_span_ratio": 1.1020113974735324
+      }
+    ],
+    "changed_vertex_count": 2808,
+    "changed_components": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "local_underlayer_fit_components": [
+      33,
+      38,
+      39,
+      53,
+      54,
+      55,
+      56
+    ],
+    "local_underlayer_fitted_vertices": [
+      4610,
+      4611,
+      4612,
+      4613,
+      4614,
+      4616,
+      4617,
+      4618,
+      4621,
+      4647,
+      4649,
+      4650,
+      4651,
+      4652,
+      4653,
+      4654,
+      4655,
+      4656,
+      4657,
+      4658,
+      4659,
+      4660,
+      4661,
+      4662,
+      4663,
+      4664,
+      4667,
+      4668,
+      4669,
+      4670,
+      4671,
+      4700,
+      4701,
+      4703,
+      4704,
+      4705,
+      4706,
+      4725,
+      4726,
+      4727,
+      4728,
+      4729,
+      4730,
+      4731,
+      4732,
+      4733,
+      4734,
+      4736,
+      4737,
+      4738,
+      4767,
+      4769,
+      4770,
+      4771,
+      4772,
+      4773,
+      4774,
+      4775,
+      4776,
+      4777,
+      4778,
+      4779,
+      4780,
+      4781,
+      4782,
+      4783,
+      4784,
+      4785,
+      4786,
+      4787,
+      4788,
+      4791,
+      4792,
+      4824,
+      4825,
+      4827,
+      4828,
+      4829,
+      4830,
+      4831,
+      4832,
+      4833,
+      4834,
+      4835
+    ],
+    "local_underlayer_fit_count": 84,
+    "biceps_upper_edge_seated_vertices": 84,
+    "all_non_shoulder_vertices_unchanged": true,
+    "all_other_meshes_unchanged": true,
+    "cap_surface_subdivided_only": true,
+    "subdivision_cuts": 3,
+    "non_cap_topology_UV_weights_unchanged": true,
+    "new_cap_UV_weights_interpolated_from_original": true,
+    "original_noncap_corner_count": 24072,
+    "original_vertex_count": 5475,
+    "new_vertex_count": 7983,
+    "only_changed_region_mesh_normals_recomputed": true,
+    "material_colour_unchanged": false,
+    "weapons_still_hidden": true,
+    "cameras": {
+      "front": {
+        "location": [
+          -5.779410362243652,
+          -3.657125949859619,
+          1.5657211542129517
+        ],
+        "rotation": [
+          1.5308178663253784,
+          1.2281871519803644e-08,
+          -0.3721683621406555
+        ],
+        "ortho_scale": 0.66,
+        "focus": [
+          -4.324865818023682,
+          0.06903860718011856,
+          1.4057211875915527
+        ],
+        "note": "same camera for before and after; matched qualitative reference view, not calibrated photogrammetry"
+      },
+      "side": {
+        "location": [
+          -8.051030158996582,
+          1.523582935333252,
+          1.455721139907837
+        ],
+        "rotation": [
+          1.558297038078308,
+          6.65245778463941e-08,
+          -1.942964792251587
+        ],
+        "ortho_scale": 0.66,
+        "focus": [
+          -4.324865818023682,
+          0.06903860718011856,
+          1.4057211875915527
+        ],
+        "note": "same camera for before and after; matched qualitative reference view, not calibrated photogrammetry"
+      },
+      "top": {
+        "location": [
+          -4.408502101898193,
+          -0.14521586894989014,
+          5.405721187591553
+        ],
+        "rotation": [
+          0.0574365071952343,
+          9.718056048768631e-08,
+          -0.3721681237220764
+        ],
+        "ortho_scale": 0.83,
+        "focus": [
+          -4.324865818023682,
+          0.06903860718011856,
+          1.4057211875915527
+        ],
+        "note": "same camera for before and after; matched qualitative reference view, not calibrated photogrammetry"
+      }
+    },
+    "projected_bounds": {
+      "before": {
+        "front": {
+          "0": {
+            "pixel_width": 298.43247905373573,
+            "pixel_height": 249.58188980817795
+          },
+          "2": {
+            "pixel_width": 308.33516120910645,
+            "pixel_height": 244.7655513882637
+          }
+        },
+        "side": {
+          "0": {
+            "pixel_width": 341.3559705018997,
+            "pixel_height": 245.36385983228683
+          },
+          "2": {
+            "pixel_width": 352.66089141368866,
+            "pixel_height": 238.79540711641312
+          }
+        },
+        "top": {
+          "0": {
+            "pixel_width": 237.3077854514122,
+            "pixel_height": 266.53325855731964
+          },
+          "2": {
+            "pixel_width": 245.1821744441986,
+            "pixel_height": 276.48331820964813
+          }
+        }
+      },
+      "after": {
+        "front": {
+          "0": {
+            "pixel_width": 187.9672832787037,
+            "pixel_height": 199.0077406167984
+          },
+          "2": {
+            "pixel_width": 187.96808123588562,
+            "pixel_height": 199.00789558887482
+          }
+        },
+        "side": {
+          "0": {
+            "pixel_width": 388.6366367340088,
+            "pixel_height": 203.62034887075424
+          },
+          "2": {
+            "pixel_width": 388.6362612247467,
+            "pixel_height": 201.42784267663956
+          }
+        },
+        "top": {
+          "0": {
+            "pixel_width": 149.46798831224442,
+            "pixel_height": 308.02912414073944
+          },
+          "2": {
+            "pixel_width": 149.46851134300232,
+            "pixel_height": 308.0289497971535
+          }
+        }
+      }
+    },
+    "game_pack_changed": false,
+    "runtime_verified": false,
+    "development_scene": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\loyalist-shoulder-shape-fit-v11.blend",
+    "shoulder_material_adjustment": "Ornament colour value 1.25 and saturation 0.9; gold edge atlas mask expanded 3 pixels. Only the shoulder material changed.",
+    "scope_definition": "Two upper caps and their inner rims; surface subdivision only on these caps. Local contact fitting of the upper shoulder garment/sleeves and black biceps top edges, max 0.025 lowering for the contact correction plus top-edge seating. No head, weapon, leg or other object geometry edits.",
+    "final_sha256": "0c2990d197fa124ab5773fb61cf5f200fb937acdd24c8678459c6fb319eed298",
+    "analysis": "H:\\moon_cathay\\docs\\LOYALIST-SHOULDER-SHAPE-FIT.md",
+    "comparison": "H:\\moon_cathay\\build\\loyalist-reference-armour\\shoulder-fit\\reference-before-after-comparison.png",
+    "visual_review": {
+      "front": "Upper cap transverse span reduced by about 37–39% in the posed anatomical frame; less outward flare. Wide original collar/headgear remains separate.",
+      "side": "Reduced transverse slope after the contact sheet showed too much visible gold area in side view. Thinner gold rim; curved band is smoother and the upper biceps edge is fitted beneath it.",
+      "top": "Long front-to-back bands instead of broad original shoulder hoods; ratio measured in model coordinates is about 2.0:1 rather than about 1.1:1.",
+      "colour": "Brown-bronze field, muted gilded floral surface and broader aged gold rim; reference lighting and ornamental layout are not reproduced pixel-for-pixel.",
+      "limitations": "Reference viewpoints matched qualitatively; before and after use identical cameras. Reference screenshots are not calibrated. No game or combat animation validation, no installation.",
+      "remaining_differences": "Not a 1:1 replica: original Loyalist collar/helmet, the original black lamellar pattern, floral layout and front end fittings differ from the reference. Reference camera/lighting cannot be exactly recovered from screenshots."
+    }
+  },
+  "game_pack_changed": false,
+  "latest_scope_override": {
+    "date": "2026-12-01",
+    "request": "Correct shoulder shape, proportion, placement and curvature; render same views and self-compare.",
+    "allowed": "Two upper shoulder caps/rims; cap-only subdivision; local fitting of immediately underlying shoulder garment/sleeves/biceps upper edges. Other body parts remain unchanged.",
+    "preview_only": true,
+    "review_requirement": "Render before and after with locked cameras and compare to front/side/top reference views before reporting completion."
+  },
+  "resume_notes": {
+    "date": "2026-12-01",
+    "status": "saved; further work deferred at user request",
+    "current_scene": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\loyalist-shoulders-reference-fit-preview.blend",
+    "user_feedback": "The shoulder strip is slightly too thin.",
+    "next_step": "Increase transverse width and rim thickness slightly; retain the narrowed elongated silhouette, curvature and placement. Render and self-compare front/side/top again.",
+    "adjustment_not_applied": true,
+    "approval": "Current shape not approved as final.",
+    "weapons": "Sword and shield remain hidden, not deleted.",
+    "game_pack_changed": false
+  },
+  "latest_lower_shoulder_preview": {
+    "scene": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\loyalist-lower-shoulder-plates-v10.blend",
+    "report": "H:\\moon_cathay\\build\\loyalist-lower-shoulders\\report-v10.json",
+    "comparison": "H:\\moon_cathay\\build\\loyalist-lower-shoulders\\reference-v9-v10.jpg",
+    "date": "2026-12-03",
+    "status": "front/side/top rendered and visually reviewed; awaiting user review"
+  },
+  "latest_chest_preview": {
+    "date": "2026-12-03",
+    "scene": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\loyalist-chest-reference-v18.blend",
+    "report": "H:\\moon_cathay\\build\\loyalist-chest\\report-v18.json",
+    "comparison": "H:\\moon_cathay\\build\\loyalist-chest\\upper-rim-before-after-v18.jpg",
+    "status": "side close-up and full front/side/top visually reviewed; awaiting user review"
+  },
+  "shoulder_chest_joint_requirement": "Two top brass fasteners connect breastplate tongues directly to the two shoulder caps. No diagonal gold suspension cords or officer-style piping.",
+  "chest_requirements": "One male ribcage shell, no paired breast bulges/center cleft. Two real ornamental shoulder-to-chest joints, no officer gold suspension cords. Render, measure and self-correct repeatedly before delivery.",
+  "upper_rim_requirement": "Upper chest armor must lie against the torso; no standing rim/frame or outward flare under the collar. Inspect the exact side close-up and front/top before delivery.",
+  "latest_underrobe_preview": {
+    "date": "2026-12-03",
+    "scene": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\loyalist-red-underrobe-v9.blend",
+    "report": "H:\\moon_cathay\\build\\loyalist-underrobe\\report-v9.json",
+    "comparison": "H:\\moon_cathay\\build\\loyalist-underrobe\\reference-before-underrobe-v9.jpg",
+    "collar_closeup": "H:\\moon_cathay\\build\\loyalist-underrobe\\collar-before-after-v9.jpg",
+    "status": "front/side/top and reference collar close-ups visually reviewed; awaiting user review"
+  },
+  "latest_belt_preview": {
+    "date": "2026-12-03",
+    "scene": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\loyalist-wine-sash-v6.blend",
+    "report": "H:\\moon_cathay\\build\\loyalist-belt\\report-v6.json",
+    "comparison": "H:\\moon_cathay\\build\\loyalist-belt\\reference-before-sash-v6.jpg",
+    "waist_closeup": "H:\\moon_cathay\\build\\loyalist-belt\\waist-before-after-v6.jpg",
+    "status": "front/side/top and reference waist close-ups visually compared; awaiting user review"
+  },
+  "latest_shoulder_body_fit_preview": {
+    "scene": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\loyalist-shoulders-body-fit-v24.blend",
+    "report": "H:\\moon_cathay\\build\\loyalist-shoulder-contact\\fit-v24.json",
+    "comparison": "H:\\moon_cathay\\build\\loyalist-shoulder-contact\\white-drawing-vs-model-v24.jpg",
+    "status": "New white-outline cap preview; four views inspected and visible silhouette compared; awaiting user review"
+  },
+  "mandatory_original_reference_review": "Before reporting any armour part done, compare against the original nine-view references, not merely the preceding model. Check silhouette, proportion, position, curvature, thickness, material/color and attachment visibility. Render corresponding views, inspect the images, correct visible discrepancies, and retain the original-reference comparison board.",
+  "current_upper_cap_shape_reference": {
+    "image": "H:\\moon_cathay\\assets\\working\\loyalist-reference-armour\\references-user-corrections\\shoulder-white-arc-2026-12-03.png",
+    "registration": "H:\\moon_cathay\\build\\loyalist-shoulder-contact\\white-arc-registration.json",
+    "priority": "The latest user white arch supersedes older upper-cap outlines. Keep the V5 steel plates and chest heads fixed."
+  }
+}

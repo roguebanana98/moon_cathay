@@ -1,0 +1,62 @@
+{
+  "scene": "H:\\moon_cathay\\build\\aulorian-elephant-crew-preview\\aulorian-elephants-preview-v6-mahout-seat.blend",
+  "source": "H:\\moon_cathay\\assets\\working\\cathay-war-elephant\\cathay-war-elephant-approved.blend",
+  "source_sha256": "e9e582f001b292e43ebc4c55191b4914606e229413b4e3f6e433e365048eeda7",
+  "source_unchanged": true,
+  "war_appearance_exact_approved_Git": true,
+  "war_crew": "six Iron Hail Gunners from approved source, the same human model family as Aulorian Iron Hail infantry",
+  "normal_crew": "approved Aulorian Jade body/head, native humanoid01e seated pose",
+  "war_copied_objects": 496,
+  "normal_copied_objects": 9,
+  "source_bounds": {
+    "war": [
+      [
+        3.3408498764038086,
+        -5.218066692352295,
+        -0.02076416090130806
+      ],
+      [
+        6.659150123596191,
+        2.805468797683716,
+        6.628871440887451
+      ]
+    ],
+    "normal": [
+      [
+        -6.305154800415039,
+        -3.9114551544189453,
+        -0.053902819752693176
+      ],
+      [
+        -4.133597373962402,
+        1.6482985019683838,
+        4.208486557006836
+      ]
+    ]
+  },
+  "static_review": true,
+  "mod_unchanged": true,
+  "not_a_game_export": true,
+  "status": "V6 mahout seat raised to actual armour surface; visual review pending",
+  "earlier_v1_v2_v3": "diagnostic experiments superseded; do not use as approved appearance",
+  "source_gun_crew_preserved": true,
+  "no_pack_build_or_install": true,
+  "previous_review_scene": "H:\\moon_cathay\\build\\aulorian-elephant-crew-preview\\aulorian-elephants-preview-v5-armoured-herd.blend",
+  "ordinary_elephants_armour": {
+    "objects": 179,
+    "vertices": 194001,
+    "source": "approved War Elephant body/head/tusk armour; fitted to ordinary elephant anatomical mesh",
+    "retains_Jade_mahout": true,
+    "no_howdah_or_gunners": true
+  },
+  "War_Elephant_unchanged": true,
+  "game_pack_changed": false,
+  "animation_fit_and_engine_export_unverified": true,
+  "mahout_seat_fix": {
+    "vertical_correction_m": 0.3177837848663332,
+    "pelvis_clearance_m": 0.2,
+    "method": "nine rays onto actual fitted armour, median surface under pelvis",
+    "human_geometry_and_pose_unchanged": true
+  },
+  "full_clipping_and_animation_unverified": true
+}

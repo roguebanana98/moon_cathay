@@ -9,7 +9,7 @@
   "spell_names": "Original English Lore of Light names",
   "campaign_role": "Native Alchemist/engineer actions: Increase Mobility, Boost Income, Damage Building, Assassinate, Hinder Replenishment, Specialist",
   "recruitment": "Replaces Alchemist recruitment only for Agents of the Moon; existing Alchemist buildings, shared engineer capacity, no additional capacity",
-  "stats_costs": "Native Alchemist unit and subtype values",
+  "stats_costs": "Native Alchemist values unchanged",
   "appearance_source": {
     "pack": "F:\\SteamLibrary\\steamapps\\workshop\\content\\1142710\\3836052402\\@taolu_cth_esoteric_masters.pack",
     "sha256": "b1eef9a9c77dec10cc8ef569f3419a506a5911ea09fbb6f89d011bd16ca0b9de"
@@ -81,7 +81,7 @@
     "Sky Lantern"
   ],
   "custom_battle": {
-    "faction": "wh3_main_cth_cathay_mp",
+    "faction": "cr_cth_agents_of_the_moon",
     "category": "Heroes",
     "general_unit": false,
     "lore": "wh_main_lore_light",
@@ -97,5 +97,17 @@
   ],
   "head_selection": "Native black head2 for all four user-selected body variants",
   "approved_scene": "build/moonveil-v32-approved-variants/moonveil-approved-02-06-10-14.blend",
-  "validation_report": "build/moonveil-v32-approved-variants/pack-validation.json"
+  "validation_report": "build/moonveil-v32-approved-variants/pack-validation.json",
+  "balance_version": 52,
+  "active_complete_pack": "mc_agents_of_the_moon_v52_moonveil_balance.pack",
+  "removed_free_abilities": [
+    "Demagoguery",
+    "Wayfarer",
+    "Tactician’s Stand Your Ground",
+    "Strategist",
+    "Evasion",
+    "Arcane Conduit"
+  ],
+  "duplicate_direct_lore_grants_removed": true,
+  "campaign_learning": "Starting Shems Burning Gaze from existing dummy skill; other spells/Exorcism/Evasion/Arcane Conduit from existing skill tree"
 }

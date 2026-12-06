@@ -1,0 +1,519 @@
+{
+  "name": "Aulorian Fleet Admiral",
+  "subtype": "mc_aulorian_fleet_admiral",
+  "role": "First Aboard melee commander",
+  "source_mod": "Jade Sea Fleet Unit Pack",
+  "source_workshop_id": "3831125635",
+  "force_type": "DRAGONSHIP_HORDE_AISLINN",
+  "forms": [
+    "mc_aulorian_fleet_admiral_0",
+    "mc_aulorian_fleet_admiral_1",
+    "mc_aulorian_fleet_admiral_2",
+    "mc_aulorian_fleet_admiral_3"
+  ],
+  "ship_building_slots": 12,
+  "building_chains": 9,
+  "regular_recruitable_units": 26,
+  "ship_recruitment": [
+    {
+      "unit": "mc_aul_wh3_dlc24_cth_veh_zhangu_war_drum",
+      "settlement_level": 3,
+      "chain": "mc_af_lookout_tower",
+      "first_building": "mc_af_lookout_tower_01",
+      "grants": [
+        "mc_af_lookout_tower_01",
+        "mc_af_lookout_tower_02"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_art_fire_rain_rocket_battery_0",
+      "settlement_level": 4,
+      "chain": "mc_af_heron_upgrade",
+      "first_building": "mc_af_heron_upgrade_03",
+      "grants": [
+        "mc_af_heron_upgrade_03"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_cav_jade_longma_riders_0",
+      "settlement_level": 4,
+      "chain": "mc_af_ship_stables",
+      "first_building": "mc_af_ship_stables_03",
+      "grants": [
+        "mc_af_ship_stables_03"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_cav_peasant_horsemen_0",
+      "settlement_level": 1,
+      "chain": "mc_af_ship_stables",
+      "first_building": "mc_af_ship_stables_01",
+      "grants": [
+        "mc_af_ship_stables_01",
+        "mc_af_ship_stables_02",
+        "mc_af_ship_stables_03"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_inf_crane_gunners_0",
+      "settlement_level": 3,
+      "chain": "mc_af_heron_upgrade",
+      "first_building": "mc_af_heron_upgrade_02",
+      "grants": [
+        "mc_af_heron_upgrade_02",
+        "mc_af_heron_upgrade_03"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_inf_dragon_guard_0",
+      "settlement_level": 4,
+      "chain": "mc_af_guard_quarters",
+      "first_building": "mc_af_guard_quarters_02",
+      "grants": [
+        "mc_af_guard_quarters_02",
+        "mc_af_guard_quarters_03"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_inf_dragon_guard_crossbowmen_0",
+      "settlement_level": 5,
+      "chain": "mc_af_guard_quarters",
+      "first_building": "mc_af_guard_quarters_03",
+      "grants": [
+        "mc_af_guard_quarters_03"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_inf_grenadiers",
+      "settlement_level": 2,
+      "chain": "mc_af_heron_upgrade",
+      "first_building": "mc_af_heron_upgrade_01",
+      "grants": [
+        "mc_af_heron_upgrade_01",
+        "mc_af_heron_upgrade_02",
+        "mc_af_heron_upgrade_03"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_inf_iron_hail_gunners_0",
+      "settlement_level": 2,
+      "chain": "mc_af_heron_upgrade",
+      "first_building": "mc_af_heron_upgrade_01",
+      "grants": [
+        "mc_af_heron_upgrade_01",
+        "mc_af_heron_upgrade_02",
+        "mc_af_heron_upgrade_03"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_inf_jade_warrior_crossbowmen_0",
+      "settlement_level": 2,
+      "chain": "mc_af_barracks_sea",
+      "first_building": "mc_af_barracks_sea_01",
+      "grants": [
+        "mc_af_barracks_sea_01",
+        "mc_af_barracks_sea_02",
+        "mc_af_barracks_sea_03"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_inf_jade_warrior_crossbowmen_1",
+      "settlement_level": 3,
+      "chain": "mc_af_barracks_sea",
+      "first_building": "mc_af_barracks_sea_02",
+      "grants": [
+        "mc_af_barracks_sea_02",
+        "mc_af_barracks_sea_03"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_inf_jade_warriors_0",
+      "settlement_level": 1,
+      "chain": "mc_af_barracks_sea",
+      "first_building": "mc_af_barracks_sea_01",
+      "grants": [
+        "mc_af_barracks_sea_01",
+        "mc_af_barracks_sea_02",
+        "mc_af_barracks_sea_03"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_inf_jade_warriors_1",
+      "settlement_level": 3,
+      "chain": "mc_af_barracks_sea",
+      "first_building": "mc_af_barracks_sea_02",
+      "grants": [
+        "mc_af_barracks_sea_02",
+        "mc_af_barracks_sea_03"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_inf_peasant_archers_0",
+      "settlement_level": 1,
+      "chain": "mc_af_cabin",
+      "first_building": "mc_af_cabin_01",
+      "grants": [
+        "mc_af_cabin_01",
+        "mc_af_cabin_02",
+        "mc_af_cabin_03",
+        "mc_af_cabin_04",
+        "mc_af_cabin_05"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_inf_peasant_spearmen_1",
+      "settlement_level": 1,
+      "chain": "mc_af_cabin",
+      "first_building": "mc_af_cabin_01",
+      "grants": [
+        "mc_af_cabin_01",
+        "mc_af_cabin_02",
+        "mc_af_cabin_03",
+        "mc_af_cabin_04",
+        "mc_af_cabin_05"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_veh_sky_junk_0",
+      "settlement_level": 5,
+      "chain": "mc_af_lookout_tower",
+      "first_building": "mc_af_lookout_tower_02",
+      "grants": [
+        "mc_af_lookout_tower_02"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_veh_sky_lantern_0",
+      "settlement_level": 3,
+      "chain": "mc_af_lookout_tower",
+      "first_building": "mc_af_lookout_tower_01",
+      "grants": [
+        "mc_af_lookout_tower_01",
+        "mc_af_lookout_tower_02"
+      ]
+    },
+    {
+      "unit": "mc_aul_wh3_main_cth_veh_war_compass_0",
+      "settlement_level": 4,
+      "chain": "mc_af_observatory",
+      "first_building": "mc_af_observatory_02",
+      "grants": [
+        "mc_af_observatory_02",
+        "mc_af_observatory_03"
+      ]
+    },
+    {
+      "unit": "mc_crane_handgunners",
+      "settlement_level": 2,
+      "chain": "mc_af_heron_upgrade",
+      "first_building": "mc_af_heron_upgrade_01",
+      "grants": [
+        "mc_af_heron_upgrade_01",
+        "mc_af_heron_upgrade_02",
+        "mc_af_heron_upgrade_03"
+      ]
+    },
+    {
+      "unit": "mc_ironclad_lancers",
+      "settlement_level": 4,
+      "chain": "mc_af_ship_stables",
+      "first_building": "mc_af_ship_stables_03",
+      "grants": [
+        "mc_af_ship_stables_03"
+      ]
+    },
+    {
+      "unit": "mc_levy_handgunners",
+      "settlement_level": 1,
+      "chain": "mc_af_cabin",
+      "first_building": "mc_af_cabin_01",
+      "grants": [
+        "mc_af_cabin_01",
+        "mc_af_cabin_02",
+        "mc_af_cabin_03",
+        "mc_af_cabin_04",
+        "mc_af_cabin_05"
+      ]
+    },
+    {
+      "unit": "mc_moon_elephants",
+      "settlement_level": 4,
+      "chain": "mc_af_ship_stables",
+      "first_building": "mc_af_ship_stables_03",
+      "grants": [
+        "mc_af_ship_stables_03"
+      ]
+    },
+    {
+      "unit": "mc_moon_grand_cannons",
+      "settlement_level": 3,
+      "chain": "mc_af_heron_upgrade",
+      "first_building": "mc_af_heron_upgrade_02",
+      "grants": [
+        "mc_af_heron_upgrade_02",
+        "mc_af_heron_upgrade_03"
+      ]
+    },
+    {
+      "unit": "mc_moon_loyalist_lancers",
+      "settlement_level": 3,
+      "chain": "mc_af_ship_stables",
+      "first_building": "mc_af_ship_stables_02",
+      "grants": [
+        "mc_af_ship_stables_02",
+        "mc_af_ship_stables_03"
+      ]
+    },
+    {
+      "unit": "mc_privy_falcons",
+      "settlement_level": 2,
+      "chain": "mc_af_barracks_sea",
+      "first_building": "mc_af_barracks_sea_01",
+      "grants": [
+        "mc_af_barracks_sea_01",
+        "mc_af_barracks_sea_02",
+        "mc_af_barracks_sea_03"
+      ]
+    },
+    {
+      "unit": "mc_fleet_deckhands",
+      "settlement_level": 1,
+      "chain": "mc_af_cabin",
+      "first_building": "mc_af_cabin_01",
+      "grants": [
+        "mc_af_cabin_01",
+        "mc_af_cabin_02",
+        "mc_af_cabin_03",
+        "mc_af_cabin_04",
+        "mc_af_cabin_05"
+      ],
+      "ship_exclusive": true
+    }
+  ],
+  "unlock": "Own one province-capital port; one Admiral candidate per faction campaign, matching the source First Aboard seat",
+  "immortality": "Source hidden on-creation skill retained",
+  "starting_development_points": 2,
+  "recruitment_shared_with_nearby_armies": false,
+  "sea_locked": false,
+  "land_and_sea_uniforms": true,
+  "Mist_Landing": false,
+  "source_mod_required": false,
+  "original_UI_reused": true,
+  "source_geometry_weights_LODs_unchanged": true,
+  "profile_subset_count": 2,
+  "optional_source_metadata_references_retained": 128,
+  "ship_material_fallbacks": {
+    "missing_hull_material_map": "commontextures/default_material_map.dds",
+    "missing_hull_normal": "commontextures/default_normal.dds",
+    "missing_test_masks": "commontextures/default_black_srgb.dds"
+  },
+  "existing_v63_payloads_byte_identical": true,
+  "installed_pack": "mc_agents_of_the_moon_v66_shared_maritime.pack",
+  "report": "src/campaign/moon-v64-fleet-admiral.json",
+  "runtime_verified": false,
+  "maritime_roles": "src/campaign/maritime-trade.json",
+  "existing_v64_ship_payloads_byte_identical": true,
+  "ship_exclusive_units": [
+    "mc_fleet_deckhands"
+  ],
+  "latest_built_pack": "mc_agents_of_the_moon_v73_fleet_upkeep.pack",
+  "latest_build_installed": false,
+  "deckhands_revision": "src/campaign/moon-v71-fleet-deckhands.json",
+  "coastal_plunder": {
+    "status": "built; not installed; runtime unverified",
+    "prize_hold_chain": "mc_af_ship_hold",
+    "raid_bonus_percent": [
+      25,
+      50,
+      75
+    ],
+    "port_sack_bonus_percent": [
+      10,
+      20,
+      30
+    ],
+    "post_battle_loot_bonus_percent": [
+      10,
+      15,
+      20
+    ],
+    "native_existing_loot_skill_percent": 15,
+    "existing_post_victory_movement_skill_percent": 10,
+    "sea_radius_campaign_units": 20,
+    "damaged_conditional_bonus_factor": 0.5,
+    "ruined_conditional_bonus_factor": 0,
+    "own_fleet_only": true,
+    "raiding_blocks_maritime_protection": true,
+    "no_scripted_treasury_payout": true,
+    "report": "src/campaign/moon-v72-coastal-plunder.json"
+  },
+  "upkeep_balance": {
+    "status": "implemented in complete V73; not installed; runtime unverified",
+    "cabin_reduction_percent": [
+      3,
+      5,
+      7,
+      10,
+      12
+    ],
+    "cabin_damaged_reduction_percent": [
+      1.5,
+      2.5,
+      3.5,
+      5,
+      6
+    ],
+    "cabin_ruined_reduction_percent": 0,
+    "scope": "existing own-fleet-core unit set, unchanged",
+    "admiral_unique_upkeep_reduction_percent": 0,
+    "admiral_post_victory_movement_percent": 10,
+    "other_unique_skill_effects_unchanged": true,
+    "deckhands_sea_legs_upkeep_reduction_percent": 15,
+    "deckhands_standalone_sea_upkeep_estimate": 63.75,
+    "deckhands_other_combat_bonuses_unchanged": true,
+    "native_blue_line_and_technology_unchanged": true,
+    "ordinary_yin_yang_max_reduction_percent": 43,
+    "deckhands_at_sea_max_reduction_percent": 58,
+    "estimates": {
+      "cheap": {
+        "total": 1183.66,
+        "units": [
+          {
+            "unit": "mc_fleet_deckhands",
+            "count": 8,
+            "reduction_percent": 58,
+            "estimate": 252.00000000000003
+          },
+          {
+            "unit": "mc_aul_wh3_main_cth_inf_peasant_spearmen_1",
+            "count": 6,
+            "reduction_percent": 43,
+            "estimate": 300.96000000000004
+          },
+          {
+            "unit": "mc_levy_handgunners",
+            "count": 5,
+            "reduction_percent": 43,
+            "estimate": 433.20000000000005
+          }
+        ]
+      },
+      "mixed": {
+        "total": 1934.4,
+        "units": [
+          {
+            "unit": "mc_aul_wh3_main_cth_inf_jade_warriors_0",
+            "count": 6,
+            "reduction_percent": 43,
+            "estimate": 468.5400000000001
+          },
+          {
+            "unit": "mc_aul_wh3_main_cth_inf_jade_warrior_crossbowmen_1",
+            "count": 4,
+            "reduction_percent": 43,
+            "estimate": 369.36
+          },
+          {
+            "unit": "mc_fleet_deckhands",
+            "count": 3,
+            "reduction_percent": 58,
+            "estimate": 94.50000000000001
+          },
+          {
+            "unit": "mc_privy_falcons",
+            "count": 2,
+            "reduction_percent": 33,
+            "estimate": 234.49999999999997
+          },
+          {
+            "unit": "mc_moon_grand_cannons",
+            "count": 2,
+            "reduction_percent": 43,
+            "estimate": 256.5
+          },
+          {
+            "unit": "mc_ironclad_lancers",
+            "count": 2,
+            "reduction_percent": 43,
+            "estimate": 313.50000000000006
+          }
+        ]
+      },
+      "elite": {
+        "total": 3406.03,
+        "units": [
+          {
+            "unit": "mc_aul_wh3_main_cth_inf_dragon_guard_0",
+            "count": 6,
+            "reduction_percent": 43,
+            "estimate": 899.4600000000002
+          },
+          {
+            "unit": "mc_aul_wh3_main_cth_inf_dragon_guard_crossbowmen_0",
+            "count": 4,
+            "reduction_percent": 43,
+            "estimate": 599.6400000000001
+          },
+          {
+            "unit": "mc_ironclad_lancers",
+            "count": 2,
+            "reduction_percent": 43,
+            "estimate": 313.50000000000006
+          },
+          {
+            "unit": "mc_aul_wh3_main_cth_cav_jade_longma_riders_0",
+            "count": 2,
+            "reduction_percent": 43,
+            "estimate": 384.18000000000006
+          },
+          {
+            "unit": "mc_aul_wh3_main_cth_mon_terracotta_sentinel_0",
+            "count": 2,
+            "reduction_percent": 43,
+            "estimate": 456.00000000000006
+          },
+          {
+            "unit": "mc_aul_wh3_main_cth_veh_sky_junk_0",
+            "count": 2,
+            "reduction_percent": 43,
+            "estimate": 427.50000000000006
+          },
+          {
+            "unit": "mc_moon_grand_cannons",
+            "count": 1,
+            "reduction_percent": 43,
+            "estimate": 128.25
+          }
+        ]
+      }
+    },
+    "assumptions": "Cabin V, native blue upkeep16%, technology common5% plus matching Yin/Yang10%;20slots including foot Admiral250;atsea;no supplylines/difficulty/traits/items;native rounding not verified",
+    "report": "src/campaign/moon-v73-fleet-upkeep.json"
+  },
+  "excluded_tiger_units": [
+    "mc_aul_wh3_cp1_cth_inf_iron_claw_guandao",
+    "mc_aul_wh3_cp1_cth_inf_iron_claw_guandao_summoned",
+    "mc_aul_wh3_cp1_cth_inf_stalkers_throwing_disc",
+    "mc_aul_wh3_cp1_cth_inf_tiger_warriors_dual_axe",
+    "wh3_cp1_cth_inf_iron_claw_guandao",
+    "wh3_cp1_cth_inf_iron_claw_guandao_summoned",
+    "wh3_cp1_cth_inf_stalkers_throwing_disc",
+    "wh3_cp1_cth_inf_tiger_warriors_dual_axe"
+  ],
+  "tiger_den_hidden": true,
+  "active_pack": "mc_agents_of_the_moon_v74_lore_flag.pack",
+  "no_tigers_policy": "src/campaign/aulorians-no-tigers.json",
+  "previous_force_type": "mc_aulorian_fleet_horde",
+  "previous_ship_building_slots": 10,
+  "native_horde_details": {
+    "force_type": "DRAGONSHIP_HORDE_AISLINN",
+    "primary_slot_template": "horde_primary_aislinn",
+    "primary_slot_type": "horde_primary",
+    "secondary_slot_template": "horde_secondary",
+    "secondary_slot_type": "horde_secondary",
+    "slot_cap": "12"
+  },
+  "current_pack_sha256": "7256db7e0fec97607f2820399ed74e7b4a71fc9ff57cbea2e95e36bdcf147686",
+  "current_revision": "data-refresh-dec01-aislinn",
+  "current_revision_documentation": "docs/V74-DATA-REFRESH-DEC01.md"
+}

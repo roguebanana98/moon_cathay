@@ -1,0 +1,20 @@
+{
+  "revision": "browser-native-jade-r9-dec06",
+  "pack": "H:/SteamLibrary/steamapps/common/Total War WARHAMMER III/data/mc_agents_of_the_moon_v74_lore_flag.pack",
+  "expected_pack_sha256": "9d8e431443f0654f2126c4fcc81b8a6048de8eeb9c975170f9cc25b0750976f7",
+  "backup_prefix": "browser-native-jade-r9",
+  "incoming_suffix": ".pack.r9-incoming",
+  "status": "BROWSER-CARD-001 OPEN / R9_AB_TEST_INSTALLED_RUNTIME_PENDING. R9 is a TEST ONLY: Moon (only) may build the native Cathay Jade Barracks chain, to separate faction-side from private-building-side causes. R8 culture variants, R7 probe and CAM guard unchanged. Remove after the test.",
+  "payloads": [
+    {
+      "target": "db/building_culture_variants_tables/zzzzzzzzzzzzzzzzzzzzzzzzz_mc_campaign_review",
+      "file": "H:/moon_cathay/build/browser-native-jade-r9-dec06/zzzzzzzzzzzzzzzzzzzzzzzzz_mc_campaign_review.bin",
+      "prior_sha256": "a7fd5ff1d11f1079e03561b4645ed88b8ad9123fc41ae1db850fa7ff496db2da"
+    },
+    {
+      "target": "db/building_chain_availability_sets_tables/zzzzzzzzzzzzzzzzzzz_mc_v74_campaign_repair",
+      "file": "H:/moon_cathay/build/browser-native-jade-r9-dec06/zzzzzzzzzzzzzzzzzzz_mc_v74_campaign_repair.bin",
+      "prior_sha256": "ab04bf3cf5284b829de135c732969b14a727bd5883278231794e50c32965a251"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "pack": "H:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\data\\mc_agents_of_the_moon_v74_lore_flag.pack",
+  "bytes": 3042032299,
+  "sha256": "d38982190c74eab86e7fedd8baffddf9b263c03710e3ce9f78c52e3d236c2678",
+  "prior_sha256": "7256db7e0fec97607f2820399ed74e7b4a71fc9ff57cbea2e95e36bdcf147686",
+  "backup": "H:\\moon_cathay\\build\\campaign-lord-crash-dec01\\backup\\mc_agents_of_the_moon_v74_lore_flag.pack",
+  "method": "five same-size payload writes, authenticated full backup, full output readback with reversed-patch prior SHA verification",
+  "changed_payloads": [
+    "script/campaign/mod/mc_assault_campaign_appearance.lua",
+    "script/campaign/mod/mc_zhao_campaign_appearance.lua",
+    "script/campaign/mod/zzzz_mc_compact_mc_assault_campaign_appearance.lua",
+    "script/campaign/mod/zzzz_mc_compact_mc_zhao_campaign_appearance.lua",
+    "script/campaign/mod/zzzz_mc_thieu_uy_identity.lua"
+  ],
+  "unchanged_payloads": 4402,
+  "no_added_or_deleted_payloads": true,
+  "entire_original_file_reconstructed_sha256": "7256db7e0fec97607f2820399ed74e7b4a71fc9ff57cbea2e95e36bdcf147686",
+  "full_installed_file_readback_verified": true,
+  "all_unrelated_bytes_and_index_preserved": true,
+  "launcher_unchanged": true,
+  "load_order": 63,
+  "game_launched": false,
+  "runtime_verified": false,
+  "crash_root_cause_proven": false,
+  "tests": {
+    "lua51_baseline_and_patched_executions": 10,
+    "historical_fixtures": 2,
+    "all_lua_syntax": 36
+  },
+  "bug_status": "OPEN_RUNTIME_VERIFICATION_PENDING",
+  "status_file": "AULORIAN_BUG_STATUS.txt",
+  "additional_static_finding": "FLEET-002 old coastal plunder force filter; not modified"
+}

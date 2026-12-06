@@ -1,0 +1,470 @@
+{
+  "version": 71,
+  "pack": "mc_agents_of_the_moon_v71_fleet_deckhands.pack",
+  "bytes": 2620372486,
+  "sha256": "cb02241465b04cef73f05bc1ce43c9818be4e457c22cf0802b2366e32619fa7d",
+  "build": "build/moon-v71-fleet-deckhands",
+  "distribution": "dist/moon-v71-fleet-deckhands",
+  "status": "built in project; not installed",
+  "base_for_future_updates": true,
+  "installed_version": 66,
+  "no_data_copy": true,
+  "no_launcher_changes": true,
+  "design": {
+    "version": 71,
+    "paths": [
+      "db/main_units_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/land_units_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/battle_entities_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/melee_weapons_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/unit_attributes_groups_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/unit_attributes_to_groups_junctions_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/land_units_to_unit_abilites_junctions_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/variants_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/unit_variants_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/units_custom_battle_permissions_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/units_to_groupings_military_permissions_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/building_units_allowed_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/unit_sets_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/unit_set_to_unit_junctions_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/culture_to_battle_animation_tables_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/effect_bundles_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/effects_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/effect_bonus_value_ids_unit_sets_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/effect_bundles_to_effects_junctions_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/unit_description_short_texts_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/unit_description_historical_texts_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "text/db/zzzzzzzzzzzz_mc_fleet_deckhands.loc"
+    ],
+    "unit": "mc_fleet_deckhands",
+    "source_unit": "cth_npex_jade_sea_sailors_dual_0",
+    "sea_bonuses": [
+      [
+        "leadership",
+        "morale",
+        10
+      ],
+      [
+        "attack",
+        "melee_attack_mod",
+        8
+      ],
+      [
+        "defence",
+        "melee_defence_mod",
+        6
+      ],
+      [
+        "charge",
+        "charge_add",
+        8
+      ],
+      [
+        "speed",
+        "mod_land_movement_battle",
+        10
+      ],
+      [
+        "damage",
+        "melee_damage_mod_mult",
+        15
+      ],
+      [
+        "ap_damage",
+        "melee_damage_ap_mod_mult",
+        15
+      ],
+      [
+        "upkeep",
+        "upkeep_mod",
+        -20
+      ]
+    ],
+    "sea_md": 24,
+    "base_md": 18,
+    "ship_only": true,
+    "high_count": 90,
+    "ultra_count": 120,
+    "base_version": 70
+  },
+  "validation": {
+    "version": 71,
+    "pack": "H:\\moon_cathay\\build\\moon-v71-fleet-deckhands\\mc_agents_of_the_moon_v71_fleet_deckhands.pack",
+    "bytes": 2620372486,
+    "sha256": "cb02241465b04cef73f05bc1ce43c9818be4e457c22cf0802b2366e32619fa7d",
+    "base_version": 70,
+    "base_sha256": "946746324b9c5c9b2180566bd846521f4dd1b52efa8fdcf071c63b466c66cff4",
+    "base_fully_authenticated": true,
+    "full_write_stream_checksum_verified": true,
+    "index_and_all_changed_payload_readback_verified": true,
+    "full_output_reread": false,
+    "changed_existing_payloads": [],
+    "added_payloads": [
+      "db/battle_entities_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/building_units_allowed_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/culture_to_battle_animation_tables_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/effect_bonus_value_ids_unit_sets_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/effect_bundles_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/effect_bundles_to_effects_junctions_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/effects_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/land_units_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/land_units_to_unit_abilites_junctions_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/main_units_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/melee_weapons_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/unit_attributes_groups_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/unit_attributes_to_groups_junctions_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/unit_description_historical_texts_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/unit_description_short_texts_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/unit_set_to_unit_junctions_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/unit_sets_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/unit_variants_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/units_custom_battle_permissions_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/units_to_groupings_military_permissions_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "db/variants_tables/zzzzzzzzzzzz_mc_fleet_deckhands",
+      "script/campaign/mod/zzzzzz_mc_fleet_deckhands.lua",
+      "text/db/zzzzzzzzzzzz_mc_fleet_deckhands.loc",
+      "ui/unit_info/mc_fleet_deckhands.png",
+      "ui/units/icons/mc_fleet_deckhands.png",
+      "ui/units/icons/mc_fleet_deckhands_minspec.png",
+      "ui/units/infopics/mc_fleet_deckhands.png",
+      "ui/units/minspec_portholes/mc_fleet_deckhands.png",
+      "variantmeshes/variantmeshdefinitions/cth_npex_jade_sea_sailors_dual.variantmeshdefinition",
+      "variantmeshes/variantmeshdefinitions/mc_fleet_deckhands.variantmeshdefinition",
+      "variantmeshes/wh_variantmodels/jade_sea_sailor/tex/jade_sea_sailor_body_01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/jade_sea_sailor/tex/jade_sea_sailor_body_01_mask.dds",
+      "variantmeshes/wh_variantmodels/jade_sea_sailor/tex/jade_sea_sailor_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/jade_sea_sailor/tex/jade_sea_sailor_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/jade_sea_sailor/tex/jade_sea_sailor_head_01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_body_01.rigid_model_v2",
+      "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_01.rigid_model_v2",
+      "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_02.rigid_model_v2",
+      "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_03.rigid_model_v2",
+      "variantmeshes/wh_variantmodels/mc_fleet_deckhands/02ebc8c40bf9.xml.material",
+      "variantmeshes/wh_variantmodels/mc_fleet_deckhands/0c897884f5e9.xml.material",
+      "variantmeshes/wh_variantmodels/mc_fleet_deckhands/172a6b9d1c98.xml.material",
+      "variantmeshes/wh_variantmodels/mc_fleet_deckhands/2884ed7c7b35.xml.material",
+      "variantmeshes/wh_variantmodels/mc_fleet_deckhands/5d49802b3cb8.xml.material",
+      "variantmeshes/wh_variantmodels/mc_fleet_deckhands/6fda723c668c.wsmodel",
+      "variantmeshes/wh_variantmodels/mc_fleet_deckhands/73626db972a0.wsmodel",
+      "variantmeshes/wh_variantmodels/mc_fleet_deckhands/7b22a2cf9bbc.wsmodel",
+      "variantmeshes/wh_variantmodels/mc_fleet_deckhands/82fc45d84823.wsmodel",
+      "variantmeshes/wh_variantmodels/mc_fleet_deckhands/8d3501a28468.wsmodel",
+      "variantmeshes/wh_variantmodels/mc_fleet_deckhands/9c72fe9866d9.wsmodel",
+      "variantmeshes/wh_variantmodels/mc_fleet_deckhands/a550b246b5c4.xml.material",
+      "variantmeshes/wh_variantmodels/mc_fleet_deckhands/c2de58b4d692.wsmodel",
+      "variantmeshes/wh_variantmodels/mc_fleet_deckhands/fc0ae04a7b6e.xml.material"
+    ],
+    "all_other_payloads_byte_identical": true,
+    "monsters_preserved": true,
+    "fleet_deckhands_added": true,
+    "maritime_technology_and_compass_preserved": true,
+    "dependencies": [
+      "!b_mixer.pack",
+      "!cr_immortal_empires_expanded.pack"
+    ],
+    "diagnostics": {
+      "NoReferenceTableNorColumnFoundNoPak": 414,
+      "FileOverwrite": 5
+    },
+    "not_installed": true,
+    "launcher_unchanged": true,
+    "game_launched": false,
+    "runtime_verified": false,
+    "new_campaign_required_for_network_reinitialisation": true
+  },
+  "semantic_validation": {
+    "passed": true,
+    "checks": 12889,
+    "lua_assertions": 41,
+    "models": [
+      {
+        "path": "variantmeshes/wh_variantmodels/hu1e/cth/cth_props/cth_jade_warrior_sword_1h_01.rigid_model_v2",
+        "skeleton": "",
+        "lods": 4,
+        "sha256": "364d37899ab7cc501258180426175299b8a961bb215c66f0b9b3aa4b1107fd15"
+      },
+      {
+        "path": "variantmeshes/wh_variantmodels/hu1e/cth/cth_props/cth_jade_warrior_sword_1h_02.rigid_model_v2",
+        "skeleton": "",
+        "lods": 4,
+        "sha256": "f245be0b9507e4308cd538f1568981498ce2d867891651c8a1efc263223de77d"
+      },
+      {
+        "path": "variantmeshes/wh_variantmodels/hu1e/cth/cth_props/cth_jade_warrior_sword_1h_03.rigid_model_v2",
+        "skeleton": "",
+        "lods": 4,
+        "sha256": "58f58e19b5b2c45fcd029ddef0b2adef6d026673255adac2dd9f2733ba24248f"
+      },
+      {
+        "path": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_body_01.rigid_model_v2",
+        "skeleton": "humanoid01",
+        "lods": 4,
+        "sha256": "b00fea4145fcf0576871dd66b5d734c28e4dc1791251a66836d45cbfaa5aa1b4"
+      },
+      {
+        "path": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_01.rigid_model_v2",
+        "skeleton": "humanoid01",
+        "lods": 4,
+        "sha256": "876af2235a5db500e0ad2ccaff87792e5da16cca533b13982b5ce680e895ca70"
+      },
+      {
+        "path": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_02.rigid_model_v2",
+        "skeleton": "humanoid01",
+        "lods": 4,
+        "sha256": "159cc7a382ec46b3f927fe17969a75dc17c8f4cde416db0329fbb99fd62477fa"
+      },
+      {
+        "path": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_03.rigid_model_v2",
+        "skeleton": "humanoid01",
+        "lods": 4,
+        "sha256": "079f87bedff61255b9c68d44322f1017a59e84b00226d35e9a0922e2798d51d6"
+      }
+    ],
+    "shader_checks": [
+      {
+        "model": "variantmeshes/wh_variantmodels/hu1e/cth/cth_props/cth_jade_warrior_sword_1h_01.rigid_model_v2",
+        "lod": 0,
+        "part": 0,
+        "vertex_format": 0,
+        "shader": "shaders/rigid_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/hu1e/cth/cth_props/cth_jade_warrior_sword_1h_01.rigid_model_v2",
+        "lod": 1,
+        "part": 0,
+        "vertex_format": 0,
+        "shader": "shaders/rigid_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/hu1e/cth/cth_props/cth_jade_warrior_sword_1h_01.rigid_model_v2",
+        "lod": 2,
+        "part": 0,
+        "vertex_format": 0,
+        "shader": "shaders/rigid_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/hu1e/cth/cth_props/cth_jade_warrior_sword_1h_01.rigid_model_v2",
+        "lod": 3,
+        "part": 0,
+        "vertex_format": 0,
+        "shader": "shaders/rigid_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/hu1e/cth/cth_props/cth_jade_warrior_sword_1h_02.rigid_model_v2",
+        "lod": 0,
+        "part": 0,
+        "vertex_format": 0,
+        "shader": "shaders/rigid_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/hu1e/cth/cth_props/cth_jade_warrior_sword_1h_02.rigid_model_v2",
+        "lod": 1,
+        "part": 0,
+        "vertex_format": 0,
+        "shader": "shaders/rigid_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/hu1e/cth/cth_props/cth_jade_warrior_sword_1h_02.rigid_model_v2",
+        "lod": 2,
+        "part": 0,
+        "vertex_format": 0,
+        "shader": "shaders/rigid_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/hu1e/cth/cth_props/cth_jade_warrior_sword_1h_02.rigid_model_v2",
+        "lod": 3,
+        "part": 0,
+        "vertex_format": 0,
+        "shader": "shaders/rigid_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/hu1e/cth/cth_props/cth_jade_warrior_sword_1h_03.rigid_model_v2",
+        "lod": 0,
+        "part": 0,
+        "vertex_format": 0,
+        "shader": "shaders/rigid_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/hu1e/cth/cth_props/cth_jade_warrior_sword_1h_03.rigid_model_v2",
+        "lod": 1,
+        "part": 0,
+        "vertex_format": 0,
+        "shader": "shaders/rigid_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/hu1e/cth/cth_props/cth_jade_warrior_sword_1h_03.rigid_model_v2",
+        "lod": 2,
+        "part": 0,
+        "vertex_format": 0,
+        "shader": "shaders/rigid_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/hu1e/cth/cth_props/cth_jade_warrior_sword_1h_03.rigid_model_v2",
+        "lod": 3,
+        "part": 0,
+        "vertex_format": 0,
+        "shader": "shaders/rigid_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_body_01.rigid_model_v2",
+        "lod": 0,
+        "part": 0,
+        "vertex_format": 4,
+        "shader": "shaders/weighted4_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_body_01.rigid_model_v2",
+        "lod": 1,
+        "part": 0,
+        "vertex_format": 4,
+        "shader": "shaders/weighted4_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_body_01.rigid_model_v2",
+        "lod": 2,
+        "part": 0,
+        "vertex_format": 3,
+        "shader": "shaders/weighted2_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_body_01.rigid_model_v2",
+        "lod": 3,
+        "part": 0,
+        "vertex_format": 3,
+        "shader": "shaders/weighted2_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_01.rigid_model_v2",
+        "lod": 0,
+        "part": 0,
+        "vertex_format": 4,
+        "shader": "shaders/weighted4_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_01.rigid_model_v2",
+        "lod": 0,
+        "part": 1,
+        "vertex_format": 3,
+        "shader": "shaders/weighted2_character_alpha.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_01.rigid_model_v2",
+        "lod": 1,
+        "part": 0,
+        "vertex_format": 4,
+        "shader": "shaders/weighted4_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_01.rigid_model_v2",
+        "lod": 1,
+        "part": 1,
+        "vertex_format": 3,
+        "shader": "shaders/weighted2_character_alpha.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_01.rigid_model_v2",
+        "lod": 2,
+        "part": 0,
+        "vertex_format": 3,
+        "shader": "shaders/weighted2_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_01.rigid_model_v2",
+        "lod": 3,
+        "part": 0,
+        "vertex_format": 3,
+        "shader": "shaders/weighted2_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_02.rigid_model_v2",
+        "lod": 0,
+        "part": 0,
+        "vertex_format": 3,
+        "shader": "shaders/weighted2_character_alpha.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_02.rigid_model_v2",
+        "lod": 0,
+        "part": 1,
+        "vertex_format": 4,
+        "shader": "shaders/weighted4_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_02.rigid_model_v2",
+        "lod": 1,
+        "part": 0,
+        "vertex_format": 3,
+        "shader": "shaders/weighted2_character_alpha.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_02.rigid_model_v2",
+        "lod": 1,
+        "part": 1,
+        "vertex_format": 4,
+        "shader": "shaders/weighted4_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_02.rigid_model_v2",
+        "lod": 2,
+        "part": 0,
+        "vertex_format": 3,
+        "shader": "shaders/weighted2_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_02.rigid_model_v2",
+        "lod": 3,
+        "part": 0,
+        "vertex_format": 3,
+        "shader": "shaders/weighted2_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_03.rigid_model_v2",
+        "lod": 0,
+        "part": 0,
+        "vertex_format": 4,
+        "shader": "shaders/weighted4_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_03.rigid_model_v2",
+        "lod": 0,
+        "part": 1,
+        "vertex_format": 4,
+        "shader": "shaders/weighted4_character_alpha.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_03.rigid_model_v2",
+        "lod": 1,
+        "part": 0,
+        "vertex_format": 4,
+        "shader": "shaders/weighted4_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_03.rigid_model_v2",
+        "lod": 1,
+        "part": 1,
+        "vertex_format": 4,
+        "shader": "shaders/weighted4_character_alpha.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_03.rigid_model_v2",
+        "lod": 2,
+        "part": 0,
+        "vertex_format": 3,
+        "shader": "shaders/weighted2_character.xml.shader"
+      },
+      {
+        "model": "variantmeshes/wh_variantmodels/jade_sea_sailor_dual/jade_sea_sailor_dual_head_03.rigid_model_v2",
+        "lod": 3,
+        "part": 0,
+        "vertex_format": 3,
+        "shader": "shaders/weighted2_character.xml.shader"
+      }
+    ],
+    "original_appearance_geometry_weights_LODs_retained": true,
+    "original_source_cards_reused": true,
+    "source_optional_blood_stumps_omitted": true,
+    "runtime_verified": false,
+    "sea_landing_event_order_requires_game_test": true,
+    "custom_battle_uses_land_stats": true
+  }
+}

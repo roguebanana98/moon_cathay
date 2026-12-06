@@ -1,0 +1,69 @@
+{
+  "name_vi": "Khu Mật Ưng",
+  "name_en": "Privy Falcons",
+  "unit_key": "mc_privy_falcons",
+  "faction": "cr_cth_agents_of_the_moon",
+  "status": "included_in_v38_combined_enabled_runtime_unverified",
+  "pack": "mc_privy_falcons_v2.pack",
+  "sha256": "94e2ebee6b27625f47410806eb8c42778156cb046413ef7974969eff4cb0cc28",
+  "bytes": 25396354,
+  "buildings": [
+    "wh3_main_cth_jade_barracks_2",
+    "wh3_main_cth_jade_barracks_3"
+  ],
+  "regular_unit": true,
+  "recruitment_turns": 1,
+  "recruitment_cost": 700,
+  "upkeep_cost": 175,
+  "db_models": 100,
+  "hp_per_model": 60,
+  "armour": 15,
+  "leadership": 65,
+  "run_speed": 5.2,
+  "melee_attack": 34,
+  "melee_defence": 24,
+  "charge_bonus": 40,
+  "weapon_damage": 24,
+  "weapon_ap_damage": 10,
+  "bonus_vs_infantry": 8,
+  "physical_resistance": 0,
+  "attributes": [
+    "guerrilla_deploy",
+    "stalk",
+    "devastating_flanker"
+  ],
+  "active_abilities": [],
+  "magical_attacks": false,
+  "contact_effect": "",
+  "model_source_workshop": "2817585623",
+  "source_pack_sha256": "2608cb8a5597c2accc3eb3aec6f87e8b5909abefab27e033d854c338d77f99b0",
+  "original_source_pack_required": false,
+  "appearance_options": {
+    "body": 2,
+    "head": 2,
+    "knives": 2
+  },
+  "four_lods": true,
+  "compiled_native_profile": "hu1d_elf_dual_sword",
+  "generic_cathay_sets": [
+    "cth_all",
+    "cth_infantry",
+    "cth_melee"
+  ],
+  "shared_cathay_cb_permission": false,
+  "roundtrip_passed": true,
+  "native_pose_samples": 18,
+  "own_schema_cache_warnings": {
+    "NoReferenceTableNorColumnFoundNoPak": 11
+  },
+  "other_diagnostics": [],
+  "runtime_verified": false,
+  "design_document": "docs/PRIVY-FALCONS-V1.md",
+  "git_binary_upload": false,
+  "rigid_knife_shader": "shaders/rigid_character.xml.shader",
+  "superseded_pack": "mc_privy_falcons_v1.pack",
+  "distribution": "dist/moon-privy-falcons-v2",
+  "active_combined_pack": "mc_moonshadow_heroes_v38_combined.pack",
+  "active_combined_sha256": "379eca24869800fd612bf473c753da6e77d6716734266c15d9d5cfc2a82b4b8f",
+  "standalone_pack_enabled": false
+}

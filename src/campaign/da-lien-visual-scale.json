@@ -1,0 +1,24 @@
+{
+  "pack": "H:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\data\\mc_agents_of_the_moon_v74_lore_flag.pack",
+  "bytes": 2732389523,
+  "sha256": "b5faf74c5d98ba0ca5f647705455b2dd7cda17340e6c089a8f07cfa2f720d30e",
+  "before_sha256": "cee7c0b4aa5c69560cdf175201d13bdd988859075a866d96e9932c9f8b7736b9",
+  "backup": "H:\\moon_cathay\\build\\da-lien-scale\\backup\\mc_agents_of_the_moon_v74_lore_flag.pack",
+  "changed_byte_range": [
+    [
+      15924214,
+      15924218
+    ]
+  ],
+  "only_four_byte_scale_field_changed": true,
+  "all_other_bytes_verified_equal_to_backup": true,
+  "scale_before": 1.15,
+  "scale_after": 1.0,
+  "runtime_verified": false,
+  "game_launched": false,
+  "launcher_unchanged": true,
+  "model_files_unchanged": true,
+  "reduction_percent": 13.043478260869556,
+  "exact_visual_match_to_alchemist_unverified": true,
+  "original_project_v74_checkpoint_preserved": true
+}

@@ -1,0 +1,31 @@
+{
+  "name": "Aulorians",
+  "culture": "mc_aulorians",
+  "subculture": "mc_sc_aulorians",
+  "faction": "cr_cth_agents_of_the_moon",
+  "faction_display_name": "Agents of the Moon",
+  "status": "built_installed_static_validated",
+  "active_pack": "mc_agents_of_the_moon_v66_shared_maritime.pack",
+  "custom_battle_faction": "cr_cth_agents_of_the_moon",
+  "CB_forms": 67,
+  "CB_character_forms": 29,
+  "former_shared_Cathay_Moon_grants_hidden": true,
+  "technology_set": "mc_aulorians_technology",
+  "technology_nodes": 74,
+  "source_UI_audio_building_templates": "Cathay",
+  "military_group": "wh3_main_cth",
+  "faction_key_starting_regions_armies_quests_models_stats_preserved": true,
+  "only_startpos_change": "Moon technology node set link",
+  "new_campaign_required": true,
+  "old_save_migration_performed": false,
+  "runtime_verified": false,
+  "animation_inheritance_repair": {
+    "version": 62,
+    "report": "src/campaign/moon-v62-animation-inheritance.json",
+    "runtime_verified": false
+  },
+  "unit_names": "src/campaign/aulorian-unit-names.json",
+  "native_Cathay_names_unchanged": true,
+  "fleet_admiral": "src/campaign/fleet-admiral.json",
+  "maritime_trade": "src/campaign/maritime-trade.json"
+}
