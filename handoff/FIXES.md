@@ -29,3 +29,9 @@ Ngày: 2026-12-06. Pack `mc_agents_of_the_moon_v74_lore_flag.pack`, 3.458.210.29
 - Probe không sửa lỗi; thẻ unit vẫn sẽ thiếu.
 
 Chi tiết: `docs/BUILDING-BROWSER-UNITLIST-PROBE-DEC06.md`.
+
+### R7-b (2026-12-06) — test tay, cùng pack R7
+
+Không đổi pack. Kết quả probe R7: công trình riêng đã xây (Long Vi cấp 1) vẫn hiện thẻ, còn mọi công trình quân sự riêng **chưa xây** (`mc_arb_*`, `mc_agb_*`) đều trống. Dữ liệu tĩnh không thấy khác biệt. Cần Máy 2 test tay theo checklist mới trong `handoff/RELEASE.json`:
+- BC-BUILT: xây Jade Barracks I (bản Aulorian) rồi xem Building Browser có hiện thẻ không;
+- BC-NATIVE: đối chứng với faction Cathay gốc, xem Jade Barracks I chưa xây có hiện thẻ không.

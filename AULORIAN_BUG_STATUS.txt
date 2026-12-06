@@ -2311,3 +2311,15 @@ Bao cao tu dong trong chu ky nay: 6
   - WATCHER_STOPPED | 20261206-193803-55af725a-6c89c797566b | Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
 Bang chung day len Git: 442 file trong reports/auto-bugs
 === END TEST CYCLE ===
+
+=== ANALYSIS R7 | BROWSER-CARD-001 | 2026-12-06T13:22:00.8559238Z ===
+Nguon: chu ky 20261206-193802 (May 2), probe AUTO-ID 20261206-193803-55af725a-e74627f8fa96.
+- Cong trinh rieng VAN hien the duoc: mc_long_vi_cth_settlement_1 hien 4 the (Levy Spearmen/Swordsmen/Archers/Handgunners).
+- Long Vi cap 2-5 trong la binh thuong: cung unit voi cap 1, browser chi hien unit moi mo o cap do.
+- Tat ca mc_arb_*/mc_agb_* (21 cong trinh quan su rieng, CHUA XAY, o trong region_slot_2251) deu trong the.
+- Du lieu tinh: dong building_units_allowed (faction trong), whitelist unit va building_levels cua mc_arb giong kieu Long Vi / Jade Barracks goc.
+- UnitList(...).Size qua script tra ve 0 ca khi the dang hien; Buildings/PlayersFaction = nil ngoai UI. Chi so the thuc te la bang chung tin duoc.
+Gia thuyet (CHUA chung minh): browser chi hien the cho cong trinh da xay / hoac khac biet giua da xay va chua xay.
+Buoc tiep: test tay R7-b tren May 2 (checklist BC-BUILT, BC-NATIVE, SMOKE trong handoff/RELEASE.json). Khong doi pack.
+Khac: loi cutscene intro Moon va narrative get_faction(nil) la canh bao goc da biet, khong gay crash. Watcher bao "Operational pack not found" tren May 2 la canh bao sai (pack o Workshop) - se sua o ban sau.
+=== END ANALYSIS ===

@@ -20,20 +20,21 @@
               ],
     "checklist":  [
                       {
-                          "id":  "BROWSER-CARD-001",
-                          "steps":  "Vao campaign Moon, chon Long Vi, mo Building Browser, doi 2 giay, dong, mo lai lan nua",
-                          "expect":  "Trong AULORIAN_BUG_STATUS.txt co ban ghi BROWSER_PROBE (the unit van co the thieu - day la ban chan doan). Ghi FAIL neu tooltip/hover hong hon truoc"
+                          "id":  "BC-BUILT",
+                          "steps":  "Campaign Moon (Huyen Ve). O Long Vi, xay \"Jade Barracks I\" ban Aulorian (cong trinh tuyen Sacred Wing Loyalists) o 1 o trong. Doi xay xong (End Turn neu can). Mo Building Browser cua Long Vi, chup anh khu vuc chuoi barracks.",
+                          "expect":  "Ghi PASS neu cong trinh DA XAY hien the unit (Sacred Wing Loyalists...), FAIL neu van trong. Ghi chu: cap tiep theo (Barracks II, chua xay) co the hay khong."
                       },
                       {
-                          "id":  "CAM-001",
-                          "steps":  "Tren ban do campaign, chon vai lord/hero (ca Fleet Admiral neu co), mo bang nhan vat",
-                          "expect":  "Khong crash, khong loi Lua moi"
+                          "id":  "BC-NATIVE",
+                          "steps":  "Campaign moi voi 1 faction Cathay goc (vd Miao Ying), turn 1. Mo Building Browser cua thu do, xem Jade Barracks I CHUA XAY.",
+                          "expect":  "Ghi PASS neu cong trinh goc chua xay CO hien the unit (Jade Warriors), FAIL neu cung trong. Day la doi chung, khong phai loi cua mod."
                       },
                       {
                           "id":  "SMOKE",
-                          "steps":  "Ket thuc 2 luot, save roi load lai",
-                          "expect":  "Khong crash; save/load binh thuong"
+                          "steps":  "Trong campaign Moon: ket thuc 2 luot, save roi load lai.",
+                          "expect":  "Khong crash; save/load binh thuong."
                       }
                   ],
-    "notes":  "handoff/FIXES.md#r7"
+    "notes":  "handoff/FIXES.md#r7",
+    "checklist_revision":  "R7-b manual test (cung pack R7): da xay vs chua xay, doi chung Cathay goc"
 }
