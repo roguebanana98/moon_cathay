@@ -1,0 +1,1598 @@
+[18:17:31][COPAClockwork.cpp 692] [6-12-2026] Starting CW: 12.6.0 mode=2
+[18:17:31][COPAClockwork.cpp 243] [CW NOTICE]  CW::Director::Director loglevel 2
+[18:17:31][COPAClockwork.cpp 243] [CW NOTICE]  CW::Director: loaded platform dll for clockwork_steam.Release.x64.dll
+[18:17:31][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: [Boot] EOSSDK Version 1.18.1.2-47370208 booting at 2026-12-06T18:17:31.690Z using C
+[18:17:31][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: [Boot] EOSSDK Platform Configuration win64-dynamic-x86_64
+[18:17:31][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: [Boot] EOSSDK Platform Properties [OS=Windows/10.0.26100.9974.64bit, ClientId=xyza7891ATyV9KckPl6uGxmuyZhOmA6i, ProductId=d68eaa36eee24fc99a1c4968b628a4a6, SandboxId=dda64c2956b54f1ba3cd97f6aaee775f, DeploymentId=713b042971ce4b05b8cec8cdc1d2e279, ProductName=Ringtail, ProductVersion=51143, IsServer=false, Flags=DisableOverlay]
+[18:17:31][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSAnalytics: Start Session (User: ...)
+[18:17:31][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSOverlay: Overlay will not load, because it was explicitly disabled when creating the platform
+[18:17:31][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSAntiCheat: [AntiCheatClient] Anti-cheat client not available. Verify that the game was started using the anti-cheat bootstrapper if you intend to use it.
+[18:17:31][COPAClockwork.cpp 243] [CW NOTICE]  CW::CW_CrossPlatform::CW_CrossPlatform: constructed
+[18:17:31][COPAClockwork.cpp 243] [CW NOTICE]  NetworkManagerWindows: Initialized successfully
+[18:17:31][COPAClockwork.cpp 243] [CW NOTICE]  CW::AuthPlatform::SetState: PLATFORM_INITIAL
+[18:17:31][COPAClockwork.cpp 243] [CW NOTICE]  CW::AuthPlatform::SetState: PLATFORM_LOGIN
+[18:17:31][COPAClockwork.cpp 698] COPA::start_client_API(): CW_Init succeeded with EOS deployment 713b042971ce4b05b8cec8cdc1d2e279
+[18:17:31][COPAClockwork.cpp 94] Setting default stats, size: 68
+[18:17:31][COPAClockwork.cpp 99] COPA::start_client_API(): CW_COPA_Init done
+[18:17:46][COPAClockwork.cpp 243] [CW NOTICE]  waiting for CW init completion, max 60000 ms
+[18:17:46][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 14718ms since last update completed
+[18:17:46][COPAClockwork.cpp 243] [CW WARNING] Steam reported a PersonaStateChange_t but there is no listener for it!
+[18:17:46][COPAClockwork.cpp 243] [CW WARNING] Steam reported a PersonaStateChange_t but there is no listener for it!
+[18:17:46][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: Updating Platform SDK Config, Time: 14.645198
+[18:17:46][COPAClockwork.cpp 243] [CW NOTICE]  Starting Prism: 1142710, 765...908, 1
+[18:17:46][COPAClockwork.cpp 257] DLC: preparing async DLC entitlement checking
+[18:17:46][COPAClockwork.cpp 287] DLC: started async DLC entitlement checking
+[18:17:46][COPAClockwork.cpp 243] [CW NOTICE]  platform auth succeeded
+[18:17:46][COPAClockwork.cpp 243] [CW NOTICE]  CW::AuthPlatform::SetState: PLATFORM_FETCH_TICKET
+[18:17:46][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: SDK Config Platform Update Request Successful, Time: 15.084544
+[18:17:46][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSAnalytics: EOS SDK Analytics disabled for route [1].
+[18:17:46][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: Updating Product SDK Config, Time: 15.095137
+[18:17:47][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSAnalytics: Start Session (User: ...)
+[18:17:47][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: SDK Config Product Update Request Successful, Time: 15.657544
+[18:17:47][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: SDK Config Data - Watermark: -1599178172
+[18:17:47][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 15.657544, Update Interval: 356.782745
+[18:17:47][COPAClockwork.cpp 243] [CW NOTICE]  Using normal (non-override) settings
+[18:17:47][COPAClockwork.cpp 243] [CW NOTICE]  platform session ticket obtained
+[18:17:48][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSMessaging: Connect Messaging: Attempting connection to Stomp. LocalUserId=[000...418] Url=[<Redacted>]
+[18:17:48][COPAClockwork.cpp 243] [CW NOTICE]  cross platform auth succeeded
+[18:17:48][COPAClockwork.cpp 243] [CW NOTICE]  CW::AuthPlatform::SetState: PLATFORM_READY
+[18:17:48][COPAClockwork.cpp 243] [CW NOTICE]  CW::UserIdMapper::GenerateUserIdMap: called for 33 users
+[18:17:48][COPAClockwork.cpp 243] [CW NOTICE]  CW::UserIdMapper::GenerateUserIdMap: returning CW_SUCCESS
+[18:17:48][COPAClockwork.cpp 243] [CW NOTICE]  calling GenerateUserIdMap for 33 friends
+[18:17:48][COPAClockwork.cpp 243] [CW NOTICE]  GenerateUserIdMap: adding 2 users to map
+[18:17:48][COPAClockwork.cpp 243] [CW NOTICE]  cross-platform user-id map completed with 3 users.
+[18:17:48][COPAClockwork.cpp 243] [CW NOTICE]  stack discovery returned stack: 'wh3prod', domain: 'whprod.caaws.services'
+[18:17:48][COPAClockwork.cpp 243] [CW NOTICE]  Cloud Store environment: whprod-wh3prod
+[18:17:48][COPAClockwork.cpp 243] [CW NOTICE]  Cloud Store title configuration url: https://live-store.public.caaws.services/title-configuration/wh3/
+[18:17:48][COPAClockwork.cpp 243] [CW NOTICE]  Cloud Store title data url: https://live-store-wh3.public.caaws.services/title-data/
+[18:17:48][COPAClockwork.cpp 243] [CW NOTICE]  Beginning TWAS Login: Using Steam session ticket
+[18:17:49][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSMessaging: Connect Messaging: Successfully connected to Stomp. LocalUserId=[000...418]
+[18:17:51][COPAClockwork.cpp 243] [CW NOTICE]  twas login succeeded
+[18:17:51][COPAClockwork.cpp 243] [CW NOTICE]  Moving to CW_State_Online
+[18:17:51][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSP2P: Requesting new TURN relay credentials for 000...418.
+[18:17:51][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSP2P: A new connection request listener has been bound. LocalUserId=[000...418] SocketId=[COPACONNECTION]
+[18:17:51][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSP2P: A new connection established listener has been bound. LocalUserId=[000...418] SocketId=[COPACONNECTION]
+[18:17:51][COPAClockwork.cpp 243] [CW NOTICE]  waited for CW init: 5004 ms
+[18:17:51][COPALogging.cpp 172] Multiplayer logging initialised, Verbose logging set to : false
+[18:17:51][EmpireMultiplayer.cpp 1773] calculating data checksum...
+[18:17:51][EmpireMultiplayer.cpp 2075] ...done. [result: 3950949811]
+[18:17:51][mp_lib.cpp 2259] Initialising MP version with protocol=0x128, build=0xc7c7, checksum=0x0, mod=0x83276f97, data=0xeb7eb5b3
+[18:17:51][MPTeamMatchmaking.cpp 998] PARTY_SYSTEM initialised with version number: 3766187027
+[18:17:51][file_interface.cpp 348] Steam Cloud initialized
+[18:17:51][SSMatchmakingClient.cpp 125] Running SSMatchmakingClient in stub mode - won't do anything.
+[18:17:51][SSArbitrationClient.cpp 94] Running SSArbitrationClient in stub mode - won't do anything.
+[18:17:51][mp_steam_lan_controller.cpp 205] MP_STEAM_LAN_INTERNAL_CONTROLLER::p_open
+[18:17:52][COPAClockwork.cpp 243] [CW NOTICE]  Steam request stats callback: Successful for user '765...908'
+[18:17:52][COPAThread.cpp 265] Handling LEADERBOARD_FIND_RESULT, RESPONSE
+[18:17:52][COPAThread.cpp 267] Handling USER_STATS_RECEIVED, BROADCAST
+[18:17:52][mp_steam_stats_controller.cpp 827] [SteamStatsCallbacks::OnUserStatsReceived] received player stats [steamid 0]
+[18:17:52][MPTeamMatchmaking.cpp 2126] version hash updated: 3766187027 + 1545807791 = 1490229781
+[18:17:53][MPTeamMatchmaking.cpp 2126] version hash updated: 1490229781 + 3515865095 = 2304557586
+[18:17:53][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1094ms since last update completed
+[18:17:53][COPAClockwork.cpp 243] [CW NOTICE]  Cloud Store configuration manifests refreshed
+[18:17:53][COPAClockwork.cpp 243] [CW NOTICE]  Cloud Store cache of [Environment Config] (leaderboards.json) stale, re-download..
+[18:17:59][COPAClockwork.cpp 243] [CW WARNING] WATCHDOG: Internal operation 'Task management update' took 5417ms but should never take more than 1000ms
+[18:17:59][COPAThread.cpp 275] Handling LEADERBOARD_STATS_VERSION_RECEIVED, BROADCAST
+[18:18:34][EmpireMultiplayer.cpp 881] Triggered platform launch invite: CW_ERROR_NO_DATA
+[18:18:48][file_interface.cpp 616] Steam cloud file read successfully [filters.eff]
+[18:18:49][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1368ms since last update completed
+[18:18:51][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1739ms since last update completed
+[18:18:54][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2366ms since last update completed
+[18:18:55][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1747ms since last update completed
+[18:18:57][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1500ms since last update completed
+[18:19:02][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 4239ms since last update completed
+[18:19:03][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1401ms since last update completed
+[18:19:06][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2623ms since last update completed
+[18:19:08][EmpireMultiplayer.cpp 8359] EMPIRE_MP::notify_campaign_env_created()
+[18:19:08][MPCampaignResyncManager.cpp 278] resync manager: notify_campaign_env_created() called
+[18:19:10][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1930ms since last update completed
+[18:19:16][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 5896ms since last update completed
+[18:19:24][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 7440ms since last update completed
+[18:19:28][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 3885ms since last update completed
+[18:19:30][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1364ms since last update completed
+[18:19:34][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2319ms since last update completed
+[18:19:36][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1567ms since last update completed
+[18:19:57][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 20984ms since last update completed
+[18:19:58][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1121ms since last update completed
+[18:20:10][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 12034ms since last update completed
+[18:20:13][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2564ms since last update completed
+[18:20:16][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2690ms since last update completed
+[18:20:43][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 27138ms since last update completed
+[18:21:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:21:03][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 20045ms since last update completed
+[18:21:06][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2171ms since last update completed
+[18:23:44][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: Updating Product SDK Config, Time: 372.536255
+[18:23:44][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: SDK Config Product Update Request Completed - No Change
+[18:23:44][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 372.824707, Update Interval: 349.584656
+[18:27:28][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2513ms since last update completed
+[18:27:28][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 82
+[18:27:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:28][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:28][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:27:28][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:27:28][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:27:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:29][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:30][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:30][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:31][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:32][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:32][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:33][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:33][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:34][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:35][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:35][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:35][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:36][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:37][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:38][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:39][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:40][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:41][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:42][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:43][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:44][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:44][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:44][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:46][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:46][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:47][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:48][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:48][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:49][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:50][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:50][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:51][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:52][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:53][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:54][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:55][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:56][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:57][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:27:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:27:58][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:00][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:00][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:00][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:01][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:02][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:03][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:04][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:05][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:06][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:07][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:07][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:08][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:08][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:09][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:10][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:10][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:11][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:12][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:13][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:14][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:14][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:15][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:16][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:17][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:18][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:19][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:20][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:20][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:21][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:22][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:22][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:23][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:24][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:25][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:25][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:27][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:28][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:28][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 83
+[18:28:28][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:28:28][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:28:28][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:28:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:29][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:30][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:31][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:31][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:33][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1654ms since last update completed
+[18:28:33][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:33][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:33][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:34][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:35][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:37][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1035ms since last update completed
+[18:28:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:37][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:37][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:38][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:39][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:40][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:41][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:42][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:43][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1011ms since last update completed
+[18:28:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:43][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:44][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:45][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:46][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:48][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:49][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:50][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:50][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:50][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:52][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:53][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:53][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:55][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:55][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:57][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:57][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:58][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:28:59][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:28:59][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:00][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:01][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:01][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:03][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:03][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:04][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:06][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:06][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:07][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:07][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:08][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:10][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:10][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:11][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:11][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:12][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:13][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:14][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:15][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:16][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:17][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:18][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:18][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:19][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:19][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:20][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:21][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:21][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:22][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:24][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:24][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:25][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:26][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:27][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:27][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:28][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:28][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 84
+[18:29:28][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:29:28][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:29:28][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:29:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:29][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:30][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:31][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:31][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:32][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:33][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:33][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:34][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:35][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:35][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:36][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:36][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: Updating Product SDK Config, Time: 724.880676
+[18:29:37][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: SDK Config Product Update Request Completed - No Change
+[18:29:37][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 725.653503, Update Interval: 352.065796
+[18:29:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:38][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:38][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:39][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:40][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:41][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:42][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:43][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:44][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:44][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:45][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:46][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:47][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:48][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:48][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:49][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:51][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1323ms since last update completed
+[18:29:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:51][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:52][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:54][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1318ms since last update completed
+[18:29:54][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:55][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:56][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1219ms since last update completed
+[18:29:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:56][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:57][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:29:58][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:59][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:29:59][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:00][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:00][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:01][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:02][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:03][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:04][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:06][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:07][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:07][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:08][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:09][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:10][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:10][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:11][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:12][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:13][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:13][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:14][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:15][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:17][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:18][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:19][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:20][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:20][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:21][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:22][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:22][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:23][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:24][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:24][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:26][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:27][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:27][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1165ms since last update completed
+[18:30:28][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:30][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:30][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1519ms since last update completed
+[18:30:30][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 85
+[18:30:30][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:30:30][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:30:30][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:30:30][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:31][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:32][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:32][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:33][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:35][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2157ms since last update completed
+[18:30:35][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:35][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:36][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:36][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:36][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:36][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:40][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:40][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:44][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:44][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:44][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:44][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:48][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:48][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:50][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:50][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:50][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:50][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:52][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:53][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:30:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:59][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:30:59][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:00][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:00][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:05][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:31:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:07][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:07][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:08][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:10][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:10][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:10][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:10][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:10][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:10][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:11][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:11][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:11][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:11][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:11][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:13][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:13][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:13][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:14][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:14][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:14][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:14][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:17][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:17][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:17][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:17][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:17][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:17][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:17][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:19][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:19][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:20][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:20][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:31:21][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:22][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:22][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:27][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:27][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:31:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:30][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:30][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:30][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:30][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:30][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 86
+[18:31:30][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:31:30][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:31:30][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:31:30][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:31][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:31][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:32][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:32][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:32][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:33][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:33][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:33][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:33][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:35][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:35][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:35][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:35][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:36][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:36][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:36][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:31:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:44][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:31:44][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2914ms since last update completed
+[18:31:50][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 5708ms since last update completed
+[18:32:30][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 87
+[18:32:30][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:32:30][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:32:30][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:32:45][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2629ms since last update completed
+[18:32:45][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 88
+[18:32:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:32:46][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:32:46][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:32:46][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:32:46][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:32:48][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1324ms since last update completed
+[18:32:48][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:32:48][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:32:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:32:57][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:32:57][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 7926ms since last update completed
+[18:32:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:32:59][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:32:59][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:32:59][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:32:59][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:00][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:00][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:00][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:02][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1724ms since last update completed
+[18:33:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:04][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:06][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1025ms since last update completed
+[18:33:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:06][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:08][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:08][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:11][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:11][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:12][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:14][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1406ms since last update completed
+[18:33:14][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:14][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:15][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:17][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:17][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:17][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:17][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:19][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:19][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:19][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:19][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:20][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:20][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:21][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:21][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:23][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:27][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:27][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:30][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:30][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:32][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:32][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:33][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:33][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:35][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:36][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:36][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:38][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:39][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:41][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:43][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:45][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:45][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 89
+[18:33:45][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:33:45][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:33:45][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:33:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:47][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:48][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:48][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:49][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1038ms since last update completed
+[18:33:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:51][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1241ms since last update completed
+[18:33:51][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:53][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:55][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:57][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:33:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:33:59][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:00][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:00][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:01][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:34:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:03][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:34:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:04][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:34:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:06][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:34:08][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:08][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:34:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:10][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:10][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:10][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:34:11][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:11][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:11][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:13][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:13][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:13][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:13][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:13][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:13][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:13][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:13][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:13][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:14][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:14][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:14][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:17][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:17][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:19][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:19][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:19][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:19][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:19][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:19][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:20][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:20][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:20][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:21][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:22][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:22][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:22][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:22][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:22][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:22][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:22][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:27][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:27][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:27][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:27][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:27][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:27][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:27][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:30][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:30][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:30][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:31][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:31][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:32][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:32][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:33][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:33][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1239ms since last update completed
+[18:34:33][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:35][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:35][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:35][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:36][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:36][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:39][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:34:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:43][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:34:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:44][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:44][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:44][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:44][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:44][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:44][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:46][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 90
+[18:34:46][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:34:46][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:34:46][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:34:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:47][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:34:48][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:48][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:48][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:50][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:50][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:59][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:34:59][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:00][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:00][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:00][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:35:09][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2868ms since last update completed
+[18:35:14][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 4922ms since last update completed
+[18:35:34][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: Updating Product SDK Config, Time: 1083.141113
+[18:35:35][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: SDK Config Product Update Request Completed - No Change
+[18:35:35][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1083.435547, Update Interval: 357.376007
+[18:35:46][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 91
+[18:35:46][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:35:46][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:35:46][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:36:32][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1292ms since last update completed
+[18:36:43][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2783ms since last update completed
+[18:36:43][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 92
+[18:36:44][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:44][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:36:44][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:36:44][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:36:44][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:36:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:46][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:36:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:48][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:36:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:50][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:36:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:55][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:36:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:57][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:36:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:58][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:36:59][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:36:59][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:00][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:04][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:05][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:06][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:08][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:08][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:10][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:11][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1003ms since last update completed
+[18:37:11][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:11][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:12][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:14][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:14][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:14][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:16][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:19][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:20][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:20][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:22][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1808ms since last update completed
+[18:37:22][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:24][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:25][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1133ms since last update completed
+[18:37:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:26][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:30][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:30][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:31][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:31][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:31][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:31][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:32][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:32][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:33][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:33][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:34][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:36][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:36][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:38][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:40][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:44][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 93
+[18:37:44][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:37:44][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:37:44][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:37:44][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:47][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:49][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1226ms since last update completed
+[18:37:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:50][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:50][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:50][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:50][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:50][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:50][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:53][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:54][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:55][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:57][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:58][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:37:58][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:59][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:59][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:37:59][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:00][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:00][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:00][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:00][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:00][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:01][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:01][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:38:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:02][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:03][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:03][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:38:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:04][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:05][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:06][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:07][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:07][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:07][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:38:08][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:08][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:08][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:08][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:08][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:08][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:09][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:10][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:10][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:10][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:10][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:10][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:11][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:11][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:12][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:13][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:13][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:14][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:14][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1600ms since last update completed
+[18:38:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:15][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:16][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:17][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:17][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:18][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:19][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:38:20][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:20][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:20][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:20][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:21][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:21][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:22][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:22][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:22][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:23][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:24][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:25][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:26][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:27][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:27][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:27][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:28][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:29][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:30][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:30][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:30][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:30][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:31][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:38:32][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:32][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:32][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:33][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:33][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:33][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:34][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:35][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:35][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:36][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:36][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:36][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:37][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:38][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:39][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:41][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:42][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:43][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:44][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:44][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1365ms since last update completed
+[18:38:44][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 94
+[18:38:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:45][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:38:45][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:38:45][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:38:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:45][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:46][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:47][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:47][EmpireMultiplayer.cpp 7716] notified EMPIRECAMPAIGN::REPORT_BATTLE_COMMENCE
+[18:38:48][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:48][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:48][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:49][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:50][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:50][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:51][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:52][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:56][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:38:56][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 3458ms since last update completed
+[18:39:02][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 6069ms since last update completed
+[18:39:44][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 95
+[18:39:44][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:39:44][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:39:44][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:40:42][EmpireMultiplayer.cpp 8444] EMPIRE_MP::notify_campaign_env_destroyed()
+[18:40:42][EmpireMultiplayer.cpp 8485] Leaving game session as campaign env destroyed
+[18:40:42][mp_lib.cpp 616] LEAVE GAME REQUEST FAILED: NOT PLAYING
+[18:40:42][EmpireMultiplayer.cpp 11845] handle_return_to_lobby()
+[18:40:42][EmpireMultiplayer.cpp 8494] not going into a battle so resetting checksum manager (in case this is a resync)
+[18:40:42][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 96
+[18:40:42][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 9130ms since last update completed
+[18:40:42][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:40:42][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:40:42][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:41:23][file_interface.cpp 616] Steam cloud file read successfully [filters.eff]
+[18:41:25][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1751ms since last update completed
+[18:41:26][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1904ms since last update completed
+[18:41:30][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2868ms since last update completed
+[18:41:32][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1955ms since last update completed
+[18:41:34][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2325ms since last update completed
+[18:41:39][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 4228ms since last update completed
+[18:41:40][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1414ms since last update completed
+[18:41:44][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2853ms since last update completed
+[18:41:45][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 97
+[18:41:45][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:41:45][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:41:45][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:41:45][EmpireMultiplayer.cpp 8359] EMPIRE_MP::notify_campaign_env_created()
+[18:41:45][MPCampaignResyncManager.cpp 278] resync manager: notify_campaign_env_created() called
+[18:41:49][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 3488ms since last update completed
+[18:41:49][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: Updating Product SDK Config, Time: 1457.124390
+[18:41:51][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2445ms since last update completed
+[18:41:51][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: SDK Config Product Update Request Completed - No Change
+[18:41:51][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1459.663696, Update Interval: 300.084229
+[18:41:54][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2646ms since last update completed
+[18:42:02][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 7618ms since last update completed
+[18:42:07][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 4929ms since last update completed
+[18:42:15][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 5969ms since last update completed
+[18:42:38][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 21871ms since last update completed
+[18:42:39][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1146ms since last update completed
+[18:42:50][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 10929ms since last update completed
+[18:42:53][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2708ms since last update completed
+[18:42:56][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2862ms since last update completed
+[18:42:56][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 98
+[18:42:56][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:42:56][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:42:56][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:43:18][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 22308ms since last update completed
+[18:43:40][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[18:43:41][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 22652ms since last update completed
+[18:43:43][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1199ms since last update completed
+[18:43:56][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 99
+[18:43:56][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:43:56][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:43:56][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success
+[18:44:56][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats success. TaskId: 100
+[18:44:56][COPAClockwork.cpp 243] [CW NOTICE]  Steam store stats callback: store stats successfull.
+[18:44:56][COPAThread.cpp 268] Handling USER_STATS_STORED, BROADCAST
+[18:44:56][mp_steam_stats_controller.cpp 867] SteamStatsCallbacks::OnUserStatsStored success

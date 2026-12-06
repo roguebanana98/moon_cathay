@@ -1,0 +1,80 @@
+{
+    "Message":  "Da nhan phien Warhammer3; theo doi tu thoi diem nay.",
+    "Id":  "20261207-011658-3158f523-d3e3e025b507",
+    "Kind":  "SESSION_STARTED",
+    "SessionId":  "e5dac804a58e",
+    "Report":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261207-011658-3158f523\\20261207-011658-3158f523-d3e3e025b507\\report.json",
+    "Evidence":  {
+                     "Processes":  [
+                                       {
+                                           "Id":  25004,
+                                           "StartTime":  "\/Date(1796581051207)\/"
+                                       }
+                                   ]
+                 },
+    "Time":  "2026-12-07T01:17:31.8778931+07:00",
+    "TestNote":  "",
+    "Pack":  {
+                 "ObservedModifiedUtc":  "2026-12-06T18:06:01.6065322Z",
+                 "Metadata":  {
+                                  "version":  74,
+                                  "revision":  "browser-upgrade-edge-r11-dec07",
+                                  "pack":  "mc_agents_of_the_moon_v74_lore_flag.pack",
+                                  "bytes":  3458217068,
+                                  "sha256":  "cf7b4e43cd369bd0f7b9ecd856caec9d2848ebdc8e58890756dd56e4ee97f7d3",
+                                  "artifact_origin":  "authored_patch_of_verified_latest_workshop_base",
+                                  "built_by_agent":  true,
+                                  "workshop_item_id":  "3848934392",
+                                  "workshop_manifest":  "3015280085252489297",
+                                  "parent_workshop_sha256":  "d5b8372be8f3a4973d8052e85917060eaf4a10b1d0d556e42990eeb39dcc9757",
+                                  "parent_workshop_snapshot":  "H:\\moon_cathay\\build\\workshop-base\\3848934392\\3015280085252489297\\mc_agents_of_the_moon_v74_lore_flag.pack",
+                                  "runtime_verified":  false,
+                                  "latest_update":  "browser-upgrade-edge-r11-dec07",
+                                  "documentation":  "docs/AULORIAN-RECRUITMENT-RUNTIME-DEC06.md",
+                                  "backup":  "C:\\Users\\Admin\\AppData\\Local\\AulorianModBackups\\browser-upgrade-edge-r11-20261207-002434\\mc_agents_of_the_moon_v74_lore_flag.pack",
+                                  "path":  "H:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\data\\mc_agents_of_the_moon_v74_lore_flag.pack",
+                                  "build":  "H:\\moon_cathay\\build\\fleet-tab-dec06",
+                                  "status":  "BROWSER-CARD-001 R11_FIX_INSTALLED_RUNTIME_PENDING. Cause confirmed by R10. R11 removes the remaining native-\u003eprivate upgrade links of secondary unit-granting chains (12+3) and undoes the R9 Moon native Jade Barracks test. Primary settlement/ruin links kept on purpose. R7 probe and CAM guard unchanged.",
+                                  "installed":  true,
+                                  "load_order":  63,
+                                  "load_order_verified":  true,
+                                  "prior_sha256":  "76da1b751e86d4bd2c0a6111b11acc64bdcca7576b8c16111c20cedd9973a884",
+                                  "observed_mtime_ns":  1796578111452553900,
+                                  "development_base_metadata":  "src/campaign/development-base.json",
+                                  "development_base_path":  "H:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\data\\mc_agents_of_the_moon_v74_lore_flag.pack",
+                                  "development_base_ready":  true,
+                                  "audit":  "build\\browser-upgrade-edge-r11-dec07\\installation.json",
+                                  "full_installed_sha256_reread_verified":  true,
+                                  "parent_browser_candidate":  "H:/moon_cathay/build/building-browser-recruitment-dec06/mc_agents_of_the_moon_v74_lore_flag.pack",
+                                  "parent_browser_candidate_is_current":  false,
+                                  "full_incoming_sha256_reread_verified":  true,
+                                  "atomic_rename_verified":  true,
+                                  "last_workshop_publication":  {
+                                                                    "item_id":  "3848934392",
+                                                                    "source_sha256":  "e9c1a6f22eea6615ebee50e62c106bd7cbecbc746f407bbdc4940e832afceca5",
+                                                                    "source_bytes":  3458209652,
+                                                                    "updated_at_asia_saigon":  "2026-12-06T17:09:35.0000000+07:00",
+                                                                    "report":  "build/workshop-upload-v6-dec06/upload-request.json",
+                                                                    "public_api_verified":  true,
+                                                                    "remote_full_sha256_verified":  false,
+                                                                    "diagnostics_retained_by_user_request":  true
+                                                                },
+                                  "postpatch_engine_verified":  false,
+                                  "bootstrap_ui_created_observed":  true,
+                                  "development_base_sha256":  "cf7b4e43cd369bd0f7b9ecd856caec9d2848ebdc8e58890756dd56e4ee97f7d3",
+                                  "prior_bytes":  3458218445,
+                                  "game_launched":  false,
+                                  "campaign_map_reached":  false,
+                                  "runtime_test_status":  "BROWSER-CARD-001 R11_FIX_INSTALLED_RUNTIME_PENDING. Cause confirmed by R10. R11 removes the remaining native-\u003eprivate upgrade links of secondary unit-granting chains (12+3) and undoes the R9 Moon native Jade Barracks test. Primary settlement/ruin links kept on purpose. R7 probe and CAM guard unchanged.",
+                                  "game_started_at":  "2026-12-06T14:44:34+07:00",
+                                  "engine_test_pid":  11396
+                              },
+                 "MetadataPath":  "D:\\Warhammer3_Modding\\moon_cathay\\src\\campaign\\active-project-pack.json",
+                 "ObservedBytes":  3458217068,
+                 "HashSource":  "project metadata; full pack hash NOT recomputed by watcher",
+                 "SizeMatchesMetadata":  true,
+                 "ObservedPath":  "F:\\SteamLibrary\\steamapps\\workshop\\content\\1142710\\3848934392\\mc_agents_of_the_moon_v74_lore_flag.pack",
+                 "PackSource":  "workshop"
+             },
+    "Status":  "OBSERVED - thong tin phien test, khong phai ket luan bug"
+}
