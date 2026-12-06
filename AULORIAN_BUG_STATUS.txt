@@ -2835,3 +2835,13 @@ Nguon: chu ky 20261206-210614 (May 2): [FAIL] BROWSER-CARD-001, [PASS] RECRUIT, 
 - mc_agb_6f5372a9cfa7df1099 cap dung 4 unit nhu Long Vi cap 1 nhung probe khong thay the -> nghieng ve phia cong trinh, chua chac.
 Buoc tiep de xuat (R9, thi nghiem A/B, it rui ro): them Levy Swordsmen vao Barracks I rieng (mc_arb_054a83c301fb8f9f61) va test doi chung Cathay goc (BC-NATIVE).
 === END ===
+
+=== USER NOTE + ANALYSIS | BROWSER-CARD-001 | 2026-12-06T15:08:07.7909720Z ===
+Nguoi dung: Building Browser cua Fleet Admiral (dragonship, horde) HIEN DAY DU the unit.
+- Cung UI building_browser va cung ham UnitList(Buildings.StoredSettlementOrCharacter, PlayersFaction); horde dung nhan vat lam context, thanh pho dung settlement.
+- => Unit rieng va cong trinh rieng KHONG tu no bi loc. Loi chi xay ra voi context settlement.
+- Bang so sanh chain (category / in_encyclopedia / superchain):
+  HIEN: mc_long_vi_cth_settlement money/true/main_settlement; wh3_main_foreign_slot_discovery_cth money/false; mc_af_cabin military/true (horde); mc_af_barracks_sea military/true (horde).
+  TRONG: mc_arc_* va mc_agc_* quan su trong thanh pho: military/false, superchain goc wh2_main_sch_military1..4 (dung chung voi chuoi Cathay goc).
+- Chuoi goc wh3_main_cth_jade_barracks cung la military/false/wh2_main_sch_military1_barracks. Chua biet ban goc co hien the hay khong -> test doi chung BC-NATIVE la buoc quyet dinh.
+=== END ===
