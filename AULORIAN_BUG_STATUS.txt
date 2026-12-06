@@ -3841,3 +3841,8 @@ Can test:
 Chi tiet sua o dau, nhu the nao: handoff/FIXES.md muc "## R10"
 Workshop: CHO UPLOAD item 3848934392 (kich thuoc mong doi 3458757501). May 2 chua test duoc cho toi khi Steam co ban nay.
 === END RELEASE ===
+
+=== WORKSHOP R10 | CONFIRMED | 2026-12-06T16:27:31.8374337Z ===
+Steam time_updated 2026-12-06T16:26:18.0000000Z; file_size 3458757501 (mong doi 3458757501 = pack + anh preview).
+Chi kiem kich thuoc qua API cong khai; SHA256 that duoc May 2 kiem khi bat dau test.
+May 2 co the lay ban nay tu Workshop va test.

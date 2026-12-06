@@ -7,11 +7,11 @@
     "workshop_item":  "3848934392",
     "preview_bytes":  539056,
     "workshop":  {
-                     "status":  "PENDING_UPLOAD",
+                     "status":  "CONFIRMED",
                      "expected_file_size":  3458757501,
-                     "checked_utc":  null,
-                     "time_updated_utc":  null,
-                     "file_size":  null
+                     "checked_utc":  "2026-12-06T16:27:31.7544359Z",
+                     "time_updated_utc":  "2026-12-06T16:26:18.0000000Z",
+                     "file_size":  3458757501
                  },
     "previous_release":  "R9",
     "fixes":  [
