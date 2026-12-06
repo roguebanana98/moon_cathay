@@ -4193,3 +4193,12 @@ Bao cao tu dong trong chu ky nay: 6
   - GAME_EXIT_UNKNOWN | 20261206-234823-5d10ae01-498cef1aaec5 | Game da dong. Lua errors captured=3; repeated/limited=0.
 Bang chung day len Git: 548 file trong reports/auto-bugs
 === END TEST CYCLE ===
+
+[ANALYSIS R10 RESULT - 2026-12-07] BROWSER-CARD-001 CAUSE CONFIRMED (not yet fixed for all chains)
+Test cycle 20261206-234822 (R10): BC-CORRAL PASS, BC-CONTROL PASS (Training Camp + Gunners still empty, as expected),
+BC-CORRAL-RECRUIT PASS. Probe: Corral I mc_arb_609... = peasant horsemen; II mc_arb_5ec5... = Loyalist Lancers;
+III mc_arb_e3285... = Ironclad, Longma, Elephants. Other private chains (mc_arb_054..., mc_arb_8a07...) still empty.
+Exactly as predicted: the Building Browser lists only the units a level ADDS over every level that upgrades into it
+(building_upgrades_junction). Native->private migration edges hid all private cards. Removing the 3 Corral edges fixed
+that chain only. Remaining: the other native->private edges (54 total before R10, 51 left) need the same treatment,
+plus a decision on leftover native buildings in Moon regions, which lose their upgrade path into private chains.
