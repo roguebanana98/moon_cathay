@@ -3807,3 +3807,17 @@ Bao cao tu dong trong chu ky nay: 6
   - GAME_EXIT_UNKNOWN | 20261206-225129-daadeb91-17a3ae2e0dcc | Game da dong. Lua errors captured=3; repeated/limited=0.
 Bang chung day len Git: 548 file trong reports/auto-bugs
 === END TEST CYCLE ===
+
+[ANALYSIS R9 A/B RESULT - 2026-12-06]
+BROWSER-CARD-001 OPEN, cause identified (strong, not yet proven by a fix). Test cycle 20261206-225128 (R9):
+BC-AB-LIST/CARDS/BUILT PASS. Under Moon, native wh3_main_cth_jade_barracks_1..3 show cards (mc_aul jade warriors,
+crossbowmen, Privy Falcons, Onyx Crowmen); native Jade Warriors correctly hidden by the Moon enabled=false row.
+In the SAME session private mc_arb_* stay empty. So the faction is fine; the fault is in the private building records.
+Finding (offline, all 35 private unit-granting levels checked): the browser shows only units a level ADDS over the
+levels that upgrade into it (building_upgrades_junction). Every private level has a native predecessor edge
+(54 native->private migration edges, e.g. wh3_main_cth_cavalry_1 -> mc_arb_609fc7bb79da16a9ac), and that native level
+already grants the same mc_aul units through the generic units_allowed rows. 35/35 private levels add nothing new
+-> empty card list. Same rule explains Long Vi 2-5 and native settlement_major_2-5 being empty (same units as level 1).
+Native jade barracks under Moon has no such edge, so it shows. Recruitment is unaffected (display only).
+Fix options (not built): remove the native->private edges (breaks upgrading leftover native buildings in old saves /
+startpos regions unless replaced by a script conversion), or a one-chain A/B first.
