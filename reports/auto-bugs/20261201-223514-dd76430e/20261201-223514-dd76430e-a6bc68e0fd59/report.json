@@ -1,0 +1,18 @@
+{
+    "Message":  "Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.",
+    "Id":  "20261201-223514-dd76430e-a6bc68e0fd59",
+    "Kind":  "WATCHER_STOPPED",
+    "SessionId":  "0e53834cba49",
+    "Report":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-223514-dd76430e\\20261201-223514-dd76430e-a6bc68e0fd59\\report.json",
+    "Evidence":  {
+
+                 },
+    "Time":  "2026-12-01T23:07:31.5380534+07:00",
+    "TestNote":  "xxzz",
+    "Pack":  {
+                 "MetadataPath":  "D:\\Warhammer3_Modding\\moon_cathay\\src\\campaign\\active-project-pack.json",
+                 "HashSource":  "project metadata; full pack hash NOT recomputed by watcher",
+                 "Warning":  "Project pack metadata is missing"
+             },
+    "Status":  "OBSERVED - thong tin phien test, khong phai ket luan bug"
+}

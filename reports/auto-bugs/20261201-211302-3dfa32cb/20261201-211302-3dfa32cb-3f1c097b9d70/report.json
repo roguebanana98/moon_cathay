@@ -1,0 +1,19 @@
+{
+    "Message":  "Phat hien file minidump moi (MDMP); chua phan tich nguyen nhan.",
+    "Id":  "20261201-211302-3dfa32cb-3f1c097b9d70",
+    "Kind":  "CONFIRMED_CRASH",
+    "SessionId":  "2bc4377b2806",
+    "Report":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-211302-3dfa32cb\\20261201-211302-3dfa32cb-3f1c097b9d70\\report.json",
+    "Evidence":  {
+                     "Bytes":  96550039,
+                     "DumpPath":  "C:\\Users\\ADMIN\\AppData\\Roaming\\The Creative Assembly\\Warhammer3\\crash_report\\D2026-12-01_T21-13-41.mdmp"
+                 },
+    "Time":  "2026-12-01T21:13:45.8616777+07:00",
+    "TestNote":  "test tiếp crash khi ấn vào lord",
+    "Pack":  {
+                 "MetadataPath":  "D:\\Warhammer3_Modding\\moon_cathay\\src\\campaign\\active-project-pack.json",
+                 "HashSource":  "project metadata; full pack hash NOT recomputed by watcher",
+                 "Warning":  "Project pack metadata is missing"
+             },
+    "Status":  "NEW - crash co bang chung Windows/dump; chua phan tich"
+}

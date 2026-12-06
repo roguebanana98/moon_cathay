@@ -1,0 +1,285 @@
+
+****************************
+Loading Mods
+Loading mod file [script\_lib\mod\!glib_init.lua]
+MCT.Init
+Done loading mods!
+Mod [script\_lib\mod\!glib_init.lua] loaded successfully
+Loading mod file [script\_lib\mod\debugging_helpers.lua]
+Mod [script\_lib\mod\debugging_helpers.lua] loaded successfully
+Loading mod file [script\_lib\mod\mixer_lib.lua]
+Mod [script\_lib\mod\mixer_lib.lua] loaded successfully
+Loading mod file [script\_lib\mod\mixer_lib_campaign.lua]
+Mod [script\_lib\mod\mixer_lib_campaign.lua] loaded successfully
+Loading mod file [script\_lib\mod\mixer_lib_frontend.lua]
+Mod [script\_lib\mod\mixer_lib_frontend.lua] loaded successfully
+Loading mod file [script\_lib\mod\qa_console.lua]
+Mod [script\_lib\mod\qa_console.lua] loaded successfully
+Loading mod file [script\_lib\mod\test_script_here.lua]
+Mod [script\_lib\mod\test_script_here.lua] loaded successfully
+Loading mod file [script\campaign\mod\!mixer_global_functions.lua]
+Mod [script\campaign\mod\!mixer_global_functions.lua] loaded successfully
+Loading mod file [script\campaign\mod\!mixer_overrides.lua]
+Mod [script\campaign\mod\!mixer_overrides.lua] loaded successfully
+Loading mod file [script\campaign\mod\battle_logging.lua]
+Mod [script\campaign\mod\battle_logging.lua] loaded successfully
+Loading mod file [script\campaign\mod\building_logging.lua]
+Mod [script\campaign\mod\building_logging.lua] loaded successfully
+Loading mod file [script\campaign\mod\can_equip_ancillary_test.lua]
+Mod [script\campaign\mod\can_equip_ancillary_test.lua] loaded successfully
+Loading mod file [script\campaign\mod\cr_iee_campaign_ai.lua]
+Mod [script\campaign\mod\cr_iee_campaign_ai.lua] loaded successfully
+Loading mod file [script\campaign\mod\cr_iee_mixer_unlocker.lua]
+Mod [script\campaign\mod\cr_iee_mixer_unlocker.lua] loaded successfully
+Loading mod file [script\campaign\mod\cr_iee_ror_locks.lua]
+Mod [script\campaign\mod\cr_iee_ror_locks.lua] loaded successfully
+Loading mod file [script\campaign\mod\cr_iee_wide_ruined_settlement_ui_fix.lua]
+Mod [script\campaign\mod\cr_iee_wide_ruined_settlement_ui_fix.lua] loaded successfully
+Loading mod file [script\campaign\mod\edh_east_sea_charter_refuge.lua]
+Mod [script\campaign\mod\edh_east_sea_charter_refuge.lua] loaded successfully
+Loading mod file [script\campaign\mod\edh_east_sea_charter_start.lua]
+Mod [script\campaign\mod\edh_east_sea_charter_start.lua] loaded successfully
+Loading mod file [script\campaign\mod\edh_sariwa_campaign_appearance.lua]
+Mod [script\campaign\mod\edh_sariwa_campaign_appearance.lua] loaded successfully
+Loading mod file [script\campaign\mod\mc_assault_campaign_appearance.lua]
+Mod [script\campaign\mod\mc_assault_campaign_appearance.lua] loaded successfully
+Loading mod file [script\campaign\mod\mc_da_lien_crimson_moonstone.lua]
+Mod [script\campaign\mod\mc_da_lien_crimson_moonstone.lua] loaded successfully
+Loading mod file [script\campaign\mod\mc_da_lien_skill_migration.lua]
+Mod [script\campaign\mod\mc_da_lien_skill_migration.lua] loaded successfully
+Loading mod file [script\campaign\mod\mc_da_lien_visual_test.lua]
+Mod [script\campaign\mod\mc_da_lien_visual_test.lua] loaded successfully
+Loading mod file [script\campaign\mod\mc_huyen_ve_campaign_test_items.lua]
+Mod [script\campaign\mod\mc_huyen_ve_campaign_test_items.lua] loaded successfully
+Loading mod file [script\campaign\mod\mc_huyen_ve_name.lua]
+Mod [script\campaign\mod\mc_huyen_ve_name.lua] loaded successfully
+Loading mod file [script\campaign\mod\mc_huyen_ve_quest_campaign.lua]
+Mod [script\campaign\mod\mc_huyen_ve_quest_campaign.lua] loaded successfully
+Loading mod file [script\campaign\mod\mc_huyen_ve_quest_chain.lua]
+Mod [script\campaign\mod\mc_huyen_ve_quest_chain.lua] loaded successfully
+Loading mod file [script\campaign\mod\mc_huyen_ve_quest_rewards.lua]
+Mod [script\campaign\mod\mc_huyen_ve_quest_rewards.lua] loaded successfully
+Loading mod file [script\campaign\mod\mc_huyen_ve_quest_state.lua]
+Mod [script\campaign\mod\mc_huyen_ve_quest_state.lua] loaded successfully
+Loading mod file [script\campaign\mod\mc_huyen_ve_start_at_long_vi.lua]
+Mod [script\campaign\mod\mc_huyen_ve_start_at_long_vi.lua] loaded successfully
+Loading mod file [script\campaign\mod\mc_moonshadow_start.lua]
+Mod [script\campaign\mod\mc_moonshadow_start.lua] loaded successfully
+Loading mod file [script\campaign\mod\mc_zhao_campaign_appearance.lua]
+Mod [script\campaign\mod\mc_zhao_campaign_appearance.lua] loaded successfully
+Loading mod file [script\campaign\mod\mc_zhao_v36_migration.lua]
+Mod [script\campaign\mod\mc_zhao_v36_migration.lua] loaded successfully
+Loading mod file [script\campaign\mod\mixer_unlocker.lua]
+Mod [script\campaign\mod\mixer_unlocker.lua] loaded successfully
+Loading mod file [script\campaign\mod\rhox_vmp_confed_scroll.lua]
+Mod [script\campaign\mod\rhox_vmp_confed_scroll.lua] loaded successfully
+Loading mod file [script\campaign\mod\show_realms_of_chaos.lua]
+Mod [script\campaign\mod\show_realms_of_chaos.lua] loaded successfully
+Loading mod file [script\campaign\mod\siege_logging.lua]
+Mod [script\campaign\mod\siege_logging.lua] loaded successfully
+Loading mod file [script\campaign\mod\spawn_characters_for_animators.lua]
+Mod [script\campaign\mod\spawn_characters_for_animators.lua] loaded successfully
+Loading mod file [script\campaign\mod\waaagh_logging.lua]
+Mod [script\campaign\mod\waaagh_logging.lua] loaded successfully
+Loading mod file [script\campaign\mod\zzzz_mc_aulorian_fleet_admiral.lua]
+Mod [script\campaign\mod\zzzz_mc_aulorian_fleet_admiral.lua] loaded successfully
+Loading mod file [script\campaign\mod\zzzz_mc_aulorian_unit_names.lua]
+Mod [script\campaign\mod\zzzz_mc_aulorian_unit_names.lua] loaded successfully
+Loading mod file [script\campaign\mod\zzzz_mc_aulorians.lua]
+Mod [script\campaign\mod\zzzz_mc_aulorians.lua] loaded successfully
+Loading mod file [script\campaign\mod\zzzz_mc_compact_fleet_admiral.lua]
+Mod [script\campaign\mod\zzzz_mc_compact_fleet_admiral.lua] loaded successfully
+Loading mod file [script\campaign\mod\zzzz_mc_compact_mc_assault_campaign_appearance.lua]
+Mod [script\campaign\mod\zzzz_mc_compact_mc_assault_campaign_appearance.lua] loaded successfully
+Loading mod file [script\campaign\mod\zzzz_mc_compact_mc_zhao_campaign_appearance.lua]
+Mod [script\campaign\mod\zzzz_mc_compact_mc_zhao_campaign_appearance.lua] loaded successfully
+Loading mod file [script\campaign\mod\zzzz_mc_compact_zzzz_mc_aulorian_unit_names.lua]
+Mod [script\campaign\mod\zzzz_mc_compact_zzzz_mc_aulorian_unit_names.lua] loaded successfully
+Loading mod file [script\campaign\mod\zzzz_mc_thieu_uy_identity.lua]
+Mod [script\campaign\mod\zzzz_mc_thieu_uy_identity.lua] loaded successfully
+Loading mod file [script\campaign\mod\zzzzzz_mc_aulorian_coastal_plunder.lua]
+Mod [script\campaign\mod\zzzzzz_mc_aulorian_coastal_plunder.lua] loaded successfully
+Loading mod file [script\campaign\mod\zzzzzz_mc_aulorian_maritime_trade.lua]
+Mod [script\campaign\mod\zzzzzz_mc_aulorian_maritime_trade.lua] loaded successfully
+Loading mod file [script\campaign\mod\zzzzzz_mc_fleet_deckhands.lua]
+Mod [script\campaign\mod\zzzzzz_mc_fleet_deckhands.lua] loaded successfully
+Loading mod file [script\campaign\mod\zzzzzzzz_mc_aulorian_faction_identity.lua]
+Mod [script\campaign\mod\zzzzzzzz_mc_aulorian_faction_identity.lua] loaded successfully
+Loading mod file [script\campaign\mod\zzzzzzzzzzzz_mc_v74_building_migration.lua]
+Mod [script\campaign\mod\zzzzzzzzzzzz_mc_v74_building_migration.lua] loaded successfully
+Loading mod file [script\campaign\mod\zzzzzzzzzzzzzzzzzz_mc_no_tigers.lua]
+Mod [script\campaign\mod\zzzzzzzzzzzzzzzzzz_mc_no_tigers.lua] loaded successfully
+Loading mod file [script\campaign\mod\zzzzzzzzzzzzzzzzzzzz_mc_dec01_character_cleanup.lua]
+Mod [script\campaign\mod\zzzzzzzzzzzzzzzzzzzz_mc_dec01_character_cleanup.lua] loaded successfully
+Loading mod file [script\campaign\mod\zzzzzzzzzzzzzzzzzzzzzz_mc_qa_runtime_state.lua]
+Mod [script\campaign\mod\zzzzzzzzzzzzzzzzzzzzzz_mc_qa_runtime_state.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_campaign_chd_tower_of_zharr.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_campaign_chd_tower_of_zharr.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_campaign_norscan_vassal_personality.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_campaign_norscan_vassal_personality.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_endgame_will_of_hashut.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_endgame_will_of_hashut.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_episode_chaos_invasion.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_episode_chaos_invasion.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_fix_monster_hunt_button.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_fix_monster_hunt_button.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_khosun_forts.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_khosun_forts.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_load_wh3_main_combi_mods.lua]
+
+****************************
+Loading Mods
+****************************
+
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_load_wh3_main_combi_mods.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_mct_options.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_mct_options.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_sea_lanes.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_sea_lanes.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh2_campaign_encounters_at_sea.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh2_campaign_encounters_at_sea.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh2_dlc16_wef_worldroots.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh2_dlc16_wef_worldroots.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh2_dlc17_bloodgrounds.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh2_dlc17_bloodgrounds.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh2_dlc17_bst_ruination_progression.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh2_dlc17_bst_ruination_progression.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_caravans_core.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_caravans_core.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_great_game.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_great_game.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_minor_cults.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_minor_cults.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_nurgle_plagues.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_nurgle_plagues.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_subjugation.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_campaign_subjugation.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc24_mother_ostankya.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc24_mother_ostankya.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc24_the_changeling.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc24_the_changeling.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc26_ogre_camps.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc26_ogre_camps.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc27_asur_domination.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc27_asur_domination.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc27_nor_pillaging.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc27_nor_pillaging.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc29_land_of_the_dead.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc29_land_of_the_dead.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc29_nag_black_pyramid.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc29_nag_black_pyramid.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc29_vampire_lairs.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_dlc29_vampire_lairs.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_main_legendary_characters.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh3_main_legendary_characters.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh_campaign_setup.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh_campaign_setup.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh_dlc08_monster_hunt.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh_dlc08_monster_hunt.lua] loaded successfully
+Loading mod file [script\campaign\cr_combi_expanded\mod\cr_iee_wh_dlc08_monster_hunt_new_trophy_hunts.lua]
+Mod [script\campaign\cr_combi_expanded\mod\cr_iee_wh_dlc08_monster_hunt_new_trophy_hunts.lua] loaded successfully
+****************************
+
+Saved profiles table is table: 000000016D393790
+Saved profiles string is {
+}
+
+****************************
+Executing Mods
+!glib_init() not found, continuing
+debugging_helpers() not found, continuing
+mixer_lib() not found, continuing
+mixer_lib_campaign() not found, continuing
+mixer_lib_frontend() not found, continuing
+qa_console() not found, continuing
+Executing mod function test_script_here()
+test_script_here() executed successfully
+!mixer_global_functions() not found, continuing
+!mixer_overrides() not found, continuing
+Executing mod function battle_logging()
+battle_logging() executed successfully
+Executing mod function building_logging()
+building_logging() executed successfully
+can_equip_ancillary_test() not found, continuing
+cr_iee_campaign_ai() not found, continuing
+cr_iee_mixer_unlocker() not found, continuing
+cr_iee_ror_locks() not found, continuing
+cr_iee_wide_ruined_settlement_ui_fix() not found, continuing
+edh_east_sea_charter_refuge() not found, continuing
+edh_east_sea_charter_start() not found, continuing
+edh_sariwa_campaign_appearance() not found, continuing
+mc_assault_campaign_appearance() not found, continuing
+mc_da_lien_crimson_moonstone() not found, continuing
+mc_da_lien_skill_migration() not found, continuing
+mc_da_lien_visual_test() not found, continuing
+mc_huyen_ve_campaign_test_items() not found, continuing
+mc_huyen_ve_name() not found, continuing
+mc_huyen_ve_quest_campaign() not found, continuing
+mc_huyen_ve_quest_chain() not found, continuing
+mc_huyen_ve_quest_rewards() not found, continuing
+mc_huyen_ve_quest_state() not found, continuing
+mc_huyen_ve_start_at_long_vi() not found, continuing
+mc_moonshadow_start() not found, continuing
+mc_zhao_campaign_appearance() not found, continuing
+mc_zhao_v36_migration() not found, continuing
+mixer_unlocker() not found, continuing
+rhox_vmp_confed_scroll() not found, continuing
+Executing mod function show_realms_of_chaos()
+show_realms_of_chaos() executed successfully
+Executing mod function siege_logging()
+siege_logging() executed successfully
+Executing mod function spawn_characters_for_animators()
+spawn_characters_for_animators() executed successfully
+Executing mod function waaagh_logging()
+waaagh_logging() executed successfully
+zzzz_mc_aulorian_fleet_admiral() not found, continuing
+zzzz_mc_aulorian_unit_names() not found, continuing
+zzzz_mc_aulorians() not found, continuing
+zzzz_mc_compact_fleet_admiral() not found, continuing
+zzzz_mc_compact_mc_assault_campaign_appearance() not found, continuing
+zzzz_mc_compact_mc_zhao_campaign_appearance() not found, continuing
+zzzz_mc_compact_zzzz_mc_aulorian_unit_names() not found, continuing
+zzzz_mc_thieu_uy_identity() not found, continuing
+zzzzzz_mc_aulorian_coastal_plunder() not found, continuing
+zzzzzz_mc_aulorian_maritime_trade() not found, continuing
+zzzzzz_mc_fleet_deckhands() not found, continuing
+zzzzzzzz_mc_aulorian_faction_identity() not found, continuing
+zzzzzzzzzzzz_mc_v74_building_migration() not found, continuing
+zzzzzzzzzzzzzzzzzz_mc_no_tigers() not found, continuing
+zzzzzzzzzzzzzzzzzzzz_mc_dec01_character_cleanup() not found, continuing
+zzzzzzzzzzzzzzzzzzzzzz_mc_qa_runtime_state() not found, continuing
+cr_iee_campaign_chd_tower_of_zharr() not found, continuing
+cr_iee_campaign_norscan_vassal_personality() not found, continuing
+cr_iee_endgame_will_of_hashut() not found, continuing
+cr_iee_episode_chaos_invasion() not found, continuing
+cr_iee_fix_monster_hunt_button() not found, continuing
+cr_iee_khosun_forts() not found, continuing
+cr_iee_load_wh3_main_combi_mods() not found, continuing
+cr_iee_mct_options() not found, continuing
+cr_iee_sea_lanes() not found, continuing
+cr_iee_wh2_campaign_encounters_at_sea() not found, continuing
+cr_iee_wh2_dlc16_wef_worldroots() not found, continuing
+cr_iee_wh2_dlc17_bloodgrounds() not found, continuing
+cr_iee_wh2_dlc17_bst_ruination_progression() not found, continuing
+cr_iee_wh3_campaign_caravans_core() not found, continuing
+cr_iee_wh3_campaign_great_game() not found, continuing
+cr_iee_wh3_campaign_minor_cults() not found, continuing
+cr_iee_wh3_campaign_nurgle_plagues() not found, continuing
+cr_iee_wh3_campaign_subjugation() not found, continuing
+cr_iee_wh3_dlc24_mother_ostankya() not found, continuing
+cr_iee_wh3_dlc24_the_changeling() not found, continuing
+cr_iee_wh3_dlc26_ogre_camps() not found, continuing
+cr_iee_wh3_dlc27_asur_domination() not found, continuing
+cr_iee_wh3_dlc27_nor_pillaging() not found, continuing
+cr_iee_wh3_dlc29_land_of_the_dead() not found, continuing
+cr_iee_wh3_dlc29_nag_black_pyramid() not found, continuing
+cr_iee_wh3_dlc29_vampire_lairs() not found, continuing
+cr_iee_wh3_main_legendary_characters() not found, continuing
+cr_iee_wh_campaign_setup() not found, continuing
+cr_iee_wh_dlc08_monster_hunt() not found, continuing
+cr_iee_wh_dlc08_monster_hunt_new_trophy_hunts() not found, continuing
+****************************
+
+Saved profiles table is table: 000000016D393790
+Saved profiles string is {
+}

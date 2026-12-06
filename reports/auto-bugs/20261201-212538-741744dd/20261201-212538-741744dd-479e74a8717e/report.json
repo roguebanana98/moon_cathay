@@ -1,0 +1,23 @@
+{
+    "Message":  "Da nhan phien Warhammer3; theo doi tu thoi diem nay.",
+    "Id":  "20261201-212538-741744dd-479e74a8717e",
+    "Kind":  "SESSION_STARTED",
+    "SessionId":  "30fc6d93b644",
+    "Report":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-212538-741744dd\\20261201-212538-741744dd-479e74a8717e\\report.json",
+    "Evidence":  {
+                     "Processes":  [
+                                       {
+                                           "Id":  8244,
+                                           "StartTime":  "\/Date(1796135173746)\/"
+                                       }
+                                   ]
+                 },
+    "Time":  "2026-12-01T21:26:14.8670230+07:00",
+    "TestNote":  "test crash khi ấn vào lord. đợi 5s sau khi tuyển admiral",
+    "Pack":  {
+                 "MetadataPath":  "D:\\Warhammer3_Modding\\moon_cathay\\src\\campaign\\active-project-pack.json",
+                 "HashSource":  "project metadata; full pack hash NOT recomputed by watcher",
+                 "Warning":  "Project pack metadata is missing"
+             },
+    "Status":  "OBSERVED - thong tin phien test, khong phai ket luan bug"
+}

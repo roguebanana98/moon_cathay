@@ -1,0 +1,5 @@
+building_chain	building_level	building_set	exclude
+#building_set_to_building_junctions_tables;0;db/building_set_to_building_junctions_tables/mc_moon_council_addon			
+wh3_main_cth_growth_yang		mc_moon_council_farm	false
+wh3_main_cth_growth_yin		mc_moon_council_farm	false
+wh3_main_cth_port		mc_moon_council_port	false

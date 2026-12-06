@@ -1,0 +1,101 @@
+[13:33:33][COPAClockwork.cpp 692] [1-12-2026] Starting CW: 12.6.0 mode=2
+[13:33:33][COPAClockwork.cpp 243] [CW NOTICE]  CW::Director::Director loglevel 2
+[13:33:33][COPAClockwork.cpp 243] [CW NOTICE]  CW::Director: loaded platform dll for clockwork_steam.Release.x64.dll
+[13:33:33][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: [Boot] EOSSDK Version 1.18.1.2-47370208 booting at 2026-12-01T13:33:33.932Z using C
+[13:33:33][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: [Boot] EOSSDK Platform Configuration win64-dynamic-x86_64
+[13:33:33][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: [Boot] EOSSDK Platform Properties [OS=Windows/10.0.26100.9974.64bit, ClientId=xyza7891ATyV9KckPl6uGxmuyZhOmA6i, ProductId=d68eaa36eee24fc99a1c4968b628a4a6, SandboxId=dda64c2956b54f1ba3cd97f6aaee775f, DeploymentId=713b042971ce4b05b8cec8cdc1d2e279, ProductName=Ringtail, ProductVersion=51143, IsServer=false, Flags=DisableOverlay]
+[13:33:33][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSAnalytics: Start Session (User: ...)
+[13:33:33][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSOverlay: Overlay will not load, because it was explicitly disabled when creating the platform
+[13:33:33][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSAntiCheat: [AntiCheatClient] Anti-cheat client not available. Verify that the game was started using the anti-cheat bootstrapper if you intend to use it.
+[13:33:33][COPAClockwork.cpp 243] [CW NOTICE]  CW::CW_CrossPlatform::CW_CrossPlatform: constructed
+[13:33:33][COPAClockwork.cpp 243] [CW NOTICE]  NetworkManagerWindows: Initialized successfully
+[13:33:33][COPAClockwork.cpp 243] [CW NOTICE]  CW::AuthPlatform::SetState: PLATFORM_INITIAL
+[13:33:33][COPAClockwork.cpp 243] [CW NOTICE]  CW::AuthPlatform::SetState: PLATFORM_LOGIN
+[13:33:33][COPAClockwork.cpp 698] COPA::start_client_API(): CW_Init succeeded with EOS deployment 713b042971ce4b05b8cec8cdc1d2e279
+[13:33:33][COPAClockwork.cpp 94] Setting default stats, size: 68
+[13:33:33][COPAClockwork.cpp 99] COPA::start_client_API(): CW_COPA_Init done
+[13:33:49][COPAClockwork.cpp 243] [CW NOTICE]  waiting for CW init completion, max 60000 ms
+[13:33:49][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 15139ms since last update completed
+[13:33:49][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: Updating Platform SDK Config, Time: 15.060596
+[13:33:49][COPAClockwork.cpp 243] [CW NOTICE]  Starting Prism: 1142710, 765...908, 1
+[13:33:49][COPAClockwork.cpp 257] DLC: preparing async DLC entitlement checking
+[13:33:49][COPAClockwork.cpp 287] DLC: started async DLC entitlement checking
+[13:33:49][COPAClockwork.cpp 243] [CW NOTICE]  platform auth succeeded
+[13:33:49][COPAClockwork.cpp 243] [CW NOTICE]  CW::AuthPlatform::SetState: PLATFORM_FETCH_TICKET
+[13:33:49][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: SDK Config Platform Update Request Successful, Time: 15.995218
+[13:33:49][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSAnalytics: EOS SDK Analytics disabled for route [1].
+[13:33:49][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: Updating Product SDK Config, Time: 16.006657
+[13:33:50][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSAnalytics: Start Session (User: ...)
+[13:33:50][COPAClockwork.cpp 243] [CW NOTICE]  Using normal (non-override) settings
+[13:33:50][COPAClockwork.cpp 243] [CW NOTICE]  platform session ticket obtained
+[13:33:50][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: SDK Config Product Update Request Successful, Time: 16.712505
+[13:33:50][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: SDK Config Data - Watermark: 2053588990
+[13:33:50][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 16.712505, Update Interval: 332.353882
+[13:33:51][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSMessaging: Connect Messaging: Attempting connection to Stomp. LocalUserId=[000...418] Url=[<Redacted>]
+[13:33:51][COPAClockwork.cpp 243] [CW NOTICE]  stack discovery returned stack: 'wh3prod', domain: 'whprod.caaws.services'
+[13:33:51][COPAClockwork.cpp 243] [CW NOTICE]  Cloud Store environment: whprod-wh3prod
+[13:33:51][COPAClockwork.cpp 243] [CW NOTICE]  Cloud Store title configuration url: https://live-store.public.caaws.services/title-configuration/wh3/
+[13:33:51][COPAClockwork.cpp 243] [CW NOTICE]  Cloud Store title data url: https://live-store-wh3.public.caaws.services/title-data/
+[13:33:51][COPAClockwork.cpp 243] [CW NOTICE]  Beginning TWAS Login: Using Steam session ticket
+[13:33:51][COPAClockwork.cpp 243] [CW NOTICE]  cross platform auth succeeded
+[13:33:51][COPAClockwork.cpp 243] [CW NOTICE]  CW::AuthPlatform::SetState: PLATFORM_READY
+[13:33:51][COPAClockwork.cpp 243] [CW NOTICE]  CW::UserIdMapper::GenerateUserIdMap: called for 33 users
+[13:33:51][COPAClockwork.cpp 243] [CW NOTICE]  CW::UserIdMapper::GenerateUserIdMap: returning CW_SUCCESS
+[13:33:51][COPAClockwork.cpp 243] [CW NOTICE]  calling GenerateUserIdMap for 33 friends
+[13:33:51][COPAClockwork.cpp 243] [CW NOTICE]  GenerateUserIdMap: adding 2 users to map
+[13:33:51][COPAClockwork.cpp 243] [CW NOTICE]  cross-platform user-id map completed with 3 users.
+[13:33:52][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSMessaging: Connect Messaging: Successfully connected to Stomp. LocalUserId=[000...418]
+[13:33:53][COPAClockwork.cpp 243] [CW NOTICE]  twas login succeeded
+[13:33:53][COPAClockwork.cpp 243] [CW NOTICE]  Moving to CW_State_Online
+[13:33:53][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSP2P: Requesting new TURN relay credentials for 000...418.
+[13:33:53][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSP2P: A new connection request listener has been bound. LocalUserId=[000...418] SocketId=[COPACONNECTION]
+[13:33:53][COPAClockwork.cpp 243] [CW NOTICE]  [EOS SDK] LogEOSP2P: A new connection established listener has been bound. LocalUserId=[000...418] SocketId=[COPACONNECTION]
+[13:33:53][COPAClockwork.cpp 243] [CW NOTICE]  waited for CW init: 4950 ms
+[13:33:54][COPALogging.cpp 172] Multiplayer logging initialised, Verbose logging set to : false
+[13:33:54][EmpireMultiplayer.cpp 1773] calculating data checksum...
+[13:33:54][EmpireMultiplayer.cpp 2075] ...done. [result: 2403047901]
+[13:33:54][mp_lib.cpp 2259] Initialising MP version with protocol=0x128, build=0xc7c7, checksum=0x0, mod=0xeb9603eb, data=0x8f3b99dd
+[13:33:54][MPTeamMatchmaking.cpp 998] PARTY_SYSTEM initialised with version number: 3373504107
+[13:33:54][file_interface.cpp 348] Steam Cloud initialized
+[13:33:54][SSMatchmakingClient.cpp 125] Running SSMatchmakingClient in stub mode - won't do anything.
+[13:33:54][SSArbitrationClient.cpp 94] Running SSArbitrationClient in stub mode - won't do anything.
+[13:33:54][mp_steam_lan_controller.cpp 205] MP_STEAM_LAN_INTERNAL_CONTROLLER::p_open
+[13:33:54][COPAClockwork.cpp 243] [CW NOTICE]  Steam request stats callback: Successful for user '765...908'
+[13:33:54][COPAThread.cpp 265] Handling LEADERBOARD_FIND_RESULT, RESPONSE
+[13:33:54][COPAThread.cpp 267] Handling USER_STATS_RECEIVED, BROADCAST
+[13:33:54][mp_steam_stats_controller.cpp 827] [SteamStatsCallbacks::OnUserStatsReceived] received player stats [steamid 0]
+[13:33:55][MPTeamMatchmaking.cpp 2126] version hash updated: 3373504107 + 1545807791 = 3115959078
+[13:33:55][MPTeamMatchmaking.cpp 2126] version hash updated: 3115959078 + 965137562 = 4032432251
+[13:33:56][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1122ms since last update completed
+[13:33:56][COPAClockwork.cpp 243] [CW NOTICE]  Cloud Store configuration manifests refreshed
+[13:33:56][COPAClockwork.cpp 243] [CW NOTICE]  Cloud Store cache of [Environment Config] (leaderboards.json) stale, re-download..
+[13:33:57][COPAThread.cpp 275] Handling LEADERBOARD_STATS_VERSION_RECEIVED, BROADCAST
+[13:34:30][EmpireMultiplayer.cpp 881] Triggered platform launch invite: CW_ERROR_NO_DATA
+[13:35:13][file_interface.cpp 616] Steam cloud file read successfully [filters.eff]
+[13:35:15][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1591ms since last update completed
+[13:35:16][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1769ms since last update completed
+[13:35:19][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2311ms since last update completed
+[13:35:21][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1809ms since last update completed
+[13:35:23][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1884ms since last update completed
+[13:35:28][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 4346ms since last update completed
+[13:35:29][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1425ms since last update completed
+[13:35:33][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2683ms since last update completed
+[13:35:34][EmpireMultiplayer.cpp 8359] EMPIRE_MP::notify_campaign_env_created()
+[13:35:34][MPCampaignResyncManager.cpp 278] resync manager: notify_campaign_env_created() called
+[13:35:37][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1970ms since last update completed
+[13:35:43][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 6285ms since last update completed
+[13:35:51][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 7912ms since last update completed
+[13:35:57][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 5309ms since last update completed
+[13:35:58][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1418ms since last update completed
+[13:36:12][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 11248ms since last update completed
+[13:36:14][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1932ms since last update completed
+[13:36:35][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 20723ms since last update completed
+[13:36:36][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1191ms since last update completed
+[13:36:46][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 9296ms since last update completed
+[13:36:49][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2542ms since last update completed
+[13:36:51][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2762ms since last update completed
+[13:37:20][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 28163ms since last update completed
+[13:37:35][EmpireMultiplayer.cpp 7668] received REPORT_START_OF_TURN_END, announcing timeout TIMEOUT_SHORT
+[13:37:35][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 15332ms since last update completed
+[13:37:38][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 2078ms since last update completed
+[13:38:51][COPAClockwork.cpp 243] [CW WARNING] Update starvation: 1234ms since last update completed

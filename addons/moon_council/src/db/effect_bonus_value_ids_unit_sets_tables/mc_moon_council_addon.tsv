@@ -1,0 +1,3 @@
+bonus_value_id	effect	unit_set
+#effect_bonus_value_ids_unit_sets_tables;0;db/effect_bonus_value_ids_unit_sets_tables/mc_moon_council_addon		
+cost_mod	mc_moon_council_recruit_cost	mc_moon_council_professional

@@ -1,0 +1,661 @@
+nskins_underway_advice%60%false%false%-1%false%false;raiding_camp_stance_possible%60%false%false%-1%false%false;wagh_resource_gained%20%false%false%-1%false%false;wagh_trigger%20%false%false%-1%false%false;wagh_trigger_reminder%20%false%false%-1%false%false;wagh_select%20%false%false%-1%false%false;wagh_god_select%20%false%false%-1%false%false;wagh_success%20%false%false%-1%false%false;wagh_failure%20%false%false%-1%false%false;wagh_transported_army%20%false%false%-1%false%false;yvresse_warning%20%false%false%-1%false%false;in_mists_of_yvresse_unlocked%20%false%false%-1%false%false;in_mists_of_yvresse_activated%20%false%false%-1%false%false;in_yvresse_defence_introduction%20%false%false%-1%false%false;in_yvresse_defence_reminder%20%false%false%-1%false%false;in_yvresse_defence_increased_1%20%false%false%-1%false%false;in_yvresse_defence_increased_2%20%false%false%-1%false%false;in_yvresse_defence_increased_3%20%false%false%-1%false%false;in_athel_tamarha_panel_open%0%false%false%-1%false%false;in_athel_tamarha_mistwalker%0%false%false%-1%false%false;in_athel_tamarha_prisoner%0%false%false%-1%false%false;in_athel_tamarha_prison_action%0%false%false%-1%false%false;in_athel_tamarha_upgrade%0%false%false%-1%false%false;in_groms_waaagh%20%false%false%-1%false%false;in_food_merchant_first_appears%20%false%false%-1%false%false;in_food_merchant_dilemma%20%false%false%-1%false%false;in_groms_cauldron_panel_open%0%false%false%-1%false%false;in_groms_cauldron_ingredient%0%false%false%-1%false%false;in_groms_cauldron_recipe%0%false%false%-1%false%false;in_salvage_post_battle%0%false%false%-1%false%false;in_salvage_acquired%0%false%false%-1%false%false;in_salvage_upgraded%0%false%false%-1%false%false;in_forge_of_daith%0%false%false%-1%false%false;in_worldroots_pacification%0%false%false%-1%false%false;in_worldroots_oak_of_ages%0%false%false%-1%false%false;in_worldroots_markers%0%false%false%-1%false%false;in_worldroots_button%0%false%false%-1%false%false;in_worldroots_teleport%0%false%false%-1%false%false;in_worldroots_amber%0%false%false%-1%false%false;in_worldroots_rebirth%0%false%false%-1%false%false;in_worldroots_invasions%0%false%false%-1%false%false;in_aspects%0%false%false%-1%false%false;in_wild_spirits%0%false%false%-1%false%false;in_spites%30%false%false%-1%false%false;in_flesh_lab_growth_juice%10%false%false%-1%false%false;in_flesh_lab_monster_pack%10%false%false%-1%false%false;in_flesh_lab_augment_unlocked%10%false%false%-1%false%false;in_flesh_lab_upgrades%10%false%false%-1%false%false;in_rakarth_monster_pens%10%false%false%-1%false%false;in_rakarth_raiding%25%false%false%-1%false%false;in_rakarth_settlements%10%false%false%-1%false%false;in_rakarth_rite%10%false%false%-1%false%false;in_silent_sanctums_point_gained%10%false%false%-1%false%false;in_silent_sanctums_constructed%10%false%false%-1%false%false;in_threat_map_first_mission_issued%10%false%false%-1%false%false;in_threat_map_panel_open_1%10%false%false%-1%false%false;in_threat_map_in_threat_map_panel_open_2%11%false%false%-1%false%false;in_threat_map_in_threat_map_panel_open_3%12%false%false%-1%false%false;in_threat_map_first_mission_complete%15%false%false%-1%false%false;in_taurox_rampage_first_battle%5%false%false%-1%false%false;in_taurox_rampage_first_threshold%0%false%false%-1%false%false;in_taurox_rampage_momentum_lost%0%false%false%-1%false%false;in_taurox_rampage_over%0%false%false%-1%false%false;in_taurox_rampage_success%0%false%false%-1%false%false;in_beastmen_racial_advice%25%false%false%-1%false%false;in_beastmen_horde_advice%40%false%false%-1%false%false;in_beastmen_bestial_rage_advice%60%false%false%-1%false%false;low_bestial_rage%25%false%false%-1%false%false;in_beastmen_beast_paths_advice%60%false%false%-1%false%false;in_beastmen_hidden_encampment_stance_advice%60%false%false%-1%false%false;in_bloodgrounds_herdstone%0%false%false%-1%false%false;in_bloodgrounds_regions%0%false%false%-1%false%false;in_bloodgrounds_settlements%0%false%false%-1%false%false;in_bloodgrounds_first_raze%0%false%false%-1%false%false;in_bloodgrounds_all_razed%0%false%false%-1%false%false;in_bloodgrounds_ritual_complete%0%false%false%-1%false%false;in_beastmen_technology_panel_opened%0%false%false%-1%false%false;in_marks_of_ruination_turn_two%0%false%false%-1%false%false;in_marks_of_ruination_first_threshold%0%false%false%-1%false%false;in_marks_of_ruination_completed%0%false%false%-1%false%false;in_forge_opened%0%false%false%-1%false%false;in_forge_first_part_recovered%0%false%false%-1%false%false;in_artefacts_first_pair_recovered%0%false%false%-1%false%false;in_artefacts_first_artefact_forged%0%false%false%-1%false%false;in_artefacts_third_artefact_forged%0%false%false%-1%false%false;in_artefacts_all_artefact_forged%0%false%false%-1%false%false;grudges_advice%20%false%false%-1%false%false;in_dwarfs_racial_advice%50%false%false%-1%false%false;in_dwarfs_underway_advice%60%false%false%-1%false%false;in_oathgold%0%false%false%-1%false%false;in_dwarf_runes%0%false%false%-1%false%false;in_grudges_low_severity%0%false%false%-1%false%false;in_grudges_high_severity%0%false%false%-1%false%false;storm_of_magic_pre_battle%20%false%false%-1%false%false;daemon_prince_post_battle%20%false%false%-1%false%false;khorne_ascendancy%20%false%false%-1%false%false;nurgle_ascendancy%20%false%false%-1%false%false;tzeentch_ascendancy%20%false%false%-1%false%false;slaanesh_ascendancy%20%false%false%-1%false%false;ogre_meat_pre_battle%20%false%false%-1%false%false;ogre_contracts%20%false%false%-1%false%false;low_devotion%20%false%false%-1%false%false;motherland_ritual_player%20%false%false%-1%false%false;motherland_ritual_other_player%20%false%false%-1%false%false;motherland_ritual_other_player_followers%20%false%false%-1%false%false;slaanesh_resurrect_faction%20%false%false%-1%false%false;winds_of_magic_weak%20%true%false%-1%false%true;winds_of_magic_low_reserve%20%false%false%-1%false%false;winds_of_magic_high_reserve%20%false%false%-1%false%false;exalted_greater_daemon%20%false%false%-1%false%false;item_fusing%20%false%false%-1%false%false;ogre_merc_recruitment%20%false%false%-1%false%true;daemonic_progression_item%20%false%false%-1%false%false;request_foreign_army%20%true%false%-1%false%true;khorne%60%false%false%-1%false%true;nurgle%60%false%false%-1%false%true;slaanesh%60%false%false%-1%false%true;tzeentch%60%false%false%-1%false%true;kislev%60%false%false%-1%false%true;cathay%60%false%false%-1%false%false;ogres%60%false%false%-1%false%true;ataman_dilemma%20%false%false%-1%false%false;in_plans_scroll%60%true%false%-1%false%true;item_sets%20%false%false%-1%false%true;in_daemon_prince_customisation%20%false%false%-1%false%true;in_changing_of_the_ways%20%false%false%-1%false%true;in_caravans%20%false%false%-1%false%true;in_bhashiva_caravans%20%false%false%-1%false%true;in_end_turn_camera%20%true%false%-1%false%true;in_witchs_hut%20%false%false%-1%false%true;in_hexes%20%false%false%-1%false%true;in_blessings%20%false%false%-1%false%true;in_curses%20%false%false%-1%false%true;in_schemes%20%false%false%-1%false%true;in_formless_horror%20%true%false%-1%false%true;in_matters_of_state%20%false%false%-1%false%true;in_empowering_the_compass%20%false%false%-1%false%true;in_wh3_dlc20_ie_qb_chs_festus_pestilent_potions%0%true%false%-1%false%true;in_wh3_main_ie_qb_skv_queek_headtaker_warp_shard_armour%0%true%false%-1%false%true;in_wh3_main_ie_qb_skv_queek_headtaker_dwarfgouger%0%true%false%-1%false%true;in_wh3_main_ie_qb_lzd_gorrok_the_shield_of_aeons%0%true%false%-1%false%true;in_wh3_main_ie_qb_lzd_the_mace_of_ulumak%0%true%false%-1%false%true;in_wh3_dlc26_ie_qb_grn_gorbad_forest_bane%0%true%false%-1%false%true;in_wh3_main_ie_qb_hef_tyrion_dragon_armour_of_aenarion%0%true%false%-1%false%true;in_wh3_main_ie_qb_hef_tyrion_sunfang%0%true%false%-1%false%true;in_wh3_main_ie_qb_hef_tyrion_heart_of_avelorn%0%true%false%-1%false%true;in_wh3_main_ie_qb_wef_sisters_dragon%0%true%false%-1%false%true;in_wh3_main_ie_qb_tmb_arkhan_the_tomb_blade_of_arkhan%0%true%false%-1%false%true;in_wh3_main_ie_qb_tmb_arkhan_the_staff_of_nagash%0%true%false%-1%false%true;in_wh3_main_ie_qb_dwf_grombrindal_armour_of_glimril%0%true%false%-1%false%true;in_wh3_main_ie_qb_dwf_grombrindal_rune_axe_of_grombrindal%0%true%false%-1%false%true;in_wh3_main_ie_qb_dwf_grombrindal_rune_cloak_of_valaya%0%true%false%-1%false%true;in_wh3_main_ie_qb_dwf_grombrindal_rune_helm_of_zhufbar%0%true%false%-1%false%true;in_wh3_main_ie_qb_tze_kairos_staff_of_tomorrow%0%true%false%-1%false%true;in_wh3_main_ie_qb_dwf_thorgrim_grudgebearer_armour_of_skaldour%0%true%false%-1%false%true;in_wh3_main_ie_qb_dwf_thorgrim_grudgebearer_axe_of_grimnir%0%true%false%-1%false%true;in_wh3_main_ie_qb_dwf_thorgrim_grudgebearer_book_of_grudges%0%true%false%-1%false%true;in_wh3_main_ie_qb_dwf_thorgrim_grudgebearer_dragon_crown_of_karaz%0%true%false%-1%false%true;in_wh3_main_ie_qb_skv_skrolk_liber_bubonicus%0%true%false%-1%false%true;in_wh3_main_ie_qb_skv_skrolk_rod_of_corruption%0%true%false%-1%false%true;in_wh3_main_ie_qb_grn_skarsnik_skarsniks_prodder%0%true%false%-1%false%true;in_wh3_dlc23_ie_qb_chd_zhatan_armour_of_gazrakh%0%true%false%-1%false%true;in_wh3_dlc23_ie_qb_chd_zhatan_the_obsidian_axe%0%true%false%-1%false%true;in_wh3_dlc23_ie_qb_chd_zhatan_chaos_runeshield%0%true%false%-1%false%true;in_wh3_main_ie_qb_vmp_helman_ghorst_liber_noctus%0%true%false%-1%false%true;in_wh3_main_ie_qb_wef_durthu_daiths_sword%0%true%false%-1%false%true;in_wh3_main_ie_qb_brt_fay_enchantress_chalice_of_potions%0%true%false%-1%false%true;in_wh3_main_ie_qb_brt_fay_morgianas_mirror%0%true%false%-1%false%true;in_wh3_main_ie_qb_liz_kroq_gar_hand_of_gods%0%true%false%-1%false%true;in_wh3_main_ie_qb_liz_kroq_gar_revered_spear_of_tlanxla%0%true%false%-1%false%true;in_wh3_main_ie_qb_grn_wurrzag_da_great_green_prophet_baleful_mask%0%true%false%-1%false%true;in_wh3_main_ie_qb_grn_wurrzag_da_great_green_prophet_squiggly_beast%0%true%false%-1%false%true;in_wh3_main_ie_qb_grn_wurrzag_da_great_green_prophet_bonewood_staff%0%true%false%-1%false%true;in_wh3_dlc26_ie_qb_ogr_golgfag_bugmans_xxxxxx%0%true%false%-1%false%true;in_wh3_main_ie_qb_grn_grom_axe_of_grom%0%true%false%-1%false%true;in_wh3_main_ie_qb_grn_grom_lucky_banner%0%true%false%-1%false%true;in_wh3_main_ie_qb_brt_repanse_sword_of_lyonesse%0%true%false%-1%false%true;in_wh3_dlc20_ie_qb_chs_valkia_the_scarlet_armour%0%true%false%-1%false%true;in_wh3_dlc20_ie_qb_chs_valkia_daemonshield%0%true%false%-1%false%true;in_wh3_dlc20_ie_qb_chs_valkia_the_spear_slaupnir%0%true%false%-1%false%true;in_wh3_dlc24_qb_ksl_mother_ostankya_cauldron_of_power%0%true%false%-1%false%true;in_wh3_dlc24_ie_qb_ksl_mother_ostankya_crown_of_claws%0%true%false%-1%false%true;in_wh3_main_ie_qb_bst_khazrak_one_eye_the_dark_mail%0%true%false%-1%false%true;in_wh3_main_ie_qb_bst_khazrak_one_eye_scourge%0%true%false%-1%false%true;in_wh3_dlc29_ie_nag_nagash_morikhane_the_black_armour%0%true%false%-1%false%true;in_wh3_dlc29_ie_nag_nagash_zefet_nebtar_the_mortis_blade%0%true%false%-1%false%true;in_wh3_dlc29_ie_nag_nagash_alakanash_the_staff_of_power%0%true%false%-1%false%true;in_wh3_main_ie_qb_chs_kholek_suneater_starcrusher%0%true%false%-1%false%true;in_wh3_main_ie_qb_nor_wulfrik_the_wanderer_sword_of_torgald%0%true%false%-1%false%true;in_wh3_dlc23_ie_chd_astragoth_stone_mantle%0%true%false%-1%false%true;in_wh3_dlc23_ie_qb_chd_astragoth_black_hammer_of_hashut%0%true%false%-1%false%true;in_wh3_dlc23_ie_chd_drazhoath_the_graven_sceptre%0%true%false%-1%false%true;in_wh3_dlc23_ie_chd_drazhoath_daemonspite_crucible%0%true%false%-1%false%true;in_wh3_dlc23_ie_chd_drazhoath_hellshard_amulet%0%true%false%-1%false%true;in_wh3_dlc24_ie_qb_tze_the_changeling_the_tricksters_staff%0%true%false%-1%false%true;in_wh3_dlc27_ie_qb_sla_masque_pantomime_of_seduction%0%true%false%-1%false%true;in_wh3_main_ie_qb_ksl_kostaltyn_burning_brazier%0%true%false%-1%false%true;in_wh3_main_ie_qb_ogr_skrag_cauldron_of_the_great_maw%0%true%false%-1%false%true;in_wh3_dlc24_ie_qb_cth_zhao_ming_horns_of_shang_yang%0%true%false%-1%false%true;in_wh3_dlc24_qb_cth_zhao_ming_the_burning_vambraces%0%true%false%-1%false%true;in_wh3_main_ie_qb_sla_nkari_witstealer_sword%0%true%false%-1%false%true;in_wh3_dlc25_ie_qb_nur_epidemius_purveyor_of_mortality%0%true%false%-1%false%true;in_wh3_dlc25_ie_qb_nur_epidemius_sands_of_sickness%0%true%false%-1%false%true;in_wh3_main_ie_qb_ogr_greasus_sceptre_of_titans%0%true%false%-1%false%true;in_wh3_main_ie_qb_ogr_greasus_overtyrants_crown%0%true%false%-1%false%true;in_wh3_dlc25_qb_ie_nur_tamurkhan_gates_of_nuln%0%true%false%-1%false%true;in_wh3_main_ie_qb_lzd_tehenhauin_plaque_of_sotek%0%true%false%-1%false%true;in_wh3_main_ie_qb_grn_grimgor_ironhide_blood_forged_armour%0%true%false%-1%false%true;in_wh3_main_ie_qb_grn_grimgor_ironhide_gitsnik%0%true%false%-1%false%true;in_wh3_dlc29_vmp_neferata_akmet_kar_the_dagger_of_jet%0%true%false%-1%false%true;in_wh3_dlc29_vmp_neferata_ruby_of_lahmia%0%true%false%-1%false%true;in_wh3_dlc29_qb_vmp_silver_sisterhood%0%true%false%-1%false%true;in_wh3_dlc29_qb_skv_thanquol_staff_of_the_horned_rat%0%true%false%-1%false%true;in_wh3_dlc29_skv_thanquol_warp_amulet%0%true%false%-1%false%true;in_wh3_dlc29_skv_thanquol_warpstone_tokens%0%true%false%-1%false%true;in_wh3_dlc26_ie_qb_kho_skulltaker_slayer_sword%0%true%false%-1%false%true;in_wh3_dlc29_ie_qb_chs_glottkin_war_in_the_darkwald%0%true%false%-1%false%true;in_wh3_dlc29_ie_qb_chs_glottkin_otto_scythe%0%true%false%-1%false%true;in_wh3_main_ie_qb_kho_skarbrand_slaughter_and_carnage%0%true%false%-1%false%true;in_wh3_dlc27_qb_ie_sla_dechala_elixir_of_damnation%0%true%false%-1%false%true;in_wh3_cp1_qb_ie_cth_bhashiva_heavens_gate%0%true%false%-1%false%true;in_wh3_cp1_qb_ie_cth_bhashiva_blades_of_shang_yang%0%true%false%-1%false%true;in_wh3_main_ie_qb_ksl_katarin_frost_fang%0%true%false%-1%false%true;in_wh3_main_ie_qb_ksl_katarin_crystal_cloak%0%true%false%-1%false%true;in_wh3_main_ie_qb_chs_archaon_armour_of_morkar%0%true%false%-1%false%true;in_wh3_main_ie_qb_chs_archaon_crown_of_domination%0%true%false%-1%false%true;in_wh3_main_ie_qb_chs_archaon_eye_of_sheerian%0%true%false%-1%false%true;in_wh3_main_ie_qb_chs_archaon_slayer_of_kings%0%true%false%-1%false%true;in_wh3_main_ie_qb_ksl_boris_shard_blade%0%true%false%-1%false%true;in_wh3_main_ie_qb_ksl_boris_armour_of_ursun%0%true%false%-1%false%true;in_wh3_dlc24_qb_cth_yuan_bo_armour_of_the_dragons_gaze%0%true%false%-1%false%true;in_wh3_dlc24_ie_qb_cth_yuan_bo_dragons_fang%0%true%false%-1%false%true;in_wh3_main_ie_qb_cst_cylostra_the_bordeleaux_flabellum%0%true%false%-1%false%true;in_wh3_main_ie_qb_cst_aranessa_krakens_bane%0%true%false%-1%false%true;in_wh3_main_ie_qb_chs_prince_sigvald_auric_armour%0%true%false%-1%false%true;in_wh3_main_ie_qb_chs_prince_sigvald_sliverslash%0%true%false%-1%false%true;in_wh3_main_ie_qb_def_morathi_heartrender_and_the_darksword%0%true%false%-1%false%true;in_wh3_main_ie_qb_def_morathi_wand_of_kharaidon%0%true%false%-1%false%true;in_wh3_main_ie_qb_def_morathi_amber_amulet%0%true%false%-1%false%true;in_wh3_main_ie_qb_skv_throt_main_whip_of_domination%0%true%false%-1%false%true;in_wh3_main_ie_qb_skv_throt_main_creature_killer%0%true%false%-1%false%true;in_wh3_dlc20_ie_qb_chs_vilitch_vessel_of_chaos%0%true%false%-1%false%true;in_wh3_main_ie_qb_dwf_belegar_ironhammer_hammer_of_angrund%0%true%false%-1%false%true;in_wh3_main_ie_qb_dwf_belegar_ironhammer_shield_of_defiance%0%true%false%-1%false%true;in_wh3_main_ie_qb_emp_volkmar_the_grim_jade_griffon%0%true%false%-1%false%true;in_wh3_main_ie_qb_emp_volkmar_the_grim_staff_of_command%0%true%false%-1%false%true;in_wh3_main_ie_qb_hef_alarielle_shieldstone_of_isha%0%true%false%-1%false%true;in_wh3_main_ie_qb_hef_alarielle_star_of_avelorn%0%true%false%-1%false%true;in_wh3_main_ie_qb_tmb_khalida_venom_staff%0%true%false%-1%false%true;in_wh3_main_ie_qb_bst_morghur_stave_of_ruinous_corruption%0%true%false%-1%false%true;in_wh3_main_ie_qb_tmb_settra_the_crown_of_nehekhara%0%true%false%-1%false%true;in_wh3_main_ie_qb_tmb_settra_the_blessed_blade_of_ptra%0%true%false%-1%false%true;in_wh3_dlc29_ie_qb_tmb_settra_the_scarab_brooch_of_usirian%0%true%false%-1%false%true;in_wh3_dlc29_ie_qb_tmb_settra_the_armour_of_golden_magnificence%0%true%false%-1%false%true;in_wh3_dlc26_ie_qb_kho_arbaal_destroyer_of_khorne%0%true%false%-1%false%true;in_wh3_main_ie_qb_wef_drycha_coeddil_unchained%0%true%false%-1%false%true;in_wh3_main_ie_qb_emp_balthasar_gelt_cloak_of_molten_metal%0%true%false%-1%false%true;in_wh3_main_ie_qb_emp_balthasar_gelt_amulet_of_sea_gold%0%true%false%-1%false%true;in_wh3_main_ie_qb_emp_balthasar_gelt_staff_of_volans%0%true%false%-1%false%true;in_wh3_main_ie_qb_bst_malagor_the_dark_omen_the_icons_of_vilification%0%true%false%-1%false%true;in_wh3_main_ie_qb_ikit_claw_storm_daemon%0%true%false%-1%false%true;in_wh3_main_ie_qb_vmp_heinrich_kemmler_skull_staff%0%true%false%-1%false%true;in_wh3_main_ie_qb_vmp_heinrich_kemmler_cloak_of_mists%0%true%false%-1%false%true;in_wh3_main_ie_qb_vmp_heinrich_kemmler_chaos_tomb_blade%0%true%false%-1%false%true;in_wh3_main_ie_qb_emp_wulfhart_amber_bow%0%true%false%-1%false%true;in_wh3_main_ie_qb_skv_tretch_lucky_skullhelm%0%true%false%-1%false%true;in_wh3_main_ie_qb_lzd_oxyotl_the_golden_blowpipe_of_ptoohee%0%true%false%-1%false%true;in_wh3_main_ie_qb_lzd_nakai_golden_tributes%0%true%false%-1%false%true;in_wh3_main_ie_qb_lzd_nakai_the_ogham_shard%0%true%false%-1%false%true;in_wh3_dlc25_mis_dwf_malakai_fellow_engineer_ie%0%true%false%-1%false%true;in_wh3_dlc25_dwf_malakai_makaissons_persuader%0%true%false%-1%false%true;in_wh3_main_ie_qb_lzd_tiktaqto_mask_of_heavens%0%true%false%-1%false%true;in_wh3_dlc20_ie_qb_chs_azazel_daemonblade%0%true%false%-1%false%true;in_wh3_main_ie_qb_lzd_mazdamundi_cobra_mace_of_mazdamundi%0%true%false%-1%false%true;in_wh3_main_ie_qb_lzd_mazdamundi_sunburst_standard_of_hexoatl%0%true%false%-1%false%true;in_wh3_main_ie_qb_nor_throgg_wintertooth_crown%0%true%false%-1%false%true;in_wh3_main_ie_qb_vmp_mannfred_von_carstein_armour_of_templehof%0%true%false%-1%false%true;in_wh3_main_ie_qb_vmp_mannfred_von_carstein_sword_of_unholy_power%0%true%false%-1%false%true;in_wh3_main_ie_qb_def_rakarth_whip_of_agony%0%true%false%-1%false%true;in_wh3_main_ie_qb_bst_taurox_rune_tortured_axes%0%true%false%-1%false%true;in_wh3_dlc27_ie_qb_nor_sayl_tower_of_ashshair%0%true%false%-1%false%true;in_wh3_main_ie_qb_def_malus_warpsword_of_khaine%0%true%false%-1%false%true;in_wh3_main_ie_qb_brt_louen_sword_of_couronne%0%true%false%-1%false%true;in_wh3_main_ie_qb_brt_louen_armour_of_brilliance%0%true%false%-1%false%true;in_wh2_main_vortex_narrative_hef_the_lies_of_the_druchii%0%true%false%-1%false%true;in_wh2_main_vortex_narrative_hef_the_vermin_of_hruddithi%0%true%false%-1%false%true;in_wh3_main_ie_qb_hef_teclis_war_crown_of_saphery%0%true%false%-1%false%true;in_wh3_main_ie_qb_hef_teclis_sword_of_teclis%0%true%false%-1%false%true;in_wh3_main_ie_qb_def_hellebron_deathsword_and_the_cursed_blade%0%true%false%-1%false%true;in_wh3_main_ie_qb_def_hellebron_amulet_of_dark_fire%0%true%false%-1%false%true;in_wh3_main_ie_qb_cst_noctilus_captain_roths_moondial%0%true%false%-1%false%true;in_wh3_dlc25_ie_qb_emp_elspeth_deaths_timekeeper%0%true%false%-1%false%true;in_wh3_dlc23_ie_qb_emp_elspeth_the_pale_scythe%0%true%false%-1%false%true;in_wh3_main_ie_qb_def_malekith_circlet_of_iron%0%true%false%-1%false%true;in_wh3_main_ie_qb_def_malekith_destroyer%0%true%false%-1%false%true;in_wh3_main_ie_qb_def_malekith_supreme_spellshield%0%true%false%-1%false%true;in_wh3_main_ie_qb_def_malekith_armour_of_midnight%0%true%false%-1%false%true;in_wh3_dlc27_ie_qb_hef_aislinn_honor_among_admirals%0%true%false%-1%false%true;in_wh3_main_ie_qb_emp_karl_franz_reikland_runefang%0%true%false%-1%false%true;in_wh3_main_ie_qb_emp_karl_franz_ghal_maraz%0%true%false%-1%false%true;in_wh3_main_ie_qb_emp_karl_franz_silver_seal%0%true%false%-1%false%true;in_wh3_main_ie_qb_hef_imrik_armour_of_caledor%0%true%false%-1%false%true;in_wh3_main_ie_qb_dwf_thorek_rune_armour_quest%0%true%false%-1%false%true;in_wh3_main_ie_qb_dwf_thorek_klad_brakak%0%true%false%-1%false%true;in_wh3_main_ie_qb_hef_eltharion_talisman_of_hoeth%0%true%false%-1%false%true;in_wh3_main_ie_qb_hef_eltharion_helm_of_yvresse%0%true%false%-1%false%true;in_wh3_main_ie_qb_hef_eltharion_fangsword_of_eltharion%0%true%false%-1%false%true;in_wh3_main_ie_qb_hef_alith_anar_the_shadow_crown%0%true%false%-1%false%true;in_wh3_main_ie_qb_hef_alith_anar_the_moonbow%0%true%false%-1%false%true;in_wh3_main_ie_qb_cst_harkon_quest_for_slann_gold%0%true%false%-1%false%true;in_wh3_main_ie_qb_wef_orion_the_horn_of_the_wild%0%true%false%-1%false%true;in_wh3_main_ie_qb_wef_orion_the_cloak_of_isha%0%true%false%-1%false%true;in_wh3_main_ie_qb_wef_orion_the_spear_of_kurnous%0%true%false%-1%false%true;in_wh3_main_ie_qb_lokhir_helm_of_the_kraken%0%true%false%-1%false%true;in_wh3_main_ie_qb_def_lokhir_red_blades%0%true%false%-1%false%true;in_wh3_main_ie_qb_dwf_ungrim_ironfist_axe_of_dargo%0%true%false%-1%false%true;in_wh3_main_ie_qb_dwf_ungrim_ironfist_dragon_cloak_of_fyrskar%0%true%false%-1%false%true;in_wh3_main_ie_qb_dwf_ungrim_ironfist_slayer_crown%0%true%false%-1%false%true;in_wh3_main_ie_qb_tmb_khatep_the_liche_staff%0%true%false%-1%false%true;in_wh3_main_ie_qb_skv_snikch_the_cloak_of_shadows%0%true%false%-1%false%true;in_wh3_main_ie_qb_skv_snikch_whirl_of_weeping_blades%0%true%false%-1%false%true;in_wh3_main_ie_qb_grn_azhag_the_slaughterer_crown_of_sorcery%0%true%false%-1%false%true;in_wh3_main_ie_qb_grn_azhag_the_slaughterer_azhags_ard_armour%0%true%false%-1%false%true;in_wh3_main_ie_qb_grn_azhag_the_slaughterer_slaggas_slashas%0%true%false%-1%false%true;in_wh3_dlc24_ie_qb_cth_miao_ying_storm_wind_coronal%0%true%false%-1%false%true;in_wh3_dlc24_qb_cth_miao_ying_vambraces_of_yin%0%true%false%-1%false%true;in_wh3_main_ie_qb_nur_kugath_necrotic_missiles%0%true%false%-1%false%true;in_wh3_main_ie_qb_brt_alberic_trident_of_bordeleaux%0%true%false%-1%false%true;in_wh3_main_ie_qb_brt_alberic_braid_of_bordeleaux%0%true%false%-1%false%true;in_wh3_dlc29_emp_boris_middenland_runefang%0%true%false%-1%false%true;in_wh3_dlc29_qb_emp_boris_spilled_blood%0%true%false%-1%false%true;in_wh3_main_ie_qb_vmp_vlad_von_carstein_the_carstein_ring%0%true%false%-1%false%true;in_wh3_main_ie_qb_vmp_vlad_von_carstein_blood_drinker%0%true%false%-1%false%true;]
+[savegame] <450.4s>   	turn_countdown_events_to_string() called
+[savegame] <450.4s>   		processing faction wh3_dlc27_nor_sayl
+[savegame] <450.4s>   			record is table: 000000018EF43028
+[savegame] <450.4s>   			record.turn_to_trigger is 12
+[savegame] <450.4s>   			record.event_name is ScriptEventConfederationExpired
+[savegame] <450.4s>   			record.context_str is wh3_dlc27_nor_sayl
+[savegame] <450.4s>   		processing faction wh_main_chs_chaos
+[savegame] <450.4s>   			record is table: 000000033F307CC8
+[savegame] <450.4s>   			record.turn_to_trigger is 17
+[savegame] <450.4s>   			record.event_name is ScriptEventFightDeadChaosFactionDilemma
+[savegame] <450.4s>   			record.context_str is wh3_main_sla_seducers_of_slaanesh
+[savegame] <450.4s>   		processing faction wh3_dlc29_nag_host_of_nagash
+[savegame] <450.4s>   			record is table: 000000033F5717F8
+[savegame] <450.4s>   			record.turn_to_trigger is 16
+[savegame] <450.4s>   			record.event_name is ScriptEventConfederationExpired
+[savegame] <450.4s>   			record.context_str is wh3_dlc29_nag_host_of_nagash
+[savegame] <450.4s>   		processing faction wh3_cp1_cth_tiger_warriors
+[savegame] <450.4s>   			record is table: 00000001DEC6ABC0
+[savegame] <450.4s>   			record.turn_to_trigger is 35
+[savegame] <450.4s>   			record.event_name is ScriptedEventDiscoverIvoryRelic
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh3_cp1_cth_tiger_warriors
+[savegame] <450.4s>   			record is table: 00000001EA212658
+[savegame] <450.4s>   			record.turn_to_trigger is 61
+[savegame] <450.4s>   			record.event_name is ScriptedEventDiscoverIvoryRelic
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh3_dlc26_grn_gorbad_ironclaw
+[savegame] <450.4s>   			record is table: 00000001E4871C68
+[savegame] <450.4s>   			record.turn_to_trigger is 12
+[savegame] <450.4s>   			record.event_name is ScriptEventConfederationExpired
+[savegame] <450.4s>   			record.context_str is wh3_dlc26_grn_gorbad_ironclaw
+[savegame] <450.4s>   		processing faction wh3_main_ksl_the_ice_court
+[savegame] <450.4s>   			record is table: 00000001E0DF0B30
+[savegame] <450.4s>   			record.turn_to_trigger is 19
+[savegame] <450.4s>   			record.event_name is ScriptEventIceCourtExpired
+[savegame] <450.4s>   			record.context_str is wh3_main_ksl_the_ice_court,wizard
+[savegame] <450.4s>   		processing faction wh2_dlc15_grn_broken_axe
+[savegame] <450.4s>   			record is table: 00000001DE89E848
+[savegame] <450.4s>   			record.turn_to_trigger is 14
+[savegame] <450.4s>   			record.event_name is ScriptEventAIGromCooksRecipe
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh2_dlc15_grn_broken_axe
+[savegame] <450.4s>   			record is table: 00000001521E3CD0
+[savegame] <450.4s>   			record.turn_to_trigger is 42
+[savegame] <450.4s>   			record.event_name is ScriptEventAIGromIncreasesTrait
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh2_dlc15_grn_broken_axe
+[savegame] <450.4s>   			record is table: 00000001C2C4DCB0
+[savegame] <450.4s>   			record.turn_to_trigger is 15
+[savegame] <450.4s>   			record.event_name is ScriptEventAIGromCooksRecipe
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh2_dlc15_grn_broken_axe
+[savegame] <450.4s>   			record is table: 00000001E498B8A8
+[savegame] <450.4s>   			record.turn_to_trigger is 43
+[savegame] <450.4s>   			record.event_name is ScriptEventAIGromIncreasesTrait
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh2_dlc15_grn_broken_axe
+[savegame] <450.4s>   			record is table: 00000001E5EF8530
+[savegame] <450.4s>   			record.turn_to_trigger is 17
+[savegame] <450.4s>   			record.event_name is ScriptEventAIGromCooksRecipe
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh2_dlc15_grn_broken_axe
+[savegame] <450.4s>   			record is table: 000000019F8A1308
+[savegame] <450.4s>   			record.turn_to_trigger is 45
+[savegame] <450.4s>   			record.event_name is ScriptEventAIGromIncreasesTrait
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh2_dlc15_grn_broken_axe
+[savegame] <450.4s>   			record is table: 00000001E5C5FCF0
+[savegame] <450.4s>   			record.turn_to_trigger is 21
+[savegame] <450.4s>   			record.event_name is ScriptEventAIGromCooksRecipe
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh2_dlc15_grn_broken_axe
+[savegame] <450.4s>   			record is table: 00000001DF9B1B58
+[savegame] <450.4s>   			record.turn_to_trigger is 49
+[savegame] <450.4s>   			record.event_name is ScriptEventAIGromIncreasesTrait
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh2_dlc15_grn_broken_axe
+[savegame] <450.4s>   			record is table: 00000001D3267B50
+[savegame] <450.4s>   			record.turn_to_trigger is 24
+[savegame] <450.4s>   			record.event_name is ScriptEventAIGromCooksRecipe
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh2_dlc15_grn_broken_axe
+[savegame] <450.4s>   			record is table: 0000000341E25200
+[savegame] <450.4s>   			record.turn_to_trigger is 52
+[savegame] <450.4s>   			record.event_name is ScriptEventAIGromIncreasesTrait
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh3_dlc24_ksl_daughters_of_the_forest
+[savegame] <450.4s>   			record is table: 00000003439CA688
+[savegame] <450.4s>   			record.turn_to_trigger is 13
+[savegame] <450.4s>   			record.event_name is ScriptEventAIOstankyaCooksRecipe
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh3_dlc24_ksl_daughters_of_the_forest
+[savegame] <450.4s>   			record is table: 000000034A9AFC10
+[savegame] <450.4s>   			record.turn_to_trigger is 13
+[savegame] <450.4s>   			record.event_name is ScriptEventAIOstankyaCooksRecipe
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh3_dlc24_ksl_daughters_of_the_forest
+[savegame] <450.4s>   			record is table: 00000001F094A888
+[savegame] <450.4s>   			record.turn_to_trigger is 14
+[savegame] <450.4s>   			record.event_name is ScriptEventAIOstankyaCooksRecipe
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh3_dlc24_ksl_daughters_of_the_forest
+[savegame] <450.4s>   			record is table: 00000001D1846300
+[savegame] <450.4s>   			record.turn_to_trigger is 16
+[savegame] <450.4s>   			record.event_name is ScriptEventAIOstankyaCooksRecipe
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh3_dlc24_ksl_daughters_of_the_forest
+[savegame] <450.4s>   			record is table: 00000001E20724A8
+[savegame] <450.4s>   			record.turn_to_trigger is 15
+[savegame] <450.4s>   			record.event_name is ScriptEventAIOstankyaCooksRecipe
+[savegame] <450.4s>   			record.context_str is 
+[savegame] <450.4s>   		processing faction wh3_main_ogr_goldtooth
+[savegame] <450.4s>   			record is table: 00000001E46BB608
+[savegame] <450.4s>   			record.turn_to_trigger is 17
+[savegame] <450.4s>   			record.event_name is ScriptEventConfederationExpired
+[savegame] <450.4s>   			record.context_str is wh3_main_ogr_goldtooth
+[savegame] <450.4s>   	Saving value turn_countdown_events [wh3_dlc27_nor_sayl%12%ScriptEventConfederationExpired%wh3_dlc27_nor_sayl%wh_main_chs_chaos%17%ScriptEventFightDeadChaosFactionDilemma%wh3_main_sla_seducers_of_slaanesh%wh3_dlc29_nag_host_of_nagash%16%ScriptEventConfederationExpired%wh3_dlc29_nag_host_of_nagash%wh3_cp1_cth_tiger_warriors%35%ScriptedEventDiscoverIvoryRelic%%wh3_cp1_cth_tiger_warriors%61%ScriptedEventDiscoverIvoryRelic%%wh3_dlc26_grn_gorbad_ironclaw%12%ScriptEventConfederationExpired%wh3_dlc26_grn_gorbad_ironclaw%wh3_main_ksl_the_ice_court%19%ScriptEventIceCourtExpired%wh3_main_ksl_the_ice_court,wizard%wh2_dlc15_grn_broken_axe%14%ScriptEventAIGromCooksRecipe%%wh2_dlc15_grn_broken_axe%42%ScriptEventAIGromIncreasesTrait%%wh2_dlc15_grn_broken_axe%15%ScriptEventAIGromCooksRecipe%%wh2_dlc15_grn_broken_axe%43%ScriptEventAIGromIncreasesTrait%%wh2_dlc15_grn_broken_axe%17%ScriptEventAIGromCooksRecipe%%wh2_dlc15_grn_broken_axe%45%ScriptEventAIGromIncreasesTrait%%wh2_dlc15_grn_broken_axe%21%ScriptEventAIGromCooksRecipe%%wh2_dlc15_grn_broken_axe%49%ScriptEventAIGromIncreasesTrait%%wh2_dlc15_grn_broken_axe%24%ScriptEventAIGromCooksRecipe%%wh2_dlc15_grn_broken_axe%52%ScriptEventAIGromIncreasesTrait%%wh3_dlc24_ksl_daughters_of_the_forest%13%ScriptEventAIOstankyaCooksRecipe%%wh3_dlc24_ksl_daughters_of_the_forest%13%ScriptEventAIOstankyaCooksRecipe%%wh3_dlc24_ksl_daughters_of_the_forest%14%ScriptEventAIOstankyaCooksRecipe%%wh3_dlc24_ksl_daughters_of_the_forest%16%ScriptEventAIOstankyaCooksRecipe%%wh3_dlc24_ksl_daughters_of_the_forest%15%ScriptEventAIOstankyaCooksRecipe%%wh3_main_ogr_goldtooth%17%ScriptEventConfederationExpired%wh3_main_ogr_goldtooth%]
+[savegame] <450.4s>   	Saving value faction_region_change_monitor []
+[savegame] <450.4s>   	Saving value help_page_history []
+[savegame] <450.4s>   	Saving value pooled_resource_tracker [return {["cr_cth_agents_of_the_moon"]={["wh3_main_winds_of_magic"]={},["wh3_cp1_cth_relics_settlements"]={},["wh3_dlc27_sla_thralls_region"]={},["wh3_dlc29_emp_fervour_rivalry_enemy_armies"]={},["wh3_main_sla_seductive_influence"]={},["wh3_dlc24_cth_province_harmony"]={},["wh3_dlc26_kho_champions_essence"]={["gained"]=910,["lords_rank"]={["gained"]=104},["lord_type_not_yet_defeated"]={["gained"]=510},["base_amount"]={["gained"]=255},["battles_won_by_this_lord"]={["gained"]=41}},["wh3_dlc27_nor_confidence"]={},["wh3_dlc25_dwf_grudge_points_enemy_armies"]={["gained"]=37,["faction_actions"]={["gained"]=7},["tresspassing"]={["gained"]=30}},["wh3_dlc25_dwf_grudge_points_enemy_settlements"]={["gained"]=14,["faction_actions"]={["gained"]=14},["spent"]=24,["ogre_actions"]={["spent"]=24}},["wh3_cp1_cth_iron_favour_enemy_armies"]={},["wh3_dlc29_emp_fervour_rivalry_enemy_settlements"]={},["wh3_cp1_cth_iron_favour_enemy_settlements"]={}},["wh3_dlc24_ksl_daughters_of_the_forest"]={["wh3_main_winds_of_magic"]={},["wh3_main_ksl_support_tracker_orthodoxy"]={["spent"]=100,["ksl_boons_gained"]={["spent"]=100}},["wh3_main_ksl_support_level_orthodoxy"]={["events"]={["gained"]=1},["gained"]=1},["wh3_dlc27_sla_thralls_region"]={},["wh3_main_ksl_support_boon_orthodoxy"]={["other"]={["gained"]=1},["gained"]=1},["wh3_dlc27_nor_confidence"]={},["wh3_dlc25_dwf_grudge_points_enemy_settlements"]={["elf_actions"]={["spent"]=108},["spent"]=108},["wh3_dlc24_ksl_spirit_essence"]={["gained"]=88,["battles"]={["gained"]=88}},["wh3_dlc29_emp_fervour_rivalry_enemy_settlements"]={},["wh3_main_ksl_support_level_ice_court"]={},["wh3_cp1_cth_relics_settlements"]={},["wh3_dlc29_emp_fervour_rivalry_enemy_armies"]={},["wh3_main_ksl_support_boon_ice_court"]={},["wh3_dlc26_kho_champions_essence"]={["gained"]=1288,["lords_rank"]={["gained"]=145},["base_amount"]={["gained"]=190},["immortal_lord"]={["gained"]=528},["battles_won_by_this_lord"]={["gained"]=45},["lord_type_not_yet_defeated"]={["gained"]=380}},["wh3_main_ksl_support_tracker_ice_court"]={},["wh3_cp1_cth_iron_favour_enemy_armies"]={},["wh3_dlc25_dwf_grudge_points_enemy_armies"]={},["wh3_cp1_cth_iron_favour_enemy_settlements"]={},["wh3_main_sla_seductive_influence"]={}}}]
+[savegame] <450.4s>   	Saving value event_error_logs [return {}]
+[savegame] <450.4s>   	Saving value misc_logs [return {}]
+[savegame] <450.4s>   	Saving value is_processing_battle [true]
+[savegame] <450.4s>   	Saving value pending_battle_cached_attackers [table: 00000001DF38ECF0]
+[savegame] <450.4s>   	Saving value pending_battle_cached_defenders [table: 000000034D4630C0]
+[savegame] <450.4s>   	Saving value pending_battle_cached_attacker_value [10782.5]
+[savegame] <450.4s>   	Saving value pending_battle_cached_defender_value [7400]
+[savegame] <450.4s>   	Saving value pbc_attacker_unit_count [20]
+[savegame] <450.4s>   	Saving value pbc_defender_unit_count [20]
+[savegame] <450.4s>   	Saving value Invasion_Manager [table: 000000033DF9C168]
+[savegame] <450.4s>   	Saving value campaign_ui_manager_disallowed_overrides []
+[savegame] <450.4s>   	Saving value scripted_technology_tree [table: 000000034914C5D0]
+[savegame] <450.4s>   	Saving value ACTIVE_MARKERS [table: 00000001CB485028]
+[savegame] <450.4s>   	Saving value victory_objectives_ie.gelt_unique_rituals [table: 00000001CB9FD418]
+[savegame] <450.4s>   	Saving value victory_objectives_ie.sayl_unique_rituals [table: 00000001E1437528]
+[savegame] <450.4s>   	Saving value victory_objectives_ie.gorbad_unique_initiatives [table: 00000001E0F7A690]
+[savegame] <450.4s>   	Saving value victory_objectives_ie.masque_data [table: 00000001793CA950]
+[savegame] <450.4s>   	Saving value victory_objectives_ie.throgg_data [table: 00000001E0EA6D10]
+[savegame] <450.4s>   	Saving value SeaLanesPersistentData [table: 00000003194A95F0]
+[savegame] <450.4s>   	Saving value reemergence_persistent [table: 00000001E0B3DBC8]
+[savegame] <450.4s>   	Saving value TRAIT_LORDS_RECORDS [table: 00000001CB44CE90]
+[savegame] <450.4s>   	Saving value encounter_sea_spots [table: 00000001E0260F60]
+[savegame] <450.4s>   	Saving confed missions data
+[savegame] <450.4s>   	Saving value wood_elves_durthu [table: 000000033FF94A08]
+[savegame] <450.4s>   	Saving value wood_elves_wydrioth [table: 00000001EE021288]
+[savegame] <450.4s>   	Saving value wood_elves_oreons_camp [table: 00000001E05018C8]
+[savegame] <450.4s>   	Saving value wood_elves_shanlin [table: 0000000343160B50]
+[savegame] <450.4s>   	Saving value imrik_caledor [table: 00000003485B1FB0]
+[savegame] <450.4s>   	Saving value wood_elves_sisters [table: 00000001E0716FB0]
+[savegame] <450.4s>   	Saving value wood_elves_laurelorn [table: 00000001D2B7D1E8]
+[savegame] <450.4s>   	Saving value durthu_drycha [table: 000000034030D970]
+[savegame] <450.4s>   	Saving value wood_elves_torgovann [table: 000000033DC30D68]
+[savegame] <450.4s>   	Saving value thorek_karak_azul [table: 0000000152342F70]
+[savegame] <450.4s>   	Saving value wood_elves_talsyn [table: 000000034A8F4500]
+[savegame] <450.4s>   	Saving value angrund_karak_hirn [table: 000000016B289060]
+[savegame] <450.4s>   	Saving value teclis_saphery [table: 0000000348CD1930]
+[savegame] <450.4s>   	Saving value lokhir_rakarth_karond_kar [table: 000000033F1E3430]
+[savegame] <450.4s>   	Finished saving confed missions data
+[savegame] <450.4s>   	Saving value SAVED_FORCED_BATTLES [table: 00000001E4F72270]
+[savegame] <450.4s>   	Saving value ACTIVE_FORCED_BATTLE []
+[savegame] <450.4s>   	Saving value aekold.factions_involved [table: 00000001F022A818]
+[savegame] <450.4s>   	Saving value aekold.has_spawned [false]
+[savegame] <450.4s>   	Saving value aekold.allowed_factions [table: 000000033FDAC338]
+[savegame] <450.4s>   	Saving value ariel.factions_involved [table: 0000000345A28058]
+[savegame] <450.4s>   	Saving value ariel.has_spawned [false]
+[savegame] <450.4s>   	Saving value ariel.allowed_factions [table: 000000033F9A7770]
+[savegame] <450.4s>   	Saving value beorg.factions_involved [table: 00000001E4F4D6E8]
+[savegame] <450.4s>   	Saving value beorg.has_spawned [false]
+[savegame] <450.4s>   	Saving value beorg.allowed_factions [table: 00000001E44BE240]
+[savegame] <450.4s>   	Saving value bragg.factions_involved [table: 000000034094E930]
+[savegame] <450.4s>   	Saving value bragg.has_spawned [false]
+[savegame] <450.4s>   	Saving value bragg.allowed_factions [table: 00000001EAF7DE78]
+[savegame] <450.4s>   	Saving value caradryan.factions_involved [table: 0000000343BB64C8]
+[savegame] <450.4s>   	Saving value caradryan.has_spawned [false]
+[savegame] <450.4s>   	Saving value caradryan.allowed_factions [table: 00000001DEF1BA80]
+[savegame] <450.4s>   	Saving value caradryan_aislinn.factions_involved [table: 00000001A6E93898]
+[savegame] <450.4s>   	Saving value caradryan_aislinn.has_spawned [false]
+[savegame] <450.4s>   	Saving value caradryan_aislinn.allowed_factions [table: 00000001EA7F5498]
+[savegame] <450.4s>   	Saving value coeddil.factions_involved [table: 00000001EABB5420]
+[savegame] <450.4s>   	Saving value coeddil.has_spawned [false]
+[savegame] <450.4s>   	Saving value coeddil.allowed_factions [table: 0000000178EA7B80]
+[savegame] <450.4s>   	Saving value emil.factions_involved [table: 00000003455DCC98]
+[savegame] <450.4s>   	Saving value emil.has_spawned [false]
+[savegame] <450.4s>   	Saving value emil.allowed_factions [table: 00000001E0D9E9A8]
+[savegame] <450.4s>   	Saving value emil_volkmar.factions_involved [table: 000000018E55EE28]
+[savegame] <450.4s>   	Saving value emil_volkmar.has_spawned [false]
+[savegame] <450.4s>   	Saving value emil_volkmar.allowed_factions [table: 00000001EDE14368]
+[savegame] <450.4s>   	Saving value garagrim.factions_involved [table: 00000001E4244020]
+[savegame] <450.4s>   	Saving value garagrim.has_spawned [false]
+[savegame] <450.4s>   	Saving value garagrim.allowed_factions [table: 00000001EA492968]
+[savegame] <450.4s>   	Saving value ghoritch.factions_involved [table: 00000003404DB038]
+[savegame] <450.4s>   	Saving value ghoritch.has_spawned [true]
+[savegame] <450.4s>   	Saving value ghoritch.allowed_factions [table: 000000031727AE00]
+[savegame] <450.4s>   	Saving value gorduz.factions_involved [table: 000000031826DC18]
+[savegame] <450.4s>   	Saving value gorduz.has_spawned [false]
+[savegame] <450.4s>   	Saving value gorduz.allowed_factions [table: 00000003179C3D00]
+[savegame] <450.4s>   	Saving value gotrek_and_felix.factions_involved [table: 00000001F09CA358]
+[savegame] <450.4s>   	Saving value gotrek_and_felix.has_spawned [false]
+[savegame] <450.4s>   	Saving value gotrek_and_felix.allowed_factions [table: 00000003181F41A8]
+[savegame] <450.4s>   	Saving value gutrot.factions_involved [table: 00000001E5F78888]
+[savegame] <450.4s>   	Saving value gutrot.has_spawned [false]
+[savegame] <450.4s>   	Saving value gutrot.allowed_factions [table: 00000001CA393330]
+[savegame] <450.4s>   	Saving value harald.factions_involved [table: 00000001E4874D90]
+[savegame] <450.4s>   	Saving value harald.has_spawned [false]
+[savegame] <450.4s>   	Saving value harald.allowed_factions [table: 00000001CA688998]
+[savegame] <450.4s>   	Saving value karanak.factions_involved [table: 00000001EA9A9688]
+[savegame] <450.4s>   	Saving value karanak.has_spawned [false]
+[savegame] <450.4s>   	Saving value karanak.allowed_factions [table: 00000001C7BA4448]
+[savegame] <450.4s>   	Saving value lord_kroak.factions_involved [table: 000000033E2B5530]
+[savegame] <450.4s>   	Saving value lord_kroak.has_spawned [false]
+[savegame] <450.4s>   	Saving value lord_kroak.allowed_factions [table: 00000001DF49F6C0]
+[savegame] <450.4s>   	Saving value leysa.factions_involved [table: 0000000317E6AF10]
+[savegame] <450.4s>   	Saving value leysa.has_spawned [false]
+[savegame] <450.4s>   	Saving value leysa.allowed_factions [table: 00000001CA30F568]
+[savegame] <450.4s>   	Saving value morbidex.factions_involved [table: 000000016B62B418]
+[savegame] <450.4s>   	Saving value morbidex.has_spawned [false]
+[savegame] <450.4s>   	Saving value morbidex.allowed_factions [table: 00000001E0460888]
+[savegame] <450.4s>   	Saving value saytang.factions_involved [table: 00000001EA74EB50]
+[savegame] <450.4s>   	Saving value saytang.has_spawned [false]
+[savegame] <450.4s>   	Saving value saytang.allowed_factions [table: 00000001A6419D78]
+[savegame] <450.4s>   	Saving value scribes.factions_involved [table: 00000001EFA0BBD8]
+[savegame] <450.4s>   	Saving value scribes.has_spawned [false]
+[savegame] <450.4s>   	Saving value scribes.allowed_factions [table: 00000003192A3B68]
+[savegame] <450.4s>   	Saving value scyla.factions_involved [table: 000000018EB049A8]
+[savegame] <450.4s>   	Saving value scyla.has_spawned [false]
+[savegame] <450.4s>   	Saving value scyla.allowed_factions [table: 00000001EA4FB340]
+[savegame] <450.4s>   	Saving value skarr.factions_involved [table: 00000001E46D01D0]
+[savegame] <450.4s>   	Saving value skarr.has_spawned [false]
+[savegame] <450.4s>   	Saving value skarr.allowed_factions [table: 00000001DF97A5C8]
+[savegame] <450.4s>   	Saving value skreech.factions_involved [table: 0000000343CD0E90]
+[savegame] <450.4s>   	Saving value skreech.has_spawned [false]
+[savegame] <450.4s>   	Saving value skreech.allowed_factions [table: 0000000316FAD760]
+[savegame] <450.5s>   	Saving value snagla.factions_involved [table: 00000001CBDCBCD0]
+[savegame] <450.5s>   	Saving value snagla.has_spawned [false]
+[savegame] <450.5s>   	Saving value snagla.allowed_factions [table: 0000000345DC7A68]
+[savegame] <450.5s>   	Saving value styrkaar.factions_involved [table: 00000001E0109EB0]
+[savegame] <450.5s>   	Saving value styrkaar.has_spawned [false]
+[savegame] <450.5s>   	Saving value styrkaar.allowed_factions [table: 000000019FB64358]
+[savegame] <450.5s>   	Saving value taoyan.factions_involved [table: 00000001E102D478]
+[savegame] <450.5s>   	Saving value taoyan.has_spawned [false]
+[savegame] <450.5s>   	Saving value taoyan.allowed_factions [table: 00000000321AF688]
+[savegame] <450.5s>   	Saving value theodore.factions_involved [table: 00000001C8075538]
+[savegame] <450.5s>   	Saving value theodore.has_spawned [false]
+[savegame] <450.5s>   	Saving value theodore.allowed_factions [table: 0000000345329810]
+[savegame] <450.5s>   	Saving value ulrika.factions_involved [table: 00000001DFD11140]
+[savegame] <450.5s>   	Saving value ulrika.has_spawned [true]
+[savegame] <450.5s>   	Saving value ulrika.allowed_factions [table: 00000001F0C537B0]
+[savegame] <450.5s>   	Saving value AIFactiontoFactionContact [table: 0000000318AAC0E8]
+[savegame] <450.5s>   	Saving value FactionToCoordinatesIterator [698]
+[savegame] <450.5s>   	Saving value FactionToCoordinates [table: 00000001CBD0F3E0]
+[savegame] <450.5s>   	Saving value short_victory_ai_factions [table: 00000001DEBE1C28]
+[savegame] <450.5s>   	Saving value long_victory_ai_factions [table: 000000034AA4A1D0]
+[savegame] <450.5s>   	Saving value climate_change.current_changes [table: 00000001796A9D80]
+[savegame] <450.5s>   	Saving value devastation_manager [table: 00000001DEF1AFD8]
+[savegame] <450.5s>   	Saving value blessed_spawnings.current_spawn_timer [0]
+[savegame] <450.5s>   	Saving value blessed_spawnings.active_missions [table: 00000003172C36E8]
+[savegame] <450.5s>   	Saving value NurglePlagues_PlagueFactionInfo [table: 0000000342088F50]
+[savegame] <450.5s>   	Saving value NurglePlagues_PlagueButtonInfo [table: 0000000349AFFE10]
+[savegame] <450.5s>   	Saving value enemy_force_cqi [0]
+[savegame] <450.5s>   	Saving value events_cooldown [table: 00000001DED95688]
+[savegame] <450.5s>   	Saving value crisis.triggered [false]
+[savegame] <450.5s>   	Saving value episodes_manager [table: 000000031785EFC8]
+[savegame] <450.5s>   	Saving value episode_skaven_vermintide [table: 00000001EED3D4A0]
+[savegame] <450.5s>   	Saving value episode_chaos_invasion [table: 00000001D3284378]
+[savegame] <450.5s>   	Saving value episode_nagash_endgame [table: 00000001CBB64098]
+[savegame] <450.5s>   	Saving value nagash_family_member_cqi [1]
+[savegame] <450.5s>   	Saving value completed_legendary_grudges [table: 000000033EFDE800]
+[savegame] <450.5s>   	Saving value active_legendary_grudges [table: 000000033F10DB58]
+[savegame] <450.5s>   	Saving value spawn_foe_armies [false]
+[savegame] <450.5s>   	Saving value grudge_cycle.target_grudge_value [table: 00000001E41434B0]
+[savegame] <450.5s>   	Saving value grudge_cycle.cycle_grudges [table: 000000034D08D0F0]
+[savegame] <450.5s>   	Saving value grudge_cycle.pending_battle [table: 000000034220B3C0]
+[savegame] <450.5s>   	Saving value grudge_cycle.siege_settlement_level [2]
+[savegame] <450.5s>   	Saving value grudge_cycle.historical_regions [table: 0000000341E69530]
+[savegame] <450.5s>   	Saving value grudge_cycle.faction_times [table: 00000003172F5CD8]
+[savegame] <450.5s>   	Saving value grudge_cycle.grudge_armies [table: 0000000152A7AC80]
+[savegame] <450.5s>   	Saving value grudge_cycle.dilemma.current_cooldown [4]
+[savegame] <450.5s>   	Saving value grudge_cycle.delayed_factions [table: 00000001CAAB8668]
+[savegame] <450.5s>   	Saving value grudge_cycle.minimum_world_grudges_met [true]
+[savegame] <450.5s>   	Saving value grudge_cycle.faction_levels [table: 00000001EEE586E0]
+[savegame] <450.5s>   	Saving value middenland_narrative.persistent [table: 000000033E0692C0]
+[savegame] <450.5s>   	Saving value empire_regions_converted_to_garden [table: 00000001D2A59A38]
+[savegame] <450.5s>   	Saving value solar_eclipse_guaranteed [false]
+[savegame] <450.5s>   	Saving value moon_phase [1]
+[savegame] <450.5s>   	Saving value current_moon_effect [wh_dlc03_bundle_moon_1]
+[savegame] <450.5s>   	Saving value round_handled [0]
+[savegame] <450.5s>   	Saving value wild_hunt_next_turn [21]
+[savegame] <450.5s>   	Saving value wild_hunt_end_turn [16]
+[savegame] <450.5s>   	Saving value wef_ai_personality_duration [49]
+[savegame] <450.5s>   	Saving value wef_ai_personality_key_current [wh3_combi_woodelf_orion]
+[savegame] <450.5s>   	Saving value GOD_CHOICE_LAST_GOD [white_dwarf]
+[savegame] <450.5s>   	Saving value turns_until_event [25]
+[savegame] <450.5s>   	Saving value BLESSING_CURRENT_ARMIES [table: 0000000317B5D7C8]
+[savegame] <450.5s>   	Saving value BRET_LORDS_RECORDS [table: 000000034964D190]
+[savegame] <450.5s>   	Saving value NORSCA_ADVICE [table: 00000001EA5C8FF0]
+[savegame] <450.5s>   	Saving value AllegianceFactions [table: 00000001DFC3C270]
+[savegame] <450.5s>   	Saving value AllegianceAdvice [table: 00000003408485F8]
+[savegame] <450.5s>   	Saving value Monster_hunts [table: 00000001DEB5B740]
+[savegame] <450.5s>   	Saving value Monster_hunts_ui_persistent [table: 0000000179AD2BE0]
+[savegame] <450.5s>   	Saving value Monster_hunts_dev_force_enabled [false]
+[savegame] <450.5s>   	Saving value NURGLE_PLAGUE_LIST [table: 00000001E06CB488]
+[savegame] <450.5s>   	Saving value NURGLE_PLAGUE_LIST_COOLDOWNS [table: 000000016B035330]
+[savegame] <450.5s>   	Saving value NURGLE_PLAGUE_EVENT_COOLDOWN [0]
+[savegame] <450.5s>   	Saving value books_collected [0]
+[savegame] <450.5s>   	Saving value books_collected_list [table: 00000001CB9AA200]
+[savegame] <450.5s>   	Saving value books_mission_regions [table: 0000000348C4E888]
+[savegame] <450.5s>   	Saving value books_mission_characters [table: 00000001BA814DA8]
+[savegame] <450.5s>   	Saving value books_on_cooldown [table: 00000001E1389440]
+[savegame] <450.5s>   	Saving value defender_of_ulthuan_level [1]
+[savegame] <450.5s>   	Saving value power_of_nature_regions [table: 00000001F0B2D348]
+[savegame] <450.5s>   	Saving value assassination_targets [table: 00000001EFA52260]
+[savegame] <450.5s>   	Saving value death_night.current_resource [20]
+[savegame] <450.5s>   	Saving value death_night.current_level [0]
+[savegame] <450.5s>   	Saving value death_night.min_level_missions [table: 0000000312D182C0]
+[savegame] <450.5s>   	Saving value death_night.cost [table: 00000001EAD4E328]
+[savegame] <450.5s>   	Saving value death_night.triggered_this_turn [false]
+[savegame] <450.5s>   	Saving value death_night.slaves_freed [false]
+[savegame] <450.5s>   	Saving value death_night.blood_voyage.gathered_loot_value [0]
+[savegame] <450.5s>   	Saving value death_night.blood_voyage.active [false]
+[savegame] <450.5s>   	Saving value death_night.blood_voyage.cooldown [25]
+[savegame] <450.5s>   	Saving value death_night.blood_voyage.current_target []
+[savegame] <450.5s>   	Saving value death_night.blood_voyage.possible_targets [table: 00000001CAD2F390]
+[savegame] <450.5s>   	Saving value sword_of_khaine_owner [table: 00000001E58C5398]
+[savegame] <450.5s>   	Saving value sword_of_khaine_vfx_cache [table: 00000001DE607348]
+[savegame] <450.5s>   	Saving value sword_of_khaine_owner_cache [-1]
+[savegame] <450.5s>   	Saving value harkon_personality [table: 0000000178F04898]
+[savegame] <450.5s>   	Saving value noctilus_war_counter [5]
+[savegame] <450.5s>   	Saving value infamy.player_shanty_levels [table: 0000000178EC6920]
+[savegame] <450.5s>   	Saving value infamy.player_shanty_missions_active [table: 00000001F11E05E8]
+[savegame] <450.5s>   	Saving value infamy.playable_pirate_leader_cqis [table: 0000000349BECC80]
+[savegame] <450.5s>   	Saving value treasure_map_list [table: 00000003409FAE48]
+[savegame] <450.5s>   	Saving value map_chance [15]
+[savegame] <450.5s>   	Saving value active_treasure [1]
+[savegame] <450.5s>   	Saving value level3_missions [1]
+[savegame] <450.5s>   	Saving value map_chance_increase_per_turn [0]
+[savegame] <450.5s>   	Saving value roving_pirates [table: 00000001E12CE4C0]
+[savegame] <450.5s>   	Saving value lohkir_arks.current_maj_port_count [0]
+[savegame] <450.5s>   	Saving value lohkir_arks.current_blarks_in_pool [0]
+[savegame] <450.5s>   	Saving value skaven_under_empire_ruins [table: 00000001A6EDB880]
+[savegame] <450.5s>   	Saving value under_empire_plagues [table: 00000001CBD2ACE8]
+[savegame] <450.5s>   	Saving value workshop_lvl_missions_scripted_listener [table: 00000001E45063F0]
+[savegame] <450.5s>   	Saving value workshop_lvl_progress [table: 00000001E47C2BB0]
+[savegame] <450.5s>   	Saving value current_workshop_lvl [4]
+[savegame] <450.5s>   	Saving value nuke_limit [5]
+[savegame] <450.5s>   	Saving value workshop_category_progress [table: 000000034948D810]
+[savegame] <450.5s>   	Saving value initialized [true]
+[savegame] <450.5s>   	Saving value nuke_drop_chance_current [0]
+[savegame] <450.5s>   	Saving value reactor_add_chances [table: 0000000343BBC0E8]
+[savegame] <450.5s>   	Saving value workshop_rite_details [table: 00000001E52FE238]
+[savegame] <450.5s>   	Saving value SotekProphecies [table: 00000001C84CAB28]
+[savegame] <450.5s>   	Saving value kroak.factions_on_mission [table: 0000000319902B70]
+[savegame] <450.5s>   	Saving value kroak.has_spawned [false]
+[savegame] <450.5s>   	Saving value empire_politics_factions [table: 00000001F032E2B0]
+[savegame] <450.5s>   	Saving value empire_politics_events [table: 00000001EA3C8268]
+[savegame] <450.5s>   	Saving value empire_political_dilemma [table: 000000033F1E63A0]
+[savegame] <450.5s>   	Saving value empire_political_invasion [table: 0000000342C1C2C0]
+[savegame] <450.5s>   	Saving value empire_political_succession [table: 000000034898D528]
+[savegame] <450.5s>   	Saving value empire_political_civil_war [table: 00000001E44F25F8]
+[savegame] <450.5s>   	Saving value empire_demand_return_queue [table: 00000001CA225EA8]
+[savegame] <450.5s>   	Saving value empire_demand_return_details [table: 0000000318AC3178]
+[savegame] <450.5s>   	Saving value empire_free_elector_death [true]
+[savegame] <450.5s>   	Saving value empire_fired_political_events [table: 00000001D33C85A8]
+[savegame] <450.5s>   	Saving value imperial_guard_meter [90]
+[savegame] <450.5s>   	Saving value hostility_level_increased [0]
+[savegame] <450.5s>   	Saving value hostility_level_current [0]
+[savegame] <450.5s>   	Saving value hostility_level_decay_counter [5]
+[savegame] <450.5s>   	Saving value elector_count_details [table: 00000001EDED4F70]
+[savegame] <450.5s>   	Saving value elector_count_reward_queued [table: 000000031835E340]
+[savegame] <450.5s>   	Saving value acclaim_lock [false]
+[savegame] <450.5s>   	Saving value supply_delay_counter [0]
+[savegame] <450.5s>   	Saving value queued_hostility_level_army_spawn [table: 00000001DFA41258]
+[savegame] <450.5s>   	Saving value hostility_level_5_lock_counter [0]
+[savegame] <450.5s>   	Saving value quetzl_completed [false]
+[savegame] <450.5s>   	Saving value xholankha_completed [false]
+[savegame] <450.5s>   	Saving value itzl_completed [false]
+[savegame] <450.5s>   	Saving value malus_sanity [600]
+[savegame] <450.5s>   	Saving value tzarkans_whispers [table: 0000000317D32C58]
+[savegame] <450.5s>   	Saving value tzarkan_mission_types [table: 00000001D2AD8A50]
+[savegame] <450.5s>   	Saving value tzarkan_mission_reward_ancillaries [table: 00000001E042BDF0]
+[savegame] <450.5s>   	Saving value dust_cap [1]
+[savegame] <450.5s>   	Saving value dust_cooldown [0]
+[savegame] <450.5s>   	Saving value dust_actions [table: 00000001112A47E0]
+[savegame] <450.5s>   	Saving value dust_ai_values [table: 00000001F01A01E0]
+[savegame] <450.5s>   	Saving value contract_clans [table: 00000001659DF840]
+[savegame] <450.5s>   	Saving value gotrek_details [table: 00000001C814DA08]
+[savegame] <450.5s>   	Saving value lair_escaping_prisoner [0]
+[savegame] <450.5s>   	Saving value lair_indoctrinated_characters [table: 0000000316FBBA40]
+[savegame] <450.5s>   	Saving value lair_improved_interrogate [false]
+[savegame] <450.5s>   	Saving value lair_max_yvresse_level [3]
+[savegame] <450.5s>   	Saving value lair_max_prisoners [1]
+[savegame] <450.5s>   	Saving value lair_interrogated_prisoner [0]
+[savegame] <450.5s>   	Saving value lair_interrogated_effect []
+[savegame] <450.5s>   	Saving value dragon_state [1]
+[savegame] <450.5s>   	Saving value current_dilemma []
+[savegame] <450.5s>   	Saving value dragon_turns_spawn_timer [11]
+[savegame] <450.5s>   	Saving value dragon_marker_turns_available [20]
+[savegame] <450.5s>   	Saving value dragon_marker_key_counter [1]
+[savegame] <450.5s>   	Saving value dragon_post_battle_listener [false]
+[savegame] <450.5s>   	Saving value unit_details [table: 00000001E1312368]
+[savegame] <450.5s>   	Saving value position [table: 00000001E53852D0]
+[savegame] <450.5s>   	Saving value dragon_dilemma_special_ready [table: 00000001E40CF558]
+[savegame] <450.5s>   	Saving value dragon_mission_completed [0]
+[savegame] <450.5s>   	Saving value waaagh_factions [table: 00000003185A98B0]
+[savegame] <450.5s>   	Saving value BlacktoofMissionsCurrent [1]
+[savegame] <450.5s>   	Saving value BlacktoofProphecies [table: 00000003428C30D0]
+[savegame] <450.5s>   	Saving value current_food_challenge [table: 00000001E49C78E0]
+[savegame] <450.5s>   	Saving value cooked_dish [table: 00000001E011A658]
+[savegame] <450.5s>   	Saving value dishcookedhag [false]
+[savegame] <450.5s>   	Saving value Worldrootsmiryang_isle_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootsmiryang_islerite_active [false]
+[savegame] <450.5s>   	Saving value Worldrootswitchwood_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootswitchwoodrite_active [false]
+[savegame] <450.5s>   	Saving value Worldrootsgryphon_wood_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootsgryphon_woodrite_active [false]
+[savegame] <450.5s>   	Saving value Worldrootsforest_of_gloom_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootsforest_of_gloomrite_active [false]
+[savegame] <450.5s>   	Saving value Worldrootsthe_far_place_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootsthe_far_placerite_active [false]
+[savegame] <450.5s>   	Saving value Worldrootslaurelorn_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootslaurelornrite_active [false]
+[savegame] <450.5s>   	Saving value Worldrootsemerald_pools_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootsemerald_poolsrite_active [false]
+[savegame] <450.5s>   	Saving value Worldrootsheart_of_the_jungle_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootsheart_of_the_junglerite_active [false]
+[savegame] <450.5s>   	Saving value Worldrootsthe_grey_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootsthe_greyrite_active [false]
+[savegame] <450.5s>   	Saving value Worldrootsdolganyeir_forest_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootsdolganyeir_forestrite_active [false]
+[savegame] <450.5s>   	Saving value Worldrootsgoshinboku_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootsgoshinbokurite_active [false]
+[savegame] <450.5s>   	Saving value Worldrootsjungles_of_chian_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootsjungles_of_chianrite_active [false]
+[savegame] <450.5s>   	Saving value Worldrootsgaean_vale_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootsgaean_valerite_active [false]
+[savegame] <450.5s>   	Saving value Worldrootsthe_haunted_forest_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootsthe_haunted_forestrite_active [false]
+[savegame] <450.5s>   	Saving value Worldrootsdreaming_snarl_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootsdreaming_snarlrite_active [false]
+[savegame] <450.5s>   	Saving value Worldrootsathel_loren_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootsathel_lorenrite_active [false]
+[savegame] <450.5s>   	Saving value Worldrootsaranyas_glade_rite_completed [false]
+[savegame] <450.5s>   	Saving value Worldrootsaranyas_gladerite_active [false]
+[savegame] <450.5s>   	Saving value WorldrootsCompletedEncounters [table: 00000001E47E1648]
+[savegame] <450.5s>   	Saving value WorldrootsTurnsSinceLastMarker [5]
+[savegame] <450.5s>   	Saving value sisters_forge_items [table: 00000001D19846F0]
+[savegame] <450.5s>   	Saving value sisters_current_forge_cooldown [false]
+[savegame] <450.5s>   	Saving value sisters_script_context [cai_faction_script_context_delta]
+[savegame] <450.5s>   	Saving value flesh_lab_upgrade_purchased [table: 00000001A0296D80]
+[savegame] <450.5s>   	Saving value flesh_lab_growth_monster_key [wh2_dlc16_throt_flesh_lab_monster]
+[savegame] <450.5s>   	Saving value flesh_lab_upgrade_counter [0]
+[savegame] <450.5s>   	Saving value flesh_lab_mutagen_capacity [100]
+[savegame] <450.5s>   	Saving value RakarthBadLuckModifiers [table: 00000001DF96C398]
+[savegame] <450.5s>   	Saving value RakarthIncidentCount [0]
+[savegame] <450.5s>   	Saving value RakarthSettlementsBeastRaidedThisTurn [table: 00000001DF754840]
+[savegame] <450.5s>   	Saving value oxy_gems_first_gems [false]
+[savegame] <450.5s>   	Saving value oxy_gems_first_sanctum [false]
+[savegame] <450.5s>   	Saving value oxy_current_teleport_region []
+[savegame] <450.5s>   	Saving value oxy_ambush_power_level [1]
+[savegame] <450.5s>   	Saving value oxy_map_missions_started [false]
+[savegame] <450.5s>   	Saving value oxy_map_last_interaction_cqi [false]
+[savegame] <450.5s>   	Saving value oxy_map_invasion_count [0]
+[savegame] <450.5s>   	Saving value oxy_map_active_missions [table: 0000000343D0E510]
+[savegame] <450.5s>   	Saving value oxy_map_active_consequences [table: 00000001E4439DA8]
+[savegame] <450.5s>   	Saving value oxy_map_active_rewards [table: 0000000151CA22A0]
+[savegame] <450.5s>   	Saving value oxy_map_blocked_regions [table: 00000001E5052328]
+[savegame] <450.5s>   	Saving value oxy_map_region_marker_details [table: 00000001DEB4C270]
+[savegame] <450.5s>   	Saving value oxy_map_sanctum_marker_details [table: 000000033F74DD28]
+[savegame] <450.5s>   	Saving value oxy_map_wave_details [table: 00000001E0CA1B10]
+[savegame] <450.5s>   	Saving value oxy_scripted_battle_details [table: 00000003458B6128]
+[savegame] <450.5s>   	Saving value oxy_diplomatic_mission_reward_amounts [table: 0000000318470730]
+[savegame] <450.5s>   	Saving value artifact_objectives [0]
+[savegame] <450.5s>   	Saving value already_looted [table: 00000001D17A88B8]
+[savegame] <450.5s>   	Saving value listener_cache [table: 00000001E5F45658]
+[savegame] <450.5s>   	Saving value beastmen_players [table: 000000034A81AF50]
+[savegame] <450.5s>   	Saving value ActiveBloodgrounds [table: 0000000178D5A328]
+[savegame] <450.5s>   	Saving value momentum_matrix [table: 0000000349C19210]
+[savegame] <450.5s>   	Saving value hidden_traits [table: 0000000178F47560]
+[savegame] <450.5s>   	Saving value consecutive_battles_won_this_turn [3]
+[savegame] <450.5s>   	Saving value base_battle_rampage [6]
+[savegame] <450.5s>   	Saving value completed_rampage_rituals [table: 000000034289AAD8]
+[savegame] <450.5s>   	Saving value BeastmenAIProgression [table: 00000001E4292D68]
+[savegame] <450.5s>   	Saving value BeastmenHerdstoneProgress [table: 000000019FA168F8]
+[savegame] <450.5s>   	Saving value BeastmenCurrentRuinTier [0]
+[savegame] <450.5s>   	Saving value TowerOfZharrSeats [table: 00000003483736A8]
+[savegame] <450.5s>   	Saving value TowerOfZharrDistricts [table: 00000003421E1878]
+[savegame] <450.5s>   	Saving value TowerOfZharrTiers [table: 000000031802A428]
+[savegame] <450.5s>   	Saving value TowerOfZharrFactionSpecialties [table: 00000001EA374CE0]
+[savegame] <450.5s>   	Saving value TowerOfZharrVariables [table: 00000003401F2580]
+[savegame] <450.5s>   	Saving value hellforge_ai_data [table: 00000001D3657E90]
+[savegame] <450.5s>   	Saving value hellforge_incident_triggered [false]
+[savegame] <450.5s>   	Saving value mother_ostankya_features.dilemma_teleport_chosen [false]
+[savegame] <450.5s>   	Saving value matters_of_state_recovery_timer [5]
+[savegame] <450.5s>   	Saving value matters_of_state_pr_stone_pending [0]
+[savegame] <450.5s>   	Saving value matters_of_state_pr_steel_pending [0]
+[savegame] <450.5s>   	Saving value matters_of_state_pr_maximum_tokens [4]
+[savegame] <450.5s>   	Saving value matters_of_state_remaining_capacity_upgrades [4]
+[savegame] <450.5s>   	Saving value matters_of_state_incursion_variables [table: 000000017973CC30]
+[savegame] <450.5s>   	Saving value bray_shaman.has_spawned [false]
+[savegame] <450.5s>   	Saving value castellan.has_spawned [true]
+[savegame] <450.5s>   	Saving value exalted_hero.has_spawned [false]
+[savegame] <450.5s>   	Saving value fimir_balefiend.has_spawned [false]
+[savegame] <450.5s>   	Saving value kazyk.has_spawned [true]
+[savegame] <450.5s>   	Saving value werekin.has_spawned [false]
+[savegame] <450.5s>   	Saving value tier_1_reached [false]
+[savegame] <450.5s>   	Saving value tier_2_reached [true]
+[savegame] <450.5s>   	Saving value tier_3_reached [false]
+[savegame] <450.5s>   	Saving value tier_4_reached [false]
+[savegame] <450.5s>   	Saving value deference_fallback [false]
+[savegame] <450.5s>   	Saving value adventure_mission_data [table: 00000001E0483CB0]
+[savegame] <450.5s>   	Saving value adventure_completed_missions [table: 00000001DFD05630]
+[savegame] <450.5s>   	Saving value adventure_activated_adventures [table: 00000001F011F430]
+[savegame] <450.5s>   	Saving value adventure_currently_activated []
+[savegame] <450.5s>   	Saving value gunnery_school.current_stage [1]
+[savegame] <450.5s>   	Saving value college_of_magic.wizard_cap [table: 00000001EAD90CD8]
+[savegame] <450.5s>   	Saving value NemesisCrown_CrownData [table: 000000034CE65868]
+[savegame] <450.5s>   	Saving value imperial_authority.factions [table: 0000000349447C30]
+[savegame] <450.5s>   	Saving value imperial_authority.empire_regions [table: 00000001F03D2CD0]
+[savegame] <450.5s>   	Saving value sphere_of_influence_building_built [false]
+[savegame] <450.5s>   	Saving value sphere_of_influence_radius_size [25]
+[savegame] <450.5s>   	Saving value sphere_of_influence_faction_name [wh3_dlc25_dwf_malakai]
+[savegame] <450.5s>   	Saving value empire_state_troops.locked [table: 000000033D7E3368]
+[savegame] <450.5s>   	Saving value empire_state_troops.custom_unlocks [table: 00000001CBEAC908]
+[savegame] <450.5s>   	Saving value gardens_of_morr.current_regions [table: 000000033F9180A8]
+[savegame] <450.5s>   	Saving value gelt_dilemmas.choice_1 [-1]
+[savegame] <450.5s>   	Saving value gelt_dilemmas.choice_2 [-1]
+[savegame] <450.5s>   	Saving value gelt_dilemmas.choice_3 [-1]
+[savegame] <450.5s>   	Saving value gelt_dilemmas.remove_trespass_immunity_turn [0]
+[savegame] <450.5s>   	Saving value merc_contracts.active_contracts [table: 00000003496BBCB0]
+[savegame] <450.5s>   	Saving value merc_contracts.siege_settlement_level [1]
+[savegame] <450.5s>   	Saving value merc_contracts.track_character_killed [table: 00000001DED7CF58]
+[savegame] <450.5s>   	Saving value merc_contracts.available_rewards [table: 00000003181C7AB8]
+[savegame] <450.5s>   	Saving value merc_contracts.previous_client_key [false]
+[savegame] <450.5s>   	Saving value wrath_of_khorne.cai_config [table: 0000000349C8C458]
+[savegame] <450.5s>   	Saving value da_plan.missions.scripted [table: 00000001F1339448]
+[savegame] <450.5s>   	Saving value da_plan.unlocked_tactics [table: 00000001DE307050]
+[savegame] <450.5s>   	Saving value dancing_characters_fatigue_data [table: 00000001F12C33E0]
+[savegame] <450.5s>   	Saving value dance_completed_record [table: 00000001C31EB968]
+[savegame] <450.5s>   	Saving value tech_bonuses [table: 0000000345627AA0]
+[savegame] <450.5s>   	Saving value characters_reforging [table: 000000018EC70B80]
+[savegame] <450.5s>   	Saving value masque_of_attraction_invasion_keys [table: 00000001DE8BAF68]
+[savegame] <450.5s>   	Saving value asur_domination_saved_data [table: 0000000316FB76E0]
+[savegame] <450.5s>   	Saving value dlc27_nor_kinfolk [table: 00000001EA4C6220]
+[savegame] <450.5s>   	Saving value exploited_regions [table: 00000001C2ED4058]
+[savegame] <450.5s>   	Saving value traded_regions [table: 00000001D3366870]
+[savegame] <450.5s>   	Saving value dechala_cai_marks_of_cruelty [table: 0000000031B07BA8]
+[savegame] <450.5s>   	Saving value SaylNarrative_MissionStatus [table: 00000001D2C2D5E0]
+[savegame] <450.5s>   	Saving value SaylNarrative_DilemmaStatus [table: 000000033F5DDC40]
+[savegame] <450.5s>   	Saving value TreacheryDynamicData [table: 000000034A1EAA50]
+[savegame] <450.5s>   	Saving value ManipulationDynamicData [table: 00000001EABCDBA8]
+[savegame] <450.5s>   	Saving value MaraudingSubterfugeData [table: 00000001F0582F98]
+[savegame] <450.5s>   	Saving value secrets_of_the_white_tower.ritual_shackles_of_war [table: 0000000349F19718]
+[savegame] <450.5s>   	Saving value secrets_of_the_white_tower.remove_trespass_immunity_turn [-1]
+[savegame] <450.5s>   	Saving value secrets_of_the_white_tower.victory_objectives_fixed_up [false]
+[savegame] <450.5s>   	Saving value aislinn_narrative_state [0]
+[savegame] <450.5s>   	Saving value aislinn_dragonship_count [1]
+[savegame] <450.5s>   	Saving value aislinn_final_battle_lords [table: 0000000345758780]
+[savegame] <450.5s>   	Saving value aislinn_trigger_final_battle_turn [0]
+[savegame] <450.5s>   	Saving value aislinn_triggered_sea_lanes [true]
+[savegame] <450.5s>   	Saving value aislinn_ai_aislinn_unlocked [false]
+[savegame] <450.5s>   	Saving value aislinn_ai_aislinn_to_declare_war_on_clan_spittel [false]
+[savegame] <450.5s>   	Saving value aislinn_gift_wars [table: 00000001CBBDB430]
+[savegame] <450.5s>   	Saving value dechala_narrative_saved [table: 00000001E095F0D0]
+[savegame] <450.5s>   	Saving value sphere_of_influence_building_built [table: 00000001E5ABB5F0]
+[savegame] <450.5s>   	Saving value TigerMercenariesDynamicData [table: 00000001EFF31E90]
+[savegame] <450.5s>   	Saving value TigerCourtDynamicData [table: 00000001F03F1650]
+[savegame] <450.5s>   	Saving value iron_favour.pending_battle [table: 00000003434FFD20]
+[savegame] <450.5s>   	Saving value iron_favour.current_active_and_pending_mission_data [table: 00000001EA850B60]
+[savegame] <450.5s>   	Saving value iron_favour.factions_to_exclude [table: 00000001F05A5F48]
+[savegame] <450.5s>   	Saving value iron_favour.lost_settlements [table: 000000034266F970]
+[savegame] <450.5s>   	Saving value bhashiva_key_variables_save [table: 000000033DFED060]
+[savegame] <450.5s>   	Saving value vampire_lairs_setup_complete [true]
+[savegame] <450.5s>   	Saving value vampire_lairs_previous_lairs [table: 00000001CA8D1B38]
+[savegame] <450.5s>   	Saving value vampire_lairs_pending_auto_mounts [table: 00000001BA88A040]
+[savegame] <450.5s>   	Saving value vampire_covens_handmaiden_tracker [table: 00000001C31ACB30]
+[savegame] <450.5s>   	Saving value vampire_handmaidens_handmaiden_tracker [table: 00000001EE14BF08]
+[savegame] <450.5s>   	Saving value vampire_technology_any_human_vampires [false]
+[savegame] <450.5s>   	Saving value vampire_technology_final_tech_unlock_count [table: 00000001EE03F0B0]
+[savegame] <450.5s>   	Saving value vampire_technology_faction_lairs_awakened [table: 000000034B101948]
+[savegame] <450.5s>   	Saving value vampire_technology_faction_corpses_gained [table: 0000000349E951D0]
+[savegame] <450.5s>   	Saving value vampire_technology_free_bloodline_unlocks [table: 000000034A0A3D98]
+[savegame] <450.5s>   	Saving value web_of_power_actions.track_diplomacy [table: 00000001DF7D60D8]
+[savegame] <450.5s>   	Saving value GreatTemple_AncillaryVariables [table: 00000001CADDB950]
+[savegame] <450.5s>   	Saving value fervour.pending_battle [table: 00000001E5346128]
+[savegame] <450.5s>   	Saving value fervour.siege_settlement_level [2]
+[savegame] <450.5s>   	Saving value thanquol_chaotic_plans.persistent [table: 000000019B4AAE90]
+[savegame] <450.5s>   	Saving value rains_of_nurgle_persistent_data [table: 00000001E46FB840]
+[savegame] <450.5s>   	Saving value wh3_dlc29_marks_of_nurgle_1_saved [table: 00000001D3467C20]
+[savegame] <450.5s>   	Saving value wh3_dlc29_marks_of_nurgle_2_saved [table: 00000001E10424A8]
+[savegame] <450.5s>   	Saving value wh3_dlc29_marks_of_nurgle_3_saved [table: 00000001E1C96BC0]
+[savegame] <450.5s>   	Saving value wh3_dlc29_marks_of_nurgle_4_saved [table: 00000001DE692060]
+[savegame] <450.5s>   	Saving value wh3_dlc29_marks_of_nurgle_5_saved [table: 00000001E4ED6A30]
+[savegame] <450.5s>   	Saving value wh3_dlc29_marks_of_nurgle_6_saved [table: 00000001DF60D800]
+[savegame] <450.5s>   	Saving value wh3_dlc29_marks_of_nurgle_7_saved [table: 00000001F09D26A8]
+[savegame] <450.5s>   	Saving value glottkin_marks_of_nurgle_persistent [table: 000000019B71C850]
+[savegame] <450.5s>   	Saving value glottkin_gardens_of_nurgle_persistent [table: 00000001DF2E5EE0]
+[savegame] <450.5s>   	Saving value LandOfTheDead [table: 00000001E08AA348]
+[savegame] <450.5s>   	Saving value LandOfTheDeadDevastation [table: 00000003455AA828]
+[savegame] <450.5s>   	Saving value nag_mortarchs_persistent [table: 00000001E51D6EB8]
+[savegame] <450.5s>   	Saving value thanquol_chaotic_plans_active_missions [table: 00000001EE937228]
+[savegame] <450.5s>   	Saving value thanquol_chaotic_plans_active_narrative_missions [table: 00000001F1421B70]
+[savegame] <450.5s>   	Saving value archaon_subjugation.persistent [table: 00000001525A06C0]
+[savegame] <450.5s>   	Saving value archaon_narrative.persistent [table: 0000000319277738]
+[savegame] <450.5s>   	Saving value nurglings_spawn_data [table: 000000033DC2A5F0]
+[savegame] <450.5s>   	Saving value MINOR_CULT_REGIONS [table: 000000031787A0E8]
+[savegame] <450.5s>   	Saving value MinorCult_mc_order_of_vaul [table: 00000001E04703D0]
+[savegame] <450.5s>   	Saving value MinorCult_mc_cult_of_painted_skin [table: 00000001EF6EE5C0]
+[savegame] <450.5s>   	Saving value MinorCult_mc_silver_pinnacle [table: 0000000349AAF590]
+[savegame] <450.5s>   	Saving value MinorCult_mc_order_sacred_scythe [table: 0000000317F3CEB8]
+[savegame] <450.5s>   	Saving value MinorCult_mc_dwarf_miners [table: 000000033E18EB60]
+[savegame] <450.5s>   	Saving value MinorCult_mc_black_ark [table: 00000003492E5DD8]
+[savegame] <450.5s>   	Saving value MinorCult_mc_cult_of_haendryk [table: 00000001DE8BBB18]
+[savegame] <450.5s>   	Saving value MinorCult_mc_cult_of_illumination [table: 0000000317892FB8]
+[savegame] <450.5s>   	Saving value MinorCult_mc_cult_of_ulric [table: 0000000349E195A0]
+[savegame] <450.5s>   	Saving value MinorCult_mc_cult_of_myrmidia [table: 000000031823F638]
+[savegame] <450.5s>   	Saving value MinorCult_mc_cult_of_ranald [table: 00000001DE8AADF0]
+[savegame] <450.5s>   	Saving value MinorCult_mc_cult_of_yellow_fang [table: 000000018ECCE430]
+[savegame] <450.5s>   	Saving value MinorCult_mc_cult_of_exquisite_cadaver [table: 00000001DE89B3B0]
+[savegame] <450.5s>   	Saving value MinorCult_mc_tilean_traders [table: 0000000151F86750]
+[savegame] <450.5s>   	Saving value MinorCult_mc_witch_hunters [table: 00000001EF1838A8]
+[savegame] <450.5s>   	Saving value MinorCult_mc_cult_of_shallya [table: 000000033E63EBF0]
+[savegame] <450.5s>   	Saving value MinorCult_mc_dwarf_rangers [table: 00000001E529E0D8]
+[savegame] <450.5s>   	Saving value MinorCult_mc_grail_knight_grave [table: 00000001E4450278]
+[savegame] <450.5s>   	Saving value MinorCult_mc_assassins [table: 00000001EEE0BA40]
+[savegame] <450.5s>   	Saving value MinorCult_mc_cult_of_possessed [table: 00000001522B4B48]
+[savegame] <450.5s>   	Saving value MinorCult_mc_carnival_of_chaos [table: 00000001EF66CA68]
+[savegame] <450.5s>   	Saving value MinorCult_mc_warpstone_meteor [table: 0000000349F568C8]
+[savegame] <450.5s>   	Saving value MinorCult_mc_dwarf_builders [table: 000000033E2E0D58]
+[savegame] <450.5s>   	Saving value MinorCult_mc_forge_of_hashut [table: 0000000342242E78]
+[savegame] <450.5s>   	Saving value MinorCult_mc_ogre_mercs [table: 00000001EE96A3A8]
+[savegame] <450.5s>   	Saving value MinorCult_mc_unearthed_tomb [table: 00000001F0865468]
+[savegame] <450.5s>   	Saving value MinorCult_mc_spawning_pool [table: 00000001DFCB3818]
+[savegame] <450.5s>   	Saving value MinorCult_mc_crimson_plague [table: 000000033DEF22D8]
+[savegame] <450.5s>   	Saving value MinorCult_mc_sartosan_vault [table: 00000001D3375D98]
+[savegame] <450.5s>   	Saving value MinorCult_mc_cathayan_caravan [table: 000000034D0B95C0]
+[savegame] <450.5s>   	Saving value MinorCult_mc_peg_street_pawnshop [table: 00000001EAFB7350]
+[savegame] <450.5s>   	Saving value MinorCult_mc_purple_hand [table: 000000034081ABC8]
+[savegame] <450.5s>   	Saving value MinorCult_mc_underworld_sea [table: 00000001E01DCAC8]
+[savegame] <450.5s>   	Saving value MinorCult_mc_doomsphere [table: 000000033E64CC10]
+[savegame] <450.5s>   	Saving value MinorCult_mc_dark_gift [table: 00000001E168FA38]
+[savegame] <450.5s>   	Saving value MinorCult_mc_chaos_portal [table: 0000000342311250]
+[savegame] <450.5s>   	Saving value MinorCult_mc_crimson_skull [table: 00000001BB104C00]
+[savegame] <450.5s>   	Saving value MinorCult_mc_cult_of_pleasure [table: 00000001D2A534D0]
+[savegame] <450.5s>   	Saving value MinorCult_mc_the_cabal [table: 000000034CE41A48]
+[savegame] <450.5s>   	Saving value MinorCult_mc_elven_enclave [table: 00000001E4887490]
+[savegame] <450.5s>   	Saving value mct_registry [table: 000000033DAB0ED8]
+[savegame] <450.6s>   	Saving value mixer_enabled_custom_factions [table: 000000018EFB1DB0]
+[savegame] <450.6s>   ********************************************************************************
+[savegame] <450.6s>   
+[out] <450.6s>   ********************************************************************************
+[out] <450.6s>   
+[savegame] <450.6s>   Saving value long_savegame_strings_map [return {}]
+[ui] <450.6s>   Panel closed popup_pre_battle
+[out] <450.8s>   
+[out] <450.8s>   ********************************************************************************
+[out] <450.8s>   event has occurred:: UIDestroyed
+[out] <450.8s>   ********************************************************************************
+[out] <450.8s>   ********************************************************************************
+[out] <450.8s>   
+
+*** clear_campaign_event_callbacks() called, 294 callbacks cleared ***

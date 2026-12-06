@@ -1,0 +1,67 @@
+ity: [0], interactive: [true]
+[ui] <673.1s>   
+<674.1s><342000ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+[ui] <674.2s>   
+[ui] <674.2s>   uicomponent root
+[ui] <674.2s>   	path from root:	root
+[ui] <674.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <674.2s>   
+<674.3s><342100ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+[ui] <674.7s>   
+[ui] <674.7s>   uicomponent root
+[ui] <674.7s>   	path from root:	root
+[ui] <674.7s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <674.7s>   
+[ui] <675.3s>   
+[ui] <675.3s>   uicomponent root
+[ui] <675.3s>   	path from root:	root
+[ui] <675.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <675.3s>   
+<675.6s><343500ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+<677.0s><344900ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+<677.2s><345100ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+<677.3s><345200ms> 	Battle is now entering phase: VictoryCountdown
+<677.4s><345300ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+[ui] <677.6s>   
+[ui] <677.6s>   uicomponent root
+[ui] <677.6s>   	path from root:	root
+[ui] <677.6s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <677.6s>   
+<677.6s><345500ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+<677.8s><345700ms> <<< triggering event ScriptEventPlayerUnitRouts >>>
+[ui] <678.3s>   
+[ui] <678.3s>   uicomponent root
+[ui] <678.3s>   	path from root:	root
+[ui] <678.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <678.3s>   
+[ui] <682.3s>   
+[ui] <682.3s>   uicomponent root
+[ui] <682.3s>   	path from root:	root
+[ui] <682.3s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <682.3s>   
+[ui] <685.2s>   
+[ui] <685.2s>   uicomponent root
+[ui] <685.2s>   	path from root:	root
+[ui] <685.2s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <685.2s>   
+[ui] <685.9s>   
+[ui] <685.9s>   uicomponent button_end_battle
+[ui] <685.9s>   	path from root:	root > hud_battle > popups_list > end_battle_switch > battle_won_frame > button_end_battle
+[ui] <685.9s>   	position on screen: [788, 64], size: [343, 54], state: [down], visible: [true], priority: [0], interactive: [true]
+[ui] <685.9s>   
+<686.0s><353900ms> 	Battle is now entering phase: Complete
+[ui] <686.1s>   Panel opened in_battle_results_popup
+[ui] <687.3s>   Panel closed in_battle_results_popup
+[ui] <687.3s>   
+[ui] <687.3s>   uicomponent button_dismiss_results
+[ui] <687.3s>   	path from root:	in_battle_results_popup > background > button_background > button_parent > button_dismiss_results
+[ui] <687.3s>   	position on screen: [794, 628], size: [339, 52], state: [down], visible: [false], priority: [60], interactive: [true]
+[ui] <687.3s>   
+<688.1s><355900ms> 
+<688.1s><355900ms> ********************************************************************************
+<688.1s><355900ms> event has occurred:: UIDestroyed
+<688.1s><355900ms> ********************************************************************************
+<688.1s><355900ms> ********************************************************************************
+<688.1s><355900ms> 
+
+*** clear_battle_event_callbacks() called, 25 callbacks cleared ***

@@ -1,0 +1,18 @@
+{
+  "r1_sha256": "edd4ee3dfefa243484ff9592dcdabaa37ee4944383edf9108c56c887964737db",
+  "r2_sha256": "c3c8a2e4b70938d52311871b95c9a508d625f6207ac4baddae2f8e16889bcaec",
+  "removed_custom_ui": [
+    "ui/mc_moon_council/button.twui.xml",
+    "ui/mc_moon_council/panel.twui.xml",
+    "ui/mc_moon_council/text.twui.xml"
+  ],
+  "unchanged_data_effect_model_lua": true,
+  "db_loc_semantically_identical": true,
+  "rows_compared": 101,
+  "changed_runtime_scripts": [
+    "mc_moon_council_20_campaign.lua",
+    "mc_moon_council_30_ui.lua"
+  ],
+  "root_cause_confirmed": false,
+  "native_remote_runtime_tested": false
+}

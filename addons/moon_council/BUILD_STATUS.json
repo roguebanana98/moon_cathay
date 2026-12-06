@@ -1,0 +1,33 @@
+{
+  "status": "r2_crash_mitigation_ready_for_remote_test",
+  "revision": "r2-native-ui-lazy-panel",
+  "pack": "H:\\moon_council\\dist\\mc_moon_council_dev.pack",
+  "bytes": 917675,
+  "sha256": "c3c8a2e4b70938d52311871b95c9a508d625f6207ac4baddae2f8e16889bcaec",
+  "payloads": 19,
+  "custom_ui_payloads": 0,
+  "db_loc_rows_roundtripped": 101,
+  "db_tables": 13,
+  "dependency": [
+    "mc_agents_of_the_moon_v74_lore_flag.pack"
+  ],
+  "reference_metadata_unchanged": true,
+  "reference_full_sha_this_build": false,
+  "runtime_tested": false,
+  "installed": false,
+  "original_mod_modified": false,
+  "tests": {
+    "lua_runtime": "Lua 5.1",
+    "syntax_files": 5,
+    "model_assertions": 163,
+    "independent_oracle_checks": 792,
+    "engine_runtime_tested": false,
+    "campaign_ui_fixture_assertions": 210,
+    "no_ui_backend_fixture_assertions": 18
+  },
+  "date": "2026-12-06",
+  "gameplay_implemented": true,
+  "pack_built": true,
+  "gdd_version": "1.3",
+  "limitations": "Offline Lua/API-interface fixtures and DB/pack checks only; native UI/effects/new/old-save/MP testing pending."
+}

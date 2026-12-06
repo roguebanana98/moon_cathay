@@ -1,0 +1,13 @@
+effect	icon	priority	icon_negative	category	is_positive_value_good
+#effects_tables;0;db/effects_tables/mc_moon_council_addon					
+mc_moon_council_control	public_order.png	101	public_order.png	campaign	true
+mc_moon_council_growth	growth.png	101	growth.png	campaign	true
+mc_moon_council_income	income.png	162	income.png	campaign	true
+mc_moon_council_replenishment	replenishment.png	101	replenishment.png	campaign	true
+mc_moon_council_enemy_hero	agent.png	101	agent.png	campaign	false
+mc_moon_council_recruit_capacity	army.png	270	army.png	campaign	true
+mc_moon_council_untainted	corruption.png	104	corruption.png	campaign	false
+mc_moon_council_farm_income	income.png	162	income.png	campaign	true
+mc_moon_council_farm_cost	income.png	162	income.png	campaign	false
+mc_moon_council_port_income	income.png	162	income.png	campaign	true
+mc_moon_council_recruit_cost	income.png	162	income.png	campaign	false

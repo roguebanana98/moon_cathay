@@ -1,0 +1,5 @@
+effect	bonus_value_id
+#effect_bonus_value_basic_junction_tables;0;db/effect_bonus_value_basic_junction_tables/mc_moon_council_addon	
+mc_moon_council_income	gdp_mod_all
+mc_moon_council_replenishment	replenishment_percentage_bonus
+mc_moon_council_recruit_capacity	recruitment_points

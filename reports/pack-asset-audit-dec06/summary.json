@@ -1,0 +1,4792 @@
+{
+  "status": "READ_ONLY_AUDIT_NOT_A_DELETION_LIST",
+  "pack": "H:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\data\\mc_agents_of_the_moon_v74_lore_flag.pack",
+  "sha256": "ebd4661721f7a23b4d5bb14abdc80e6d8e71e60e52e84fbdfeeb5f92d389e917",
+  "full_sha_rechecked_this_pass": true,
+  "reference_matching": "canonical paths before bare filenames; VMD-first variant aliases",
+  "bytes": 3458204574,
+  "files": 5543,
+  "compressed_payloads": 0,
+  "by_extension": {
+    "dds": [
+      1560,
+      2892242732
+    ],
+    "rigid_model_v2": [
+      295,
+      400502132
+    ],
+    "png": [
+      561,
+      57127666
+    ],
+    "xml": [
+      59,
+      41731544
+    ],
+    "anim": [
+      354,
+      31746302
+    ],
+    "esf": [
+      2,
+      26376054
+    ],
+    "material": [
+      734,
+      2289256
+    ],
+    "db": [
+      1207,
+      1647851
+    ],
+    "loc": [
+      74,
+      1031719
+    ],
+    "tiles": [
+      3,
+      876977
+    ],
+    "wsmodel": [
+      308,
+      591684
+    ],
+    "compressed_map": [
+      4,
+      457969
+    ],
+    "lua": [
+      57,
+      412252
+    ],
+    "animpack": [
+      4,
+      337848
+    ],
+    "ca_vp8": [
+      2,
+      100586
+    ],
+    "variantmeshdefinition": [
+      84,
+      96314
+    ],
+    "meta": [
+      154,
+      66480
+    ],
+    "override": [
+      6,
+      49938
+    ],
+    "bin": [
+      54,
+      26238
+    ],
+    "bone_inv_trans_mats": [
+      4,
+      21200
+    ],
+    "bmd": [
+      4,
+      7363
+    ],
+    "cco": [
+      1,
+      838
+    ],
+    "rpfm_reserved": [
+      3,
+      331
+    ],
+    "csv": [
+      4,
+      90
+    ],
+    "csc": [
+      1,
+      74
+    ],
+    "index": [
+      3,
+      36
+    ],
+    "script": [
+      1,
+      25
+    ]
+  },
+  "db_loc_rows_scanned": 20637,
+  "reference_edges": 12431,
+  "conservative_roots": 2900,
+  "reachable_files": 4827,
+  "candidate_unreachable_files": 716,
+  "candidate_unreachable_bytes": 891288771,
+  "candidate_no_incoming_bytes": 37224791,
+  "duplicate_groups": 315,
+  "duplicate_content_redundant_bytes": 500050757,
+  "duplicate_content_not_automatically_unused": true,
+  "groups": {
+    "variantmeshes/wh_variantmodels/mc_da_lien": {
+      "files": 55,
+      "bytes": 236805782,
+      "unreachable_files": 55,
+      "unreachable_bytes": 236805782,
+      "no_incoming_files": 18,
+      "no_incoming_bytes": 4339825
+    },
+    "variantmeshes/wh_variantmodels/edh": {
+      "files": 106,
+      "bytes": 104443987,
+      "unreachable_files": 106,
+      "unreachable_bytes": 104443987,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_mooncourt_lord": {
+      "files": 101,
+      "bytes": 97644551,
+      "unreachable_files": 101,
+      "unreachable_bytes": 97644551,
+      "no_incoming_files": 2,
+      "no_incoming_bytes": 15423
+    },
+    "variantmeshes/wh_variantmodels/hu1": {
+      "files": 76,
+      "bytes": 98897434,
+      "unreachable_files": 72,
+      "unreachable_bytes": 95597634,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_da_anh_v39": {
+      "files": 52,
+      "bytes": 81773500,
+      "unreachable_files": 52,
+      "unreachable_bytes": 81773500,
+      "no_incoming_files": 4,
+      "no_incoming_bytes": 12559420
+    },
+    "variantmeshes/wh_variantmodels/mc_moonveil_adept": {
+      "files": 182,
+      "bytes": 298397628,
+      "unreachable_files": 108,
+      "unreachable_bytes": 80990836,
+      "no_incoming_files": 15,
+      "no_incoming_bytes": 28046
+    },
+    "variantmeshes/wh_variantmodels/mc_moonshadow_assassin": {
+      "files": 39,
+      "bytes": 60058348,
+      "unreachable_files": 39,
+      "unreachable_bytes": 60058348,
+      "no_incoming_files": 6,
+      "no_incoming_bytes": 5526788
+    },
+    "variantmeshes/wh_variantmodels/mc_da_anh": {
+      "files": 25,
+      "bytes": 47577674,
+      "unreachable_files": 25,
+      "unreachable_bytes": 47577674,
+      "no_incoming_files": 3,
+      "no_incoming_bytes": 3533694
+    },
+    "variantmeshes/wh_variantmodels/el1": {
+      "files": 15,
+      "bytes": 43741888,
+      "unreachable_files": 8,
+      "unreachable_bytes": 32541538,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/hu1e": {
+      "files": 152,
+      "bytes": 133291838,
+      "unreachable_files": 12,
+      "unreachable_bytes": 27725380,
+      "no_incoming_files": 4,
+      "no_incoming_bytes": 3495912
+    },
+    "variantmeshes/wh_variantmodels/mc_sacred_valor": {
+      "files": 18,
+      "bytes": 20117072,
+      "unreachable_files": 17,
+      "unreachable_bytes": 20040276,
+      "no_incoming_files": 4,
+      "no_incoming_bytes": 1862688
+    },
+    "variantmeshes/wh_variantmodels/mc_moon_casters": {
+      "files": 203,
+      "bytes": 497286490,
+      "unreachable_files": 2,
+      "unreachable_bytes": 5592728,
+      "no_incoming_files": 2,
+      "no_incoming_bytes": 5592728
+    },
+    "variantmeshes/wh_variantmodels/mc_moon_elephants": {
+      "files": 73,
+      "bytes": 134017,
+      "unreachable_files": 73,
+      "unreachable_bytes": 134017,
+      "no_incoming_files": 4,
+      "no_incoming_bytes": 5009
+    },
+    "variantmeshes/wh_variantmodels/mc_zhao_v36": {
+      "files": 2,
+      "bytes": 92505,
+      "unreachable_files": 2,
+      "unreachable_bytes": 92505,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_master_engineer": {
+      "files": 85,
+      "bytes": 221209,
+      "unreachable_files": 35,
+      "unreachable_bytes": 88220,
+      "no_incoming_files": 35,
+      "no_incoming_bytes": 88220
+    },
+    "variantmeshes/wh_variantmodels/mc_four_models": {
+      "files": 166,
+      "bytes": 249862608,
+      "unreachable_files": 1,
+      "unreachable_bytes": 66504,
+      "no_incoming_files": 1,
+      "no_incoming_bytes": 66504
+    },
+    "movies/front_end_selection_movies/mc_compact_heraldic.ca_vp8": {
+      "files": 1,
+      "bytes": 52451,
+      "unreachable_files": 1,
+      "unreachable_bytes": 52451,
+      "no_incoming_files": 1,
+      "no_incoming_bytes": 52451
+    },
+    "movies/front_end_selection_movies/mc_moon_heraldic.ca_vp8": {
+      "files": 1,
+      "bytes": 48135,
+      "unreachable_files": 1,
+      "unreachable_bytes": 48135,
+      "no_incoming_files": 1,
+      "no_incoming_bytes": 48135
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moon_elephants_aarb_archer_base.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 4104,
+      "unreachable_files": 1,
+      "unreachable_bytes": 4104,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/cth_npex_jade_sea_sailors_dual.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 3504,
+      "unreachable_files": 1,
+      "unreachable_bytes": 3504,
+      "no_incoming_files": 1,
+      "no_incoming_bytes": 3504
+    },
+    "variantmeshes/variantmeshdefinitions/madrevs_cth_goldendragons_gunner.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 3155,
+      "unreachable_files": 1,
+      "unreachable_bytes": 3155,
+      "no_incoming_files": 1,
+      "no_incoming_bytes": 3155
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moon_elephants_aarb_mahout.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 2197,
+      "unreachable_files": 1,
+      "unreachable_bytes": 2197,
+      "no_incoming_files": 1,
+      "no_incoming_bytes": 2197
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moon_elephants_aarb_skirmisher_bow_sword.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 1092,
+      "unreachable_files": 1,
+      "unreachable_bytes": 1092,
+      "no_incoming_files": 1,
+      "no_incoming_bytes": 1092
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moon_elephants_aarb_old_sword_set1.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 653,
+      "unreachable_files": 1,
+      "unreachable_bytes": 653,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_compact_thieu_uy": {
+      "files": 118,
+      "bytes": 111114779,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_general_mounts": {
+      "files": 45,
+      "bytes": 42752419,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/mc_v67/sky": {
+      "files": 19,
+      "bytes": 4926429,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/portraits/portholes": {
+      "files": 108,
+      "bytes": 6819791,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/skill_xrzs_a_01_throw_melee.anm.meta": {
+      "files": 1,
+      "bytes": 269,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_ground_ring/wisps_silver_ccw.dds": {
+      "files": 1,
+      "bytes": 5592580,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_privy_falcons": {
+      "files": 102,
+      "bytes": 25037730,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_aulorian_fleet": {
+      "files": 52,
+      "bytes": 178899,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/streak_ink_1_0p14_xy.wsmodel": {
+      "files": 1,
+      "bytes": 251,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/motion": {
+      "files": 72,
+      "bytes": 117412,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/units/minspec_portholes": {
+      "files": 103,
+      "bytes": 5970803,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail/blade_silver.xml.material": {
+      "files": 1,
+      "bytes": 5425,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/portraits/units": {
+      "files": 108,
+      "bytes": 3215434,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/units/icons": {
+      "files": 97,
+      "bytes": 4010035,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/units/infopics": {
+      "files": 95,
+      "bytes": 11331367,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_da_lien_v40": {
+      "files": 111,
+      "bytes": 236991808,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_7.wsmodel": {
+      "files": 1,
+      "bytes": 249,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_assault_general": {
+      "files": 61,
+      "bytes": 85388956,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/audio/battle": {
+      "files": 56,
+      "bytes": 26940,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/battle/mount": {
+      "files": 96,
+      "bytes": 1484692,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_moon_jade_reskin": {
+      "files": 97,
+      "bytes": 99679272,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/campaign ui/mounts": {
+      "files": 1,
+      "bytes": 6434,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/battle/mc_elephant_skins": {
+      "files": 167,
+      "bytes": 5116133,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p847062_0p609884_xy.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_elephant_skins": {
+      "files": 43,
+      "bytes": 27516615,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_levy_handgunners": {
+      "files": 44,
+      "bytes": 20491176,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_yujian_spawn_ripple.xml": {
+      "files": 1,
+      "bytes": 8286,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/battle_v2": {
+      "files": 83,
+      "bytes": 18109173,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_levy_swordsmen": {
+      "files": 80,
+      "bytes": 35913575,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/blade_silver.xml.material": {
+      "files": 1,
+      "bytes": 5411,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/admiral": {
+      "files": 74,
+      "bytes": 151483126,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_swc_07.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 1200,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/feather_ink.xml.material": {
+      "files": 1,
+      "bytes": 5163,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/portraits/faction_leaders": {
+      "files": 33,
+      "bytes": 529198,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "terrain/battles/mc_compact_defence_ground": {
+      "files": 11,
+      "bytes": 541109,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/wave_silver.xml.material": {
+      "files": 1,
+      "bytes": 5402,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/jinjing_beast": {
+      "files": 14,
+      "bytes": 13885582,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_yujian_pair_03.xml": {
+      "files": 1,
+      "bytes": 5778,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_thieu_uy_mounted": {
+      "files": 4,
+      "bytes": 104113,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_sacred_wing_captain": {
+      "files": 107,
+      "bytes": 93250852,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_held_ink_lib.xml": {
+      "files": 1,
+      "bytes": 1359906,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_fleet_deckhands": {
+      "files": 14,
+      "bytes": 23489,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_11.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/campaign ui/skills": {
+      "files": 9,
+      "bytes": 67997,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_da_anh_campaign.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 246,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/lotus_ink_44_44_xz.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p435725_0p313722_xy.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/frontend ui/race_strip_images": {
+      "files": 3,
+      "bytes": 1256539,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail/ink.wsmodel": {
+      "files": 1,
+      "bytes": 254,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_da_lien_soboro": {
+      "files": 31,
+      "bytes": 109970830,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_elephant_skins_gunner.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 939,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array.xml": {
+      "files": 1,
+      "bytes": 68456,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_huyen_ve_human.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 861,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p729139_0p52498_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail/steel.dds": {
+      "files": 1,
+      "bytes": 349700,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_ink_1p15_0p391_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/enso_silver_5p55_5p55_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/database/battle": {
+      "files": 4,
+      "bytes": 337848,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/enso_ink_3p4_3p4_xz.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_slash_arc90_ink.xml": {
+      "files": 1,
+      "bytes": 15538,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_cast_cue/ribbon_silver.xml.material": {
+      "files": 1,
+      "bytes": 5412,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/campaign ui/settlement_captured_pics": {
+      "files": 6,
+      "bytes": 437528,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/mc_v67/tree_ror": {
+      "files": 15,
+      "bytes": 15414732,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/cathay_fleet": {
+      "files": 7,
+      "bytes": 30752686,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_7.rigid_model_v2": {
+      "files": 1,
+      "bytes": 5280,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/blade.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p781034_0p562345_xy.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_bastion_general": {
+      "files": 43,
+      "bytes": 59910114,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_moon_celestial_reskin": {
+      "files": 41,
+      "bytes": 46802428,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink.xml": {
+      "files": 1,
+      "bytes": 179588,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p595424_0p428705_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/buildings/icons": {
+      "files": 10,
+      "bytes": 46212,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/battle/humanoid01": {
+      "files": 9,
+      "bytes": 189262,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/wave.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/Luke_cth_master_engineer_emp.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 701,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mount": {
+      "files": 3,
+      "bytes": 7042114,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/blade_ink_0p55_2p3_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_held_ink/smoke_ink_1_1_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/jade_sea_sailor": {
+      "files": 5,
+      "bytes": 3496052,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/mc_v67/tree": {
+      "files": 15,
+      "bytes": 15414604,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moon_jade_crossbow.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 4239,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_silver_0p646_1p121_xy.wsmodel": {
+      "files": 1,
+      "bytes": 282,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "terrain/battles/mc_moon_ritual_ground": {
+      "files": 14,
+      "bytes": 1136492,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p4836_0p348192_xy.wsmodel": {
+      "files": 1,
+      "bytes": 268,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/mc_v67/phoenix": {
+      "files": 9,
+      "bytes": 22383161,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_ironclad_v42": {
+      "files": 21,
+      "bytes": 10976251,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p643764_0p46351_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g11.rigid_model_v2": {
+      "files": 1,
+      "bytes": 12496,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_12.wsmodel": {
+      "files": 1,
+      "bytes": 251,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p424452_0p305606_xy.wsmodel": {
+      "files": 1,
+      "bytes": 270,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/loading_ui/load_images": {
+      "files": 5,
+      "bytes": 18899755,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g5.wsmodel": {
+      "files": 1,
+      "bytes": 277,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_halo_ink_lib_p01.xml": {
+      "files": 1,
+      "bytes": 2266454,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p424452_0p305606_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g11.wsmodel": {
+      "files": 1,
+      "bytes": 278,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_yujian_pair_05.xml": {
+      "files": 1,
+      "bytes": 5786,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/battle ui/ability_icons": {
+      "files": 21,
+      "bytes": 169298,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/streak_silver.xml.material": {
+      "files": 1,
+      "bytes": 5163,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_halo_ink_lib.xml": {
+      "files": 1,
+      "bytes": 2266454,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_mooncourt_lord.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 482,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p901_1p5635_xy.wsmodel": {
+      "files": 1,
+      "bytes": 277,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g6.rigid_model_v2": {
+      "files": 1,
+      "bytes": 12496,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p847062_0p609884_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_ironclad_gold_horse.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 327,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/feibai.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/mc_crane_handgunners": {
+      "files": 21,
+      "bytes": 448818,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/mc_v67/jade": {
+      "files": 4,
+      "bytes": 1408218,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g1.rigid_model_v2": {
+      "files": 1,
+      "bytes": 12496,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/battle/heavyquadruped01": {
+      "files": 1,
+      "bytes": 154,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "terrain/battles/mc_moon_signal_ground": {
+      "files": 11,
+      "bytes": 545422,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_halo_ink/smoke_silver.xml.material": {
+      "files": 1,
+      "bytes": 5160,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/weapons": {
+      "files": 9,
+      "bytes": 5702040,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_fleet_deckhands.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 1964,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p85_1p475_xy.wsmodel": {
+      "files": 1,
+      "bytes": 275,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_elephant_skins_mahout.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 333,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/wh_variantmodels/jade_sea_sailor_dual": {
+      "files": 4,
+      "bytes": 1333474,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p53706_0p386683_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p820744_0p590935_xy.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/unit_info/mc_privy_falcons.png": {
+      "files": 1,
+      "bytes": 180979,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_halo_ink/smoke_ink_1_1_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/skill_xl_04_huashan.anim": {
+      "files": 1,
+      "bytes": 500874,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink_lib_p02.xml": {
+      "files": 1,
+      "bytes": 1587046,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_silver_0p748_1p298_xy.wsmodel": {
+      "files": 1,
+      "bytes": 282,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_sacred_wing_captain.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 1349,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/splash_ink_4p4_4p4_xz.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_held_ink/smoke.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/mat_6.xml.material": {
+      "files": 1,
+      "bytes": 5173,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_ground_ring/wisps_ink_cw.dds": {
+      "files": 1,
+      "bytes": 5592580,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_8.rigid_model_v2": {
+      "files": 1,
+      "bytes": 4976,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g4.rigid_model_v2": {
+      "files": 1,
+      "bytes": 12496,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_cast_cue_lib.xml": {
+      "files": 1,
+      "bytes": 446106,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moon_celestial_guard.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 3341,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_held_ink/smoke_ink_1_1_xy.wsmodel": {
+      "files": 1,
+      "bytes": 246,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_da_anh.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 246,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g2.wsmodel": {
+      "files": 1,
+      "bytes": 277,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_ground_ring/wisps_ink_ccw.dds": {
+      "files": 1,
+      "bytes": 5592580,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_2.wsmodel": {
+      "files": 1,
+      "bytes": 249,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink_lib_p04.xml": {
+      "files": 1,
+      "bytes": 2267552,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p781034_0p562345_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g10.wsmodel": {
+      "files": 1,
+      "bytes": 278,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_silver_0p646_1p121_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g1.wsmodel": {
+      "files": 1,
+      "bytes": 277,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink_lib.xml": {
+      "files": 1,
+      "bytes": 2266326,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_cast_cue.xml": {
+      "files": 1,
+      "bytes": 7748,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_v67_sky.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 585,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_14.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_silver_0p85_1p475_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/feather_ink_0p32_0p56_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p595424_0p428705_xy.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_silver_1p47_0p4998_xy.wsmodel": {
+      "files": 1,
+      "bytes": 260,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_yujian_pair_01.xml": {
+      "files": 1,
+      "bytes": 5778,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail/steel_ink.xml.material": {
+      "files": 1,
+      "bytes": 5422,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/enso_ink_6p35_6p35_xy.wsmodel": {
+      "files": 1,
+      "bytes": 250,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_held_ink/smoke_silver.xml.material": {
+      "files": 1,
+      "bytes": 5393,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "campaigns/wh3_main_combi/startpos.esf": {
+      "files": 1,
+      "bytes": 13188027,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_slash_line_ink.xml": {
+      "files": 1,
+      "bytes": 15546,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/wave.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p808944_0p582439_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_silver.xml.material": {
+      "files": 1,
+      "bytes": 5417,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_v67_phoenix.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 338,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p570118_0p410485_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "warmachines/aircraft/dwf_gyrobomber": {
+      "files": 2,
+      "bytes": 2799116,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_assault_general_mounted.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 505,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/smoke_ink.xml.material": {
+      "files": 1,
+      "bytes": 5402,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/mote_silver_0p13_0p13_xy.wsmodel": {
+      "files": 1,
+      "bytes": 256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/mc_v67/jet": {
+      "files": 4,
+      "bytes": 1404594,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/Luke_cth_master_engineer.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 803,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_af_cth_npex_jinjing_beast.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 671,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "terrain/battles/mc_compact_pass_ground": {
+      "files": 6,
+      "bytes": 128481,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moonveil_adept_black.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 539,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/streak.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_cast_cue/ribbon.dds": {
+      "files": 1,
+      "bytes": 349700,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/streak.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink_lib_p01.xml": {
+      "files": 1,
+      "bytes": 2268424,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_8.wsmodel": {
+      "files": 1,
+      "bytes": 249,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/edge_silver_1_1_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 512688,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moonshadow_assassin.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 252,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/mat_2.xml.material": {
+      "files": 1,
+      "bytes": 5173,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p709396_0p510765_xy.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/edge.dds": {
+      "files": 1,
+      "bytes": 349700,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/b_fight_idle_b.anim": {
+      "files": 1,
+      "bytes": 2305018,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail/ribbon_ink.xml.material": {
+      "files": 1,
+      "bytes": 5426,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/edh_heinrich_cb.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 873,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/enso.dds": {
+      "files": 1,
+      "bytes": 1398276,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moon_jade_warriors_reskin.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 2191,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_ink_2p11_0p7174_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_10.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p490696_0p353301_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array_lib.xml": {
+      "files": 1,
+      "bytes": 2227982,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/mote.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver.xml.material": {
+      "files": 1,
+      "bytes": 5408,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_ironclad_lancers.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 2951,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_ground_ring/marks_outer_silver.dds": {
+      "files": 1,
+      "bytes": 5592580,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g10.rigid_model_v2": {
+      "files": 1,
+      "bytes": 12496,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/mat_13.xml.material": {
+      "files": 1,
+      "bytes": 5176,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_4.wsmodel": {
+      "files": 1,
+      "bytes": 249,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g9.wsmodel": {
+      "files": 1,
+      "bytes": 277,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_v67_jet.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 335,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/skeletons/elephant01.bone_inv_trans_mats": {
+      "files": 1,
+      "bytes": 2840,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_11.wsmodel": {
+      "files": 1,
+      "bytes": 251,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/campaign ui/cathay_compass.twui.xml": {
+      "files": 1,
+      "bytes": 218919,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p820744_0p590935_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p799_1p3865_xy.wsmodel": {
+      "files": 1,
+      "bytes": 277,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_silver_0p442_0p767_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_yujian_sword_lib.xml": {
+      "files": 1,
+      "bytes": 34176,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_0.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p765019_0p550814_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p765019_0p550814_xy.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_3.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p361414_0p260218_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/campaign ui/agents": {
+      "files": 1,
+      "bytes": 20012,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p435725_0p313722_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p361414_0p260218_xy.wsmodel": {
+      "files": 1,
+      "bytes": 270,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_0.wsmodel": {
+      "files": 1,
+      "bytes": 249,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p544_0p944_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_yujian_halo.xml": {
+      "files": 1,
+      "bytes": 8290,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/skeletons/mc_aulorian_lien_swords.anim": {
+      "files": 1,
+      "bytes": 23294,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail/ink.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2976,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/enso.dds": {
+      "files": 1,
+      "bytes": 349700,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_tidecaller.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 246,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_halo_ink/smoke_silver_1_1_xy.wsmodel": {
+      "files": 1,
+      "bytes": 252,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_cast_cue/blade_silver_0p18_1_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_cast_cue/ribbon_ink_0p3_1_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_1.wsmodel": {
+      "files": 1,
+      "bytes": 249,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/enso_ink.xml.material": {
+      "files": 1,
+      "bytes": 5154,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/smoke.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/battle/persistent": {
+      "files": 3,
+      "bytes": 1334,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_af_cth_npex_fleet_ship_04.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 177,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/blade_silver_0p55_7p5_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_2.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_yujian_pair_04.xml": {
+      "files": 1,
+      "bytes": 5786,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/frontend ui/campaign_select_new.twui.xml": {
+      "files": 1,
+      "bytes": 1852372,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p856754_0p616863_xy.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_levy_swordsmen.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 4194,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink_lib_p03.xml": {
+      "files": 1,
+      "bytes": 2267626,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/mote_silver.xml.material": {
+      "files": 1,
+      "bytes": 5157,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moonveil_adept_white.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 539,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/enso_ink_3p2_3p2_xz.wsmodel": {
+      "files": 1,
+      "bytes": 248,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p53706_0p386683_xy.wsmodel": {
+      "files": 1,
+      "bytes": 269,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p648221_0p466719_xy.wsmodel": {
+      "files": 1,
+      "bytes": 270,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/b_death.anim": {
+      "files": 1,
+      "bytes": 1012186,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_swc_08.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 1208,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p442_0p767_xy.wsmodel": {
+      "files": 1,
+      "bytes": 276,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_held_ink/smoke_silver_1_1_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail/sword_edge.rigid_model_v2": {
+      "files": 1,
+      "bytes": 257552,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p4836_0p348192_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_6.rigid_model_v2": {
+      "files": 1,
+      "bytes": 5280,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/lotus_silver_34_34_xz.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/units/edh_sariwa.png": {
+      "files": 1,
+      "bytes": 17268,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_yujian_pair_02.xml": {
+      "files": 1,
+      "bytes": 5778,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g14.wsmodel": {
+      "files": 1,
+      "bytes": 278,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p839835_0p604681_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_assault_general.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 493,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail/sword_spine.wsmodel": {
+      "files": 1,
+      "bytes": 261,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/splash_ink.xml.material": {
+      "files": 1,
+      "bytes": 5405,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink_lib_p01.xml": {
+      "files": 1,
+      "bytes": 1617154,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_silver_0p544_0p944_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p709396_0p510765_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/ripple.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_held_ink/smoke_silver_1_1_xy.wsmodel": {
+      "files": 1,
+      "bytes": 252,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array_lib_p01.xml": {
+      "files": 1,
+      "bytes": 2227850,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moon_elephants_arb_elephant.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 334,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/j_hs_skill_feijian_01_01.anm.meta": {
+      "files": 1,
+      "bytes": 48,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_cast_cue/ribbon_ink_0p3_1_xy.wsmodel": {
+      "files": 1,
+      "bytes": 266,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_ground_ring.xml": {
+      "files": 1,
+      "bytes": 5338,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/mat_14.xml.material": {
+      "files": 1,
+      "bytes": 5176,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_13.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moonshadow_assassin_face12.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 252,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_halo_ink/smoke_ink_1_1_xy.wsmodel": {
+      "files": 1,
+      "bytes": 246,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p583207_0p419909_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p697_1p2095_xy.wsmodel": {
+      "files": 1,
+      "bytes": 277,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/feather.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moonveil_adept_blue.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 540,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moonshadow_assassin_face08.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 252,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/ribbon.dds": {
+      "files": 1,
+      "bytes": 349700,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_da_lien.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 473,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/feather_ink_0p32_0p56_xy.wsmodel": {
+      "files": 1,
+      "bytes": 256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p901_1p5635_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/attack_01.anim": {
+      "files": 1,
+      "bytes": 512682,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/mat_8.xml.material": {
+      "files": 1,
+      "bytes": 5173,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/attack_03.anm.meta": {
+      "files": 1,
+      "bytes": 250,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/frontend ui/race_select_images": {
+      "files": 1,
+      "bytes": 135636,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "rigidmodels/campaign/composite_scene": {
+      "files": 1,
+      "bytes": 74,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_5.wsmodel": {
+      "files": 1,
+      "bytes": 249,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/flags/mc_ancestral_compact": {
+      "files": 6,
+      "bytes": 255004,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g13.wsmodel": {
+      "files": 1,
+      "bytes": 278,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p570118_0p410485_xy.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/j_hs_skill_feijian_01_01.anim": {
+      "files": 1,
+      "bytes": 426546,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_yujian_halo_flash.xml": {
+      "files": 1,
+      "bytes": 8298,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_halo_ink.xml": {
+      "files": 1,
+      "bytes": 138284,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_elephant_primary_carrier.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 49,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/cth_npex_eye_glow_gold.xml": {
+      "files": 1,
+      "bytes": 45892,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_yujian_detach_ripple.xml": {
+      "files": 1,
+      "bytes": 8300,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/attack_01.anm.meta": {
+      "files": 1,
+      "bytes": 129,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_yujian_pair_06.xml": {
+      "files": 1,
+      "bytes": 5786,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p85_1p475_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array_lib_p02.xml": {
+      "files": 1,
+      "bytes": 56254,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p40791_0p293695_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_silver_1p15_0p391_xy.wsmodel": {
+      "files": 1,
+      "bytes": 259,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/skill_walk_f.anim": {
+      "files": 1,
+      "bytes": 433818,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_ink_1p15_0p391_xy.wsmodel": {
+      "files": 1,
+      "bytes": 253,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p729139_0p52498_xy.wsmodel": {
+      "files": 1,
+      "bytes": 263,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/wave_silver_4p6_4p6_xz.wsmodel": {
+      "files": 1,
+      "bytes": 266,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_held_ink/smoke_ink.xml.material": {
+      "files": 1,
+      "bytes": 5390,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_ink.xml.material": {
+      "files": 1,
+      "bytes": 5157,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g6.wsmodel": {
+      "files": 1,
+      "bytes": 277,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g8.wsmodel": {
+      "files": 1,
+      "bytes": 277,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_assault_great_stag.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 167,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/ripple_silver_1p1_1p1_xy.wsmodel": {
+      "files": 1,
+      "bytes": 258,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p6708_0p482976_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_halo_ink_lib_p02.xml": {
+      "files": 1,
+      "bytes": 2266470,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moon_jade_crossbow_shield.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 4799,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_4.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_astral_weaver.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 249,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g13.rigid_model_v2": {
+      "files": 1,
+      "bytes": 12496,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_halo_ink/smoke_ink.xml.material": {
+      "files": 1,
+      "bytes": 5157,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_silver_1p47_0p4998_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/splash_ink_4p4_4p4_xz.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_ground_ring/wisps_silver_cw.dds": {
+      "files": 1,
+      "bytes": 5592580,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g7.rigid_model_v2": {
+      "files": 1,
+      "bytes": 12496,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moon_celestial_crossbows.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 3597,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink_lib.xml": {
+      "files": 1,
+      "bytes": 2039756,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/smoke_ink_9p5_5p8_xy.wsmodel": {
+      "files": 1,
+      "bytes": 268,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "campaigns/cr_combi_expanded/startpos.esf": {
+      "files": 1,
+      "bytes": 13188027,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/enso_ink_6p35_6p35_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/streak_ink_1_0p14_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_9.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/feather.dds": {
+      "files": 1,
+      "bytes": 349700,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/enso_ink_3p2_3p2_xz.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/smoke.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g12.rigid_model_v2": {
+      "files": 1,
+      "bytes": 12496,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p490696_0p353301_xy.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_af_cth_npex_sea_longma_campaign.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 285,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p62064_0p446861_xy.wsmodel": {
+      "files": 1,
+      "bytes": 269,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g3.wsmodel": {
+      "files": 1,
+      "bytes": 277,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_cast_cue/blade_silver_0p18_1_xy.wsmodel": {
+      "files": 1,
+      "bytes": 271,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_sacred_wing_guard_thunder.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 1815,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_ground_ring_lib.xml": {
+      "files": 1,
+      "bytes": 245128,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/blade.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_silver_1p79_0p6086_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_sacred_valor.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 468,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g5.rigid_model_v2": {
+      "files": 1,
+      "bytes": 12496,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/wave_silver_4p6_4p6_xz.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p666636_0p479978_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink.xml": {
+      "files": 1,
+      "bytes": 89572,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_yujian_impact_ink.xml": {
+      "files": 1,
+      "bytes": 15614,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/ripple_silver_7p2_7p2_xy.wsmodel": {
+      "files": 1,
+      "bytes": 258,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/vortex_ink_48_48_xz.wsmodel": {
+      "files": 1,
+      "bytes": 268,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/enso_ink_3p4_3p4_xz.wsmodel": {
+      "files": 1,
+      "bytes": 248,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p595_1p0325_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_silver_0p85_1p475_xy.wsmodel": {
+      "files": 1,
+      "bytes": 281,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_bastion_general.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 492,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/Luke_cth_master_engineer_emp_02.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 850,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p799_1p3865_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "settings.rpfm_reserved": {
+      "files": 1,
+      "bytes": 287,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_assault_warhorse.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 165,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink_lib_p02.xml": {
+      "files": 1,
+      "bytes": 2267626,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/cth_npex_water_jet_thick.xml": {
+      "files": 1,
+      "bytes": 41836,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_silver_1p79_0p6086_xy.wsmodel": {
+      "files": 1,
+      "bytes": 260,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g4.wsmodel": {
+      "files": 1,
+      "bytes": 277,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/smoke_ink_0p34_0p82_xy.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink.xml.material": {
+      "files": 1,
+      "bytes": 5414,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/enso_ink_5_5_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_cast_cue/blade.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/mat_7.xml.material": {
+      "files": 1,
+      "bytes": 5173,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/b_fight_run.anim": {
+      "files": 1,
+      "bytes": 169130,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_cast_cue/ribbon_ink_4p4_1p35_xz.wsmodel": {
+      "files": 1,
+      "bytes": 269,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/splash.dds": {
+      "files": 1,
+      "bytes": 349700,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/splash.dds": {
+      "files": 1,
+      "bytes": 349700,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact_lib.xml": {
+      "files": 1,
+      "bytes": 445382,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p856754_0p616863_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail/sword_edge.wsmodel": {
+      "files": 1,
+      "bytes": 262,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_af_cth_npex_sea_longma.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 297,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_thieu_uy_mounted.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 431,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink.xml": {
+      "files": 1,
+      "bytes": 60286,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/wave_silver.xml.material": {
+      "files": 1,
+      "bytes": 5408,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/campaign ui/dlc24_jade_compass.twui.xml": {
+      "files": 1,
+      "bytes": 202194,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/lotus_silver_34_34_xz.wsmodel": {
+      "files": 1,
+      "bytes": 272,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/mat_3.xml.material": {
+      "files": 1,
+      "bytes": 5173,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p808944_0p582439_xy.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/hit_common_repel_light_f.anim": {
+      "files": 1,
+      "bytes": 116178,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_halo_ink_lib_p03.xml": {
+      "files": 1,
+      "bytes": 2266438,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/ripple_silver.xml.material": {
+      "files": 1,
+      "bytes": 5163,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_pyromancer.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 246,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail_lib.xml": {
+      "files": 1,
+      "bytes": 95954,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/vortex.dds": {
+      "files": 1,
+      "bytes": 1398276,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_silver_2p11_0p7174_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moon_elephants_arb_war_elephant.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 331,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "dependencies_manager_v2.rpfm_reserved": {
+      "files": 1,
+      "bytes": 2,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/mat_11.xml.material": {
+      "files": 1,
+      "bytes": 5172,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p646_1p121_xy.wsmodel": {
+      "files": 1,
+      "bytes": 276,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_cast_cue/ribbon_ink.xml.material": {
+      "files": 1,
+      "bytes": 5409,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/blade.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g2.rigid_model_v2": {
+      "files": 1,
+      "bytes": 12496,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/wave_silver_38_38_xz.wsmodel": {
+      "files": 1,
+      "bytes": 270,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/edge_silver_1_1_xy.wsmodel": {
+      "files": 1,
+      "bytes": 262,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g7.wsmodel": {
+      "files": 1,
+      "bytes": 277,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_silver_1p15_0p391_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink_lib_p01.xml": {
+      "files": 1,
+      "bytes": 2266730,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g14.rigid_model_v2": {
+      "files": 1,
+      "bytes": 12496,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/blade_ink.xml.material": {
+      "files": 1,
+      "bytes": 5402,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/unit_info/mc_fleet_deckhands.png": {
+      "files": 1,
+      "bytes": 81001,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p748_1p298_xy.wsmodel": {
+      "files": 1,
+      "bytes": 276,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_12.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/skill_xl_04_huashan.anm.meta": {
+      "files": 1,
+      "bytes": 269,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/skeletons/elephant01.anim": {
+      "files": 1,
+      "bytes": 3856,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/enso_silver_5p55_5p55_xy.wsmodel": {
+      "files": 1,
+      "bytes": 256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p697_1p2095_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_af_cth_npex_admiral_01.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 823,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_silver.xml.material": {
+      "files": 1,
+      "bytes": 5160,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_halo_ink/smoke.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_cast_cue/ribbon_silver_4p4_1p35_xz.wsmodel": {
+      "files": 1,
+      "bytes": 275,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/skeletons/mc_aulorian_lien_swords.bone_inv_trans_mats": {
+      "files": 1,
+      "bytes": 12008,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail/edge.dds": {
+      "files": 1,
+      "bytes": 349700,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g9.rigid_model_v2": {
+      "files": 1,
+      "bytes": 12496,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p6708_0p482976_xy.wsmodel": {
+      "files": 1,
+      "bytes": 268,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p544_0p944_xy.wsmodel": {
+      "files": 1,
+      "bytes": 276,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/enso_ink_5_5_xy.wsmodel": {
+      "files": 1,
+      "bytes": 244,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p666636_0p479978_xy.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/mat_9.xml.material": {
+      "files": 1,
+      "bytes": 5171,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/attack_03.anim": {
+      "files": 1,
+      "bytes": 549722,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moon_jade_halberd.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 3875,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/smoke.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/blade_ink_0p55_2p3_xy.wsmodel": {
+      "files": 1,
+      "bytes": 263,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/cco/dlc24compass.cco": {
+      "files": 1,
+      "bytes": 838,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/steel.dds": {
+      "files": 1,
+      "bytes": 349700,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_slash_arc360_ink.xml": {
+      "files": 1,
+      "bytes": 15546,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p665112_0p478881_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g8.rigid_model_v2": {
+      "files": 1,
+      "bytes": 12496,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail/ribbon.dds": {
+      "files": 1,
+      "bytes": 349700,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/mat_1.xml.material": {
+      "files": 1,
+      "bytes": 5173,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/smoke_ink_9p5_5p8_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g12.wsmodel": {
+      "files": 1,
+      "bytes": 278,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_crane_handgunners.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 2586,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/lotus_ink.xml.material": {
+      "files": 1,
+      "bytes": 5408,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_silver_0p442_0p767_xy.wsmodel": {
+      "files": 1,
+      "bytes": 282,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/skeletons/reference_poses": {
+      "files": 1,
+      "bytes": 7835,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moonshadow_assassin_face03.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 252,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/mat_12.xml.material": {
+      "files": 1,
+      "bytes": 5172,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_cast_cue/ribbon_silver_4p4_1p35_xz.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_ink_1p79_0p6086_xy.wsmodel": {
+      "files": 1,
+      "bytes": 254,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/lotus_silver.xml.material": {
+      "files": 1,
+      "bytes": 5411,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moonshadow_assassin_face11.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 252,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p583207_0p419909_xy.wsmodel": {
+      "files": 1,
+      "bytes": 270,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/Luke_cth_master_engineer_05.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_9.wsmodel": {
+      "files": 1,
+      "bytes": 249,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail/edge_silver.xml.material": {
+      "files": 1,
+      "bytes": 5421,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/steel_ink_1_1_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 512688,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "ui/skins/default": {
+      "files": 1,
+      "bytes": 3779951,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_cast_cue/ribbon_ink_4p4_1p35_xz.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail/sword_spine.rigid_model_v2": {
+      "files": 1,
+      "bytes": 257552,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p40791_0p293695_xy.wsmodel": {
+      "files": 1,
+      "bytes": 263,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_silver_0p748_1p298_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_14.wsmodel": {
+      "files": 1,
+      "bytes": 251,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/vortex_ink.xml.material": {
+      "files": 1,
+      "bytes": 5411,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p665112_0p478881_xy.wsmodel": {
+      "files": 1,
+      "bytes": 270,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p517666_0p372719_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/mat_0.xml.material": {
+      "files": 1,
+      "bytes": 5173,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_1.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/mat_10.xml.material": {
+      "files": 1,
+      "bytes": 5174,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/mat_4.xml.material": {
+      "files": 1,
+      "bytes": 5169,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/Luke_cth_master_engineer_campaign.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 604,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/jx_dock_right_hand.anim": {
+      "files": 1,
+      "bytes": 14794,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_13.wsmodel": {
+      "files": 1,
+      "bytes": 251,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p839835_0p604681_xy.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_held_ink.xml": {
+      "files": 1,
+      "bytes": 20614,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/engineer_horse.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 294,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p442_0p767_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_cast_cue/blade_silver.xml.material": {
+      "files": 1,
+      "bytes": 5409,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail.xml": {
+      "files": 1,
+      "bytes": 4450,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p859188_0p618615_xy.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/streak_silver_1_0p14_xy.wsmodel": {
+      "files": 1,
+      "bytes": 257,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "notes.rpfm_reserved": {
+      "files": 1,
+      "bytes": 42,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_ink_1p47_0p4998_xy.wsmodel": {
+      "files": 1,
+      "bytes": 254,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p2964_0p213408_xy.wsmodel": {
+      "files": 1,
+      "bytes": 268,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p493_0p8555_xy.wsmodel": {
+      "files": 1,
+      "bytes": 277,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/vortex_ink_48_48_xz.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact.xml": {
+      "files": 1,
+      "bytes": 7702,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_sword_trail_ink.xml": {
+      "files": 1,
+      "bytes": 44296,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_silver_0p544_0p944_xy.wsmodel": {
+      "files": 1,
+      "bytes": 282,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g3.rigid_model_v2": {
+      "files": 1,
+      "bytes": 12496,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/blade_silver_0p55_7p5_xy.wsmodel": {
+      "files": 1,
+      "bytes": 275,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moon_jade_lancers.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 4423,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_ink_1p79_0p6086_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/feather_silver_0p32_0p56_xy.wsmodel": {
+      "files": 1,
+      "bytes": 262,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moonveil_adept_red.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 540,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_halo_ink/smoke_silver_1_1_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_yujian_trail_ink.xml": {
+      "files": 1,
+      "bytes": 44338,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/ripple_silver_7p2_7p2_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail/blade.dds": {
+      "files": 1,
+      "bytes": 87556,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_v67_tree.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 412,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_levy_handgunners.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 2451,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_privy_falcons.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 1910,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_v67_jade.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 338,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moonveil_adept.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 583,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_3.wsmodel": {
+      "files": 1,
+      "bytes": 249,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/mat_5.xml.material": {
+      "files": 1,
+      "bytes": 5173,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_zhao_v36_mounted.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 490,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/steel_ink_1_1_xy.wsmodel": {
+      "files": 1,
+      "bytes": 258,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_v67_tree_ror.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 416,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/lotus_ink_44_44_xz.wsmodel": {
+      "files": 1,
+      "bytes": 266,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/smoke_ink.xml.material": {
+      "files": 1,
+      "bytes": 5408,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/lotus.dds": {
+      "files": 1,
+      "bytes": 1398276,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink_lib.xml": {
+      "files": 1,
+      "bytes": 2268610,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/Luke_cth_master_engineer_emp_03.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 672,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/mc_aulorian_lien_swords/skill_xrzs_a_01_throw.anim": {
+      "files": 1,
+      "bytes": 682074,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p643764_0p46351_xy.wsmodel": {
+      "files": 1,
+      "bytes": 263,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/edge_silver.xml.material": {
+      "files": 1,
+      "bytes": 5402,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/edh_sariwa.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 975,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p748_1p298_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g0.rigid_model_v2": {
+      "files": 1,
+      "bytes": 12496,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "variantmeshes/variantmeshdefinitions/mc_moon_celestial_longma.variantmeshdefinition": {
+      "files": 1,
+      "bytes": 3329,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink.xml.material": {
+      "files": 1,
+      "bytes": 5161,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_ink_2p11_0p7174_xy.wsmodel": {
+      "files": 1,
+      "bytes": 254,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/mote_silver_0p13_0p13_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p2964_0p213408_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p493_0p8555_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p859188_0p618615_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_ink_1p47_0p4998_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/streak_ink.xml.material": {
+      "files": 1,
+      "bytes": 5160,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/smoke_silver_2p11_0p7174_xy.wsmodel": {
+      "files": 1,
+      "bytes": 260,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/steel_ink.xml.material": {
+      "files": 1,
+      "bytes": 5402,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p648221_0p466719_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "animations/campaign/database": {
+      "files": 1,
+      "bytes": 1282,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_10.wsmodel": {
+      "files": 1,
+      "bytes": 251,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver_0p62064_0p446861_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p646_1p121_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_ink_0p517666_0p372719_xy.wsmodel": {
+      "files": 1,
+      "bytes": 264,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/feather_ink_0p595_1p0325_xy.wsmodel": {
+      "files": 1,
+      "bytes": 277,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_pelvis_ink/smoke_silver.xml.material": {
+      "files": 1,
+      "bytes": 5164,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_6.wsmodel": {
+      "files": 1,
+      "bytes": 249,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/feather_silver.xml.material": {
+      "files": 1,
+      "bytes": 5166,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail/frost.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2976,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_halo_ink_lib_p04.xml": {
+      "files": 1,
+      "bytes": 340470,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/feather_silver_0p32_0p56_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/ripple_silver_1p1_1p1_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/mote_silver_0p34_0p34_xy_g0.wsmodel": {
+      "files": 1,
+      "bytes": 277,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink_lib_p05.xml": {
+      "files": 1,
+      "bytes": 907240,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_sky_array/wave_silver_38_38_xz.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/streak_silver_1_0p14_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_takeoff_shock_ink/geo_5.rigid_model_v2": {
+      "files": 1,
+      "bytes": 2696,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_impact/smoke_ink_0p34_0p82_xy.rigid_model_v2": {
+      "files": 1,
+      "bytes": 3256,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_wanjian_proj_trail/frost.wsmodel": {
+      "files": 1,
+      "bytes": 258,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    },
+    "vfx/mc_aulor_dl_cast_ink/enso_silver.xml.material": {
+      "files": 1,
+      "bytes": 5157,
+      "unreachable_files": 0,
+      "unreachable_bytes": 0,
+      "no_incoming_files": 0,
+      "no_incoming_bytes": 0
+    }
+  },
+  "dds_4k_plus_files": 39,
+  "dds_4k_plus_bytes": 539673728,
+  "native_indices_scanned": [
+    "anim.pack",
+    "anim2.pack",
+    "anim_3.pack",
+    "boot.pack",
+    "commontextures.pack",
+    "data.pack",
+    "data_3.pack",
+    "data_maps.pack",
+    "data_script.pack",
+    "db.pack",
+    "models.pack",
+    "models2.pack",
+    "models2_dds.pack",
+    "models2a_dds.pack",
+    "models2b_dds.pack",
+    "models2c_dds.pack",
+    "models2d_dds.pack",
+    "models2e_dds.pack",
+    "models3.pack",
+    "models3_dds.pack",
+    "models3a_dds.pack",
+    "models3b_dds.pack",
+    "models3c_dds.pack",
+    "models3d_dds.pack",
+    "models3e_dds.pack",
+    "models3f_dds.pack",
+    "models4.pack",
+    "models4_dds.pack",
+    "models5.pack",
+    "models5_dds.pack",
+    "models_dds.pack",
+    "models_other.pack",
+    "ui.pack",
+    "ui2.pack",
+    "ui3.pack",
+    "ui_3.pack",
+    "variants.pack",
+    "variants2.pack",
+    "variants3.pack",
+    "variants4.pack",
+    "variants5.pack",
+    "variants_dds.pack",
+    "variants_dds10.pack",
+    "variants_dds11.pack",
+    "variants_dds12.pack",
+    "variants_dds13.pack",
+    "variants_dds14.pack",
+    "variants_dds15.pack",
+    "variants_dds2.pack",
+    "variants_dds3.pack",
+    "variants_dds4.pack",
+    "variants_dds5.pack",
+    "variants_dds6.pack",
+    "variants_dds7.pack",
+    "variants_dds8.pack",
+    "variants_dds9.pack",
+    "vfx.pack",
+    "vfx_desc.pack",
+    "vfx_models.pack",
+    "vfx_models_dds.pack",
+    "warmachines.pack",
+    "warmachines_dds.pack",
+    "warmachines_dds2.pack"
+  ],
+  "native_collision_paths": 4,
+  "limitations": [
+    "DB roots include every local row, including possible dead rows: conservative over-retention.",
+    "Binary ASCII/UTF16/path/basename scan is not a complete game loader/parser.",
+    "All UI and animation resources are retained as possible implicit engine references.",
+    "Dynamic Lua path construction, native implicit links, mounted/campaign variants and external mod references require manual/runtime checks.",
+    "Do not sum duplicate redundancy and unreachable bytes: these sets overlap.",
+    "No quality/LOD reduction performed; Da Anh always-LOD0 was explicitly requested."
+  ],
+  "modified_pack": false,
+  "installed": false,
+  "runtime_tested": false,
+  "full_sha_verified_in_payload_scan": true,
+  "reference_graph_refined": true,
+  "implicit_wsmodel_edges": true,
+  "implicit_vfx_and_maps_retained": true,
+  "short_generic_db_tokens_not_asset_roots": true
+}

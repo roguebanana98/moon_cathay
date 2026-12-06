@@ -1,0 +1,52 @@
+{
+    "Message":  "SCRIPT ERROR, timestamp \u003c47.5s\u003e",
+    "Id":  "20261201-212538-741744dd-e78bafeae1d8",
+    "Kind":  "LUA_ERROR",
+    "SessionId":  "30fc6d93b644",
+    "Report":  "D:\\Warhammer3_Modding\\moon_cathay\\reports\\auto-bugs\\20261201-212538-741744dd\\20261201-212538-741744dd-e78bafeae1d8\\report.json",
+    "Evidence":  {
+                     "Fingerprint":  "98e0fa58d125ebc582aef8e25edb0ee11f2f077b8ead383a543bc1e66b669b1a",
+                     "Path":  "F:\\SteamLibrary\\steamapps\\common\\Total War WARHAMMER III\\script_log_011226_2127.txt",
+                     "PriorContext":  [
+                                          "[ui] \u003c47.2s\u003e    uicomponent button_settlement",
+                                          "[ui] \u003c47.2s\u003e    \tpath from root:\troot \u003e hud_campaign \u003e search_panel_holder \u003e search_panel \u003e panel_search \u003e button_list \u003e button_settlement",
+                                          "[ui] \u003c47.2s\u003e    \tposition on screen: [182, 144], size: [40, 40], state: [selected_hover], visible: [false], priority: [1], interactive: [true]",
+                                          "[ui] \u003c47.2s\u003e    ",
+                                          "[ui] \u003c47.2s\u003e    ",
+                                          "[ui] \u003c47.2s\u003e    uicomponent button_commodities",
+                                          "[ui] \u003c47.2s\u003e    \tpath from root:\troot \u003e hud_campaign \u003e search_panel_holder \u003e search_panel \u003e panel_landmarks \u003e button_list \u003e button_commodities",
+                                          "[ui] \u003c47.2s\u003e    \tposition on screen: [222, 144], size: [40, 40], state: [selected_hover], visible: [false], priority: [1], interactive: [true]",
+                                          "[ui] \u003c47.2s\u003e    ",
+                                          "[ui] \u003c47.2s\u003e    ",
+                                          "[ui] \u003c47.2s\u003e    uicomponent 25",
+                                          "[ui] \u003c47.2s\u003e    \tpath from root:\troot \u003e hud_campaign \u003e twitch_settings_panel_holder \u003e twitch_settings_panel \u003e dilemma_settings_holder \u003e twitch_dilemma_settings \u003e auto_end_poll \u003e auto_end_poll_buttongroup \u003e 25",
+                                          "[ui] \u003c47.2s\u003e    \tposition on screen: [765, 290], size: [210, 28], state: [selected_roll], visible: [false], priority: [60], interactive: [true]",
+                                          "[ui] \u003c47.2s\u003e    ",
+                                          "[ui] \u003c47.2s\u003e    ",
+                                          "[ui] \u003c47.2s\u003e    uicomponent button_predicted",
+                                          "[ui] \u003c47.2s\u003e    \tpath from root:\troot \u003e hud_campaign \u003e custom_overlay_keys \u003e key_region_happiness \u003e public_order_filter_parent \u003e button_predicted",
+                                          "[ui] \u003c47.2s\u003e    \tposition on screen: [1780, 665], size: [161, 26], state: [selected_roll], visible: [false], priority: [60], interactive: [true]",
+                                          "[ui] \u003c47.2s\u003e    ",
+                                          "[ui] \u003c47.5s\u003e    ",
+                                          "[ui] \u003c47.5s\u003e    uicomponent button_both",
+                                          "[ui] \u003c47.5s\u003e    \tpath from root:\troot \u003e advice_interface \u003e options_panel \u003e ButtonGroup \u003e button_both",
+                                          "[ui] \u003c47.5s\u003e    \tposition on screen: [131, 298], size: [149, 26], state: [selected_roll], visible: [false], priority: [100], interactive: [true]",
+                                          "[ui] \u003c47.5s\u003e    ",
+                                          "[out] \u003c47.5s\u003e    ",
+                                          "[out] \u003c47.5s\u003e    ********************************************************************************",
+                                          "[out] \u003c47.5s\u003e    event has occurred:: UICreated, environment is Campaign UI",
+                                          "[out] \u003c47.5s\u003e    ********************************************************************************",
+                                          "********************",
+                                          "SCRIPT ERROR, timestamp \u003c47.5s\u003e"
+                                      ],
+                     "Line":  "SCRIPT ERROR, timestamp \u003c47.5s\u003e"
+                 },
+    "Time":  "2026-12-01T21:28:26.8623825+07:00",
+    "TestNote":  "test crash khi ấn vào lord. đợi 5s sau khi tuyển admiral",
+    "Pack":  {
+                 "MetadataPath":  "D:\\Warhammer3_Modding\\moon_cathay\\src\\campaign\\active-project-pack.json",
+                 "HashSource":  "project metadata; full pack hash NOT recomputed by watcher",
+                 "Warning":  "Project pack metadata is missing"
+             },
+    "Status":  "NEW - loi script trong log; chua xac dinh mod gay ra, khong dong nghia native crash"
+}

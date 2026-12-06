@@ -1,0 +1,3609 @@
+[
+  {
+    "sha256": "175c939bfbe78a3c114886d3ac53798aa3b1fc29852fb029f380ffa3dec7f443",
+    "count": 2,
+    "bytes_each": 22369776,
+    "redundant_bytes": 22369776,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p35_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/sword_p26_normal.dds"
+    ]
+  },
+  {
+    "sha256": "833f3381d63d5f9b731f4e74f6c6178a20db6e0330928859ce51a06daa019e04",
+    "count": 6,
+    "bytes_each": 3779951,
+    "redundant_bytes": 18899755,
+    "paths": [
+      "ui/loading_ui/load_images/campaign_aulorians1.png",
+      "ui/loading_ui/load_images/campaign_mc_aulorians1.png",
+      "ui/loading_ui/load_images/mc_agents_of_the_moon.png",
+      "ui/loading_ui/load_images/mc_ancestral_compact.png",
+      "ui/loading_ui/load_images/mc_aulorians.png",
+      "ui/skins/default/panorama_mc_aulorians.png"
+    ]
+  },
+  {
+    "sha256": "b4c6416b72f5ac686cc2864def0b909c1efd55a75c194177953d0e5cd7e99b14",
+    "count": 2,
+    "bytes_each": 13188027,
+    "redundant_bytes": 13188027,
+    "paths": [
+      "campaigns/cr_combi_expanded/startpos.esf",
+      "campaigns/wh3_main_combi/startpos.esf"
+    ]
+  },
+  {
+    "sha256": "ae85a97bd818b0d5175341b544ef56903f02766e5aa68dde6007b2c5e7ea78bf",
+    "count": 10,
+    "bytes_each": 1398256,
+    "redundant_bytes": 12584304,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_assault_general/tex/map_3fb4f8aed84818c2_1.dds",
+      "variantmeshes/wh_variantmodels/mc_bastion_general/tex/map_3fb4f8aed84818c2_1.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/body_p00_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/body_p01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_celestial_reskin/tex/body_p03_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_celestial_reskin/tex/head_p03_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moonshadow_assassin/tex/map_3fb4f8aed84818c2_1.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_08df24e59c77_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_1429f7c26c9c_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_1af259d156da_normal.dds"
+    ]
+  },
+  {
+    "sha256": "8f1f6c7440625a08d59367ce83863a19e63376b6c7e8ba8ddba323b4ba7ba75e",
+    "count": 10,
+    "bytes_each": 1398256,
+    "redundant_bytes": 12584304,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_assault_general/tex/map_584ebb9972b5965c_1.dds",
+      "variantmeshes/wh_variantmodels/mc_bastion_general/tex/map_584ebb9972b5965c_1.dds",
+      "variantmeshes/wh_variantmodels/mc_da_anh_v39/tex/body_p03_tiled_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_anh_v39/tex/body_p05_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_anh_v39/tex/body_p06_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_anh_v39/tex/body_p12_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_celestial_reskin/tex/body_p01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_96aec40d1658_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_ce18999a2522_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_20f20bcb92b6_normal.dds"
+    ]
+  },
+  {
+    "sha256": "bc4826857b2a402a0e2f054d611b73d44d34b649f8c0d91ca5f5e0cd8c656713",
+    "count": 3,
+    "bytes_each": 5592560,
+    "redundant_bytes": 11185120,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_anh_v39/tex/body_p02_tiled_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_anh_v39/tex/body_p07_tiled_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_anh_v39/tex/body_p09_tiled_normal.dds"
+    ]
+  },
+  {
+    "sha256": "2a393c853a020e5e3ad7e7515f55e35a7aa5294699344fc8e245f471a14adbb3",
+    "count": 3,
+    "bytes_each": 5592544,
+    "redundant_bytes": 11185088,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_dragon_jade_human_01_normal.dds",
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/ccff9d785c_cth_dragon_jade_human_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/ccff9d785c_cth_dragon_jade_human_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "7ab5f1c5ecd26145d3b7a75d945d399d9ed8e98c94a89143858064921f165c9d",
+    "count": 3,
+    "bytes_each": 5592544,
+    "redundant_bytes": 11185088,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/734bb8aca7_cth_shugengan_body_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/734bb8aca7_cth_shugengan_body_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/734bb8aca718_cth_shugengan_body_01_mask.dds"
+    ]
+  },
+  {
+    "sha256": "7f85a0590ce647582e15dc637799b1edc829c4c01dcda1bf5e7338f9fde6ea89",
+    "count": 3,
+    "bytes_each": 5592544,
+    "redundant_bytes": 11185088,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/d0b4ea4bce_cth_shugengan_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/d0b4ea4bce_cth_shugengan_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/d0b4ea4bce92_cth_shugengan_body_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "67f5b87845c5010ae3b60f9f323a0e93b2e34a43398a25bad8bbc74ca96b94c9",
+    "count": 3,
+    "bytes_each": 5592544,
+    "redundant_bytes": 11185088,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/ffcd578325_cth_celestial_general_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/ffcd5783257e_cth_celestial_general_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/ffcd5783257e_cth_celestial_general_body_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "b8e680fb8a9ac586fb8f1538ed3d5b175387fb60ecdb7001dc00c6105a244270",
+    "count": 2,
+    "bytes_each": 11184976,
+    "redundant_bytes": 11184976,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_lien_soboro/tex/material_00_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_soboro/tex/material_05_normal.dds"
+    ]
+  },
+  {
+    "sha256": "e7ae79a9cdf7a9d94870e1d0450e516ef8a2c8af02efca2cff2d428d679338c0",
+    "count": 2,
+    "bytes_each": 11184976,
+    "redundant_bytes": 11184976,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/8bb43db870ff_vmp_vamp_lashes_01_norm.dds",
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/8d4ac3ab05_zz_cth_nan_gau_warrior_eyelashes_normal.dds"
+    ]
+  },
+  {
+    "sha256": "2b3169402dbff86ffa86bbf088d1b246231e7575157ea7c3f1c794cbf1730bdc",
+    "count": 8,
+    "bytes_each": 1398276,
+    "redundant_bytes": 9787932,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p27_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p28_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p29_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p30_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p31_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p32_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p33_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p34_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "f6561d6000c78c1ad29ae55a989db188fb1c95900ad88f9d0c662d2f583f8074",
+    "count": 8,
+    "bytes_each": 1398256,
+    "redundant_bytes": 9787792,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/4cedbbc219_bloodmap.dds",
+      "variantmeshes/wh_variantmodels/mc_general_mounts/mc_assault_great_stag/tex/4cedbbc219bf.dds",
+      "variantmeshes/wh_variantmodels/mc_general_mounts/mc_assault_warhorse/tex/4cedbbc219bf.dds",
+      "variantmeshes/wh_variantmodels/mc_levy_swordsmen/4cedbbc219bf_bloodmap.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/4cedbbc219_bloodmap.dds",
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/4cedbbc219_bloodmap.dds",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/textures/4cedbbc219_bloodmap.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/4cedbbc219bf_bloodmap.dds"
+    ]
+  },
+  {
+    "sha256": "5e85eb63b288ad6fe69e6c9744e98e2844e75e8d9ed08b84079a6b1341531086",
+    "count": 8,
+    "bytes_each": 1398256,
+    "redundant_bytes": 9787792,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_02_p01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_02_p02_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_03_p00_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_03_p01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_04_p01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_04_p02_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_05_p00_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_06_p00_normal.dds"
+    ]
+  },
+  {
+    "sha256": "fea4f4f30a590e078f744f236172f8746afe39298d045c88ea1c057e5f963692",
+    "count": 7,
+    "bytes_each": 1398256,
+    "redundant_bytes": 8389536,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_anh_v39/tex/body_p10_tiled_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_soboro/tex/material_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_soboro/tex/material_03_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_soboro/tex/material_04_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_2804318a3b4d_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_dace613cea5b_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_efa626184c62_normal.dds"
+    ]
+  },
+  {
+    "sha256": "85edf38d2592f43420f8524f5d49431e8e52a21f33469981ae3cd35f10df4fa0",
+    "count": 7,
+    "bytes_each": 1398256,
+    "redundant_bytes": 8389536,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/body_p02_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_01_p00_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_02_p00_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_03_p02_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_04_p00_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_06_p02_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_07_p00_normal.dds"
+    ]
+  },
+  {
+    "sha256": "e59351e42cdcc9888eaaeb0e7530e207b2353adbebf962221de3a16454f8b7c1",
+    "count": 5,
+    "bytes_each": 1398276,
+    "redundant_bytes": 5593104,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_assault_general/tex/map_340cc540904483d7_29.dds",
+      "variantmeshes/wh_variantmodels/mc_bastion_general/tex/map_340cc540904483d7_29.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_08df24e59c77_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_1429f7c26c9c_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_1af259d156da_material.dds"
+    ]
+  },
+  {
+    "sha256": "cab3bce0e052e4e493123da314f1a5039dd5bf7864ba93133e9c04448ce2cf77",
+    "count": 5,
+    "bytes_each": 1398276,
+    "redundant_bytes": 5593104,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_assault_general/tex/map_bd0a067c8811c91e_29.dds",
+      "variantmeshes/wh_variantmodels/mc_bastion_general/tex/map_bd0a067c8811c91e_29.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_96aec40d1658_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_ce18999a2522_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_20f20bcb92b6_material.dds"
+    ]
+  },
+  {
+    "sha256": "fdba14b38015e2ecdde5abe081b869a7d5d4f175b29539afa9f9105d2a98d8a0",
+    "count": 5,
+    "bytes_each": 1398256,
+    "redundant_bytes": 5593024,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_assault_general/tex/map_2ee15c6831125b02_1.dds",
+      "variantmeshes/wh_variantmodels/mc_bastion_general/tex/map_2ee15c6831125b02_1.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_celestial_reskin/tex/head_p02_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_celestial_reskin/tex/head_p06_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_celestial_reskin/tex/head_p07_normal.dds"
+    ]
+  },
+  {
+    "sha256": "8067a71d598c0712905251c8c888218d13bc2b67adcea10c91cd37dd614c1089",
+    "count": 5,
+    "bytes_each": 1398256,
+    "redundant_bytes": 5593024,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_assault_general/tex/map_a1f7674974d9049f_1.dds",
+      "variantmeshes/wh_variantmodels/mc_bastion_general/tex/map_a1f7674974d9049f_1.dds",
+      "variantmeshes/wh_variantmodels/mc_da_anh_v39/tex/body_p01_tiled_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_825b2767ec61_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_7864d4368852_normal.dds"
+    ]
+  },
+  {
+    "sha256": "3abf44d7adc33e2fb87de952de2f8bcb5b249e316809cee3451db07aa0ec9244",
+    "count": 5,
+    "bytes_each": 1398240,
+    "redundant_bytes": 5592960,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_alchemist_head_01_normal.dds",
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/5984938ae7_cth_alchemist_head_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/5984938ae7_cth_alchemist_head_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/5984938ae7da_cth_alchemist_head_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/5984938ae7da_cth_alchemist_head_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "49af41cf8ea8643cb6a0a45daf4a54ac8db7d3394e2823497e253249dbcb0d67",
+    "count": 5,
+    "bytes_each": 1398240,
+    "redundant_bytes": 5592960,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/d27429f969_cth_celestial_guard_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/jade_sea_sailor/tex/jade_sea_sailor_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/d27429f969db_cth_celestial_guard_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/d27429f969_cth_celestial_guard_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/d27429f969db_cth_celestial_guard_body_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "7c8c2789aed2f2952872c903544d2b017bcdd4d8ff334f686af64fff36c1b46e",
+    "count": 3,
+    "bytes_each": 2796364,
+    "redundant_bytes": 5592728,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_dragon_jade_human_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/c6a518a7ed_cth_dragon_jade_human_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/c6a518a7ed_cth_dragon_jade_human_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "828e3196681401dbcac429402fd24822cd2d43f630ed609d529996dc270b59bf",
+    "count": 3,
+    "bytes_each": 2796364,
+    "redundant_bytes": 5592728,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/a5d76bec1b_cth_shugengan_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/a5d76bec1b_cth_shugengan_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/a5d76bec1b4a_cth_shugengan_body_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "680418516f771486e73edfaeeed52cee4801aedcbe6542bdad5601f713d3d719",
+    "count": 3,
+    "bytes_each": 2796364,
+    "redundant_bytes": 5592728,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/7fa80cb3dc_cth_celestial_general_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/7fa80cb3dc53_cth_celestial_general_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/7fa80cb3dc53_cth_celestial_general_body_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "cfaf4e441b0348e36768f483d168efba61a15281811a03a0e93a8046210b264d",
+    "count": 2,
+    "bytes_each": 5592580,
+    "redundant_bytes": 5592580,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_lien_soboro/tex/material_00_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_soboro/tex/material_05_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "945f9c57c71b5b415e61d8a16e88160c0285411d6c00498771bdfb549ecbc2c0",
+    "count": 2,
+    "bytes_each": 5592580,
+    "redundant_bytes": 5592580,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_lien_soboro/tex/material_03_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_soboro/tex/material_04_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "dff31ea34829b89aff0fecda2b17d7f7b2430f4c634d0109ce274639afd6e760",
+    "count": 2,
+    "bytes_each": 5592572,
+    "redundant_bytes": 5592572,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/0f7bc6f20ce4_vmp_vamp_lashes_01.dds",
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/1cf53a24f3_zz_cth_nan_gau_warrior_eyelashes_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "05d17fa9395c1ed3613ac3bd96e34851e37c21f915a410c32f73ce5a65694820",
+    "count": 2,
+    "bytes_each": 5592560,
+    "redundant_bytes": 5592560,
+    "paths": [
+      "variantmeshes/mc_v67/tree/tex/wef_treeman_body_01_mask.dds",
+      "variantmeshes/mc_v67/tree_ror/tex/wef_treeman_body_01_mask.dds"
+    ]
+  },
+  {
+    "sha256": "9aa6cad2705d8d6926b7600a893d1b9052dd3f18a7ff41f6d03f8362d520f097",
+    "count": 2,
+    "bytes_each": 5592560,
+    "redundant_bytes": 5592560,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/body_p05_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_celestial_reskin/tex/body_p04_normal.dds"
+    ]
+  },
+  {
+    "sha256": "bb25369ac5e97f33533c31b4832e0bdf650b5f886e5f2fb19b5d589bddb33b95",
+    "count": 2,
+    "bytes_each": 5592560,
+    "redundant_bytes": 5592560,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/body_p05_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/body_p06_normal.dds"
+    ]
+  },
+  {
+    "sha256": "dd195ca9b9a0660987feeae0e38c254a880c9aa61dab5d7247945a25e510e4b8",
+    "count": 2,
+    "bytes_each": 5592544,
+    "redundant_bytes": 5592544,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_sky_junk_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/db712b2c2b_cth_sky_junk_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "c5d5934b61ed071d4bd0d268197585c9e110b6fb077cff29ccab0c56468bcee5",
+    "count": 4,
+    "bytes_each": 1398276,
+    "redundant_bytes": 4194828,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_assault_general/tex/map_bf4645e8e543f111_29.dds",
+      "variantmeshes/wh_variantmodels/mc_bastion_general/tex/map_bf4645e8e543f111_29.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_825b2767ec61_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_7864d4368852_material.dds"
+    ]
+  },
+  {
+    "sha256": "89d08b2fb4566bdcae06929566cd01c980268609065ea3cdba8d91cb68ca7d37",
+    "count": 4,
+    "bytes_each": 1398276,
+    "redundant_bytes": 4194828,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_0ea614055439_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_46e0062f21a8_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_7b11d0546f2e_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_db90ffa2ef2d_material.dds"
+    ]
+  },
+  {
+    "sha256": "77ac1c686f1bae8ace6dd431feba580f5d025be008d1b04f3c29f64d6822685b",
+    "count": 4,
+    "bytes_each": 1398256,
+    "redundant_bytes": 4194768,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_assault_general/tex/map_ad0a4904f1d94933_1.dds",
+      "variantmeshes/wh_variantmodels/mc_bastion_general/tex/map_ad0a4904f1d94933_1.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/body_p04_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_celestial_reskin/tex/head_p01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "4b92ae1590871403bd1d62a84e3d96fbe7472af8c0b8e53429d60e35c8537ca6",
+    "count": 4,
+    "bytes_each": 1398256,
+    "redundant_bytes": 4194768,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_assault_general/tex/map_c405e9c17633c5dc_1.dds",
+      "variantmeshes/wh_variantmodels/mc_da_anh_v39/tex/body_p04_tiled_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/body_p03_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_a718d1e117b7_normal.dds"
+    ]
+  },
+  {
+    "sha256": "72a3879b89a92142336e3f3559116f8581003e5a365312b5f0de374362a4cf68",
+    "count": 4,
+    "bytes_each": 1398240,
+    "redundant_bytes": 4194720,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_astromancer_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/84fdefafae_cth_astromancer_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/84fdefafae19_cth_astromancer_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/84fdefafae_cth_astromancer_body_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "957f2d12f5fc4be156ed4a1da1685ad5ffb905b2780e150c6841ebaadd87a3e8",
+    "count": 9,
+    "bytes_each": 360128,
+    "redundant_bytes": 2881024,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/09c771ac03_winds_of_magic_specular.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/426c263ec0_default_noise1.dds",
+      "variantmeshes/wh_variantmodels/mc_general_mounts/mc_assault_great_stag/tex/09c771ac0367.dds",
+      "variantmeshes/wh_variantmodels/mc_general_mounts/mc_assault_warhorse/tex/09c771ac0367.dds",
+      "variantmeshes/wh_variantmodels/mc_levy_swordsmen/09c771ac0367_winds_of_magic_specular.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/09c771ac03_winds_of_magic_specular.dds",
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/09c771ac03_winds_of_magic_specular.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/09c771ac0367_winds_of_magic_specular.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/426c263ec0b3_default_noise1.dds"
+    ]
+  },
+  {
+    "sha256": "1a67b6b2e7ad527e873876d0f36702253a25f147ce159d0275d39029351aceae",
+    "count": 9,
+    "bytes_each": 349700,
+    "redundant_bytes": 2797600,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p27_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p28_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p29_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p30_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p31_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p32_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p33_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p34_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_celestial_reskin/tex/head_p07_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "05c0a4c3c4852b87adc7005441f6c45e1aaa3193534cbbe3fbbc8a906d1ecd85",
+    "count": 5,
+    "bytes_each": 699212,
+    "redundant_bytes": 2796848,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_alchemist_head_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/63599fc4ab_cth_alchemist_head_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/63599fc4ab_cth_alchemist_head_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/63599fc4ab18_cth_alchemist_head_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/63599fc4ab18_cth_alchemist_head_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "0837c74947feece3654810bc9919e14402a03b7545762afc831c94a131d58563",
+    "count": 5,
+    "bytes_each": 699212,
+    "redundant_bytes": 2796848,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/e255850785_cth_celestial_guard_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/jade_sea_sailor/tex/jade_sea_sailor_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/e255850785e9_cth_celestial_guard_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/e255850785_cth_celestial_guard_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/e255850785e9_cth_celestial_guard_body_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "6a6a2d6b671bc4865bf322939b1ea19c0c1fd6cb10be16c11f9ff48ff5352e96",
+    "count": 3,
+    "bytes_each": 1398276,
+    "redundant_bytes": 2796552,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_alchemist_body_jinwu_tangjia_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/b8b7ccb96c_cth_alchemist_body_jinwu_tangjia_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/b8b7ccb96c_cth_alchemist_body_jinwu_tangjia_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "4dab01678ff050c0e4fed0ca3a639322704b227c31ccd8bc89900eb728f2d6a2",
+    "count": 3,
+    "bytes_each": 1398276,
+    "redundant_bytes": 2796552,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_bastion_general/tex/map_e1e4c2e682f65f53_29.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_14c8150c80eb_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_7dd6d2100d78_material.dds"
+    ]
+  },
+  {
+    "sha256": "f209651d1e6a1ec9f3aca82a8179a140f562248c58a3cac6bf486413936c881c",
+    "count": 3,
+    "bytes_each": 1398276,
+    "redundant_bytes": 2796552,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_2804318a3b4d_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_dace613cea5b_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_efa626184c62_material.dds"
+    ]
+  },
+  {
+    "sha256": "216d0488f73db01d4fbe78559147f16a2c53e73ddb1dc5afbcdc0e3c7023c471",
+    "count": 3,
+    "bytes_each": 1398276,
+    "redundant_bytes": 2796552,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_19f447552428_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_a93f8813e396_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_b26fb0d2a35c_material.dds"
+    ]
+  },
+  {
+    "sha256": "42a39a7bce42e5892fd9c14796628f8b2a60ec20c6136dc2ec7658b089776ae2",
+    "count": 3,
+    "bytes_each": 1398276,
+    "redundant_bytes": 2796552,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_85c6e0d00c8d_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_b352815865e1_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_ef5276a04afb_material.dds"
+    ]
+  },
+  {
+    "sha256": "56c1cf91c1a0c84d2adc3716efb05777aefe1b7aa5f90151f78e021112dbc635",
+    "count": 3,
+    "bytes_each": 1398256,
+    "redundant_bytes": 2796512,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_bastion_general/tex/map_6c9bf42010723446_1.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_14c8150c80eb_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_7dd6d2100d78_normal.dds"
+    ]
+  },
+  {
+    "sha256": "82eef4b0e97a98cf766f6696a8137e861dcf2f09f05d8a42814b3d248b85b020",
+    "count": 3,
+    "bytes_each": 1398256,
+    "redundant_bytes": 2796512,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/body_p02_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_celestial_reskin/tex/head_p00_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moonshadow_assassin/tex/map_89da44acb6600ab7_1.dds"
+    ]
+  },
+  {
+    "sha256": "9db9a0b041ad72f3b9c1ad731910be6cf3371318db4ee3e26946e504b73f0cd9",
+    "count": 3,
+    "bytes_each": 1398256,
+    "redundant_bytes": 2796512,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_0ea614055439_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_46e0062f21a8_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_7b11d0546f2e_normal.dds"
+    ]
+  },
+  {
+    "sha256": "2626b57e9e44aaf8cd4b45ec6cc12a8ff382d912be885b247b7a93b6c7a93db6",
+    "count": 3,
+    "bytes_each": 1398256,
+    "redundant_bytes": 2796512,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_19f447552428_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_a93f8813e396_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_b26fb0d2a35c_normal.dds"
+    ]
+  },
+  {
+    "sha256": "d464800f354c7752573faf1919f36e1e9f56686c9ec472b7b4ad330b1f9d2d00",
+    "count": 3,
+    "bytes_each": 1398256,
+    "redundant_bytes": 2796512,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_85c6e0d00c8d_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_b352815865e1_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_ef5276a04afb_normal.dds"
+    ]
+  },
+  {
+    "sha256": "921c8bbc7ab5c6499fe7be53176c344e65fde730f75b3687fb25260ca912b08b",
+    "count": 3,
+    "bytes_each": 1398240,
+    "redundant_bytes": 2796480,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_alchemist_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/76eeacd4fbdb_cth_alchemist_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/597c6a3c73_zz_cth_alchemist_body_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "bcf8f2c7ce41eaac3bd69672d624cd981f9dccf37845e0df1447dda0657730c9",
+    "count": 3,
+    "bytes_each": 1398240,
+    "redundant_bytes": 2796480,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_alchemist_head_01_mask.dds",
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/e31ce4db86_cth_alchemist_head_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/e31ce4db867c_cth_alchemist_head_01_mask.dds"
+    ]
+  },
+  {
+    "sha256": "416a54f996f00585739d0819076aeb9d59de87d8a63b9d0eaffc073349b77faf",
+    "count": 3,
+    "bytes_each": 1398240,
+    "redundant_bytes": 2796480,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_astromancer_head_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/b9f3457ede_cth_astromancer_head_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/b9f3457edecf_cth_astromancer_head_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "0356cd1b4395519c213b926b4ab00de85819c67864646849e94e7d8e49939799",
+    "count": 3,
+    "bytes_each": 1398240,
+    "redundant_bytes": 2796480,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_celestial_general_head_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/c7094bb68aa7_cth_celestial_general_head_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/c7094bb68aa7_cth_celestial_general_head_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "4ddffbbc19881838c1fee17055cae0a5e7b97915cb090ee1a03f05aab001fa88",
+    "count": 3,
+    "bytes_each": 1398240,
+    "redundant_bytes": 2796480,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_celestial_guard_body_riders_ror_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/7a328e8f6b_cth_celestial_guard_body_riders_ror_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/7a328e8f6bbe_cth_celestial_guard_body_riders_ror_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "87a631f724c98bb47869cb4473d84a09b8319a08868211f12ee2be368c4179c4",
+    "count": 3,
+    "bytes_each": 1398240,
+    "redundant_bytes": 2796480,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_dragon_iron_human_body_01_mask.dds",
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/f8b34f3734_cth_dragon_iron_human_body_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/f8b34f3734_cth_dragon_iron_human_body_01_mask.dds"
+    ]
+  },
+  {
+    "sha256": "0cdbf4de888b672aa45683d409aa2ce833fa45cd5edd62495cf23be3b025366e",
+    "count": 3,
+    "bytes_each": 1398240,
+    "redundant_bytes": 2796480,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_dragon_iron_human_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/5b765b9ac4_cth_dragon_iron_human_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/5b765b9ac4_cth_dragon_iron_human_body_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "b3f0b95deb4b392a814a9ca990333144cb9541fb95345361828049804b546892",
+    "count": 3,
+    "bytes_each": 1398240,
+    "redundant_bytes": 2796480,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/ksl_winged_lancer_head_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/c55ca37a27_ksl_winged_lancer_head_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/c55ca37a274d_ksl_winged_lancer_head_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "17735e2e5765038d594447cfd0ad2e8b1f7def9e6d6f50054e20344e4abe1d5d",
+    "count": 3,
+    "bytes_each": 1398240,
+    "redundant_bytes": 2796480,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/9c196812c6_cth_peasant_head_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_levy_swordsmen/9c196812c698_cth_peasant_head_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/textures/9c196812c6_cth_peasant_head_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "7cbab6e16c45b88564ed7233990c754b65bc5acebce3adab474e61b988734fa0",
+    "count": 3,
+    "bytes_each": 1398240,
+    "redundant_bytes": 2796480,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/2795b29307_cth_peasant_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_levy_swordsmen/2795b2930720_cth_peasant_body_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/textures/2795b29307_cth_peasant_body_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "f76f82f7fa3d55044b34230cf58c70a684a2e626c9842fa473070dfb89128cd1",
+    "count": 2,
+    "bytes_each": 2796364,
+    "redundant_bytes": 2796364,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_sky_junk_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/73cce082db_cth_sky_junk_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "811d81a31b9a7ca636fbce66a21ad6fb54c037311a8836efb8b1c74f2b924bd7",
+    "count": 2,
+    "bytes_each": 2796364,
+    "redundant_bytes": 2796364,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/e4a10a777b_cth_shugengan_body_01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/e4a10a777bef_cth_shugengan_body_01_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "e9259d9db9cc1d99ac1276e677588132c45d6a22ff2badd4b6c1064bf8d46db1",
+    "count": 2,
+    "bytes_each": 2796364,
+    "redundant_bytes": 2796364,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/d04b0fe2f9c5_cth_celestial_general_body_01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/d04b0fe2f9c5_cth_celestial_general_body_01_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "510f2ab1952a39915694c71911fd67950d7dbf780ac61e6292f0ea699ed88364",
+    "count": 4,
+    "bytes_each": 699212,
+    "redundant_bytes": 2097636,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_astromancer_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/2ec860a4e1_cth_astromancer_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/2ec860a4e179_cth_astromancer_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/2ec860a4e1_cth_astromancer_body_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "b583166ce0958a9a93079314c47d76e3620e7964a21361deb7575a8318905932",
+    "count": 17,
+    "bytes_each": 104989,
+    "redundant_bytes": 1679824,
+    "paths": [
+      "ui/portraits/portholes/mc_aulorians/mc_sacred_wing_captain_0.png",
+      "ui/portraits/portholes/mc_aulorians/mc_swc_07_0.png",
+      "ui/portraits/portholes/mc_aulorians/mc_swc_08_0.png",
+      "ui/portraits/portholes/mc_aulorians/mc_swc_art_07_0.png",
+      "ui/portraits/portholes/mc_aulorians/mc_swc_art_08_0.png",
+      "ui/portraits/portholes/no_culture/mc_sacred_wing_captain_0.png",
+      "ui/portraits/portholes/no_culture/mc_swc_07_0.png",
+      "ui/portraits/portholes/no_culture/mc_swc_08_0.png",
+      "ui/portraits/portholes/no_culture/mc_swc_art_07_0.png",
+      "ui/portraits/portholes/no_culture/mc_swc_art_08_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_sacred_wing_captain_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_swc_07_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_swc_08_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_swc_art_07_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_swc_art_08_0.png",
+      "ui/units/minspec_portholes/mc_sacred_wing_captain.png",
+      "ui/units/minspec_portholes/mc_sacred_wing_captain_warhorse.png"
+    ]
+  },
+  {
+    "sha256": "53d78066f73f9396679c6542ed225bba2fe8400cf6db124b81a12eddce81b82b",
+    "count": 3,
+    "bytes_each": 699212,
+    "redundant_bytes": 1398424,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_alchemist_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/10f3053a0ba6_cth_alchemist_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/32679774cf_zz_cth_alchemist_body_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "a516c87c8d472708c426fc9df0d507a2917c3962e95eb095a6bf3c29a31d1806",
+    "count": 3,
+    "bytes_each": 699212,
+    "redundant_bytes": 1398424,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_astromancer_head_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/8876824c1f_cth_astromancer_head_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/8876824c1f96_cth_astromancer_head_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "93fcb7e3ff544842930019070bd419ed76c5a6e7eb4565d9d6dd3b4373922212",
+    "count": 3,
+    "bytes_each": 699212,
+    "redundant_bytes": 1398424,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_celestial_general_head_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/4fe2a27fdd56_cth_celestial_general_head_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/4fe2a27fdd56_cth_celestial_general_head_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "904a2490da1a70cde4c0d015ee5c458d9d61161af44fb5ed66b62ba9bb1942be",
+    "count": 3,
+    "bytes_each": 699212,
+    "redundant_bytes": 1398424,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_celestial_guard_body_riders_ror_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/0a436c9196_cth_celestial_guard_body_riders_ror_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/0a436c91961d_cth_celestial_guard_body_riders_ror_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "fe82c2bdeb456757ad5cb98c53cc095c021097846678e00d30dfe910572ac898",
+    "count": 3,
+    "bytes_each": 699212,
+    "redundant_bytes": 1398424,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_dragon_iron_human_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/dcc8a56395_cth_dragon_iron_human_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/dcc8a56395_cth_dragon_iron_human_body_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "aca99f069b5fa446b72eb07e90227f3e263525ebeffbb8f91eb5abf02a857841",
+    "count": 3,
+    "bytes_each": 699212,
+    "redundant_bytes": 1398424,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/ksl_winged_lancer_head_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/ccb18ba58c_ksl_winged_lancer_head_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/ccb18ba58c66_ksl_winged_lancer_head_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "c22438720678267f9a3d9b77171538512c66627482c789f8792e034a7b6b5c61",
+    "count": 3,
+    "bytes_each": 699212,
+    "redundant_bytes": 1398424,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/6b7e824f51_cth_celestial_guard_body_01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/6b7e824f511b_cth_celestial_guard_body_01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/6b7e824f511b_cth_celestial_guard_body_01_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "85c6f7fda9a31a39db50a32be9992c6e579a826221e63df6c5d76d1dfa6679da",
+    "count": 3,
+    "bytes_each": 699212,
+    "redundant_bytes": 1398424,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/97fe927dce_cth_peasant_head_01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_levy_swordsmen/97fe927dced7_cth_peasant_head_01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/textures/97fe927dce_cth_peasant_head_01_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "949d02d1c12ac9a0f4785b07de98210b85162bd57df78026a0527242b2fb3565",
+    "count": 3,
+    "bytes_each": 699212,
+    "redundant_bytes": 1398424,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/da140ce2b4_cth_alchemist_head_01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/da140ce2b4ab_cth_alchemist_head_01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/da140ce2b4ab_cth_alchemist_head_01_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "060ea46bd77a90fc4c496526b806d9cfb14ea6be68effd8612e29f1d456b3526",
+    "count": 3,
+    "bytes_each": 699212,
+    "redundant_bytes": 1398424,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/f0ce1429b3_cth_peasant_head_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_levy_swordsmen/f0ce1429b3f1_cth_peasant_head_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/textures/f0ce1429b3_cth_peasant_head_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "55403a83a104d9bf1c40728c1e709d0ef079659e61fbc4b3b0831cfedf72203f",
+    "count": 3,
+    "bytes_each": 699212,
+    "redundant_bytes": 1398424,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/452ca65794_cth_peasant_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_levy_swordsmen/452ca6579436_cth_peasant_body_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/textures/452ca65794_cth_peasant_body_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "4ff3f70570039162a5ebeecfc3916122d217ecb94e277407c972a25864fd4b53",
+    "count": 3,
+    "bytes_each": 699200,
+    "redundant_bytes": 1398400,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_dragon_storm_human_head_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/957c8fbebe_cth_dragon_storm_human_head_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/957c8fbebe61_cth_dragon_storm_human_head_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "5e9ddc0b0ab2703abb9a65434f9c0965972a6b0f0085cf3cc4238584e25637c4",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_assault_general/tex/map_1e7e51f1a7be2949_29.dds",
+      "variantmeshes/wh_variantmodels/mc_bastion_general/tex/map_1e7e51f1a7be2949_29.dds"
+    ]
+  },
+  {
+    "sha256": "cb8035cff545378225ae81a41532f399caf669ad60a93572c8d73982b7d4ac90",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_assault_general/tex/map_5f3ca636d00ef793_29.dds",
+      "variantmeshes/wh_variantmodels/mc_bastion_general/tex/map_5f3ca636d00ef793_29.dds"
+    ]
+  },
+  {
+    "sha256": "535155e29d14dd42239c2cc015cdad29c1b4546b10994437dbf2e99dcccb98d3",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_assault_general/tex/map_613b007feff58142_29.dds",
+      "variantmeshes/wh_variantmodels/mc_moonshadow_assassin/tex/map_613b007feff58142_29.dds"
+    ]
+  },
+  {
+    "sha256": "3d8053aa7962bb264361f3c4f8192789a3d49638510bbeb27f7552c88e51176f",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_assault_general/tex/map_7535968f3bc20447_29.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_a718d1e117b7_material.dds"
+    ]
+  },
+  {
+    "sha256": "fd3e327820328045f3a5c1ebb79a620aa987fb0e4767b7553c4a9cf8c28b4f16",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_assault_general/tex/map_d65124a712ed387f_29.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_ab58416ec249_material.dds"
+    ]
+  },
+  {
+    "sha256": "e80a19d7d38bdfbc1858902a01b0a703974ba3349965b7b16abffe95d644615a",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_anh_v39/tex/body_p05_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_da_anh_v39/tex/body_p06_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "76d74d5d7331c603c23d826a3b4e6c4f3cb725596bdb19c53d9a5f543e9c3011",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_lien_soboro/tex/material_00_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_soboro/tex/material_05_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "edf3c5852ee9384eb6d92da309ea91f93b1e721941c32e2071261b3a66439843",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_lien_soboro/tex/material_03_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_soboro/tex/material_04_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "3901225dfd316df3befa8746a3c8e6bd57e455383fba73dddc53e06ccc3c20d6",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_04_p01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_05_p00_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "148842385d61d7b8044c5bff55bbf3f4d1b0785c2a32a9020bc46be36032b8ef",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_06_p01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_07_p01_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "1c2c9efedb57087d7cb2355eb58e8c0a38f415b879225a82a9a0d72ac0aa7e3e",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/2f15eccc0a_zz_cth_nan_gau_warrior_boots_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/b369312cda_zz_cth_nan_gau_warrior_bootsacc_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "64c3df35c6c02c4a34be7283128f94c1197d2b5bf3a5d0e15c5e36c604d54b39",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_11388f4332d0_base.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_c620ff7a9ad5_base.dds"
+    ]
+  },
+  {
+    "sha256": "a880e1229d6eed994eb8dcaca523b1da28e858b722eb4a5d59d88cdf6d6d2327",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_11388f4332d0_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_957a709466aa_material.dds"
+    ]
+  },
+  {
+    "sha256": "ee2b09889ecf11fb1d12daef6f6e93aebbd93e0626760c5d52a1ae7c3ec8eacd",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_320838b5ea1e_base.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_a7cc51a13c60_base.dds"
+    ]
+  },
+  {
+    "sha256": "7e0c81be556943b1a320655a14858e0585cebb0b777965f59ff92bdfe21f2503",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_320838b5ea1e_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_a7cc51a13c60_material.dds"
+    ]
+  },
+  {
+    "sha256": "fc6106e076846c136fc4bf9e73936b6c8c8f2caf47125664ee27a1d7f3b0f83d",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_85c6e0d00c8d_base.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_ef5276a04afb_base.dds"
+    ]
+  },
+  {
+    "sha256": "bea9537a8a1aa6791faeb2875781651104da4a93ff0b65f1379894b0ac071478",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_2a294310ca8f_base.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_edb5d0bdfeeb_base.dds"
+    ]
+  },
+  {
+    "sha256": "929f60837be48f6c412a0ea657f099aec3c4925319d64d3d0ebc14ed7d6d0cbd",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_2a294310ca8f_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_edb5d0bdfeeb_material.dds"
+    ]
+  },
+  {
+    "sha256": "ff292f91518d1471f3479026c39ce719092a025aef00f22591cdfa51175832c6",
+    "count": 2,
+    "bytes_each": 1398276,
+    "redundant_bytes": 1398276,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_c99230482a89_material.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_cdf02f7d738b_material.dds"
+    ]
+  },
+  {
+    "sha256": "58839673bcac06941d0bc8e1e8bc27c3de523f14c0530352060197419bf34f87",
+    "count": 2,
+    "bytes_each": 1398256,
+    "redundant_bytes": 1398256,
+    "paths": [
+      "variantmeshes/mc_v67/tree/tex/wef_treeman_head_01_mask.dds",
+      "variantmeshes/mc_v67/tree_ror/tex/wef_treeman_head_01_mask.dds"
+    ]
+  },
+  {
+    "sha256": "846844b5d78c2ef6d07dde5ba3aa72b2f685aacf61faeb5c00db84dca7506936",
+    "count": 2,
+    "bytes_each": 1398256,
+    "redundant_bytes": 1398256,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1/arb_modular/tex/arb_heada_normal.dds",
+      "variantmeshes/wh_variantmodels/hu1/arb_modular/tex/arb_headb_normal.dds"
+    ]
+  },
+  {
+    "sha256": "5f5a2846a38783d3bbab1bc57d19292bac47024549b3e8fea6a1ca35e1740a26",
+    "count": 2,
+    "bytes_each": 1398256,
+    "redundant_bytes": 1398256,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_assault_general/tex/map_90634d9434bd902c_1.dds",
+      "variantmeshes/wh_variantmodels/mc_moonshadow_assassin/tex/map_90634d9434bd902c_1.dds"
+    ]
+  },
+  {
+    "sha256": "60020da9df10fc1b515fbf8f45e6ea32f5de290fb13cf677c0c77b3bedb99bdd",
+    "count": 2,
+    "bytes_each": 1398256,
+    "redundant_bytes": 1398256,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_assault_general/tex/map_f749a56af985e943_1.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_ab58416ec249_normal.dds"
+    ]
+  },
+  {
+    "sha256": "b55193a0edfbf2e80a4334672d82dafd6980b643970cae66bd4776bc7579e16a",
+    "count": 2,
+    "bytes_each": 1398256,
+    "redundant_bytes": 1398256,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_bastion_general/tex/map_caf630774ca05dc2_1.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_celestial_reskin/tex/body_p02_normal.dds"
+    ]
+  },
+  {
+    "sha256": "839573b2664e8decd358cb54c29742e5e4f7432ffdbe16d4e14805c927a1c2b0",
+    "count": 2,
+    "bytes_each": 1398256,
+    "redundant_bytes": 1398256,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/704f44b6bd_material_map_green.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/704f44b6bd_material_map_green.dds"
+    ]
+  },
+  {
+    "sha256": "4ed12380c264aba14dcaa92f596506a407024e783bbf3a90a1f2c70039328adf",
+    "count": 2,
+    "bytes_each": 1398256,
+    "redundant_bytes": 1398256,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/7675002b18_cth_alchemist_body_jinwu_tangjia_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/7675002b18_cth_alchemist_body_jinwu_tangjia_normal.dds"
+    ]
+  },
+  {
+    "sha256": "481939172844efdecc4510ba979bfa3ab1b3f8552b0a00101458386271a1db77",
+    "count": 2,
+    "bytes_each": 1398256,
+    "redundant_bytes": 1398256,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_celestial_reskin/tex/head_p04_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_celestial_reskin/tex/head_p05_normal.dds"
+    ]
+  },
+  {
+    "sha256": "5cc3f08d4d3680edfcb939e4173cbb82ef3fa465993ba361280e7a4248fabefd",
+    "count": 2,
+    "bytes_each": 1398256,
+    "redundant_bytes": 1398256,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_06_p01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_07_p01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "0de7987dfa615b4930b5eabe55a03fe45f5d779b93b913f9f1124c12e55c1bbd",
+    "count": 2,
+    "bytes_each": 1398256,
+    "redundant_bytes": 1398256,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_11388f4332d0_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/assassin/tex/mat_957a709466aa_normal.dds"
+    ]
+  },
+  {
+    "sha256": "2b33544843a8b164216abb1d24cb79d343b28d5a53b77cab81888c222a6104c5",
+    "count": 2,
+    "bytes_each": 1398256,
+    "redundant_bytes": 1398256,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_320838b5ea1e_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/da_lien/tex/mat_a7cc51a13c60_normal.dds"
+    ]
+  },
+  {
+    "sha256": "fa54490678a4e12488851d24a57ad41ecf48321ce04b60247dc0547d38434fa6",
+    "count": 2,
+    "bytes_each": 1398256,
+    "redundant_bytes": 1398256,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_2a294310ca8f_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_edb5d0bdfeeb_normal.dds"
+    ]
+  },
+  {
+    "sha256": "8d193fb1ff0087d6099e99ceb4007f928569272a91bdc79251caec5cadcc1a08",
+    "count": 2,
+    "bytes_each": 1398256,
+    "redundant_bytes": 1398256,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_c99230482a89_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_four_models/magister/tex/mat_cdf02f7d738b_normal.dds"
+    ]
+  },
+  {
+    "sha256": "bdcbd05fe1fbdb023b89caf93430b2f66d838958f9f9881b486032585b2770d7",
+    "count": 2,
+    "bytes_each": 1398240,
+    "redundant_bytes": 1398240,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_longma_armour_lord_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_general_mounts/mc_assault_great_stag/tex/9a278d1e10f2.dds"
+    ]
+  },
+  {
+    "sha256": "764a899a62b12be9ec7fd4773ff817ce7759ebf1046fafce2d18089a2fbbc8c1",
+    "count": 2,
+    "bytes_each": 1398240,
+    "redundant_bytes": 1398240,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_nan_gau_warrior_body_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/748ed7935e_cth_nan_gau_warrior_body_normal.dds"
+    ]
+  },
+  {
+    "sha256": "440da279353d006e4d87c4c7cfe45d13db16e5f9ec0e6ee36592a34c063aa021",
+    "count": 2,
+    "bytes_each": 1398240,
+    "redundant_bytes": 1398240,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/521f9bb01b_cth_nan_gau_warrior_head_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/7fd9b25711_zz_cth_nan_gau_warrior_head_normal.dds"
+    ]
+  },
+  {
+    "sha256": "e1f37e6c5e82a81a0debab53526d08e7ae2bcd039b18f080c1b274d62bcf6b2c",
+    "count": 2,
+    "bytes_each": 1398240,
+    "redundant_bytes": 1398240,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/7171fec9ae_cth_celestial_guard_body_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/7171fec9ae08_cth_celestial_guard_body_01_mask.dds"
+    ]
+  },
+  {
+    "sha256": "f79e3597bc10e46b69c1be894b3da40dfa4de28a2d9cb13d9a8274a8c792032c",
+    "count": 2,
+    "bytes_each": 1398240,
+    "redundant_bytes": 1398240,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/f4193004db_cth_nan_gau_warrior_head_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/4b7e730402_zz_cth_nan_gau_warrior_head_mask.dds"
+    ]
+  },
+  {
+    "sha256": "342da8d77a98666cc7c97971a820cbb97c3a1d975f130d5406916d219efac479",
+    "count": 2,
+    "bytes_each": 1398240,
+    "redundant_bytes": 1398240,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_general_mounts/mc_assault_warhorse/tex/1d2443fe7f15.dds",
+      "variantmeshes/wh_variantmodels/mc_ironclad_v42/tex/native_cth_horse_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "bed9af302c2136f3e855a36279ea2dee457fe9e9b1254b650299b66f51eabfd0",
+    "count": 2,
+    "bytes_each": 1398240,
+    "redundant_bytes": 1398240,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_levy_swordsmen/3551c3502868_cth_peasant_body_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/textures/3551c35028_cth_peasant_body_01_mask.dds"
+    ]
+  },
+  {
+    "sha256": "e016d9608590a3d453de2a04f21d6d116af1b960d00d0633aa292c684af45cd0",
+    "count": 2,
+    "bytes_each": 1398240,
+    "redundant_bytes": 1398240,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/7f4917ab04e2_cth_jade_warrior_body_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/3c46aed478_zz_cth_jade_warrior_body_normal.dds"
+    ]
+  },
+  {
+    "sha256": "5354c2fdf3f1637f1f7b473f91275aa9eba3c14d4d700028dcb0147ef4401d94",
+    "count": 2,
+    "bytes_each": 1398240,
+    "redundant_bytes": 1398240,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/f7f9c05a1b_cth_alchemist_body_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/fe6586f7b2_zz_cth_alchemist_body_01_mask.dds"
+    ]
+  },
+  {
+    "sha256": "941093deadff4547f3ac9fe55d52f541515d927065e05933e810eb40a7cfa755",
+    "count": 20,
+    "bytes_each": 60144,
+    "redundant_bytes": 1142736,
+    "paths": [
+      "ui/portraits/portholes/no_culture/mc_mooncourt_lord_0.png",
+      "ui/units/minspec_portholes/mc_mooncourt_lord_human.png",
+      "ui/units/minspec_portholes/mc_mooncourt_lord_jade_longma.png",
+      "ui/units/minspec_portholes/mc_mooncourt_lord_warhorse.png",
+      "ui/portraits/portholes/mc_aulorians/mc_mooncourt_lord_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_mooncourt_lord_0.png",
+      "ui/units/minspec_portholes/mc_mooncourt_lord.png",
+      "ui/portraits/portholes/no_culture/mc_zhao_v36_mounted_0.png",
+      "ui/portraits/portholes/mc_aulorians/mc_zhao_v36_mounted_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_zhao_v36_mounted_0.png",
+      "ui/units/minspec_portholes/mc_zhao_v36_mounted.png",
+      "ui/portraits/portholes/no_culture/mc_mooncourt_lord_human_0.png",
+      "ui/portraits/portholes/mc_aulorians/mc_mooncourt_lord_human_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_mooncourt_lord_human_0.png",
+      "ui/portraits/portholes/no_culture/mc_mooncourt_lord_warhorse_0.png",
+      "ui/portraits/portholes/mc_aulorians/mc_mooncourt_lord_warhorse_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_mooncourt_lord_warhorse_0.png",
+      "ui/portraits/portholes/no_culture/mc_mooncourt_lord_jade_longma_0.png",
+      "ui/portraits/portholes/mc_aulorians/mc_mooncourt_lord_jade_longma_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_mooncourt_lord_jade_longma_0.png"
+    ]
+  },
+  {
+    "sha256": "084ef26c3bb39269c05b95dd0de675bbca2f01939ffc7806e8495a4226539c88",
+    "count": 7,
+    "bytes_each": 174904,
+    "redundant_bytes": 1049424,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/e139d5aaa0_winds_of_magic_noise.dds",
+      "variantmeshes/wh_variantmodels/mc_general_mounts/mc_assault_great_stag/tex/e139d5aaa0b9.dds",
+      "variantmeshes/wh_variantmodels/mc_general_mounts/mc_assault_warhorse/tex/e139d5aaa0b9.dds",
+      "variantmeshes/wh_variantmodels/mc_levy_swordsmen/e139d5aaa0b9_winds_of_magic_noise.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/e139d5aaa0_winds_of_magic_noise.dds",
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/e139d5aaa0_winds_of_magic_noise.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/e139d5aaa0b9_winds_of_magic_noise.dds"
+    ]
+  },
+  {
+    "sha256": "9afacb49be6d673c6194306f0b3941a34333bf58f66fd614125af32e6e437468",
+    "count": 5,
+    "bytes_each": 257220,
+    "redundant_bytes": 1028880,
+    "paths": [
+      "ui/units/infopics/mc_mooncourt_lord.png",
+      "ui/units/infopics/mc_zhao_v36_mounted.png",
+      "ui/units/infopics/mc_mooncourt_lord_human.png",
+      "ui/units/infopics/mc_mooncourt_lord_warhorse.png",
+      "ui/units/infopics/mc_mooncourt_lord_jade_longma.png"
+    ]
+  },
+  {
+    "sha256": "f3552926dcfd321db6fbc7ec78c26378a93d4f54a681af80bd9c97851b6f3354",
+    "count": 4,
+    "bytes_each": 260497,
+    "redundant_bytes": 781491,
+    "paths": [
+      "ui/portraits/portholes/no_culture/mc_moonveil_adept_white_0.png",
+      "ui/units/minspec_portholes/mc_moonveil_adept_human.png",
+      "ui/units/minspec_portholes/mc_moonveil_adept_sky_lantern.png",
+      "ui/units/minspec_portholes/mc_moonveil_adept_warhorse.png"
+    ]
+  },
+  {
+    "sha256": "e54337eccb2a2561f94936623e97ab126266578ae339a271e9999fc857ecfbcf",
+    "count": 12,
+    "bytes_each": 68321,
+    "redundant_bytes": 751531,
+    "paths": [
+      "ui/portraits/units/mc_aulorians/mc_af_art_set_admiral_01.png",
+      "ui/portraits/units/no_culture/mc_af_art_set_admiral_01.png",
+      "ui/portraits/units/wh3_main_cth_cathay/cth_npex_art_set_admiral_01.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_af_art_set_admiral_01.png",
+      "ui/units/icons/mc_aulorian_fleet_admiral_0.png",
+      "ui/units/icons/mc_aulorian_fleet_admiral_1.png",
+      "ui/units/icons/mc_aulorian_fleet_admiral_2.png",
+      "ui/units/icons/mc_aulorian_fleet_admiral_3.png",
+      "ui/units/minspec_portholes/mc_aulorian_fleet_admiral_0.png",
+      "ui/units/minspec_portholes/mc_aulorian_fleet_admiral_1.png",
+      "ui/units/minspec_portholes/mc_aulorian_fleet_admiral_2.png",
+      "ui/units/minspec_portholes/mc_aulorian_fleet_admiral_3.png"
+    ]
+  },
+  {
+    "sha256": "b1edc5c36e670dad8a407c5bc5b9e48e77c9045fc0e6517f71944f6e07de3abc",
+    "count": 16,
+    "bytes_each": 47473,
+    "redundant_bytes": 712095,
+    "paths": [
+      "ui/portraits/portholes/mc_aulorians/mc_moonshadow_assassin_0.png",
+      "ui/portraits/portholes/mc_aulorians/mc_moonshadow_assassin_face08_0.png",
+      "ui/portraits/portholes/mc_aulorians/mc_moonshadow_assassin_face11_0.png",
+      "ui/portraits/portholes/no_culture/mc_moonshadow_assassin_0.png",
+      "ui/portraits/portholes/no_culture/mc_moonshadow_assassin_face08_0.png",
+      "ui/portraits/portholes/no_culture/mc_moonshadow_assassin_face11_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_moonshadow_assassin_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_moonshadow_assassin_face08_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_moonshadow_assassin_face11_0.png",
+      "ui/units/infopics/mc_moonshadow_assassin.png",
+      "ui/units/minspec_portholes/mc_moonshadow_assassin.png",
+      "ui/portraits/portholes/no_culture/mc_moonshadow_assassin_human_0.png",
+      "ui/portraits/portholes/mc_aulorians/mc_moonshadow_assassin_human_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_moonshadow_assassin_human_0.png",
+      "ui/units/minspec_portholes/mc_moonshadow_assassin_face08.png",
+      "ui/units/minspec_portholes/mc_moonshadow_assassin_face11.png"
+    ]
+  },
+  {
+    "sha256": "08ba92f51ce3abda50f4ede3112f713080ac39a2faa6941474bd5ef54dc84df4",
+    "count": 3,
+    "bytes_each": 349700,
+    "redundant_bytes": 699400,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_04_p01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_05_p00_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_06_p00_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "c23fae188ec6dabada7a06da6b85081b7e615777fe37ff66062da9f652d52914",
+    "count": 3,
+    "bytes_each": 349692,
+    "redundant_bytes": 699384,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_dragon_storm_human_head_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/7bdb4a381b_cth_dragon_storm_human_head_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/7bdb4a381b38_cth_dragon_storm_human_head_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "69f861ad11f763fd4ac0e729620eb91848fbb3edeea733b823ceb27542829278",
+    "count": 3,
+    "bytes_each": 349680,
+    "redundant_bytes": 699360,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_anh/tex/map_bcd841e1aebb7d81_1.dds",
+      "variantmeshes/wh_variantmodels/mc_da_anh_v39/tex/knife_p14_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moonshadow_assassin/tex/map_bcd841e1aebb7d81_1.dds"
+    ]
+  },
+  {
+    "sha256": "f954a6604fefe028671bfb11f124574edf0e25288159f5a9c44cc074dcf5295e",
+    "count": 3,
+    "bytes_each": 349680,
+    "redundant_bytes": 699360,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_anh/tex/map_f954a6604fefe028_1.dds",
+      "variantmeshes/wh_variantmodels/mc_da_anh_v39/tex/handbow_p15_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moonshadow_assassin/tex/map_d57959545cd02ff0_1.dds"
+    ]
+  },
+  {
+    "sha256": "3932057a24480421f308b8f461471585c058fb9fc1fc57666f9a0ca1d6f52821",
+    "count": 2,
+    "bytes_each": 699216,
+    "redundant_bytes": 699216,
+    "paths": [
+      "variantmeshes/mc_v67/tree/tex/wef_treeman_accessories_01_mask.dds",
+      "variantmeshes/mc_v67/tree_ror/tex/wef_treeman_accessories_01_mask.dds"
+    ]
+  },
+  {
+    "sha256": "92143c37e9480f854041583efa68668c372ffca581371de8fcdbcc98dedd464e",
+    "count": 2,
+    "bytes_each": 699216,
+    "redundant_bytes": 699216,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_lien_soboro/tex/material_02_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_soboro/tex/material_08_normal.dds"
+    ]
+  },
+  {
+    "sha256": "da33e793cdbc06a6bd99b7379bc4434f7ca65c1684a0abc49c007d595fea2539",
+    "count": 2,
+    "bytes_each": 699212,
+    "redundant_bytes": 699212,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_longma_armour_lord_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_general_mounts/mc_assault_great_stag/tex/1f99d5507f6d.dds"
+    ]
+  },
+  {
+    "sha256": "63145b481226435f09d4224fad4465cc9d9a5764040f87639f1da9e35ebd3957",
+    "count": 2,
+    "bytes_each": 699212,
+    "redundant_bytes": 699212,
+    "paths": [
+      "variantmeshes/wh_variantmodels/admiral/tex/cth_nan_gau_warrior_body_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/b4a533e9f7_cth_nan_gau_warrior_body_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "19eb02ce538c8af4bc99990d017f6eea38d8b18b9d2909aab45bc9dbb2b04351",
+    "count": 2,
+    "bytes_each": 699212,
+    "redundant_bytes": 699212,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/94f034ecfe_cth_nan_gau_warrior_head_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/3ad60e4d25_zz_cth_nan_gau_warrior_head_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "961094bc3ec9549bdae7e320e4731828bae42cda2eae6337ffe4ff9209a6ac07",
+    "count": 2,
+    "bytes_each": 699212,
+    "redundant_bytes": 699212,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/04bcae0432_cth_astromancer_body_01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/04bcae043206_cth_astromancer_body_01_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "78309095b5d401b3a1c08faba9de4a20c44da600e3a1524750a8946f6e22667b",
+    "count": 2,
+    "bytes_each": 699212,
+    "redundant_bytes": 699212,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/309dc407fc_cth_peasant_body_01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_levy_swordsmen/309dc407fc42_cth_peasant_body_01_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "99a79f001599290e5eb25ee4251cfecce899b77e6c5bc81b90c9e388e705ecd8",
+    "count": 2,
+    "bytes_each": 699212,
+    "redundant_bytes": 699212,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/a593e1d092_cth_astromancer_head_01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/a593e1d09279_cth_astromancer_head_01_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "49aae52f70768fddb456754ea772c65dabc3ff17e93b3f4a1848a979ae59a379",
+    "count": 2,
+    "bytes_each": 699212,
+    "redundant_bytes": 699212,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_general_mounts/mc_assault_warhorse/tex/2d4fdc342c02.dds",
+      "variantmeshes/wh_variantmodels/mc_ironclad_v42/tex/native_cth_horse_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "a9fde5954bc3224fbd4a72c21b484b81ff43136a4aeb6a44ede63fbb3e4d9e64",
+    "count": 2,
+    "bytes_each": 699212,
+    "redundant_bytes": 699212,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/1d75c6566108_cth_celestial_general_head_01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/1d75c6566108_cth_celestial_general_head_01_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "856ec4b072493e0dcf6823aefe7ed3670b76bc646368b30944d702df96e95cfb",
+    "count": 2,
+    "bytes_each": 699212,
+    "redundant_bytes": 699212,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/textures/ca139a63eca8_cth_jade_warrior_body_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/65321b1650_zz_cth_jade_warrior_body_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "bb1b25d18b98e21201a522c3427ba528ff6c636a5caca95ec5e562522f3c3438",
+    "count": 2,
+    "bytes_each": 699200,
+    "redundant_bytes": 699200,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/0188fffc20_cth_celestial_guard_shield_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_ironclad_v42/tex/native_cth_celestial_guard_shield_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "acc46c9756a5dfd055e015a8922356e64d60f10801792cf8d83c61ebf07c6d21",
+    "count": 8,
+    "bytes_each": 83563,
+    "redundant_bytes": 584941,
+    "paths": [
+      "ui/units/infopics/cth_npex_admiral_0.png",
+      "ui/units/infopics/cth_npex_admiral_1.png",
+      "ui/units/infopics/cth_npex_admiral_2.png",
+      "ui/units/infopics/cth_npex_admiral_3.png",
+      "ui/units/infopics/mc_aulorian_fleet_admiral_0.png",
+      "ui/units/infopics/mc_aulorian_fleet_admiral_1.png",
+      "ui/units/infopics/mc_aulorian_fleet_admiral_2.png",
+      "ui/units/infopics/mc_aulorian_fleet_admiral_3.png"
+    ]
+  },
+  {
+    "sha256": "5c01169aae91b42baed22242564786b993b047cc1877bef9749ae68c171246e8",
+    "count": 10,
+    "bytes_each": 55141,
+    "redundant_bytes": 496269,
+    "paths": [
+      "ui/portraits/portholes/mc_aulorians/mc_da_anh_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_da_anh_0.png",
+      "ui/units/minspec_portholes/mc_da_anh.png",
+      "ui/portraits/portholes/no_culture/mc_da_anh_campaign_0.png",
+      "ui/portraits/portholes/mc_aulorians/mc_da_anh_campaign_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_da_anh_campaign_0.png",
+      "ui/units/minspec_portholes/mc_da_anh_campaign.png",
+      "ui/portraits/portholes/no_culture/mc_da_anh_human_0.png",
+      "ui/portraits/portholes/mc_aulorians/mc_da_anh_human_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_da_anh_human_0.png"
+    ]
+  },
+  {
+    "sha256": "7ec89610f86a192b63cdbe206d87c0d92d7846e46da80d00a762af4c52db92c3",
+    "count": 3,
+    "bytes_each": 217522,
+    "redundant_bytes": 435044,
+    "paths": [
+      "ui/units/infopics/mc_da_anh.png",
+      "ui/units/infopics/mc_da_anh_campaign.png",
+      "ui/units/infopics/mc_da_anh_human.png"
+    ]
+  },
+  {
+    "sha256": "0ba4fddd4943fe3b2116f2e29f7f09a35facc7d29e1551ec98d49361ee7639c8",
+    "count": 6,
+    "bytes_each": 80141,
+    "redundant_bytes": 400705,
+    "paths": [
+      "ui/portraits/portholes/wh3_main_cth_cathay/Luke_cth_master_engineer.png",
+      "ui/units/minspec_portholes/Luke_cth_master_engineer.png",
+      "ui/units/minspec_portholes/Luke_cth_master_engineer_02.png",
+      "ui/units/minspec_portholes/Luke_cth_master_engineer_03.png",
+      "ui/units/minspec_portholes/Luke_cth_master_engineer_04.png",
+      "ui/units/minspec_portholes/Luke_cth_master_engineer_05.png"
+    ]
+  },
+  {
+    "sha256": "7c626042311e1aebef8a0f03fb8b10e2cdba9939c19d7957c945a84d209e6076",
+    "count": 3,
+    "bytes_each": 188460,
+    "redundant_bytes": 376920,
+    "paths": [
+      "ui/units/infopics/mc_moonshadow_assassin_human.png",
+      "ui/units/infopics/mc_moonshadow_assassin_face08.png",
+      "ui/units/infopics/mc_moonshadow_assassin_face11.png"
+    ]
+  },
+  {
+    "sha256": "6a965707525c67776d4bc4c4899bfa2815793aca9ae16f3c00eebfe7a8647d22",
+    "count": 2,
+    "bytes_each": 349700,
+    "redundant_bytes": 349700,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_anh/tex/map_1ddd19adc5a52ee5_27.dds",
+      "variantmeshes/wh_variantmodels/mc_moonshadow_assassin/tex/map_1ddd19adc5a52ee5_27.dds"
+    ]
+  },
+  {
+    "sha256": "6216d38565cf940d74a668a0da90677c998b535bc5bcffc189c6bdd7b8290d10",
+    "count": 2,
+    "bytes_each": 349700,
+    "redundant_bytes": 349700,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_anh/tex/map_6216d38565cf940d_29.dds",
+      "variantmeshes/wh_variantmodels/mc_moonshadow_assassin/tex/map_3ea29c21be4d4b39_29.dds"
+    ]
+  },
+  {
+    "sha256": "0474dd0ec777af94ec41523a0443635a65e297d0f45c811fd9e97a3f7e0c7763",
+    "count": 2,
+    "bytes_each": 349700,
+    "redundant_bytes": 349700,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_anh/tex/map_96ad6d665c3a5664_29.dds",
+      "variantmeshes/wh_variantmodels/mc_moonshadow_assassin/tex/map_96ad6d665c3a5664_29.dds"
+    ]
+  },
+  {
+    "sha256": "c8b226c512a64cbc6995e102c9a8d5602cdd954f92f8604994ed4b4da7917fc8",
+    "count": 2,
+    "bytes_each": 349700,
+    "redundant_bytes": 349700,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_anh/tex/map_c8b226c512a64cbc_27.dds",
+      "variantmeshes/wh_variantmodels/mc_moonshadow_assassin/tex/map_ec2f78b02475f91c_27.dds"
+    ]
+  },
+  {
+    "sha256": "04a2ed5eda533d2168863f25c64cee3409811b8ccf790094b315d323ed4cae2c",
+    "count": 2,
+    "bytes_each": 349700,
+    "redundant_bytes": 349700,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_anh_v39/tex/body_p05_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_da_anh_v39/tex/body_p06_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "414f136ad8a803512eec3dd23bf6585c2929d596ef003f84f8d1bb0ac81d01e0",
+    "count": 2,
+    "bytes_each": 349700,
+    "redundant_bytes": 349700,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_06_p01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/head_07_p01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "033b4ebb7f5dbad66e6d3bd472810de7a8de498dd49fcf3678af8f678a81e380",
+    "count": 2,
+    "bytes_each": 349700,
+    "redundant_bytes": 349700,
+    "paths": [
+      "vfx/mc_aulor_dl_takeoff_shock_ink/ribbon.dds",
+      "vfx/mc_aulor_dl_wanjian_cast_cue/ribbon.dds"
+    ]
+  },
+  {
+    "sha256": "5cf972965c755a3414894d6a4445a773d1e9e8dab77d51b09420da3ebb3d2a24",
+    "count": 2,
+    "bytes_each": 349700,
+    "redundant_bytes": 349700,
+    "paths": [
+      "vfx/mc_aulor_dl_takeoff_shock_ink/splash.dds",
+      "vfx/mc_aulor_dl_wanjian_impact/splash.dds"
+    ]
+  },
+  {
+    "sha256": "612ed7f71488037c0433b147e3a67feec5417df4d2d6ce37f8bbdad2a110d5b9",
+    "count": 2,
+    "bytes_each": 349692,
+    "redundant_bytes": 349692,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/33a590b27a_cth_celestial_guard_shield_01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_ironclad_v42/tex/native_cth_celestial_guard_shield_01_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "b357bdb0111d0f8af3c6e2c63f2aeb0ef59ab87ef2e74bd82925363baa6fe358",
+    "count": 2,
+    "bytes_each": 349692,
+    "redundant_bytes": 349692,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/43d43e789c_cth_celestial_guard_shield_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_ironclad_v42/tex/native_cth_celestial_guard_shield_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "b595dd7925144b780794bd2fc4ae2a48f9e8e47fea710199315a21a2ebe6e012",
+    "count": 2,
+    "bytes_each": 349664,
+    "redundant_bytes": 349664,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_levy_swordsmen/08e5d9abf008_cth_peasant_sword_01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/08e5d9abf0_cth_peasant_sword_01_normal.dds"
+    ]
+  },
+  {
+    "sha256": "af79144649402ca345b543863dd81257be0e44926e55c1d1d2e25a3d29daf284",
+    "count": 5,
+    "bytes_each": 86077,
+    "redundant_bytes": 344308,
+    "paths": [
+      "ui/portraits/units/no_culture/mc_moonveil_adept_black_0.png",
+      "ui/portraits/units/no_culture/mc_moonveil_adept_blue_0.png",
+      "ui/portraits/units/no_culture/mc_moonveil_adept_red_0.png",
+      "ui/portraits/units/no_culture/mc_moonveil_adept_white_0.png",
+      "ui/units/icons/mc_moonveil_adept.png"
+    ]
+  },
+  {
+    "sha256": "dc23c2becf39406adfdb466a3ff7102fda6dc8b1dbf8177a34ba4a81ede5478b",
+    "count": 8,
+    "bytes_each": 48159,
+    "redundant_bytes": 337113,
+    "paths": [
+      "ui/portraits/portholes/no_culture/mc_da_lien_0.png",
+      "ui/units/minspec_portholes/mc_da_lien_human.png",
+      "ui/portraits/portholes/mc_aulorians/mc_da_lien_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_da_lien_0.png",
+      "ui/units/minspec_portholes/mc_da_lien.png",
+      "ui/portraits/portholes/no_culture/mc_da_lien_human_0.png",
+      "ui/portraits/portholes/mc_aulorians/mc_da_lien_human_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_da_lien_human_0.png"
+    ]
+  },
+  {
+    "sha256": "db640d1366c7d69a4097156526addbdf70570f50da7cc9fc4200124c5e5ef4f4",
+    "count": 8,
+    "bytes_each": 44130,
+    "redundant_bytes": 308910,
+    "paths": [
+      "ui/portraits/portholes/mc_aulorians/mc_moonshadow_assassin_face03_0.png",
+      "ui/portraits/portholes/mc_aulorians/mc_moonshadow_assassin_face12_0.png",
+      "ui/portraits/portholes/no_culture/mc_moonshadow_assassin_face03_0.png",
+      "ui/portraits/portholes/no_culture/mc_moonshadow_assassin_face12_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_moonshadow_assassin_face03_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_moonshadow_assassin_face12_0.png",
+      "ui/units/minspec_portholes/mc_moonshadow_assassin_face03.png",
+      "ui/units/minspec_portholes/mc_moonshadow_assassin_face12.png"
+    ]
+  },
+  {
+    "sha256": "171e2bb4c5effd5abb7f8f5a581c8bb92cded491994192cf52e013e4dd9926ee",
+    "count": 15,
+    "bytes_each": 21467,
+    "redundant_bytes": 300538,
+    "paths": [
+      "ui/portraits/units/mc_aulorians/mc_sacred_wing_captain_0.png",
+      "ui/portraits/units/mc_aulorians/mc_swc_07_0.png",
+      "ui/portraits/units/mc_aulorians/mc_swc_08_0.png",
+      "ui/portraits/units/mc_aulorians/mc_swc_art_07_0.png",
+      "ui/portraits/units/mc_aulorians/mc_swc_art_08_0.png",
+      "ui/portraits/units/no_culture/mc_sacred_wing_captain_0.png",
+      "ui/portraits/units/no_culture/mc_swc_07_0.png",
+      "ui/portraits/units/no_culture/mc_swc_08_0.png",
+      "ui/portraits/units/no_culture/mc_swc_art_07_0.png",
+      "ui/portraits/units/no_culture/mc_swc_art_08_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_sacred_wing_captain_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_swc_07_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_swc_08_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_swc_art_07_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_swc_art_08_0.png"
+    ]
+  },
+  {
+    "sha256": "2b4b43d7167c7b15f1ec45bbbda61582af60b758f2a539652c3f12875f075b83",
+    "count": 16,
+    "bytes_each": 19319,
+    "redundant_bytes": 289785,
+    "paths": [
+      "ui/portraits/units/no_culture/mc_mooncourt_lord_0.png",
+      "ui/units/icons/mc_mooncourt_lord.png",
+      "ui/portraits/units/mc_aulorians/mc_mooncourt_lord_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_mooncourt_lord_0.png",
+      "ui/portraits/units/no_culture/mc_zhao_v36_mounted_0.png",
+      "ui/portraits/units/mc_aulorians/mc_zhao_v36_mounted_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_zhao_v36_mounted_0.png",
+      "ui/portraits/units/no_culture/mc_mooncourt_lord_human_0.png",
+      "ui/portraits/units/mc_aulorians/mc_mooncourt_lord_human_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_mooncourt_lord_human_0.png",
+      "ui/portraits/units/no_culture/mc_mooncourt_lord_warhorse_0.png",
+      "ui/portraits/units/mc_aulorians/mc_mooncourt_lord_warhorse_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_mooncourt_lord_warhorse_0.png",
+      "ui/portraits/units/no_culture/mc_mooncourt_lord_jade_longma_0.png",
+      "ui/portraits/units/mc_aulorians/mc_mooncourt_lord_jade_longma_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_mooncourt_lord_jade_longma_0.png"
+    ]
+  },
+  {
+    "sha256": "47ee84814f9bdbca202abb24832de64d9c1156d614021bcd55d9965858692ba1",
+    "count": 7,
+    "bytes_each": 45387,
+    "redundant_bytes": 272322,
+    "paths": [
+      "ui/portraits/portholes/mc_aulorians/edh_heinrich_cb_0.png",
+      "ui/portraits/portholes/no_culture/edh_heinrich_cb_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/edh_heinrich_cb_0.png",
+      "ui/units/infopics/edh_heinrich_cb.png",
+      "ui/units/minspec_portholes/edh_heinrich_cb.png",
+      "ui/units/minspec_portholes/mc_thieu_uy_warhorse.png",
+      "ui/units/minspec_portholes/mc_thieu_uy_jade_longma.png"
+    ]
+  },
+  {
+    "sha256": "b827e9d392f88502000090d2223fa82fa04bb0aa23a8f66ce50389b417b1b343",
+    "count": 4,
+    "bytes_each": 87556,
+    "redundant_bytes": 262668,
+    "paths": [
+      "vfx/mc_aulor_dl_cast_ink/smoke.dds",
+      "vfx/mc_aulor_dl_halo_ink/smoke.dds",
+      "vfx/mc_aulor_dl_held_ink/smoke.dds",
+      "vfx/mc_aulor_dl_pelvis_ink/smoke.dds"
+    ]
+  },
+  {
+    "sha256": "a1eb77820e63594aee225681911e19096d32f623314f1116571f7c1b8d3a9c96",
+    "count": 2,
+    "bytes_each": 262292,
+    "redundant_bytes": 262292,
+    "paths": [
+      "terrain/battles/mc_moon_signal_ground/lf_normal.dds",
+      "terrain/battles/mc_compact_defence_ground/lf_normal.dds"
+    ]
+  },
+  {
+    "sha256": "de894a45851ad411a8079fbfb993ae58d9653acb351394a2cf2c7781a34068b5",
+    "count": 5,
+    "bytes_each": 60093,
+    "redundant_bytes": 240372,
+    "paths": [
+      "ui/portraits/portholes/mc_aulorians/edh_sariwa_0.png",
+      "ui/portraits/portholes/no_culture/edh_sariwa_0.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/edh_sariwa_0.png",
+      "ui/units/infopics/edh_sariwa.png",
+      "ui/units/minspec_portholes/edh_sariwa.png"
+    ]
+  },
+  {
+    "sha256": "12ad4ae3f4ae85a6c404147b7a92e48262af18a9bcb0d4d6e5da467943eb7bfd",
+    "count": 2,
+    "bytes_each": 235621,
+    "redundant_bytes": 235621,
+    "paths": [
+      "ui/units/infopics/mc_moon_jade_lancers.png",
+      "ui/units/infopics/mc_moon_loyalist_lancers.png"
+    ]
+  },
+  {
+    "sha256": "a5d43cd5de111245623219d6ebfa1cd5e3ef0991c109fd1aecbe267ba3ff453c",
+    "count": 4,
+    "bytes_each": 73713,
+    "redundant_bytes": 221139,
+    "paths": [
+      "ui/units/icons/cth_npex_jade_sea_sailors_dual_0.png",
+      "ui/units/icons/mc_fleet_deckhands.png",
+      "ui/units/icons/mc_fleet_deckhands_minspec.png",
+      "ui/units/minspec_portholes/mc_fleet_deckhands.png"
+    ]
+  },
+  {
+    "sha256": "d879a5a6f69249666644bdf509395d96e7918d40c5c0d959f353b1165826c0f7",
+    "count": 4,
+    "bytes_each": 70182,
+    "redundant_bytes": 210546,
+    "paths": [
+      "ui/units/icons/mc_zhao_v36_mounted.png",
+      "ui/units/icons/mc_mooncourt_lord_human.png",
+      "ui/units/icons/mc_mooncourt_lord_warhorse.png",
+      "ui/units/icons/mc_mooncourt_lord_jade_longma.png"
+    ]
+  },
+  {
+    "sha256": "61ec1d6781326e9f12578cc6125316cd4fd948df6969edabec8e4de62a4dab52",
+    "count": 4,
+    "bytes_each": 68167,
+    "redundant_bytes": 204501,
+    "paths": [
+      "ui/portraits/portholes/mc_aulorians/mc_af_art_set_admiral_01.png",
+      "ui/portraits/portholes/no_culture/mc_af_art_set_admiral_01.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/cth_npex_art_set_admiral_01.png",
+      "ui/portraits/portholes/wh3_main_cth_cathay/mc_af_art_set_admiral_01.png"
+    ]
+  },
+  {
+    "sha256": "2e9182045414a0cb0ebb5e84e5264d03042d6b3d1e59b9a638d6c393f4554efc",
+    "count": 2,
+    "bytes_each": 201760,
+    "redundant_bytes": 201760,
+    "paths": [
+      "ui/units/infopics/mc_da_lien.png",
+      "ui/units/infopics/mc_da_lien_human.png"
+    ]
+  },
+  {
+    "sha256": "9de2009a8544bc670d099494185aa08671de299b97e140fa3c50e3bfcc416434",
+    "count": 11,
+    "bytes_each": 20012,
+    "redundant_bytes": 200120,
+    "paths": [
+      "ui/campaign ui/agents/mc_sacred_wing_captain.png",
+      "ui/portraits/portholes/mc_aulorians/mc_swc_art_07.png",
+      "ui/portraits/portholes/mc_aulorians/mc_swc_art_08.png",
+      "ui/portraits/portholes/no_culture/mc_swc_art_07.png",
+      "ui/portraits/portholes/no_culture/mc_swc_art_08.png",
+      "ui/portraits/units/mc_aulorians/mc_swc_art_07.png",
+      "ui/portraits/units/mc_aulorians/mc_swc_art_08.png",
+      "ui/portraits/units/no_culture/mc_swc_art_07.png",
+      "ui/portraits/units/no_culture/mc_swc_art_08.png",
+      "ui/units/icons/mc_sacred_wing_captain.png",
+      "ui/units/icons/mc_sacred_wing_captain_warhorse.png"
+    ]
+  },
+  {
+    "sha256": "dcfad98bd4be5013c14290d7a64f5f5a982b6513d37f4b43fa0fd64b962470e4",
+    "count": 4,
+    "bytes_each": 60328,
+    "redundant_bytes": 180984,
+    "paths": [
+      "ui/portraits/portholes/no_culture/mc_assault_general_0.png",
+      "ui/units/minspec_portholes/mc_assault_general_great_stag.png",
+      "ui/units/minspec_portholes/mc_assault_general_human.png",
+      "ui/units/minspec_portholes/mc_assault_general_warhorse.png"
+    ]
+  },
+  {
+    "sha256": "84747f64b04f5b486c2ec5755a2b16eacc23eae5166ae792243f23f453639269",
+    "count": 2,
+    "bytes_each": 176159,
+    "redundant_bytes": 176159,
+    "paths": [
+      "ui/units/infopics/mc_moonshadow_assassin_face03.png",
+      "ui/units/infopics/mc_moonshadow_assassin_face12.png"
+    ]
+  },
+  {
+    "sha256": "7eef4438be5716635400a2abc96b1227276a010807a30029895f989bbe1df807",
+    "count": 3,
+    "bytes_each": 87556,
+    "redundant_bytes": 175112,
+    "paths": [
+      "vfx/mc_aulor_dl_wanjian_cast_cue/blade.dds",
+      "vfx/mc_aulor_dl_wanjian_impact/blade.dds",
+      "vfx/mc_aulor_dl_wanjian_sky_array/blade.dds"
+    ]
+  },
+  {
+    "sha256": "2616652d6fbe759d6b0389dd15103ed7034581df7e95b2de2d7db41da7d9fbd2",
+    "count": 3,
+    "bytes_each": 87556,
+    "redundant_bytes": 175112,
+    "paths": [
+      "vfx/mc_aulor_dl_wanjian_impact/smoke.dds",
+      "vfx/mc_aulor_dl_wanjian_sky_array/mote.dds",
+      "vfx/mc_aulor_dl_wanjian_sky_array/smoke.dds"
+    ]
+  },
+  {
+    "sha256": "0eac9c544cf85541f3d724214d77e7045554fe567059b1acacd2ccda0113a8c3",
+    "count": 2,
+    "bytes_each": 174924,
+    "redundant_bytes": 174924,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_levy_swordsmen/34d6c47085ed_cth_peasant_sword_01_base_colour.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/34d6c47085_cth_peasant_sword_01_base_colour.dds"
+    ]
+  },
+  {
+    "sha256": "f631428ce4d5253df8d1dbaec194570b49a0f349c4dba1cf130a516985922f06",
+    "count": 2,
+    "bytes_each": 174924,
+    "redundant_bytes": 174924,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_levy_swordsmen/d48a838c5c48_cth_peasant_sword_01_material_map.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/d48a838c5c_cth_peasant_sword_01_material_map.dds"
+    ]
+  },
+  {
+    "sha256": "f70441b0873b4fc1d39c75b3dc502bbf84cf93ec936c094a58549b27c823aef2",
+    "count": 2,
+    "bytes_each": 174904,
+    "redundant_bytes": 174904,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/d0437924a2_noise_greyscale_highcontrast.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/d0437924a27a_noise_greyscale_highcontrast.dds"
+    ]
+  },
+  {
+    "sha256": "261816b2d533b9b53383f0b38fe96d5f62da30262dfc34324a0789cad6364581",
+    "count": 3,
+    "bytes_each": 81001,
+    "redundant_bytes": 162002,
+    "paths": [
+      "ui/unit_info/mc_fleet_deckhands.png",
+      "ui/units/infopics/cth_npex_jade_sea_sailors_dual_0.png",
+      "ui/units/infopics/mc_fleet_deckhands.png"
+    ]
+  },
+  {
+    "sha256": "b80d10a3ac2a0d8b0ba62280f7a369ada450fe93dc3bedf570ec210199fbcc79",
+    "count": 4,
+    "bytes_each": 52876,
+    "redundant_bytes": 158628,
+    "paths": [
+      "ui/units/minspec_portholes/mc_bastion_general_celestial_lion.png",
+      "ui/units/minspec_portholes/mc_bastion_general_human.png",
+      "ui/units/minspec_portholes/mc_bastion_general_longma.png",
+      "ui/units/minspec_portholes/mc_bastion_general_warhorse.png"
+    ]
+  },
+  {
+    "sha256": "8bd555182efcc6bc1a7aca0d1c69b6a5f3efbc3f6474d27421f0b331d77d035f",
+    "count": 8,
+    "bytes_each": 22000,
+    "redundant_bytes": 154000,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p27_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p28_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p29_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p30_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p31_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p32_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p33_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/staff_p34_normal.dds"
+    ]
+  },
+  {
+    "sha256": "5d1deeeb674b4a45f99dc23f189a9dfbaf151e83804510ae9bcb0a94dcb9c476",
+    "count": 12,
+    "bytes_each": 13996,
+    "redundant_bytes": 153956,
+    "paths": [
+      "ui/portraits/units/mc_aulorians/mc_moonshadow_assassin_0.png",
+      "ui/portraits/units/mc_aulorians/mc_moonshadow_assassin_face08_0.png",
+      "ui/portraits/units/mc_aulorians/mc_moonshadow_assassin_face11_0.png",
+      "ui/portraits/units/no_culture/mc_moonshadow_assassin_0.png",
+      "ui/portraits/units/no_culture/mc_moonshadow_assassin_face08_0.png",
+      "ui/portraits/units/no_culture/mc_moonshadow_assassin_face11_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_moonshadow_assassin_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_moonshadow_assassin_face08_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_moonshadow_assassin_face11_0.png",
+      "ui/portraits/units/no_culture/mc_moonshadow_assassin_human_0.png",
+      "ui/portraits/units/mc_aulorians/mc_moonshadow_assassin_human_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_moonshadow_assassin_human_0.png"
+    ]
+  },
+  {
+    "sha256": "150bd76d792b2b887425439b876bcbd1c893885c838d6aa212ad1cf6707b1f91",
+    "count": 3,
+    "bytes_each": 66363,
+    "redundant_bytes": 132726,
+    "paths": [
+      "ui/units/infopics/mc_moon_celestial_longma.png",
+      "ui/units/minspec_portholes/mc_aul_wh3_main_cth_cav_jade_longma_riders_0.png",
+      "ui/units/minspec_portholes/mc_moon_celestial_longma.png"
+    ]
+  },
+  {
+    "sha256": "1c44202acaa59f5a5461080cf3820b974ef18c99a2a355d26f847f31c760cad2",
+    "count": 8,
+    "bytes_each": 17776,
+    "redundant_bytes": 124432,
+    "paths": [
+      "ui/portraits/units/mc_aulorians/mc_da_anh_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_da_anh_0.png",
+      "ui/portraits/units/no_culture/mc_da_anh_campaign_0.png",
+      "ui/portraits/units/mc_aulorians/mc_da_anh_campaign_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_da_anh_campaign_0.png",
+      "ui/portraits/units/no_culture/mc_da_anh_human_0.png",
+      "ui/portraits/units/mc_aulorians/mc_da_anh_human_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_da_anh_human_0.png"
+    ]
+  },
+  {
+    "sha256": "58ba08cde255acd63cfa81ce7743273b1aa34435f25bfeb2156061e8b3e75b7b",
+    "count": 3,
+    "bytes_each": 61192,
+    "redundant_bytes": 122384,
+    "paths": [
+      "ui/units/icons/mc_da_anh.png",
+      "ui/units/icons/mc_da_anh_campaign.png",
+      "ui/units/icons/mc_da_anh_human.png"
+    ]
+  },
+  {
+    "sha256": "132cc45cf1562747a73bf6392b88bbb46fbc2832de9087d7552758ab002557d8",
+    "count": 5,
+    "bytes_each": 27029,
+    "redundant_bytes": 108116,
+    "paths": [
+      "ui/portraits/faction_leaders/mc_sacred_wing_captain_0.png",
+      "ui/portraits/faction_leaders/mc_swc_07_0.png",
+      "ui/portraits/faction_leaders/mc_swc_08_0.png",
+      "ui/portraits/faction_leaders/mc_swc_art_07_0.png",
+      "ui/portraits/faction_leaders/mc_swc_art_08_0.png"
+    ]
+  },
+  {
+    "sha256": "a70198825344b097d8831e556b937eaf235000770337bafdd764f7f64217631f",
+    "count": 3,
+    "bytes_each": 49734,
+    "redundant_bytes": 99468,
+    "paths": [
+      "ui/units/icons/mc_moonshadow_assassin_human.png",
+      "ui/units/icons/mc_moonshadow_assassin_face08.png",
+      "ui/units/icons/mc_moonshadow_assassin_face11.png"
+    ]
+  },
+  {
+    "sha256": "4933f9bee5be5e98759eb324b662071e91633ad818fbe0dc27558deef9c8230b",
+    "count": 6,
+    "bytes_each": 19376,
+    "redundant_bytes": 96880,
+    "paths": [
+      "ui/portraits/units/no_culture/mc_da_lien_0.png",
+      "ui/portraits/units/mc_aulorians/mc_da_lien_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_da_lien_0.png",
+      "ui/portraits/units/no_culture/mc_da_lien_human_0.png",
+      "ui/portraits/units/mc_aulorians/mc_da_lien_human_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_da_lien_human_0.png"
+    ]
+  },
+  {
+    "sha256": "84b76f8a2bee3a81d1005d80150d6d48ba84b8c6ecdcfa946769c160de0e8399",
+    "count": 5,
+    "bytes_each": 23375,
+    "redundant_bytes": 93500,
+    "paths": [
+      "ui/portraits/faction_leaders/mc_mooncourt_lord_0.png",
+      "ui/portraits/faction_leaders/mc_zhao_v36_mounted_0.png",
+      "ui/portraits/faction_leaders/mc_mooncourt_lord_human_0.png",
+      "ui/portraits/faction_leaders/mc_mooncourt_lord_warhorse_0.png",
+      "ui/portraits/faction_leaders/mc_mooncourt_lord_jade_longma_0.png"
+    ]
+  },
+  {
+    "sha256": "6051b19aebbe081acc5ed3762b671cc0e774e2120ca575fea4c63770c9eec883",
+    "count": 2,
+    "bytes_each": 92009,
+    "redundant_bytes": 92009,
+    "paths": [
+      "ui/units/infopics/mc_aul_wh3_main_cth_mon_terracotta_sentinel_0.png",
+      "ui/units/infopics/mc_aul_wh3_twa08_cth_mon_terracotta_sentinel_0_ror.png"
+    ]
+  },
+  {
+    "sha256": "22f7c199b0f08b0bbada535735e530abb5ca8878eea095b6292b4ad063a9893a",
+    "count": 2,
+    "bytes_each": 87556,
+    "redundant_bytes": 87556,
+    "paths": [
+      "vfx/mc_aulor_dl_takeoff_shock_ink/feather.dds",
+      "vfx/mc_aulor_dl_wanjian_sky_array/feather.dds"
+    ]
+  },
+  {
+    "sha256": "fef92b0b98b11acd0e167cd5cfe6b959c24c34e06f7716716c5d6647989b0af5",
+    "count": 2,
+    "bytes_each": 87556,
+    "redundant_bytes": 87556,
+    "paths": [
+      "vfx/mc_aulor_dl_wanjian_impact/wave.dds",
+      "vfx/mc_aulor_dl_wanjian_sky_array/wave.dds"
+    ]
+  },
+  {
+    "sha256": "dab9a5541908737a1283e10c033d7c4ba8f59be61913d163ce6f0b53fbac576f",
+    "count": 2,
+    "bytes_each": 84090,
+    "redundant_bytes": 84090,
+    "paths": [
+      "ui/units/infopics/mc_aul_wh3_cp1_cth_mon_celestial_lion_summoned.png",
+      "ui/units/infopics/mc_aul_wh3_dlc24_cth_mon_celestial_lion.png"
+    ]
+  },
+  {
+    "sha256": "8579372e9b45566f0e1a0afe461f41b95beda8c149c8e8c940a801f39a5476bf",
+    "count": 2,
+    "bytes_each": 83972,
+    "redundant_bytes": 83972,
+    "paths": [
+      "ui/portraits/portholes/no_culture/mc_astral_weaver_0.png",
+      "ui/units/minspec_portholes/mc_astral_weaver_human.png"
+    ]
+  },
+  {
+    "sha256": "a2d3c2ba7eba6fdf62c77e55825a012f37ba34debd2be92f22054e4df1207e3b",
+    "count": 3,
+    "bytes_each": 40800,
+    "redundant_bytes": 81600,
+    "paths": [
+      "ui/units/infopics/mc_moon_jade_crossbow_shield.png",
+      "ui/units/minspec_portholes/mc_aul_wh3_main_cth_inf_jade_warrior_crossbowmen_1.png",
+      "ui/units/minspec_portholes/mc_moon_jade_crossbow_shield.png"
+    ]
+  },
+  {
+    "sha256": "8d4428c547d1b77f99825a2c9c246b2e7295b3415ce72b11da7a7180979ea576",
+    "count": 2,
+    "bytes_each": 80425,
+    "redundant_bytes": 80425,
+    "paths": [
+      "ui/units/infopics/mc_aul_wh3_cp1_cth_inf_iron_claw_guandao.png",
+      "ui/units/infopics/mc_aul_wh3_cp1_cth_inf_iron_claw_guandao_summoned.png"
+    ]
+  },
+  {
+    "sha256": "f02bb412b8df37abfb376e53f7007e9a46c461671e15ec147c0df48210b8ff0d",
+    "count": 2,
+    "bytes_each": 79969,
+    "redundant_bytes": 79969,
+    "paths": [
+      "ui/units/infopics/mc_sacred_valor.png",
+      "ui/units/minspec_portholes/mc_sacred_valor.png"
+    ]
+  },
+  {
+    "sha256": "04ef2a4177535dd57239b05ab5e56a2025a7207dc3b737c70540be67777bf7b8",
+    "count": 3,
+    "bytes_each": 39220,
+    "redundant_bytes": 78440,
+    "paths": [
+      "ui/units/infopics/mc_moon_jade_crossbow.png",
+      "ui/units/minspec_portholes/mc_aul_wh3_main_cth_inf_jade_warrior_crossbowmen_0.png",
+      "ui/units/minspec_portholes/mc_moon_jade_crossbow.png"
+    ]
+  },
+  {
+    "sha256": "69c4f032dfaced17845720361371631948d603bdb95e2b8e43716b88308a6c86",
+    "count": 3,
+    "bytes_each": 39117,
+    "redundant_bytes": 78234,
+    "paths": [
+      "ui/units/icons/ovn_arb_war_elephant.png",
+      "ui/units/minspec_portholes/mc_moon_war_elephant.png",
+      "ui/units/minspec_portholes/ovn_arb_war_elephant.png"
+    ]
+  },
+  {
+    "sha256": "b4dcfcd42c782c276d424ca5dba69a30dc9486ea3d6878eb1376d67d69635380",
+    "count": 3,
+    "bytes_each": 39101,
+    "redundant_bytes": 78202,
+    "paths": [
+      "ui/units/infopics/mc_moon_celestial_crossbows.png",
+      "ui/units/minspec_portholes/mc_aul_wh3_main_cth_inf_dragon_guard_crossbowmen_0.png",
+      "ui/units/minspec_portholes/mc_moon_celestial_crossbows.png"
+    ]
+  },
+  {
+    "sha256": "9a4d1890e0f84afe427abe1d16d84ea1fa0463614273c4e3370c9f9ad6c71888",
+    "count": 3,
+    "bytes_each": 38391,
+    "redundant_bytes": 76782,
+    "paths": [
+      "ui/units/icons/ovn_arb_elephant.png",
+      "ui/units/minspec_portholes/mc_moon_elephants.png",
+      "ui/units/minspec_portholes/ovn_arb_elephant.png"
+    ]
+  },
+  {
+    "sha256": "7e730645816a6ebee9f2514e71f219cdc6f74536e2d2411e9f7eded0adf6541f",
+    "count": 2,
+    "bytes_each": 76034,
+    "redundant_bytes": 76034,
+    "paths": [
+      "ui/portraits/portholes/no_culture/mc_tidecaller_0.png",
+      "ui/units/minspec_portholes/mc_tidecaller_human.png"
+    ]
+  },
+  {
+    "sha256": "4f6beeb2ce6301deb8c20760edabc9a537ffffec1d83e779c8ac10992b0f86ca",
+    "count": 2,
+    "bytes_each": 75758,
+    "redundant_bytes": 75758,
+    "paths": [
+      "ui/portraits/portholes/no_culture/mc_pyromancer_0.png",
+      "ui/units/minspec_portholes/mc_pyromancer_human.png"
+    ]
+  },
+  {
+    "sha256": "9f04a9e0e01c7c41d66600bcbfa689cd3771f38d490c6508ce9a2ed7e077d83a",
+    "count": 3,
+    "bytes_each": 37806,
+    "redundant_bytes": 75612,
+    "paths": [
+      "ui/units/infopics/mc_moon_jade_warriors_reskin.png",
+      "ui/units/minspec_portholes/mc_aul_wh3_main_cth_inf_jade_warriors_0.png",
+      "ui/units/minspec_portholes/mc_moon_jade_warriors_reskin.png"
+    ]
+  },
+  {
+    "sha256": "45cb19218d9d367bfda91ba56da9d7ab7f957e86a10a32160aeacabe5c36b3e5",
+    "count": 5,
+    "bytes_each": 17268,
+    "redundant_bytes": 69072,
+    "paths": [
+      "ui/portraits/units/mc_aulorians/edh_sariwa_0.png",
+      "ui/portraits/units/no_culture/edh_sariwa_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/edh_sariwa_0.png",
+      "ui/units/edh_sariwa.png",
+      "ui/units/icons/edh_sariwa.png"
+    ]
+  },
+  {
+    "sha256": "8b6a7be50e8b0e568288ad2a5ea3c327e99dba94d9c88d991cb5758d4241bfb5",
+    "count": 2,
+    "bytes_each": 69020,
+    "redundant_bytes": 69020,
+    "paths": [
+      "ui/units/infopics/mc_levy_swordsmen.png",
+      "ui/units/minspec_portholes/mc_levy_swordsmen.png"
+    ]
+  },
+  {
+    "sha256": "9504e0855f150b78a95674e0c44f04f711918d318da08f73fa73486ca8949713",
+    "count": 6,
+    "bytes_each": 13701,
+    "redundant_bytes": 68505,
+    "paths": [
+      "ui/portraits/units/mc_aulorians/mc_moonshadow_assassin_face03_0.png",
+      "ui/portraits/units/mc_aulorians/mc_moonshadow_assassin_face12_0.png",
+      "ui/portraits/units/no_culture/mc_moonshadow_assassin_face03_0.png",
+      "ui/portraits/units/no_culture/mc_moonshadow_assassin_face12_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_moonshadow_assassin_face03_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/mc_moonshadow_assassin_face12_0.png"
+    ]
+  },
+  {
+    "sha256": "dc2d2cbd4d7bc421c52ddc2447916dd9bcf5c89ef2f6cf5a27d81521775376a3",
+    "count": 2,
+    "bytes_each": 67197,
+    "redundant_bytes": 67197,
+    "paths": [
+      "ui/units/icons/mc_da_lien.png",
+      "ui/units/icons/mc_da_lien_human.png"
+    ]
+  },
+  {
+    "sha256": "8bece762d2a4148f0fee0f6ce4eb1882c1b963e9e3909411aaa7c2af2cdc3cd4",
+    "count": 2,
+    "bytes_each": 61546,
+    "redundant_bytes": 61546,
+    "paths": [
+      "ui/units/minspec_portholes/mc_aul_wh3_cp1_cth_mon_celestial_lion_summoned.png",
+      "ui/units/minspec_portholes/mc_aul_wh3_dlc24_cth_mon_celestial_lion.png"
+    ]
+  },
+  {
+    "sha256": "4eb4db73eb198e54939643d9244f2ebe9856e076999c96d9a973220b7f27e04b",
+    "count": 2,
+    "bytes_each": 60727,
+    "redundant_bytes": 60727,
+    "paths": [
+      "ui/portraits/portholes/no_culture/mc_huyen_ve_0.png",
+      "ui/units/minspec_portholes/mc_moon_warden_human.png"
+    ]
+  },
+  {
+    "sha256": "c8e075a7a8086809d647640879b19102e3438e9bd02fff452d0ee3b50dbc2442",
+    "count": 2,
+    "bytes_each": 60275,
+    "redundant_bytes": 60275,
+    "paths": [
+      "ui/units/infopics/mc_sacred_wing_captain.png",
+      "ui/units/infopics/mc_sacred_wing_captain_warhorse.png"
+    ]
+  },
+  {
+    "sha256": "60e754ea4e098161dd29a9245bd4fda7d55a0c4f265eefed86c46ce29b0058c9",
+    "count": 2,
+    "bytes_each": 60185,
+    "redundant_bytes": 60185,
+    "paths": [
+      "ui/units/minspec_portholes/mc_aul_wh3_cp1_cth_inf_iron_claw_guandao.png",
+      "ui/units/minspec_portholes/mc_aul_wh3_cp1_cth_inf_iron_claw_guandao_summoned.png"
+    ]
+  },
+  {
+    "sha256": "af8fcfa8f40570c11fa3305202f107fce15db183bf0a88e517aad2c60aef79b8",
+    "count": 3,
+    "bytes_each": 29457,
+    "redundant_bytes": 58914,
+    "paths": [
+      "ui/units/infopics/mc_moon_celestial_guard.png",
+      "ui/units/minspec_portholes/mc_aul_wh3_main_cth_inf_dragon_guard_0.png",
+      "ui/units/minspec_portholes/mc_moon_celestial_guard.png"
+    ]
+  },
+  {
+    "sha256": "818caeb116dba6d3832ef128e882c115bb13451115e0c123293c234b19fb85a5",
+    "count": 4,
+    "bytes_each": 17289,
+    "redundant_bytes": 51867,
+    "paths": [
+      "ui/portraits/faction_leaders/mc_moonshadow_assassin_0.png",
+      "ui/portraits/faction_leaders/mc_moonshadow_assassin_face08_0.png",
+      "ui/portraits/faction_leaders/mc_moonshadow_assassin_face11_0.png",
+      "ui/portraits/faction_leaders/mc_moonshadow_assassin_human_0.png"
+    ]
+  },
+  {
+    "sha256": "090d4b6326b16b1c11498fdb772029832d36f1f53e1ca871578dabe4da7c8748",
+    "count": 3,
+    "bytes_each": 25783,
+    "redundant_bytes": 51566,
+    "paths": [
+      "ui/units/infopics/mc_moon_jade_halberd.png",
+      "ui/units/minspec_portholes/mc_aul_wh3_main_cth_inf_jade_warriors_1.png",
+      "ui/units/minspec_portholes/mc_moon_jade_halberd.png"
+    ]
+  },
+  {
+    "sha256": "28665b3750b410ebb56f567eadaa5ef873de4e71e26f69ad1e65b9e062b726da",
+    "count": 2,
+    "bytes_each": 47179,
+    "redundant_bytes": 47179,
+    "paths": [
+      "ui/units/icons/mc_moonshadow_assassin_face03.png",
+      "ui/units/icons/mc_moonshadow_assassin_face12.png"
+    ]
+  },
+  {
+    "sha256": "1e68220d08af5090c09ca0e4b899dd1bd2259cf9dc96ff16a6d13b73dbbc89b8",
+    "count": 6,
+    "bytes_each": 9036,
+    "redundant_bytes": 45180,
+    "paths": [
+      "ui/battle ui/ability_icons/mc_mooncourt_lord_phase_0.png",
+      "ui/battle ui/ability_icons/mc_mooncourt_lord_phase_1.png",
+      "ui/battle ui/ability_icons/mc_mooncourt_lord_phase_2.png",
+      "ui/battle ui/ability_icons/mc_mooncourt_lord_phase_3.png",
+      "ui/battle ui/ability_icons/mc_mooncourt_lord_phase_4.png",
+      "ui/battle ui/ability_icons/wwd_summon_soul_dragon.png"
+    ]
+  },
+  {
+    "sha256": "9657f7d91acd3f88fc7bf60f4c24e9177d18fd0d0e6a9cf5239382f44e5e39d4",
+    "count": 3,
+    "bytes_each": 21799,
+    "redundant_bytes": 43598,
+    "paths": [
+      "ui/portraits/faction_leaders/mc_da_anh_0.png",
+      "ui/portraits/faction_leaders/mc_da_anh_campaign_0.png",
+      "ui/portraits/faction_leaders/mc_da_anh_human_0.png"
+    ]
+  },
+  {
+    "sha256": "eee84aa8b479d8a8cbd702625cffbc61eb91e4479a6ef715f975cdbc42f1f9c5",
+    "count": 3,
+    "bytes_each": 19172,
+    "redundant_bytes": 38344,
+    "paths": [
+      "ui/portraits/units/mc_aulorians/edh_heinrich_cb_0.png",
+      "ui/portraits/units/no_culture/edh_heinrich_cb_0.png",
+      "ui/portraits/units/wh3_main_cth_cathay/edh_heinrich_cb_0.png"
+    ]
+  },
+  {
+    "sha256": "fa6939ce008913c81440f6f56037718cc32721a7f0269047813e4ecf0a3efc07",
+    "count": 2,
+    "bytes_each": 32347,
+    "redundant_bytes": 32347,
+    "paths": [
+      "ui/portraits/units/no_culture/mc_assault_general_0.png",
+      "ui/units/icons/mc_assault_general.png"
+    ]
+  },
+  {
+    "sha256": "a381966ec9bbc69f6d4a22f8c143a3848f4002a6de1cc7c5e3547cc58c2c0f6a",
+    "count": 2,
+    "bytes_each": 29971,
+    "redundant_bytes": 29971,
+    "paths": [
+      "ui/units/icons/mc_levy_handgunners.png",
+      "ui/units/minspec_portholes/mc_levy_handgunners.png"
+    ]
+  },
+  {
+    "sha256": "ff70b51a1cda83f1befe994e479faa0615851edbafe9596192e4b13f903f00dd",
+    "count": 2,
+    "bytes_each": 25056,
+    "redundant_bytes": 25056,
+    "paths": [
+      "ui/units/minspec_portholes/mc_moon_jade_lancers.png",
+      "ui/units/minspec_portholes/mc_moon_loyalist_lancers.png"
+    ]
+  },
+  {
+    "sha256": "7f958d5a1ca220c72b53a50352bdd2954a528d72b11a5024d8857249a94c9dea",
+    "count": 4,
+    "bytes_each": 8320,
+    "redundant_bytes": 24960,
+    "paths": [
+      "terrain/battles/mc_moon_signal_ground/blm_primary_mask.dds",
+      "terrain/battles/mc_moon_signal_ground/blm_secondary_mask.dds",
+      "terrain/battles/mc_compact_defence_ground/blm_primary_mask.dds",
+      "terrain/battles/mc_compact_defence_ground/blm_secondary_mask.dds"
+    ]
+  },
+  {
+    "sha256": "02d913719360981af7f5850c8644518995152b59159aaef1951b2929b855cf57",
+    "count": 2,
+    "bytes_each": 23998,
+    "redundant_bytes": 23998,
+    "paths": [
+      "ui/portraits/units/wh3_main_cth_cathay/Luke_cth_master_engineer.png",
+      "ui/units/icons/Luke_cth_master_engineer.png"
+    ]
+  },
+  {
+    "sha256": "4f955e0809ce7fba5057146ceea4c49676f62a5be049df374142f1630f9497aa",
+    "count": 2,
+    "bytes_each": 22837,
+    "redundant_bytes": 22837,
+    "paths": [
+      "ui/portraits/faction_leaders/mc_da_lien_0.png",
+      "ui/portraits/faction_leaders/mc_da_lien_human_0.png"
+    ]
+  },
+  {
+    "sha256": "3b13a51eaa78d5ffe1303297f040433124932d58266059614e9b1339a6728137",
+    "count": 2,
+    "bytes_each": 22000,
+    "redundant_bytes": 22000,
+    "paths": [
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve/fantasy_sword/tex/fantasy_sword_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien/moon_staff/tex/moon_mask.dds"
+    ]
+  },
+  {
+    "sha256": "5417394128e475b90645d270c2603d473c9c451b20298a93ecb07c1105e35599",
+    "count": 2,
+    "bytes_each": 21595,
+    "redundant_bytes": 21595,
+    "paths": [
+      "ui/units/icons/mc_aul_wh3_cp1_cth_inf_iron_claw_guandao.png",
+      "ui/units/icons/mc_aul_wh3_cp1_cth_inf_iron_claw_guandao_summoned.png"
+    ]
+  },
+  {
+    "sha256": "1cf38f803ee17dec48a515e2a979f7f7c4aaf5420d137afa0aab54938e18045d",
+    "count": 2,
+    "bytes_each": 21481,
+    "redundant_bytes": 21481,
+    "paths": [
+      "ui/units/icons/mc_aul_wh3_cp1_cth_mon_celestial_lion_summoned.png",
+      "ui/units/icons/mc_aul_wh3_dlc24_cth_mon_celestial_lion.png"
+    ]
+  },
+  {
+    "sha256": "0dc9050106e0b31f8a0548bac54a9cd491b69765bccc1ef6b1ab2a4bcd05cc00",
+    "count": 2,
+    "bytes_each": 20681,
+    "redundant_bytes": 20681,
+    "paths": [
+      "ui/units/icons/mc_aul_wh3_main_cth_mon_terracotta_sentinel_0.png",
+      "ui/units/icons/mc_aul_wh3_twa08_cth_mon_terracotta_sentinel_0_ror.png"
+    ]
+  },
+  {
+    "sha256": "f0b588cdac9fc72a2004766ae6bd30104f23d5f0e39a9112678e9b78080ce4f2",
+    "count": 2,
+    "bytes_each": 20104,
+    "redundant_bytes": 20104,
+    "paths": [
+      "ui/units/icons/mc_crane_handgunners.png",
+      "ui/units/minspec_portholes/mc_crane_handgunners.png"
+    ]
+  },
+  {
+    "sha256": "df3d396b41dd42fcd1d47b16bfe950dc8fa5eb6687618c8f0315183d267fbfde",
+    "count": 2,
+    "bytes_each": 16670,
+    "redundant_bytes": 16670,
+    "paths": [
+      "ui/portraits/faction_leaders/mc_moonshadow_assassin_face03_0.png",
+      "ui/portraits/faction_leaders/mc_moonshadow_assassin_face12_0.png"
+    ]
+  },
+  {
+    "sha256": "41620705e029927ef16c176a78c6de66ed20871b7e411462bdb72f2e861cedbf",
+    "count": 2,
+    "bytes_each": 16248,
+    "redundant_bytes": 16248,
+    "paths": [
+      "ui/portraits/units/no_culture/mc_astral_weaver_0.png",
+      "ui/units/icons/mc_astral_weaver.png"
+    ]
+  },
+  {
+    "sha256": "e7c9fc1776b463c41a79283ccf6a96050362534315abfb73af14bbfe7fe941db",
+    "count": 2,
+    "bytes_each": 16111,
+    "redundant_bytes": 16111,
+    "paths": [
+      "ui/portraits/units/no_culture/mc_tidecaller_0.png",
+      "ui/units/icons/mc_tidecaller.png"
+    ]
+  },
+  {
+    "sha256": "15f30c09376359c6283de706e259971e02f9a3e4b0b2eec2a2efcc6641e9a4ca",
+    "count": 2,
+    "bytes_each": 14959,
+    "redundant_bytes": 14959,
+    "paths": [
+      "ui/portraits/units/no_culture/mc_pyromancer_0.png",
+      "ui/units/icons/mc_pyromancer.png"
+    ]
+  },
+  {
+    "sha256": "9bb96f170881e79e5e16421708c12d41667f575c55105e025751d49b35857b25",
+    "count": 2,
+    "bytes_each": 12928,
+    "redundant_bytes": 12928,
+    "paths": [
+      "terrain/battles/mc_moon_ritual_ground/blm_primary_mask.dds",
+      "terrain/battles/mc_moon_ritual_ground/blm_secondary_mask.dds"
+    ]
+  },
+  {
+    "sha256": "7a74e1ef4b9e5f820be9bcc3a4fbed90a593102b960cd96579baca9678ef531a",
+    "count": 3,
+    "bytes_each": 5761,
+    "redundant_bytes": 11522,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/c19473fb1c_dae_nkari_01_weighted4_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/moon_c19473fb1c_dae_nkari_01_weighted4_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_c19473fb1c_dae_nkari_01_weighted4_alpha_off.xml.material"
+    ]
+  },
+  {
+    "sha256": "4d69c25763a0c7224252c7265540aa4c69ea2a41b2ba82fb72c39076aec0efc2",
+    "count": 3,
+    "bytes_each": 4712,
+    "redundant_bytes": 9424,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/f238ada2fa_cth_alchemist_head_01_weighted4_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/moon_f238ada2fa_cth_alchemist_head_01_weighted4_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_f238ada2fa_cth_alchemist_head_01_weighted4_alpha_off.xml.material"
+    ]
+  },
+  {
+    "sha256": "d140c0607bc9778eddf64cebdec5c9ce7d8974dcbac1f9b05270699e2912caa4",
+    "count": 2,
+    "bytes_each": 8363,
+    "redundant_bytes": 8363,
+    "paths": [
+      "ui/battle ui/ability_icons/mc_huyen_ve_pha_ta.png",
+      "ui/battle ui/ability_icons/mc_v67_warding_roar.png"
+    ]
+  },
+  {
+    "sha256": "451838de90949f76e3417653a772fca600e80acecae0f2d14fec236956a284f7",
+    "count": 3,
+    "bytes_each": 4114,
+    "redundant_bytes": 8228,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/85335119f6_cth_hakutaku_eye_orn_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/moon_85335119f6_cth_hakutaku_eye_orn_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_85335119f6_cth_hakutaku_eye_orn_01_weighted4_alpha_on.xml.material"
+    ]
+  },
+  {
+    "sha256": "c619aa75a111ea1f4a42f28697ccad16153c4c634f0a2ec248a1ff227c43a132",
+    "count": 2,
+    "bytes_each": 7114,
+    "redundant_bytes": 7114,
+    "paths": [
+      "ui/battle ui/ability_icons/cth_npex_ability_admiral_death_roar.png",
+      "ui/battle ui/ability_icons/mc_af_ability_admiral_death_roar.png"
+    ]
+  },
+  {
+    "sha256": "d3483ca8416ed56c409d2439b7599b875500c7c8cba658937b7a70f398db01e2",
+    "count": 4,
+    "bytes_each": 2365,
+    "redundant_bytes": 7095,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod0_part3.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod1_part3.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod2_part3.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod3_part3.xml.material"
+    ]
+  },
+  {
+    "sha256": "029a5e7cda5f0723a03f6568e90aa69bdf616b8ce8822a86656d7f5590a1fab1",
+    "count": 4,
+    "bytes_each": 2365,
+    "redundant_bytes": 7095,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod0_part4.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod1_part4.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod2_part4.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod3_part4.xml.material"
+    ]
+  },
+  {
+    "sha256": "478031478be7bdd152ae5987ba66a29f862a4d5b0befc4ab549ba1f7d83d2b0d",
+    "count": 4,
+    "bytes_each": 2365,
+    "redundant_bytes": 7095,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_5_lod0_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_5_lod1_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_5_lod2_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_5_lod3_part0.xml.material"
+    ]
+  },
+  {
+    "sha256": "d370e7900340a19af5012bc7e06f7b8036d82d3c10905e4e070367d8e88ae12c",
+    "count": 4,
+    "bytes_each": 2361,
+    "redundant_bytes": 7083,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_ds_lod0_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_ds_lod1_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_ds_lod2_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_ds_lod3_part0.xml.material"
+    ]
+  },
+  {
+    "sha256": "0592777afb84daeff705da99681d977b8faa70ca4e57658b0055af5a39a2c708",
+    "count": 4,
+    "bytes_each": 2361,
+    "redundant_bytes": 7083,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_ds_lod0_part2.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_ds_lod1_part2.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_ds_lod2_part2.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_ds_lod3_part2.xml.material"
+    ]
+  },
+  {
+    "sha256": "b32b99aa1e03d42d95a09f36ff2e487924a31988b8f9328365ee21426ccebf5a",
+    "count": 4,
+    "bytes_each": 2359,
+    "redundant_bytes": 7077,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/ninja_knife_1_lod0_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/ninja_knife_1_lod1_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/ninja_knife_1_lod2_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/ninja_knife_1_lod3_part0.xml.material"
+    ]
+  },
+  {
+    "sha256": "6a1317508065d230bb32dc839ab2c3925cc81d2621a2ca278a867ccba2dc8adb",
+    "count": 4,
+    "bytes_each": 2359,
+    "redundant_bytes": 7077,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/ninja_knife_2_lod0_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/ninja_knife_2_lod1_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/ninja_knife_2_lod2_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/ninja_knife_2_lod3_part0.xml.material"
+    ]
+  },
+  {
+    "sha256": "ac237df4f64f133703d10cdbbd164eaf51e01957599a61745c0969a049229ea6",
+    "count": 4,
+    "bytes_each": 2348,
+    "redundant_bytes": 7044,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_2_ds_lod0_part1.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_2_ds_lod1_part1.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_2_ds_lod2_part1.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_2_ds_lod3_part1.xml.material"
+    ]
+  },
+  {
+    "sha256": "acda3c13c17c014f772cd656d3a706f8c1d8628b0bc3af54afe53cbc2c424950",
+    "count": 4,
+    "bytes_each": 2337,
+    "redundant_bytes": 7011,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod0_part1.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod1_part1.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod2_part1.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod3_part1.xml.material"
+    ]
+  },
+  {
+    "sha256": "d68712f02b18687d50674a7ec418d1cacf95fccba05a23dc77571127d89af00e",
+    "count": 4,
+    "bytes_each": 2337,
+    "redundant_bytes": 7011,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod0_part2.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod1_part2.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod2_part2.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod3_part2.xml.material"
+    ]
+  },
+  {
+    "sha256": "0fb37e01d33695d916d60f805dd3b4aefdd501976c3cb02b7e8832d23157d328",
+    "count": 4,
+    "bytes_each": 2337,
+    "redundant_bytes": 7011,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_5_lod0_part1.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_5_lod1_part1.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_5_lod2_part1.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_5_lod3_part1.xml.material"
+    ]
+  },
+  {
+    "sha256": "9ee342802aada730ec67c3f14dfa10103530c347a29e2f2c2c494827ac68779a",
+    "count": 4,
+    "bytes_each": 2337,
+    "redundant_bytes": 7011,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_5_lod0_part2.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_5_lod1_part2.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_5_lod2_part2.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_5_lod3_part2.xml.material"
+    ]
+  },
+  {
+    "sha256": "dad8f63968dc94e9b39e9412957d68acdcfc13698045d4358ec93776f954d805",
+    "count": 4,
+    "bytes_each": 2318,
+    "redundant_bytes": 6954,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod0_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod1_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod2_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_4_lod3_part0.xml.material"
+    ]
+  },
+  {
+    "sha256": "701258d87c5ae332518b7bb2f28bb1f9fdc6d2333653944cc970e1f04b2e8a2e",
+    "count": 4,
+    "bytes_each": 2318,
+    "redundant_bytes": 6954,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_5_lod0_part3.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_5_lod1_part3.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_5_lod2_part3.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_head_5_lod3_part3.xml.material"
+    ]
+  },
+  {
+    "sha256": "69cbeedb80b8832803a70255186ede619a7f04d0cf4b7208142b7b2b305e55ab",
+    "count": 4,
+    "bytes_each": 2316,
+    "redundant_bytes": 6948,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_2_ds_lod0_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_2_ds_lod1_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_2_ds_lod2_part0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_2_ds_lod3_part0.xml.material"
+    ]
+  },
+  {
+    "sha256": "955673c8504cb4f1fd9bc488d2112e13725c779d03a8fc4c18f73c1877c0ae3a",
+    "count": 4,
+    "bytes_each": 2314,
+    "redundant_bytes": 6942,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_ds_lod0_part1.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_ds_lod1_part1.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_ds_lod2_part1.xml.material",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/materials/cth_ninja_ds_lod3_part1.xml.material"
+    ]
+  },
+  {
+    "sha256": "28c1a6fca4962976db83d88d6c234be3340a63fd581ace88ce4e12e5b9cb7468",
+    "count": 3,
+    "bytes_each": 3095,
+    "redundant_bytes": 6190,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/0cedc34473_cth_celestial_general_body_01_weighted4_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/moon_0cedc34473_cth_celestial_general_body_01_weighted4_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_0cedc34473_cth_celestial_general_body_01_weighted4_alpha_off.xml.material"
+    ]
+  },
+  {
+    "sha256": "d89662a6b4bf4114374dfa95b06264a4b4518dddea7f87352778ac966d175bbf",
+    "count": 3,
+    "bytes_each": 2872,
+    "redundant_bytes": 5744,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/0a75fc1a44_cth_celestial_general_head_01_weighted4_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/moon_0a75fc1a44_cth_celestial_general_head_01_weighted4_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_0a75fc1a44_cth_celestial_general_head_01_weighted4_alpha_off.xml.material"
+    ]
+  },
+  {
+    "sha256": "3ec52c8c32cdccc9b1e45d34855075abd7837d7e8e2277232673cc551794be82",
+    "count": 3,
+    "bytes_each": 2837,
+    "redundant_bytes": 5674,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/c5e432e670_cth_crowman_head_onyx_01_weighted4_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/moon_c5e432e670_cth_crowman_head_onyx_01_weighted4_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_c5e432e670_cth_crowman_head_onyx_01_weighted4_alpha_off.xml.material"
+    ]
+  },
+  {
+    "sha256": "2bbdc4eb7f925da9d32d28ab74b26bee127635fcd85cc44dddcca5a5ee62b97f",
+    "count": 3,
+    "bytes_each": 2765,
+    "redundant_bytes": 5530,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/533f58ddb8_bst_morghur_head_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/moon_533f58ddb8_bst_morghur_head_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_533f58ddb8_bst_morghur_head_01_weighted4_alpha_on.xml.material"
+    ]
+  },
+  {
+    "sha256": "774b0a03efd3d8214a3035e7d3fb2181cd599952cfc0eee137dbc20523f57ccf",
+    "count": 3,
+    "bytes_each": 2760,
+    "redundant_bytes": 5520,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/ff2780eccb_bst_morghur_body_01_weighted4_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/moon_ff2780eccb_bst_morghur_body_01_weighted4_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_ff2780eccb_bst_morghur_body_01_weighted4_alpha_off.xml.material"
+    ]
+  },
+  {
+    "sha256": "d1944e5a887f03931668f417cba4d824c334aa6aefcd3c1b38f7fecc9296aa46",
+    "count": 3,
+    "bytes_each": 2536,
+    "redundant_bytes": 5072,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/970c0b8588_cth_hakutaku_hair_black_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/moon_970c0b8588_cth_hakutaku_hair_black_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_970c0b8588_cth_hakutaku_hair_black_01_weighted4_alpha_on.xml.material"
+    ]
+  },
+  {
+    "sha256": "5cf5eda04bc4f1264f898dd161e1cb4df6f94a010c5b36d1c3cf0711fd2c243e",
+    "count": 3,
+    "bytes_each": 2516,
+    "redundant_bytes": 5032,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/79fc01687e_cth_hakutaku_bodysuit_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/moon_79fc01687e_cth_hakutaku_bodysuit_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_79fc01687e_cth_hakutaku_bodysuit_01_weighted4_alpha_on.xml.material"
+    ]
+  },
+  {
+    "sha256": "37545ef59a4fa84238c446ee8589baa32295c6187df9e1313c019c0b91ae3e7f",
+    "count": 3,
+    "bytes_each": 2513,
+    "redundant_bytes": 5026,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/39895d64c7_cth_hakutaku_horns_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/moon_39895d64c7_cth_hakutaku_horns_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_39895d64c7_cth_hakutaku_horns_01_weighted4_alpha_on.xml.material"
+    ]
+  },
+  {
+    "sha256": "8d7003bd1af8ef88c858a503c52f733ce038312880261de7962481c26a06625f",
+    "count": 3,
+    "bytes_each": 2496,
+    "redundant_bytes": 4992,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/366c577368_cth_hakutaku_eyelashes_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/moon_366c577368_cth_hakutaku_eyelashes_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_366c577368_cth_hakutaku_eyelashes_01_weighted4_alpha_on.xml.material"
+    ]
+  },
+  {
+    "sha256": "baa4ad02e1e087bbdc048f736680fadc6c24f6a049e22f53a47886319a069d88",
+    "count": 3,
+    "bytes_each": 2488,
+    "redundant_bytes": 4976,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/45ddd505da_cth_hakutaku_belts_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/moon_45ddd505da_cth_hakutaku_belts_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_45ddd505da_cth_hakutaku_belts_01_weighted4_alpha_on.xml.material"
+    ]
+  },
+  {
+    "sha256": "5eb9804e088ee56af0ac44145fbe2b91e4520cd86046abd9ff0dbf83f32adfd5",
+    "count": 3,
+    "bytes_each": 2486,
+    "redundant_bytes": 4972,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/a30b46d6b7_cth_seals_01_submesh_2_submesh_0_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/moon_a30b46d6b7_cth_seals_01_submesh_2_submesh_0_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_a30b46d6b7_cth_seals_01_submesh_2_submesh_0_weighted4_alpha_on.xml.material"
+    ]
+  },
+  {
+    "sha256": "5f7096f8d1741a57f7d825c77ae1e1adfa7a87beeb86176e43c0c47743735ee9",
+    "count": 2,
+    "bytes_each": 4741,
+    "redundant_bytes": 4741,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/7bf37543d4_cth_astromancer_body_01_weighted4_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_7bf37543d4_cth_astromancer_body_01_weighted4_alpha_off.xml.material"
+    ]
+  },
+  {
+    "sha256": "65499aa5e64e4ace11ae58533530aa9bf033ca669750e68651bd730c0034386e",
+    "count": 2,
+    "bytes_each": 4734,
+    "redundant_bytes": 4734,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/c92385bdba_cth_alchemist_body_01_weighted4_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/moon_c92385bdba_cth_alchemist_body_01_weighted4_alpha_off.xml.material"
+    ]
+  },
+  {
+    "sha256": "21ca93fed1d031449823587cac0592df999c000eca577249ea461b2a0aa242bf",
+    "count": 2,
+    "bytes_each": 4555,
+    "redundant_bytes": 4555,
+    "paths": [
+      "animations/battle/mc_elephant_skins/mahout/14f51bd7f43a6fde.anim",
+      "animations/battle/mc_elephant_skins/mahout/4d107d435512806d.anim"
+    ]
+  },
+  {
+    "sha256": "89ce2ddf3567d96bd88016e6543d9c0da5f21960dafcbd8957cebe98cbcc7b4d",
+    "count": 2,
+    "bytes_each": 4555,
+    "redundant_bytes": 4555,
+    "paths": [
+      "animations/battle/mc_elephant_skins/mahout/34627b1bc064a144.anim",
+      "animations/battle/mc_elephant_skins/mahout/85ec007f66034c5a.anim"
+    ]
+  },
+  {
+    "sha256": "1d2c708caac5512d4fdbebd021bbb8414104e62ef07d07d4b4c3476d77c855d8",
+    "count": 8,
+    "bytes_each": 488,
+    "redundant_bytes": 3416,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/f30bf1dca8_dither.dds",
+      "variantmeshes/wh_variantmodels/mc_general_mounts/mc_assault_great_stag/tex/f30bf1dca886.dds",
+      "variantmeshes/wh_variantmodels/mc_general_mounts/mc_assault_warhorse/tex/f30bf1dca886.dds",
+      "variantmeshes/wh_variantmodels/mc_levy_swordsmen/f30bf1dca886_dither.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/f30bf1dca8_dither.dds",
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/f30bf1dca8_dither.dds",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/textures/f30bf1dca8_dither.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/f30bf1dca886_dither.dds"
+    ]
+  },
+  {
+    "sha256": "f8d7b3766f8e6b60531bb4f34695b5e03e9d8ca0dbba8a20394c9790484d1c01",
+    "count": 2,
+    "bytes_each": 3145,
+    "redundant_bytes": 3145,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_crane_handgunners/assets/aa3d1dba6a_cth_nan_gau_warrior_body_01_weighted4_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_levy_handgunners/assets/aa3d1dba6a_cth_nan_gau_warrior_body_01_weighted4_alpha_off.xml.material"
+    ]
+  },
+  {
+    "sha256": "d3d33fe7f13caf6bcc4d8aefac0b85e2fbf465b62a486f19c563bd10ca287f54",
+    "count": 2,
+    "bytes_each": 3145,
+    "redundant_bytes": 3145,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_crane_handgunners/assets/d2833f2ba7_cth_nan_gau_warrior_body_01_weighted2_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_levy_handgunners/assets/d2833f2ba7_cth_nan_gau_warrior_body_01_weighted2_alpha_off.xml.material"
+    ]
+  },
+  {
+    "sha256": "64a88169c8e8010c45469fd43050baada994e1d3514a9d6a079589196e211b2b",
+    "count": 19,
+    "bytes_each": 160,
+    "redundant_bytes": 2880,
+    "paths": [
+      "variantmeshes/wh_variantmodels/edh/heinrich_cb/tex/119ac94e_emp_karl_franz_body_01_mask.dds",
+      "variantmeshes/wh_variantmodels/edh/heinrich_cb/tex/17bcc324_emp_blazing_sun_torso_01_mask.dds",
+      "variantmeshes/wh_variantmodels/edh/heinrich_cb/tex/1e948932_emp_felix_head_01_mask.dds",
+      "variantmeshes/wh_variantmodels/edh/heinrich_cb/tex/20b7a8e3_emp_blazing_sun_head_01_mask.dds",
+      "variantmeshes/wh_variantmodels/edh/heinrich_cb/tex/3a17310e_emp_karl_franz_head_01_mask.dds",
+      "variantmeshes/wh_variantmodels/hu1e/cth/mc_huyen_ve_v2/tex/db6c21814c_cth_peasant_head_01_mask.dds",
+      "variantmeshes/wh_variantmodels/jinjing_beast/tex/jb_mask_empty.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien/vmp_neferata/tex/vmp_neferata_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien/vmp_neferata/tex/vmp_neferata_weapons_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_general_mounts/mc_assault_warhorse/tex/6f3f8527548a.dds",
+      "variantmeshes/wh_variantmodels/mc_levy_swordsmen/8e95f9e4d929_cth_peasant_sword_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_levy_swordsmen/db6c21814cb2_cth_peasant_head_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/5541dd38e3_cth_celestial_guard_halberd_2h_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/8e95f9e4d9_cth_peasant_sword_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_privy_falcons/textures/db6c21814c_cth_peasant_head_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/0b2fc70982ac_cth_celestial_guard_head_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/0e1e9af0061f_cth_celestial_guard_crossbow_2h_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/61b8c7188117_cth_celestial_guard_sword_1h_01_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_sacred_wing_captain/dda04fed59e0_cth_shugengan_head_01_mask.dds"
+    ]
+  },
+  {
+    "sha256": "c2d5202a504da7c175f185effb0e0106196b47a5a795d2187c26f6ecc7946d1f",
+    "count": 2,
+    "bytes_each": 2738,
+    "redundant_bytes": 2738,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/a9c2e9ec9b9b.xml.material",
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/f8f34596c603.xml.material"
+    ]
+  },
+  {
+    "sha256": "562aa979c86e1f3bb2bc3e5d87fe11954dc71cf453929196001960d67df391cd",
+    "count": 2,
+    "bytes_each": 2730,
+    "redundant_bytes": 2730,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/7153b65dcd71.xml.material",
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/c25b487880e5.xml.material"
+    ]
+  },
+  {
+    "sha256": "0946cc0bf1c9cd20e2a4d8fceb9930bc91042e6e1d95f0548ce1b04435d58604",
+    "count": 2,
+    "bytes_each": 2722,
+    "redundant_bytes": 2722,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/2178418a5e43.xml.material",
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/65921834a716.xml.material"
+    ]
+  },
+  {
+    "sha256": "a3a79273512ae38a22d583df93a2fb983d6b94a6126716f5ca531ca2c1cbe633",
+    "count": 2,
+    "bytes_each": 2718,
+    "redundant_bytes": 2718,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/901bb0a0793d.xml.material",
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/9b91950b5e61.xml.material"
+    ]
+  },
+  {
+    "sha256": "a2c1eb4fd2f60de9863a1cbdcca0434cc99ea7aae58079ece3e5de09643e2e3c",
+    "count": 2,
+    "bytes_each": 2714,
+    "redundant_bytes": 2714,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/1b51b8a40fca.xml.material",
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/b0010a7c175e.xml.material"
+    ]
+  },
+  {
+    "sha256": "05295cf92163904120dd9e6cbf341a78a013ee786d90cf25b76bb5ef79645d1e",
+    "count": 2,
+    "bytes_each": 2710,
+    "redundant_bytes": 2710,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_crane_handgunners/assets/ec1eb00de7_cth_nan_gau_warrior_head_01_weighted2_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_levy_handgunners/assets/ec1eb00de7_cth_nan_gau_warrior_head_01_weighted2_alpha_on.xml.material"
+    ]
+  },
+  {
+    "sha256": "07ff0896fdbcb9e212d0bcc8f4a84ed4fdb5bb0d3308f2d083fd870c23f1cb06",
+    "count": 2,
+    "bytes_each": 2710,
+    "redundant_bytes": 2710,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/47ef35ac06a0.xml.material",
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/883043591018.xml.material"
+    ]
+  },
+  {
+    "sha256": "2df49d00899bde8e4c4051190dafd4f688996dd4a280923262287f012b9d11a9",
+    "count": 2,
+    "bytes_each": 2706,
+    "redundant_bytes": 2706,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/29cf552a7f8d.xml.material",
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/7a7c2535e26c.xml.material"
+    ]
+  },
+  {
+    "sha256": "c36bedd85f8adafdb8891f65eb34c9ce854b97ec7da909aeda09758f91383a2a",
+    "count": 2,
+    "bytes_each": 2705,
+    "redundant_bytes": 2705,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_crane_handgunners/assets/4e2a9002b1_cth_nan_gau_warrior_head_01_weighted2_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_levy_handgunners/assets/4e2a9002b1_cth_nan_gau_warrior_head_01_weighted2_alpha_off.xml.material"
+    ]
+  },
+  {
+    "sha256": "e7f2fb5a83d20d58011ae892e7a3773417a5736c27562b55de6eed54d97d4fa7",
+    "count": 2,
+    "bytes_each": 2705,
+    "redundant_bytes": 2705,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_crane_handgunners/assets/e0f3a3f2f9_cth_nan_gau_warrior_head_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_levy_handgunners/assets/e0f3a3f2f9_cth_nan_gau_warrior_head_01_weighted4_alpha_on.xml.material"
+    ]
+  },
+  {
+    "sha256": "064bd3212112a0a2ea307007abeb9c63bdbd41e3b18ee6c7015c7dd28d841934",
+    "count": 2,
+    "bytes_each": 2705,
+    "redundant_bytes": 2705,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_crane_handgunners/assets/e5bb5eb7b1_cth_nan_gau_warrior_head_01_weighted4_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_levy_handgunners/assets/e5bb5eb7b1_cth_nan_gau_warrior_head_01_weighted4_alpha_off.xml.material"
+    ]
+  },
+  {
+    "sha256": "2de1e4a3dc403e5e27252e7f08a60964b9edac256f823bc61c63b70d30ff80f5",
+    "count": 2,
+    "bytes_each": 2682,
+    "redundant_bytes": 2682,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_crane_handgunners/assets/23762d4aa8_cth_nan_gau_warrior_weapons_01_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_levy_handgunners/assets/23762d4aa8_cth_nan_gau_warrior_weapons_01_alpha_off.xml.material"
+    ]
+  },
+  {
+    "sha256": "a0ad1c39f939bf7ab145d326c5081b1cc487e6d034f7e3bf27166b867a700cec",
+    "count": 2,
+    "bytes_each": 2675,
+    "redundant_bytes": 2675,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/1e530bbbf266.xml.material",
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/ca4596ff8c71.xml.material"
+    ]
+  },
+  {
+    "sha256": "73e4cce73fee4b7f82752f1a93c5bb080e6acf9e2d85ee5944b29342fca16313",
+    "count": 2,
+    "bytes_each": 2649,
+    "redundant_bytes": 2649,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/193cd9d5c0d4.xml.material",
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/1d738be02708.xml.material"
+    ]
+  },
+  {
+    "sha256": "81b72ac3daa8828f393cd17673ac84f6fe4ebe7b93a095c39294c9c0a98a7092",
+    "count": 2,
+    "bytes_each": 2644,
+    "redundant_bytes": 2644,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/ad62df2468_cth_celestial_guard_body_01_subm_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/moon_ad62df2468_cth_celestial_guard_body_01_subm_weighted4_alpha_on.xml.material"
+    ]
+  },
+  {
+    "sha256": "10b5c23646aff58a23b59f3e1570de0319701b40f8b8c76fa9f4863e66176c13",
+    "count": 2,
+    "bytes_each": 2642,
+    "redundant_bytes": 2642,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/0c707493313e.xml.material",
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/41a4695fa376.xml.material"
+    ]
+  },
+  {
+    "sha256": "f87c48320458e03581d7eb786186b8aa67ef1d1401355a3c5f8e4885c05d5a53",
+    "count": 2,
+    "bytes_each": 2642,
+    "redundant_bytes": 2642,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/637d3e78fba7.xml.material",
+      "variantmeshes/wh_variantmodels/mc_master_engineer/materials/fc109c0e5495.xml.material"
+    ]
+  },
+  {
+    "sha256": "db25cc6c7eec04b828903de92350748336d0d4b19fece8ac5a313732885f612e",
+    "count": 2,
+    "bytes_each": 2632,
+    "redundant_bytes": 2632,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_crane_handgunners/assets/206ec12b33_cth_peasant_sword_01_alpha_off.xml.material",
+      "variantmeshes/wh_variantmodels/mc_levy_handgunners/assets/206ec12b33_cth_peasant_sword_01_alpha_off.xml.material"
+    ]
+  },
+  {
+    "sha256": "cbbbb49f453ae55a033142372dbd91b74e58164e163ea3fd6604816a1d961312",
+    "count": 2,
+    "bytes_each": 2570,
+    "redundant_bytes": 2570,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/2559b8ee6d_cth_hakutaku_diviner_low_res_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_2559b8ee6d_cth_hakutaku_diviner_low_res_01_weighted4_alpha_on.xml.material"
+    ]
+  },
+  {
+    "sha256": "a0284f2cc123fba7f5f9254f296ab0dfddd404c9b75db2a9f96d5dcb535f7611",
+    "count": 2,
+    "bytes_each": 2529,
+    "redundant_bytes": 2529,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/359e8184c1_cth_hakutaku_stockings_01_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_359e8184c1_cth_hakutaku_stockings_01_weighted4_alpha_on.xml.material"
+    ]
+  },
+  {
+    "sha256": "b4c30bfbe828355c2af5422bc3fc69925ae993cd4f00d87845de0d2298469a4b",
+    "count": 2,
+    "bytes_each": 2478,
+    "redundant_bytes": 2478,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/1c97f6caa1_cth_knot_01_1_weighted4_alpha_on.xml.material",
+      "variantmeshes/wh_variantmodels/mc_moon_casters/materials/tide_1c97f6caa1_cth_knot_01_1_weighted4_alpha_on.xml.material"
+    ]
+  },
+  {
+    "sha256": "40521025154d04af7145e230ba07469b78e355c08fd1f5ac16d215958912b4a3",
+    "count": 3,
+    "bytes_each": 916,
+    "redundant_bytes": 1832,
+    "paths": [
+      "vfx/mc_aulor_dl_takeoff_shock_ink/motion/silver_edge_0.anim",
+      "vfx/mc_aulor_dl_takeoff_shock_ink/motion/silver_edge_2.anim",
+      "vfx/mc_aulor_dl_takeoff_shock_ink/motion/silver_edge_4.anim"
+    ]
+  },
+  {
+    "sha256": "5e94b88996c6971723d2a2ce6dabc8dcf91191e5dd4c071bd8a4f0f9ffe43c32",
+    "count": 3,
+    "bytes_each": 916,
+    "redundant_bytes": 1832,
+    "paths": [
+      "vfx/mc_aulor_dl_takeoff_shock_ink/motion/silver_edge_1.anim",
+      "vfx/mc_aulor_dl_takeoff_shock_ink/motion/silver_edge_3.anim",
+      "vfx/mc_aulor_dl_takeoff_shock_ink/motion/silver_edge_5.anim"
+    ]
+  },
+  {
+    "sha256": "30fe5223ba0ef54be105606fd15d2aa9642b6bd65150e169f5d746bf7864bf50",
+    "count": 7,
+    "bytes_each": 176,
+    "redundant_bytes": 1056,
+    "paths": [
+      "variantmeshes/wh_variantmodels/edh/sariwa/tex/edh_sariwa_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_elephant_skins/tex/flat_orange_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/dao_p00_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/dao_p01_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/dao_p02_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/dao_p03_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_moon_jade_reskin/tex/dao_p04_normal.dds"
+    ]
+  },
+  {
+    "sha256": "07e5ef4e065621c8c76e8094d800257ab555961d3986d5417369917cadcb4239",
+    "count": 7,
+    "bytes_each": 176,
+    "redundant_bytes": 1056,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/body_p10_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/body_p11_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/body_p14_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/body_p16_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/body_p23_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/body_p24_normal.dds",
+      "variantmeshes/wh_variantmodels/mc_da_lien_v40/tex/body_p25_normal.dds"
+    ]
+  },
+  {
+    "sha256": "426b653151333ea2a4e4dbd39926d09655df4afa2db866146af1433648eeefb3",
+    "count": 5,
+    "bytes_each": 252,
+    "redundant_bytes": 1008,
+    "paths": [
+      "variantmeshes/variantmeshdefinitions/mc_moonshadow_assassin.variantmeshdefinition",
+      "variantmeshes/variantmeshdefinitions/mc_moonshadow_assassin_face03.variantmeshdefinition",
+      "variantmeshes/variantmeshdefinitions/mc_moonshadow_assassin_face08.variantmeshdefinition",
+      "variantmeshes/variantmeshdefinitions/mc_moonshadow_assassin_face11.variantmeshdefinition",
+      "variantmeshes/variantmeshdefinitions/mc_moonshadow_assassin_face12.variantmeshdefinition"
+    ]
+  },
+  {
+    "sha256": "d31117567324602b1b24af4fdb5c0dd3db58fa5b68a0f44256dd7d3213728504",
+    "count": 2,
+    "bytes_each": 883,
+    "redundant_bytes": 883,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_moon_elephants/assets/b76b9d8d5a_arb_archer_skirt.wsmodel",
+      "variantmeshes/wh_variantmodels/mc_moon_elephants/assets/f4d7b6265e_arb_archer_skirt_alt.wsmodel"
+    ]
+  },
+  {
+    "sha256": "d5df42626b1b7b7ae39464ef5d649722ed93a74c21377d349cd80517b6a34893",
+    "count": 6,
+    "bytes_each": 176,
+    "redundant_bytes": 880,
+    "paths": [
+      "variantmeshes/mc_v67/sky/tex/cth_celestial_lion_accessories_01_mask.dds",
+      "variantmeshes/mc_v67/sky/tex/cth_celestial_lion_body_01_mask.dds",
+      "variantmeshes/mc_v67/sky/tex/cth_celestial_lion_wings_01_mask.dds",
+      "variantmeshes/wh_variantmodels/edh/sariwa/tex/edh_sariwa_body_mask.dds",
+      "variantmeshes/wh_variantmodels/edh/sariwa/tex/edh_sariwa_mask.dds",
+      "variantmeshes/wh_variantmodels/jade_sea_sailor/tex/jade_sea_sailor_body_01_mask.dds"
+    ]
+  },
+  {
+    "sha256": "6154e1f52e98128e735348ae457c978e8c813f0b032ee09d3c0bf7504e72e3c4",
+    "count": 4,
+    "bytes_each": 172,
+    "redundant_bytes": 516,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_compact_thieu_uy/tex/02c7400e7d_default_black.dds",
+      "variantmeshes/wh_variantmodels/mc_general_mounts/mc_assault_great_stag/tex/02c7400e7d75.dds",
+      "variantmeshes/wh_variantmodels/mc_mooncourt_lord/assets/02c7400e7d_default_black.dds",
+      "variantmeshes/wh_variantmodels/mc_moonveil_adept/assets/02c7400e7d_default_black.dds"
+    ]
+  },
+  {
+    "sha256": "38dccb7cbbd2a868793da5f31d658e9295e0b74f7b95a17c4e280750455fa90c",
+    "count": 2,
+    "bytes_each": 246,
+    "redundant_bytes": 246,
+    "paths": [
+      "variantmeshes/variantmeshdefinitions/mc_da_anh.variantmeshdefinition",
+      "variantmeshes/variantmeshdefinitions/mc_da_anh_campaign.variantmeshdefinition"
+    ]
+  },
+  {
+    "sha256": "770d796d1b084524ff72b954b5edb592c39f48b5413f5a220f1089828ccc591b",
+    "count": 2,
+    "bytes_each": 196,
+    "redundant_bytes": 196,
+    "paths": [
+      "variantmeshes/wh_variantmodels/mc_elephant_skins/tex/fixed_colour_mask.dds",
+      "variantmeshes/wh_variantmodels/mc_ironclad_v42/tex/fixed_colour_mask.dds"
+    ]
+  },
+  {
+    "sha256": "dc02f258bfa01bc7ac5c5d6fd204b9e31f1c9cd79fd344408ebb7180f02b6a19",
+    "count": 2,
+    "bytes_each": 171,
+    "redundant_bytes": 171,
+    "paths": [
+      "animations/mc_aulorian_lien_swords/battle_v2/down_b.snd.meta",
+      "animations/mc_aulorian_lien_swords/battle_v2/down_f.snd.meta"
+    ]
+  },
+  {
+    "sha256": "7c35332c94eb0fd4e53e86104dac793d347db475584a125d1f119d773d966cfd",
+    "count": 2,
+    "bytes_each": 162,
+    "redundant_bytes": 162,
+    "paths": [
+      "animations/mc_aulorian_lien_swords/battle_v2/knockback_b.snd.meta",
+      "animations/mc_aulorian_lien_swords/battle_v2/knockback_f.snd.meta"
+    ]
+  },
+  {
+    "sha256": "187743008e122b51788bc09f30d6acce3d6727c7a95817f4ce012b5f3ce0fe02",
+    "count": 2,
+    "bytes_each": 161,
+    "redundant_bytes": 161,
+    "paths": [
+      "animations/mc_aulorian_lien_swords/battle_v2/rise_down.snd.meta",
+      "animations/mc_aulorian_lien_swords/battle_v2/rise_up.snd.meta"
+    ]
+  },
+  {
+    "sha256": "042b43360c49f3a5b476049da879c982d35570797246438d466e63ea6586aee4",
+    "count": 2,
+    "bytes_each": 145,
+    "redundant_bytes": 145,
+    "paths": [
+      "terrain/battles/mc_moon_signal_ground/battle_locations_map.xml",
+      "terrain/battles/mc_compact_defence_ground/battle_locations_map.xml"
+    ]
+  },
+  {
+    "sha256": "d86e8112f3c4c4442126f8e9f44f16867da487f29052bf91b810457db34209a4",
+    "count": 6,
+    "bytes_each": 8,
+    "redundant_bytes": 40,
+    "paths": [
+      "animations/battle/mount/elephant01/elephant01_base/idles/elephant01_combat_idle_02.anm.meta",
+      "animations/battle/mount/elephant01/elephant01_base/idles/elephant01_combat_idle_04.anm.meta",
+      "animations/battle/mount/elephant01/elephant01_base/locomotion/elephant01_charge_03.anm.meta",
+      "animations/battle/mount/elephant01/elephant01_base/locomotion/elephant01_charge_04.anm.meta",
+      "animations/battle/mount/elephant01/elephant01_base/locomotion/elephant01_run_03.anm.meta",
+      "animations/battle/mount/elephant01/elephant01_base/special_ability/special_ability_roar/elephant01_roar_01.anm.meta"
+    ]
+  },
+  {
+    "sha256": "c5ee226254613279f7d60962c728d57f4e4715f743a750f5882f899468264caa",
+    "count": 2,
+    "bytes_each": 26,
+    "redundant_bytes": 26,
+    "paths": [
+      "terrain/battles/mc_moon_signal_ground/battle_locations_map.bin",
+      "terrain/battles/mc_compact_defence_ground/battle_locations_map.bin"
+    ]
+  },
+  {
+    "sha256": "d7ab9d8aabda1ddb27bea2a6d4f9f046e1dab674ba8e916fb42dc0ae830e07b6",
+    "count": 2,
+    "bytes_each": 12,
+    "redundant_bytes": 12,
+    "paths": [
+      "terrain/battles/mc_moon_signal_ground/tile_map.index",
+      "terrain/battles/mc_compact_defence_ground/tile_map.index"
+    ]
+  }
+]
