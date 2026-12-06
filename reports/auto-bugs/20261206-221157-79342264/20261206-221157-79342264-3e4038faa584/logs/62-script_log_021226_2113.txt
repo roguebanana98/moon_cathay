@@ -1,0 +1,200 @@
+
+creating logfile script_log_021226_2113.txt
+
+[out] <0.0s>     battle_scripted.lua loaded: a new battle is being initialised
+[out] <0.0s>     
+*************************************************************************************************************
+*************************************************************************************************************
+[out] <38.7s>    lib_header.lua :: script libraries reloaded in battle configuration
+[out] <38.7s>    	loading took 0.070999145507813s
+[out] <38.7s>    	Lua version is Lua 5.1
+[out] <38.7s>    
+<38.7s><100ms> battle_manager created, script path of battle script is script\battle\quest_battles\karl_franz\first_battle\battle_script.lua
+<38.7s><100ms> battle_manager: constructed 25 script_unit objects
+<38.7s><100ms> alliance 1 army 1:
+<38.7s><100ms> 	sunits_generated_1_1_main created with 10 units
+<38.7s><100ms> alliance 2 army 1:
+<38.7s><100ms> 	sunits_generated_2_1_main created with 10 units
+<38.7s><100ms> alliance 2 army 2:
+<38.7s><100ms> 	sunits_generated_2_2_main created with 5 units
+[help_pages] <38.7s>    
+[help_pages] <38.7s>    
+[help_pages] <38.7s>    
+[help_pages] <38.7s>    *** help page system initialising ***
+[help_pages] <38.7s>    
+[help_pages] <38.7s>    
+[help_pages] <38.7s>    ***
+[help_pages] <38.7s>    *** setup_battle_help_pages() called
+[help_pages] <38.7s>    ***
+[ui] <38.7s>    *** output_uicomponent_on_click() called ***
+<38.7s><100ms> 
+<38.7s><100ms> ****************************
+<38.7s><100ms> Loading Mods
+<38.7s><100ms> 	Loading mod file [script\_lib\mod\!glib_init.lua]
+<38.7s><100ms> 		MCT.Init
+<38.7s><100ms> 		Done loading mods!
+<38.7s><100ms> 	Mod [script\_lib\mod\!glib_init.lua] loaded successfully
+<38.7s><100ms> 	Loading mod file [script\_lib\mod\debugging_helpers.lua]
+<38.7s><100ms> 		qa_console.lua loaded
+<38.7s><100ms> 	Mod [script\_lib\mod\debugging_helpers.lua] loaded successfully
+<38.7s><100ms> 	Loading mod file [script\_lib\mod\mixer_lib.lua]
+<38.7s><100ms> 	Mod [script\_lib\mod\mixer_lib.lua] loaded successfully
+<38.7s><100ms> 	Loading mod file [script\_lib\mod\mixer_lib_campaign.lua]
+<38.7s><100ms> 	Mod [script\_lib\mod\mixer_lib_campaign.lua] loaded successfully
+<38.7s><100ms> 	Loading mod file [script\_lib\mod\mixer_lib_frontend.lua]
+<38.7s><100ms> 	Mod [script\_lib\mod\mixer_lib_frontend.lua] loaded successfully
+<38.7s><100ms> 	Loading mod file [script\_lib\mod\qa_console.lua]
+<38.7s><100ms> 		qa_console.lua loaded
+<38.8s><100ms> 	Mod [script\_lib\mod\qa_console.lua] loaded successfully
+<38.8s><100ms> 	Loading mod file [script\_lib\mod\test_script_here.lua]
+<38.8s><100ms> 		
+<38.8s><100ms> 		*** test_script_here.lua loaded - if you want to add test scripts to campaign, battle or the frontend, see the lua file working_data\script\_lib\mod\test_script_here.lua ***
+<38.8s><100ms> 		
+<38.8s><100ms> 	Mod [script\_lib\mod\test_script_here.lua] loaded successfully
+<38.8s><100ms> ****************************
+<38.8s><100ms> 
+<38.8s><100ms> Saved profiles table is table: 0000000166BDD270
+<38.8s><100ms> Saved profiles string is {
+}
+<38.8s><100ms> ==============================
+<38.8s><100ms> ==============================
+<38.8s><100ms> == generated_battle created ==
+<38.8s><100ms> ==============================
+<38.8s><100ms> ==============================
+<38.8s><100ms>  
+<38.8s><100ms> Armies report:
+<38.8s><100ms> 	Alliance 1 of 2
+<38.8s><100ms> 		Army 1 of 1
+<38.8s><100ms> 			generated_army_1:1:1 contains 10 units
+<38.8s><100ms> 				1: [1001] wh_main_emp_cha_karl_franz_0 at position [-70.923599243164, 62.309181213379, 8.2848672866821]
+<38.8s><100ms> 				2: [1002] wh_main_emp_inf_halberdiers at position [-98.947021484375, 59.82918548584, -40.908813476563]
+<38.8s><100ms> 				3: [1003] wh_main_emp_inf_spearmen_0 at position [-91.779205322266, 57.232456207275, 60.919219970703]
+<38.8s><100ms> 				4: [1004] wh_main_emp_inf_spearmen_0 at position [-70.370269775391, 58.917457580566, -52.213306427002]
+<38.8s><100ms> 				5: [1005] wh_main_emp_inf_swordsmen at position [-97.049743652344, 60.288471221924, -13.95551109314]
+<38.8s><100ms> 				6: [1006] wh_main_emp_inf_swordsmen at position [-95.36311340332, 60.280662536621, 10.005200386047]
+<38.8s><100ms> 				7: [1007] wh_main_emp_inf_swordsmen at position [-93.676498413086, 59.497058868408, 33.965915679932]
+<38.8s><100ms> 				8: [1008] wh_main_emp_inf_crossbowmen at position [-70.279182434082, 62.177272796631, -8.967978477478]
+<38.8s><100ms> 				9: [1009] wh_main_emp_inf_handgunners at position [-67.878944396973, 62.046432495117, 29.866798400879]
+<38.8s><100ms> 				10: [1010] wh_main_emp_cav_reiksguard at position [-71.267036437988, 58.802814483643, -109.3198928833]
+<38.8s><100ms> 	Alliance 2 of 2
+<38.8s><100ms> 		Army 1 of 2
+<38.8s><100ms> 			generated_army_2:1:1 contains 10 units
+<38.8s><100ms> 				1: [1011] wh_main_emp_cha_general_0 at position [-71.637062072754, 49.298118591309, -295.65762329102]
+<38.8s><100ms> 				2: [1012] wh_main_emp_inf_spearmen_0 at position [-74.258407592773, 49.130966186523, -284.76867675781]
+<38.8s><100ms> 				3: [1013] wh_main_emp_inf_spearmen_0 at position [-77.60538482666, 48.928001403809, -270.86587524414]
+<38.8s><100ms> 				4: [1014] wh_main_emp_inf_spearmen_0 at position [-85.304740905762, 48.582973480225, -258.82440185547]
+<38.8s><100ms> 				5: [1015] wh_main_emp_inf_swordsmen at position [-92.179374694824, 48.240482330322, -248.14598083496]
+<38.8s><100ms> 				6: [1016] wh_main_emp_inf_swordsmen at position [-99.920097351074, 47.804988861084, -236.12219238281]
+<38.8s><100ms> 				7: [1017] wh_main_emp_inf_crossbowmen at position [-106.97002410889, 46.955017089844, -225.1960144043]
+<38.8s><100ms> 				8: [1018] wh_main_emp_art_helstorm_rocket_battery at position [-112.04544067383, 46.792667388916, -217.28775024414]
+<38.8s><100ms> 				9: [1019] wh_main_emp_art_mortar at position [-116.80895996094, 46.922737121582, -209.88850402832]
+<38.8s><100ms> 				10: [1020] wh_main_emp_art_mortar at position [-121.13943481445, 46.88493347168, -203.16191101074]
+<38.8s><100ms> 		Army 2 of 2
+<38.8s><100ms> 			generated_army_2:2:1 contains 5 units
+<38.8s><100ms> 				1: [1021] wh_main_emp_cha_general_0 at position [0, 62.437103271484, 0]
+<38.8s><100ms> 				2: [1022] wh_main_emp_inf_spearmen_0 at position [0, 62.679756164551, -3.1999998092651]
+<38.8s><100ms> 				3: [1023] wh_main_emp_inf_spearmen_0 at position [0, 62.679756164551, -3.1999998092651]
+<38.8s><100ms> 				4: [1024] wh_main_emp_inf_swordsmen at position [0, 62.679756164551, -3.1999998092651]
+<38.8s><100ms> 				5: [1025] wh_main_emp_cav_pistoliers_1 at position [-1.0239059925079, 62.755561828613, -4.3121857643127]
+<38.8s><100ms> ==============================
+<38.8s><100ms> generated_army_1:1:1: are_unit_types_in_army() found matching type wh_main_emp_cha_karl_franz_0
+********************
+SCRIPT ERROR, timestamp <38.8s>
+generated_army_2:1:1 ERROR: rout_over_time_on_message() called but supplied period [nil] is not a number
+
+
+stack traceback:
+	[string "script\_lib\lib_battle_manager.lua"]:186: in function 'script_error'
+	[string "script\_lib\lib_generated_battle.lua"]:3315: in function 'rout_over_time_on_message'
+	[string "script/battle/quest_battles/karl_franz/first_battle/battle_script.lua"]:53: in main chunk
+********************
+<38.8s><100ms> generated_army_2:2:1 is being prevented from reinforcing
+[ui] <38.8s>    Panel opened finish_deployment
+[ui] <38.8s>    Panel closed winds_of_magic_gambler
+<38.8s><200ms> 	Battle is now entering phase: Startup
+<38.9s><300ms> 	Battle is now entering phase: PrebattleWeather
+<39.0s><500ms> 	Battle is now entering phase: PrebattleCinematic
+<39.1s><700ms> 	Battle is now entering phase: Deployment
+<39.1s><700ms> Starting deployment.
+<39.1s><700ms> generated_battle: start_generated_cutscene(): Beginning cutscene generation.
+<39.1s><700ms> element_0= nil,nil,gc_medium_absolute_bloodpine_church_01_to_absolute_bloodpine_church_02,6000,false
+<39.1s><700ms> generated_battle: enqueue_cutscene_elements(): element_0- Will not Wait for VO
+<39.1s><700ms> element_1= battle_sound_effect (000000010E36E080),wh_main_qb_emp_karl_franz_intro_battle_of_bloodpine_woods_pt_01,nil,6000,nil
+<39.1s><700ms> element_2= battle_sound_effect (00000000007FCD00),wh_main_qb_emp_karl_franz_intro_battle_of_bloodpine_woods_pt_02,gc_orbit_90_medium_commander_front_close_low_01,4000,false
+<39.1s><700ms> element_3= battle_sound_effect (0000000115897040),wh_main_qb_emp_karl_franz_intro_battle_of_bloodpine_woods_pt_03,nil,4000,nil
+<39.1s><700ms> element_4= battle_sound_effect (000000011D46A140),wh_main_qb_emp_karl_franz_intro_battle_of_bloodpine_woods_pt_04,gc_medium_absolute_bloodpine_road_01_to_absolute_bloodpine_road_02,4000,false
+<39.1s><700ms> element_5= battle_sound_effect (000000010FD822D0),wh_main_qb_emp_karl_franz_intro_battle_of_bloodpine_woods_pt_05,qb_final_position_bloodpine,4000,false
+<39.1s><700ms> generated_battle: enqueue_cutscene_elements(): Queued up all actions. Starting cutscene.
+<39.1s><700ms> Starting cutscene generated_cutscene_intro
+<39.1s><700ms> @steal_input_focus() is stealing input focus (not adding to restore list)
+<39.1s><700ms> ::: changing battle speed to 1
+<39.1s><700ms> generated_battle: enqueue_cutscene_elements(): element_0- Playing Camera: gc_medium_absolute_bloodpine_church_01_to_absolute_bloodpine_church_02.battle_speech_camera
+<39.2s><800ms> generated_battle:set_objective_on_message() now adding objective wh_main_qb_emp_karl_franz_intro_main_objective
+<45.2s><6800ms> generated_battle: enqueue_cutscene_elements(): element_1- Playing Speech as VO : battle_sound_effect (000000010E36E080)
+<45.2s><6800ms> generated_battle: enqueue_cutscene_elements(): element_1- Showing subtitle: wh_main_qb_emp_karl_franz_intro_battle_of_bloodpine_woods_pt_01
+<45.8s><7400ms> generated_battle: enqueue_cutscene_elements(): element_1- Setting Wait for VO
+<52.7s><14300ms> generated_battle: enqueue_cutscene_elements(): element_2- Playing Speech as VO : battle_sound_effect (00000000007FCD00)
+<52.7s><14300ms> generated_battle: enqueue_cutscene_elements(): element_2- Showing subtitle: wh_main_qb_emp_karl_franz_intro_battle_of_bloodpine_woods_pt_02
+<52.7s><14300ms> generated_battle: enqueue_cutscene_elements(): element_2- Playing Camera: gc_orbit_90_medium_commander_front_close_low_01.battle_speech_camera
+<53.3s><14900ms> generated_battle: enqueue_cutscene_elements(): element_2- Setting Wait for VO
+<62.7s><24300ms> generated_battle: enqueue_cutscene_elements(): element_3- Playing Speech as VO : battle_sound_effect (0000000115897040)
+<62.7s><24300ms> generated_battle: enqueue_cutscene_elements(): element_3- Showing subtitle: wh_main_qb_emp_karl_franz_intro_battle_of_bloodpine_woods_pt_03
+<63.3s><24900ms> generated_battle: enqueue_cutscene_elements(): element_3- Setting Wait for VO
+<75.2s><36800ms> generated_battle: enqueue_cutscene_elements(): element_4- Playing Speech as VO : battle_sound_effect (000000011D46A140)
+<75.2s><36800ms> generated_battle: enqueue_cutscene_elements(): element_4- Showing subtitle: wh_main_qb_emp_karl_franz_intro_battle_of_bloodpine_woods_pt_04
+<75.2s><36800ms> generated_battle: enqueue_cutscene_elements(): element_4- Playing Camera: gc_medium_absolute_bloodpine_road_01_to_absolute_bloodpine_road_02.battle_speech_camera
+<75.8s><37400ms> generated_battle: enqueue_cutscene_elements(): element_4- Setting Wait for VO
+<93.2s><54800ms> generated_battle: enqueue_cutscene_elements(): element_5- Playing Speech as VO : battle_sound_effect (000000010FD822D0)
+<93.2s><54800ms> generated_battle: enqueue_cutscene_elements(): element_5- Showing subtitle: wh_main_qb_emp_karl_franz_intro_battle_of_bloodpine_woods_pt_05
+<93.2s><54800ms> generated_battle: enqueue_cutscene_elements(): element_5- Playing Camera: qb_final_position_bloodpine.battle_speech_camera
+<93.8s><55400ms> generated_battle: enqueue_cutscene_elements(): element_5- Setting Wait for VO
+<107.2s><68800ms> generated_battle: enqueue_cutscene_elements(): No more fragments to play. Ending cutscene.
+<107.2s><68800ms> generated_battle: end_cutscene(): Finishing Cutscene as it's played all elements.
+<107.2s><68800ms> generated_battle: skip_generated_cutscene_cameras(): Skipping Cameras
+<107.2s><68800ms> generated_battle:skip_generated_cutscene_cameras(): Skipping Outro Camera
+<107.2s><68800ms> generated_battle: end_cutscene(): Ending Cutscene
+<107.2s><68800ms> @steal_input_focus() is releasing input focus (not adding to restore list)
+<107.2s><68800ms> Ending cutscene generated_cutscene_intro
+<107.2s><68800ms> Cutscene generated_cutscene_intro was 40000ms longer than specified due to waiting for VO to complete.
+<107.3s><68900ms> restoring ui hiding:
+<107.3s><68900ms> end of ui hiding restoration
+[ui] <123.8s>   
+[ui] <123.8s>   uicomponent root
+[ui] <123.8s>   	path from root:	root
+[ui] <123.8s>   	position on screen: [0, 0], size: [2286, 1127], state: [NewState], visible: [true], priority: [0], interactive: [true]
+[ui] <123.8s>   
+[ui] <124.7s>   
+[ui] <124.7s>   uicomponent button_cheat_sheet
+[ui] <124.7s>   	path from root:	root > esc_menu > main > menu_left > menu_buttons > frame_options > button_cheat_sheet
+[ui] <124.7s>   	position on screen: [178, 459], size: [100, 96], state: [selected], visible: [true], priority: [100], interactive: [true]
+[ui] <124.7s>   
+[ui] <124.7s>   Panel closed finish_deployment
+[ui] <124.7s>   Panel opened esc_menu
+[ui] <126.9s>   
+[ui] <126.9s>   uicomponent button_concede
+[ui] <126.9s>   	path from root:	root > esc_menu > main > menu_left > menu_buttons > holder_resume_concede > frame_concede > button_concede
+[ui] <126.9s>   	position on screen: [18, 366], size: [186, 100], state: [hover], visible: [false], priority: [100], interactive: [true]
+[ui] <126.9s>   
+[ui] <127.8s>   Panel closed esc_menu
+[ui] <127.8s>   Panel opened finish_deployment
+[ui] <127.8s>   
+[ui] <127.8s>   uicomponent button_tick
+[ui] <127.8s>   	path from root:	dialogue_box > both_group > button_tick
+[ui] <127.8s>   	position on screen: [904, 607], size: [56, 56], state: [down_off], visible: [false], priority: [250], interactive: [true]
+[ui] <127.8s>   
+<127.9s><89500ms> 	Battle is now entering phase: Complete
+[ui] <127.9s>   Panel opened in_battle_results_popup
+[ui] <130.3s>   Panel closed in_battle_results_popup
+[ui] <130.3s>   
+[ui] <130.3s>   uicomponent button_dismiss_results
+[ui] <130.3s>   	path from root:	in_battle_results_popup > background > button_background > button_parent > button_dismiss_results
+[ui] <130.3s>   	position on screen: [794, 599], size: [339, 52], state: [down], visible: [false], priority: [60], interactive: [true]
+[ui] <130.3s>   
+<131.1s><92600ms> 
+<131.1s><92600ms> ********************************************************************************
+<131.1s><92600ms> event has occurred:: UIDestroyed
+<131.1s><92600ms> ********************************************************************************
+<131.1s><92600ms> ********************************************************************************
+<131.1s><92600ms> 
+
+*** clear_battle_event_callbacks() called, 24 callbacks cleared ***
