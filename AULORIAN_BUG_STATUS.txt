@@ -1974,3 +1974,16 @@ Change: D5/D6 diagnostic tracing REMOVED (copy kept build/browser-unitlist-probe
 Watcher: each probe run is appended here automatically as an AUTO TEST REPORT of kind BROWSER_PROBE with every result line.
 Verified offline only: Lua51 fixture tools/tests/aulorian-qa-runtime-r7-browser-probe.lua PASS, 36 PS5.1 watcher checks PASS, 57 Lua51 syntax checks on pack scripts. NOT engine-verified; BROWSER-CARD-001 remains OPEN.
 TEST MACHINE: the Workshop copy is still the OLD pack (e9c1a6f2...). Get the new pack onto the test machine (copy or Workshop re-upload), pull Git, run Start-Aulorian-Test.cmd BEFORE the game, open Long Vi Building Browser twice in a Moon campaign, exit normally, push this file. Steps: docs/BUILDING-BROWSER-UNITLIST-PROBE-DEC06.md.
+
+=== RELEASE R7 | 2026-12-06T11:07:56.1145690Z ===
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack | 3458210296 bytes | SHA256 cea1bb1cb00268a10ceae7843c45b14df731e6f8b3898b8375b24e1a71f3b943
+Da sua / thay doi:
+  - BROWSER-CARD-001: them probe chi doc [MC_BROWSER_PROBE] de do UnitList cua Building Browser (CHUA sua loi thieu the unit)
+  - Go chan doan D5/D6 cu; giu nguyen guard CAM-001
+Can test:
+  - [BROWSER-CARD-001] Vao campaign Moon, chon Long Vi, mo Building Browser, doi 2 giay, dong, mo lai lan nua | Mong doi: Trong AULORIAN_BUG_STATUS.txt co ban ghi BROWSER_PROBE (the unit van co the thieu - day la ban chan doan). Ghi FAIL neu tooltip/hover hong hon truoc
+  - [CAM-001] Tren ban do campaign, chon vai lord/hero (ca Fleet Admiral neu co), mo bang nhan vat | Mong doi: Khong crash, khong loi Lua moi
+  - [SMOKE] Ket thuc 2 luot, save roi load lai | Mong doi: Khong crash; save/load binh thuong
+Chi tiet sua o dau, nhu the nao: handoff/FIXES.md muc "## R7"
+Workshop: CHO UPLOAD item 3848934392 (kich thuoc mong doi 3458749352). May 2 chua test duoc cho toi khi Steam co ban nay.
+=== END RELEASE ===
