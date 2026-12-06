@@ -2825,3 +2825,13 @@ Bao cao tu dong trong chu ky nay: 7
   - WATCHER_STOPPED | 20261206-210615-166520bb-addbdd5cd0ee | Da dung watcher; khong ket luan game da thoat/crash, khong ghi PASS.
 Bang chung day len Git: 551 file trong reports/auto-bugs
 === END TEST CYCLE ===
+
+=== ANALYSIS R8 | BROWSER-CARD-001 | 2026-12-06T14:32:11.3008936Z ===
+Nguon: chu ky 20261206-210614 (May 2): [FAIL] BROWSER-CARD-001, [PASS] RECRUIT, [PASS] CAM-001, [SKIP] BROWSER-NAMES, [SKIP] SMOKE.
+- Probe R8 giong het R7 (cards=5: Long Vi cap 1 x4 + Onyx Crowmen). Gia thuyet culture variant Cathay BI BAC BO. Ban R8 khong co hai: tuyen quan van binh thuong.
+- Watcher fix hoat dong: "Pack warning" trong, khong con canh bao sai tren May 2.
+- UI goc: the unit lay tu ham engine UnitList(Buildings.StoredSettlementOrCharacter, PlayersFaction) tren CcoBuildingLevelRecord (building_browser.twui.xml), khong doc duoc logic loc.
+- Quy uoc goc: building_units_allowed goc co 6867 dong chung (faction trong) deu enabled=false; chi 34 dong rieng faction enabled=true. Dong chung cua mod dung enabled=true, nhung Long Vi cung vay ma van hien the -> chua giai thich duoc.
+- mc_agb_6f5372a9cfa7df1099 cap dung 4 unit nhu Long Vi cap 1 nhung probe khong thay the -> nghieng ve phia cong trinh, chua chac.
+Buoc tiep de xuat (R9, thi nghiem A/B, it rui ro): them Levy Swordsmen vao Barracks I rieng (mc_arb_054a83c301fb8f9f61) va test doi chung Cathay goc (BC-NATIVE).
+=== END ===
