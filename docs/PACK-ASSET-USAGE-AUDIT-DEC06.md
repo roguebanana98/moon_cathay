@@ -55,3 +55,7 @@ Bằng chứng: `build/pack-asset-audit-dec06/summary.json`, `candidates.csv`, `
 Chưa thực hiện xóa asset, chỉnh source gameplay, rebuild, cài lại, đổi launcher/save hoặc cập nhật Workshop.
 
 Bản chụp bằng chứng trên Git: [reports/pack-asset-audit-dec06](../reports/pack-asset-audit-dec06/README.md).
+
+## Cập nhật 07/12/2026: đã dọn nhóm A (R12)
+
+Đã bỏ 7 thư mục model cũ: `mc_da_lien`, `edh`, `mc_mooncourt_lord`, `mc_da_anh_v39`, `mc_moonshadow_assassin`, `mc_da_anh`, `mc_zhao_v36`. Tổng 380 file / 628.4 MB. Pack còn 2,829,783,026 byte, SHA256 `a9111e3275faf72d06a8f818a833ad95097e9f5e1f60fad5f13c1884b6e285cc`. Trước khi xóa đã quét byte toàn bộ 2939 payload còn lại: 0 tham chiếu. Chi tiết trong `handoff/FIXES.md` mục R12. Nhóm B (biến thể không dùng, khoảng 263 MB) và nhóm C (texture trùng, khoảng 437 MB) chưa làm. Chưa test trong engine.
