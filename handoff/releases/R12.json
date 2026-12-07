@@ -1,0 +1,49 @@
+{
+    "release":  "R12",
+    "created_utc":  "2026-12-07T04:12:55.6238452Z",
+    "pack":  "mc_agents_of_the_moon_v74_lore_flag.pack",
+    "bytes":  2829783026,
+    "sha256":  "a9111e3275faf72d06a8f818a833ad95097e9f5e1f60fad5f13c1884b6e285cc",
+    "workshop_item":  "3848934392",
+    "preview_bytes":  539056,
+    "workshop":  {
+                     "status":  "PENDING_UPLOAD",
+                     "expected_file_size":  2830322082,
+                     "checked_utc":  null,
+                     "time_updated_utc":  null,
+                     "file_size":  null
+                 },
+    "previous_release":  "R11",
+    "fixes":  [
+                  "PACK-SIZE-001 nhom A: bo 380 file / 628 MB model cu da bi thay han (mc_da_lien Neferata, edh, mc_mooncourt_lord, mc_da_anh_v39, mc_da_anh, mc_moonshadow_assassin, mc_zhao_v36). Gameplay giong R11; pack con khoang 2.83 GB.",
+                  "Gop checklist R11-b chua test (Compact + Cathay khong tuyen unit Aulorian)."
+              ],
+    "checklist":  [
+                      {
+                          "id":  "SIZE-MODELS-CB",
+                          "steps":  "Custom Battle, phe Grand Cathay (hoac Aulorians). Them vao doi quan: Da Lien, Da Anh, Mooncourt Magister (ca 3 dang: di bo, ngua, Longma), Moonshadow Assassin, Sariwa va Heinrich (neu co trong danh sach). Vao tran, zoom gan tung nhan vat, cho chay/danh vai giay.",
+                          "expect":  "PASS neu tat ca hien model day du, co texture, co animation binh thuong. FAIL neu nhan vat nao vo hinh, T-pose, trang/den/tim (thieu texture) hoac game crash - ghi ro ten nhan vat."
+                      },
+                      {
+                          "id":  "SIZE-MODELS-CAMPAIGN",
+                          "steps":  "Campaign MOI phe Moon. Turn 1: xem Huyen Ve, Da Anh tren ban do va trong bang nhan vat. Tuyen 1 Moonshadow Assassin (Jade Barracks cap 2) va 1 lord Mooncourt Magister neu co the; xem model tren ban do va portrait.",
+                          "expect":  "PASS neu model tren ban do va portrait dung, khong vo hinh/thieu texture. FAIL neu co - ghi ro ten."
+                      },
+                      {
+                          "id":  "BC-COMPACT",
+                          "steps":  "Bat dau campaign MOI voi phe Compact (Thieu Uy, Minh Uoc Dai Toc). Turn 1: chon thu do, mo Building Browser, doi 2 giay, xem cac chuoi quan su rieng Aulorian (Barracks/Training Camp, Corral, Gunners, Artillery, Celestial, thap phep). Dong, mo lai 1 lan. Xem them model Thieu Uy va Sariwa.",
+                          "expect":  "PASS neu cac chuoi quan su rieng hien the unit giong Moon va model Thieu Uy/Sariwa binh thuong. FAIL neu trong hoac model loi - ghi ro."
+                      },
+                      {
+                          "id":  "BC-COMPACT-RECRUIT",
+                          "steps":  "Van trong campaign Compact: mo bang tuyen quan cua Thieu Uy tai thu do.",
+                          "expect":  "PASS neu tuyen duoc unit Aulorian nhu binh thuong."
+                      },
+                      {
+                          "id":  "CTH-NO-AUL",
+                          "steps":  "Bat dau campaign MOI voi phe Cathay goc (vd Miao Ying). Turn 1: mo bang tuyen quan (Recruit) cua lord tai thu do.",
+                          "expect":  "PASS neu bang tuyen quan KHONG co unit Aulorian nao, chi co unit Cathay goc. FAIL neu tuyen duoc unit Aulorian - ghi ro ten. Building Browser van co the LIET KE unit Aulorian; muc nay chi xet bang tuyen quan."
+                      }
+                  ],
+    "notes":  "handoff/FIXES.md#r12"
+}

@@ -134,3 +134,29 @@ Ngày: 2026-12-07. Pack `mc_agents_of_the_moon_v74_lore_flag.pack` (SHA256 ghi t
 - Chưa chạy trong engine.
 - Công trình gốc còn sót ở vùng Moon (Barracks, Gunners, Artillery, Celestial, Magic Tower...) vẫn hoạt động và tuyển quân được, nhưng không nâng cấp sang bản riêng được nữa; muốn có bản riêng thì phá rồi xây lại.
 - Nếu save cũ đang có Jade Barracks gốc xây từ lúc test R9, công trình đó vẫn còn trong save.
+
+## R12
+
+Ngày: 2026-12-07. Pack `mc_agents_of_the_moon_v74_lore_flag.pack` (SHA256 ghi trong `handoff/RELEASE.json`). Nội dung gameplay giống hệt R11; R12 chỉ giảm dung lượng.
+
+**Sửa gì**
+- PACK-SIZE-001 (nhóm A): bỏ 380 file / 628.4 MB model cũ đã bị thay hẳn. Pack giảm từ 3.458 GB xuống khoảng 2.83 GB.
+
+**Ở đâu** (chỉ xóa payload, thư mục `variantmeshes/wh_variantmodels/`)
+- `mc_da_lien/` 55 file, 236.8 MB: Đa Liên bản Neferata cũ. Đa Liên hiện dùng `mc_four_models/da_lien`.
+- `edh/` 106 file, 104.4 MB: Heinrich/Sariwa cũ. Heinrich dùng `mc_compact_thieu_uy`, Sariwa dùng `mc_da_lien_v40`.
+- `mc_mooncourt_lord/` 101 file, 97.6 MB: Zhao/Magister cũ. Hiện dùng `mc_four_models`.
+- `mc_da_anh_v39/` 52 file, 81.8 MB và `mc_da_anh/` 25 file, 47.6 MB: Dạ Anh hiện dùng `mc_da_lien_soboro`.
+- `mc_moonshadow_assassin/` 39 file, 60.1 MB: Moonshadow Assassin hiện dùng `mc_four_models`.
+- `mc_zhao_v36/` 2 file, 0.09 MB: wsmodel mồ côi chỉ trỏ vào `mc_mooncourt_lord`.
+
+**Như thế nào**
+- Đối chiếu VMD hiện hành: không VMD nào trỏ vào các thư mục trên. Đồ thị tham chiếu (audit 06/12) xếp cả 380 file vào nhóm không tới được.
+- Quét byte toàn bộ 2939 payload còn lại (DB, loc, Lua, XML, material, wsmodel, VMD, RMV2...), cả ASCII và UTF-16, `/` và `\`, không phân biệt hoa thường: 0 tham chiếu tới 7 thư mục. Không file nào trùng đường dẫn với file gốc của game hoặc dependency.
+- Công cụ `tools/Install-Aulorian-Pack-Prune.py`: sao lưu đủ R11, chỉ viết lại index, chép nguyên từng byte mọi payload còn lại, đọc lại SHA từng payload, kiểm cú pháp Lua 5.1. Báo cáo `build/pack-prune-r12-dec07/verify.json` + `installation.json`.
+
+**Chưa kiểm được / lưu ý**
+- Chưa chạy trong engine. "Không có tham chiếu" là kết quả phân tích tĩnh: nếu có đường dẫn được ghép động lúc chạy thì sẽ lộ ra dưới dạng model vô hình, T-pose hoặc thiếu texture.
+- Checklist R11-b (Compact và Cathay không tuyển được unit Aulorian) chưa test, nên được gộp vào R12.
+- Nhóm B (biến thể Moonveil không chọn, texture Araby cũ của voi...) và nhóm C (texture trùng) chưa làm.
+- Mọi người chơi multiplayer phải tải bản mới.

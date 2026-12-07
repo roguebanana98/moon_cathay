@@ -5177,3 +5177,18 @@ that hang on buildings through generic units_allowed rows are exclusive to Moon 
 cabin buildings that Cathay cannot build. Cathay's Building Browser still LISTS Aulorian units (display ignores
 exclusivity); recruitment block is not yet runtime-tested.
 Checklist: BC-COMPACT (cards for Compact), BC-COMPACT-RECRUIT, CTH-NO-AUL (Cathay recruit panel has no Aulorian units).
+
+=== RELEASE R12 | 2026-12-07T04:12:55.6238452Z ===
+Pack: mc_agents_of_the_moon_v74_lore_flag.pack | 2829783026 bytes | SHA256 a9111e3275faf72d06a8f818a833ad95097e9f5e1f60fad5f13c1884b6e285cc
+Da sua / thay doi:
+  - PACK-SIZE-001 nhom A: bo 380 file / 628 MB model cu da bi thay han (mc_da_lien Neferata, edh, mc_mooncourt_lord, mc_da_anh_v39, mc_da_anh, mc_moonshadow_assassin, mc_zhao_v36). Gameplay giong R11; pack con khoang 2.83 GB.
+  - Gop checklist R11-b chua test (Compact + Cathay khong tuyen unit Aulorian).
+Can test:
+  - [SIZE-MODELS-CB] Custom Battle, phe Grand Cathay (hoac Aulorians). Them vao doi quan: Da Lien, Da Anh, Mooncourt Magister (ca 3 dang: di bo, ngua, Longma), Moonshadow Assassin, Sariwa va Heinrich (neu co trong danh sach). Vao tran, zoom gan tung nhan vat, cho chay/danh vai giay. | Mong doi: PASS neu tat ca hien model day du, co texture, co animation binh thuong. FAIL neu nhan vat nao vo hinh, T-pose, trang/den/tim (thieu texture) hoac game crash - ghi ro ten nhan vat.
+  - [SIZE-MODELS-CAMPAIGN] Campaign MOI phe Moon. Turn 1: xem Huyen Ve, Da Anh tren ban do va trong bang nhan vat. Tuyen 1 Moonshadow Assassin (Jade Barracks cap 2) va 1 lord Mooncourt Magister neu co the; xem model tren ban do va portrait. | Mong doi: PASS neu model tren ban do va portrait dung, khong vo hinh/thieu texture. FAIL neu co - ghi ro ten.
+  - [BC-COMPACT] Bat dau campaign MOI voi phe Compact (Thieu Uy, Minh Uoc Dai Toc). Turn 1: chon thu do, mo Building Browser, doi 2 giay, xem cac chuoi quan su rieng Aulorian (Barracks/Training Camp, Corral, Gunners, Artillery, Celestial, thap phep). Dong, mo lai 1 lan. Xem them model Thieu Uy va Sariwa. | Mong doi: PASS neu cac chuoi quan su rieng hien the unit giong Moon va model Thieu Uy/Sariwa binh thuong. FAIL neu trong hoac model loi - ghi ro.
+  - [BC-COMPACT-RECRUIT] Van trong campaign Compact: mo bang tuyen quan cua Thieu Uy tai thu do. | Mong doi: PASS neu tuyen duoc unit Aulorian nhu binh thuong.
+  - [CTH-NO-AUL] Bat dau campaign MOI voi phe Cathay goc (vd Miao Ying). Turn 1: mo bang tuyen quan (Recruit) cua lord tai thu do. | Mong doi: PASS neu bang tuyen quan KHONG co unit Aulorian nao, chi co unit Cathay goc. FAIL neu tuyen duoc unit Aulorian - ghi ro ten. Building Browser van co the LIET KE unit Aulorian; muc nay chi xet bang tuyen quan.
+Chi tiet sua o dau, nhu the nao: handoff/FIXES.md muc "## R12"
+Workshop: CHO UPLOAD item 3848934392 (kich thuoc mong doi 2830322082). May 2 chua test duoc cho toi khi Steam co ban nay.
+=== END RELEASE ===
